@@ -40,17 +40,18 @@
     "caminho": "/biblia/genesis/genesis-03-oracao"
   },
   {
-    "titulo": "Oração das Folhas que Não Cobrem e da Voz que Ainda Caminha",
-    "slug": "genesis-03-oracao",
+    "titulo": "O Clamor da Terra e o Refúgio da Graça",
+    "slug": "genesis-04-oracao",
     "tags": [
-      "medo",
       "perdao",
-      "esperanca",
-      "mudanca"
+      "luto",
+      "medo",
+      "frustracao",
+      "batalha"
     ],
     "livro": "genesis",
-    "capitulo": "03",
-    "caminho": "/biblia/genesis/genesis-03-oracao"
+    "capitulo": "04",
+    "caminho": "/biblia/genesis/genesis-04-oracao"
   },
   {
     "titulo": "Oração da Caminhada em Tempos de Finitude",
