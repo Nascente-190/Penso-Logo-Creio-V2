@@ -5,7 +5,7 @@ tipo: "devocional"
 origem: "biblia"
 livro: "genesis"
 capitulo: "08"
-data: "2026-01-01
+data: "2026-01-01"
 autor: "Capelão Nascente"
 readTime: "8 min de leitura"
 imageUrl: ""
