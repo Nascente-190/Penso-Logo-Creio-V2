@@ -1,6 +1,6 @@
 ---
 slug: "genesis-02-terminologias-chaves"
-titulo: "A Gramática do Éden: Terminologias-Chave da Criação Relacional em Gênesis 2"
+titulo: "A Gramática do Éden: Terminologias-Chave da Criação Relacional."
 tipo: "terminologias-chaves"
 origem: "biblia"
 livro: "genesis"

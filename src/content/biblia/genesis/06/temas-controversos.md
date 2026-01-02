@@ -1,6 +1,6 @@
 ---
 slug: "genesis-06-temas-controversos"
-titulo: "Gênesis 6: O Abismo e a Graça — Uma Travessia pelos Paradoxos do Texto Sagrado"
+titulo: "O Abismo e a Graça — Uma Travessia pelos Paradoxos do Texto Sagrado"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "Gênesis"

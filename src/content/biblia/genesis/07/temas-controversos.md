@@ -1,6 +1,6 @@
 ---
 slug: "genesis-07-temas-controversos"
-titulo: "Gênesis 7: O Juízo que Divide — Cinco Controvérsias no Coração do Dilúvio"
+titulo: "O Juízo que Divide — Cinco Controvérsias no Coração do Dilúvio"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "Gênesis"

@@ -1,6 +1,6 @@
 ---
 slug: "genesis-01-terminologias-chave"
-titulo: "As Palavras que Fundaram o Mundo: Uma Análise Terminológica de Gênesis 1"
+titulo: "As Palavras que Fundaram o Mundo"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"

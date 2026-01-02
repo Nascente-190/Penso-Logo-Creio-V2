@@ -1,6 +1,6 @@
 ---
 slug: "genesis-09-terminologias-chave"
-titulo: "Terminologias-Chave em Gênesis 9: Berit, Nephesh-Dam, Tselem e Qeshet"
+titulo: "Terminologias que validam a teologia - Berit, Nephesh-Dam, Tselem e Qeshet"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"

@@ -1,6 +1,6 @@
 ---
 slug: "genesis-04-temas-controversos"
-titulo: "O Sangue, a Marca e a Esposa: As Grandes Controvérsias de Gênesis 4"
+titulo: "O Sangue, a Marca e a Esposa: As Grandes Controvérsias"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"

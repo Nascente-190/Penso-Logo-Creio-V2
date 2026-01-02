@@ -1,6 +1,6 @@
 ---
 slug: "genesis-07-terminologias"
-titulo: "As Palavras do Dilúvio: Léxico do Juízo e do Refúgio em Gênesis 7"
+titulo: "As Palavras do Dilúvio: Léxico do Juízo e do Refúgio"
 tipo: "terminologias-chaves"
 origem: "biblia"
 livro: "Gênesis"

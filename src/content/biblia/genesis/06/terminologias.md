@@ -1,6 +1,6 @@
 ---
 slug: "genesis-06-terminologias-chave"
-titulo: "Gênesis 6: O Peso das Palavras — Uma Anatomia Lexical da Queda"
+titulo: "O Peso das Palavras — Uma Anatomia Lexical da Queda"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "Gênesis"

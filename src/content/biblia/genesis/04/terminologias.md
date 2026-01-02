@@ -1,6 +1,6 @@
 ---
 slug: "genesis-04-terminologias-chave"
-titulo: "A Linguagem da Fratricídio: Terminologias-Chave de Gênesis 4 e a Institucionalização do Mal"
+titulo: "A Linguagem da Fratricídio: Terminologias-Chave e a Institucionalização do Mal"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"

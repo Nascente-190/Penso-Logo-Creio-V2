@@ -1,6 +1,6 @@
 ---
 slug: "genesis-01-temas-controversos"
-titulo: "Gênesis 1 sob a Lupa: As Grandes Perguntas que a Narrativa da Criação Não Evita"
+titulo: "A Criação sob a Lupa: As Grandes Perguntas que a Narrativa da Criação Não Evita"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"

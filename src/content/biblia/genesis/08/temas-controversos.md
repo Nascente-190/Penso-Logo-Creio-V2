@@ -1,6 +1,6 @@
 ---
 slug: "genesis-08-temas-controversos"
-titulo: "Gênesis 8: Temas Controversos e Aporias Teológicas"
+titulo: "Temas Controversos e Complexidades Teológicas"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"

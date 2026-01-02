@@ -1,6 +1,6 @@
 ---
 slug: "genesis-10-terminologias-chave"
-titulo: "Gênesis 10: Terminologias-Chave da Tabela das Nações"
+titulo: "Terminologias-Chave da Tabela das Nações"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"

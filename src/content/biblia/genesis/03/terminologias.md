@@ -1,6 +1,6 @@
 ---
 slug: "genesis-03-terminologias-chaves"
-titulo: "Vocabulário da Ruptura: As Palavras-Fonte de Gênesis 3 e o Nascimento do Mundo Ferido"
+titulo: "Vocabulário da Ruptura: As Palavras-Fonte e o Nascimento do Mundo Ferido"
 tipo: "terminologias-chaves"
 origem: "biblia"
 livro: "genesis"

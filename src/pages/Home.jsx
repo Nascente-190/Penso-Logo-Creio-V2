@@ -1,41 +1,61 @@
 // src/pages/Home.jsx
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useMemo } from "react";
 import ReflexaoDiaria from "../components/ReflexaoDiaria.jsx";
 import { ArticleCard } from "../components/ArticleCard.jsx";
 import { getHomePosts } from "../utils/loadHomePosts.js";
 
-import { parseFrontmatter, markdownToHtml } from "../utils/markdownProcessor.js"; // <-- ÚNICA ADIÇÃO
-
 export default function Home() {
   const fundoHero = "/assets/Mockup da Homepage.webp";
   const [postsHome, setPostsHome] = useState([]);
+  const [estado, setEstado] = useState("carregando"); // "carregando" | "ok" | "vazio"
 
   useEffect(() => {
+    let montado = true;
     async function load() {
       try {
+        setEstado("carregando");
         const posts = await getHomePosts();
-        console.log("HOME RECEBE:", posts); // ← diagnóstico decisivo
-        setPostsHome(posts);
+        
+        if (montado) {
+          if (posts && posts.length > 0) {
+            setPostsHome(posts);
+            setEstado("ok");
+          } else {
+            setEstado("vazio");
+          }
+        }
       } catch (err) {
-        console.error("ERRO NO LOAD():", err);
+        console.error("ERRO NO LOAD DA HOME:", err);
+        if (montado) setEstado("vazio");
       }
     }
     load();
+    return () => { montado = false; };
   }, []);
 
-  // ORDEM DEFINITIVA
+  // ORDEM DEFINITIVA - Mapeada para os tipos da Bíblia
   const ordemDesejada = ["devocional", "mensagem-pastoral", "oracao"];
 
-  const postsOrdenados =
-    postsHome.length === 3
-      ? [...postsHome].sort(
-          (a, b) =>
-            ordemDesejada.indexOf(a.tipo) - ordemDesejada.indexOf(b.tipo)
-        )
-      : postsHome;
+  const postsOrdenados = useMemo(() => {
+    if (postsHome.length === 0) return [];
+    return [...postsHome].sort(
+      (a, b) => ordemDesejada.indexOf(a.tipo) - ordemDesejada.indexOf(b.tipo)
+    );
+  }, [postsHome]);
 
   const mainPost = postsOrdenados[0] || null;
   const secondaryPosts = postsOrdenados.slice(1);
+
+  // Proteção contra Tela Preta: Renderiza um estado de transição
+  if (estado === "carregando") {
+    return (
+      <div className="min-h-screen bg-[#050c0a] flex items-center justify-center">
+        <div className="text-[#D4AF37] animate-pulse font-['Playfair_Display'] text-2xl">
+          Sincronizando com a Bíblia...
+        </div>
+      </div>
+    );
+  }
 
   return (
     <>
@@ -80,40 +100,45 @@ export default function Home() {
       <main className="relative z-20 container mx-auto px-4 my-24 flex-grow">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-12">
           <div className="lg:col-span-3">
-            <div className="flex flex-col items-center gap-[6rem] w-full">
-              {/* CARD PRINCIPAL */}
-              <div className="w-full flex justify-center">
-                {mainPost && (
-                  <ArticleCard post={mainPost} isMain={true} delay={0.1} />
+            {estado === "vazio" ? (
+              <div className="text-center py-20 text-gray-400">
+                Nenhum conteúdo da Bíblia encontrado para exibição.
+              </div>
+            ) : (
+              <div className="flex flex-col items-center gap-[6rem] w-full">
+                {/* CARD PRINCIPAL */}
+                <div className="w-full flex justify-center">
+                  {mainPost && (
+                    <ArticleCard post={mainPost} isMain={true} delay={0.1} />
+                  )}
+                </div>
+
+                {/* CARD SECUNDÁRIO 1 */}
+                {secondaryPosts[0] && (
+                  <div className="w-[65%] self-start">
+                    <ArticleCard
+                      post={secondaryPosts[0]}
+                      isMain={false}
+                      delay={0.2}
+                    />
+                  </div>
+                )}
+
+                {/* CARD SECUNDÁRIO 2 */}
+                {secondaryPosts[1] && (
+                  <div className="w-[65%] self-end">
+                    <ArticleCard
+                      post={secondaryPosts[1]}
+                      isMain={false}
+                      delay={0.3}
+                    />
+                  </div>
                 )}
               </div>
-
-              {/* CARD SECUNDÁRIO 1 */}
-              {secondaryPosts[0] && (
-                <div className="w-[65%] self-start">
-                  <ArticleCard
-                    post={secondaryPosts[0]}
-                    isMain={false}
-                    delay={0.2}
-                  />
-                </div>
-              )}
-
-              {/* CARD SECUNDÁRIO 2 */}
-              {secondaryPosts[1] && (
-                <div className="w-[65%] self-end">
-                  <ArticleCard
-                    post={secondaryPosts[1]}
-                    isMain={false}
-                    delay={0.3}
-                  />
-                </div>
-              )}
-            </div>
+            )}
           </div>
         </div>
       </main>
-
     </>
   );
 }

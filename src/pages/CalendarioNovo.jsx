@@ -1,136 +1,176 @@
 // src/pages/CalendarioNovo.jsx
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import homeIndex from "../data/home-index.json";
+import { loadTodosBiblia } from "../utils/loadTodosBiblia.js";
 
 export default function CalendarioNovo() {
   const navigate = useNavigate();
-  const [posts, setPosts] = useState({});
-  const [anoAberto, setAnoAberto] = useState(null);
-  const [mesAberto, setMesAberto] = useState({});
+  const [arvore, setArvore] = useState({});
+  const [open, setOpen] = useState({});
+
+  const meses = [
+    "janeiro","fevereiro","março","abril","maio","junho",
+    "julho","agosto","setembro","outubro","novembro","dezembro"
+  ];
+
+  const ROTULOS_TIPOS = {
+    "devocional": "Devocional",
+    "mensagem-pastoral": "Mensagem Pastoral",
+    "oracao": "Oração",
+    "estudo-tematico": "Estudo Temático",
+    "exposicao-homiletica": "Exposição Homilética",
+    "temas-controversos": "Temas Controversos",
+    "terminologias": "Terminologias",
+    "pregacao-tecnica": "Pregação Técnica",
+    "pregacao-tecnica-homiletica": "Pregação Técnica",
+  };
 
   useEffect(() => {
-    // Carregar apenas posts da HOME com data válida
-    const meses = [
-      "janeiro", "fevereiro", "março", "abril", "maio", "junho",
-      "julho", "agosto", "setembro", "outubro", "novembro", "dezembro",
-    ];
+    loadTodosBiblia().then((posts) => {
+      const tree = {};
 
-    const agrupado = {};
+      posts.forEach((p) => {
+        if (!(p?.data instanceof Date)) return;
 
-    // Processar todos os tipos (devocional, mensagem-pastoral, oracao)
-    homeIndex.forEach((post) => {
-      if (!post.data || !post.titulo) return;
+        const ano = p.data.getFullYear();
+        const mesIndex = p.data.getMonth();
+        const mesNome = meses[mesIndex];
 
-      const dataObj = new Date(post.data);
-      if (isNaN(dataObj.getTime())) return;
+        const diaNum = p.data.getDate();
+        const diaLabel = `${diaNum} de ${mesNome}`;
 
-      const ano = dataObj.getFullYear();
-      const mes = meses[dataObj.getMonth()];
-      const dia = dataObj.getDate();
-      const diaFormatado = `${dia} de ${mes}`;
+        if (!tree[ano]) tree[ano] = {};
+        if (!tree[ano][mesNome]) tree[ano][mesNome] = {};
+        if (!tree[ano][mesNome][diaLabel]) tree[ano][mesNome][diaLabel] = [];
 
-      if (!agrupado[ano]) agrupado[ano] = {};
-      if (!agrupado[ano][mes]) agrupado[ano][mes] = {};
-      if (!agrupado[ano][mes][diaFormatado]) agrupado[ano][mes][diaFormatado] = [];
+        tree[ano][mesNome][diaLabel].push(p);
+      });
 
-      agrupado[ano][mes][diaFormatado].push(post);
+      setArvore(tree);
     });
-
-    // Ordenar
-    const ordenado = Object.keys(agrupado)
-      .sort((a, b) => b - a)
-      .reduce((acc, ano) => {
-        const mesesObj = agrupado[ano];
-        const mesesOrdenados = Object.keys(mesesObj).sort(
-          (a, b) => meses.indexOf(b) - meses.indexOf(a)
-        );
-
-        acc[ano] = mesesOrdenados.reduce((mesAcc, mes) => {
-          const diasObj = mesesObj[mes];
-          const diasOrdenados = Object.keys(diasObj)
-            .sort((a, b) => parseInt(b) - parseInt(a))
-            .reduce((diaAcc, dia) => {
-              diaAcc[dia] = diasObj[dia].sort(
-                (p1, p2) => new Date(p2.data) - new Date(p1.data)
-              );
-              return diaAcc;
-            }, {});
-          mesAcc[mes] = diasOrdenados;
-          return mesAcc;
-        }, {});
-        return acc;
-      }, {});
-
-    setPosts(ordenado);
   }, []);
 
-  const toggleAno = (ano) => setAnoAberto(anoAberto === ano ? null : ano);
-  const toggleMes = (ano, mes) =>
-    setMesAberto((prev) => ({ ...prev, [ano]: prev[ano] === mes ? null : mes }));
+  const toggle = (k) => setOpen((o) => ({ ...o, [k]: !o[k] }));
+
+  const diaNumero = (diaLabel) => {
+    const n = parseInt(String(diaLabel).split(" ")[0], 10);
+    return Number.isFinite(n) ? n : 0;
+  };
+
+  const totalAno = (ano) => {
+    const mesesAno = Object.keys(arvore[ano] || {});
+    return mesesAno.reduce((acc, m) => {
+      const dias = Object.keys(arvore[ano][m] || {});
+      const totalMes = dias.reduce((a, d) => a + (arvore[ano][m][d]?.length || 0), 0);
+      return acc + totalMes;
+    }, 0);
+  };
 
   return (
-    <section className="relative z-30 container mx-auto px-6 mt-48 mb-48 text-white">
-      <h2 className="text-6xl text-center font-bold mb-16" style={{ color: "#D4AF37" }}>
-        Calendário de Postagens
-      </h2>
+    <section style={{ background: "#111", color: "#eee", minHeight: "100vh", padding: "60px" }}>
+      <h3 style={{ fontWeight: "normal", marginBottom: "20px", letterSpacing: "1px" }}>
+        POSTAGENS ANTERIORES
+      </h3>
 
-      <div className="space-y-6 max-w-4xl mx-auto">
-        {Object.keys(posts).length === 0 ? (
-          <p className="text-center text-gray-400">Carregando...</p>
-        ) : (
-          Object.entries(posts).map(([ano, meses]) => (
-            <div key={ano} className="border border-[#D4AF37]/40 rounded-lg overflow-hidden">
-              <button
-                onClick={() => toggleAno(ano)}
-                className="w-full px-6 py-4 bg-black/60 hover:bg-[#D4AF37]/10 transition-all flex justify-between items-center"
+      {Object.keys(arvore)
+        .sort((a, b) => Number(b) - Number(a))
+        .map((ano) => {
+          const keyAno = String(ano);
+
+          const mesesDoAno = Object.keys(arvore[ano] || {}).sort((ma, mb) => {
+            const ia = meses.indexOf(ma);
+            const ib = meses.indexOf(mb);
+            return ib - ia;
+          });
+
+          return (
+            <div key={ano}>
+              {/* ANO */}
+              <div
+                style={{ cursor: "pointer", color: "#d9a441" }}
+                onClick={() => toggle(keyAno)}
               >
-                <span className="text-2xl font-bold text-[#D4AF37]">{ano}</span>
-                <span className="text-[#D4AF37]">{anoAberto === ano ? "▼" : "▶"}</span>
-              </button>
+                {open[keyAno] ? "▾" : "▸"} {ano} ({totalAno(ano)})
+              </div>
 
-              {anoAberto === ano && (
-                <div className="p-4 bg-black/40 space-y-4">
-                  {Object.entries(meses).map(([mes, dias]) => (
-                    <div key={mes}>
-                      <button
-                        onClick={() => toggleMes(ano, mes)}
-                        className="w-full text-left px-4 py-2 hover:bg-[#D4AF37]/10 transition-all flex justify-between"
+              {open[keyAno] &&
+                mesesDoAno.map((mes) => {
+                  const keyMes = `${ano}-${mes}`;
+
+                  const diasDoMes = Object.keys(arvore[ano][mes] || {}).sort(
+                    (a, b) => diaNumero(b) - diaNumero(a)
+                  );
+
+                  const totalMes = diasDoMes.reduce(
+                    (acc, d) => acc + (arvore[ano][mes][d]?.length || 0),
+                    0
+                  );
+
+                  return (
+                    <div key={mes} style={{ marginLeft: "20px" }}>
+                      {/* MÊS */}
+                      <div
+                        style={{ cursor: "pointer", color: "#d9a441" }}
+                        onClick={() => toggle(keyMes)}
                       >
-                        <span className="text-lg capitalize text-white">{mes}</span>
-                        <span className="text-[#D4AF37]">{mesAberto[ano] === mes ? "▼" : "▶"}</span>
-                      </button>
+                        {open[keyMes] ? "▾" : "▸"} {mes} ({totalMes})
+                      </div>
 
-                      {mesAberto[ano] === mes && (
-                        <div className="pl-8 pt-2 space-y-3">
-                          {Object.entries(dias).map(([dia, lista]) => (
-                            <div key={dia}>
-                              <p className="text-[#D4AF37] font-semibold mb-2">{dia}</p>
-                              <ul className="space-y-2 pl-4">
-                                {lista.map((post, idx) => (
-                                  <li key={idx} className="list-disc text-white/90">
-                                    <button
-                                      onClick={() => navigate(`/artigo/${post.slug}`, { state: { from: 'calendario' } })}
-                                      className="hover:text-[#D4AF37] transition-colors"
-                                    >
-                                      <span className="font-semibold">{post.tipo} – </span>
-                                      {post.titulo}
-                                    </button>
-                                  </li>
-                                ))}
-                              </ul>
+                      {open[keyMes] &&
+                        diasDoMes.map((dia) => {
+                          const keyDia = `${ano}-${mes}-${dia}`;
+                          const postsDia = arvore[ano][mes][dia] || [];
+
+                          return (
+                            <div key={dia} style={{ marginLeft: "20px" }}>
+                              {/* DIA */}
+                              <div
+                                style={{ cursor: "pointer", color: "#cfcfcf" }}
+                                onClick={() => toggle(keyDia)}
+                              >
+                                {open[keyDia] ? "▾" : "▸"} {dia} ({postsDia.length})
+                              </div>
+
+                              {/* POSTS */}
+                              {open[keyDia] &&
+                                postsDia.map((p, i) => {
+                                  const livro = p?.livro || "Livro não informado";
+                                  const cap = p?.capitulo;
+                                  const refBiblica = cap ? `${livro} ${cap}` : `${livro}`;
+
+                                  const tipoRaw = p?.tipo || "";
+                                  const tipo =
+                                    ROTULOS_TIPOS[tipoRaw] ||
+                                    (tipoRaw ? tipoRaw : "Tipo não informado");
+
+                                  // ORDEM: ENDEREÇO, TIPO, TÍTULO
+                                  return (
+                                    <div key={`${p?.slug || i}-${i}`} style={{ marginLeft: "20px" }}>
+                                      <div
+                                        style={{
+                                          color: "#f0a93b",
+                                          cursor: "pointer",
+                                          lineHeight: "1.6",
+                                          fontSize: "15px",
+                                        }}
+                                        onClick={() => navigate(`/artigo/${p.slug}`)}
+                                      >
+                                        <span style={{ color: "#8a8a8a" }}>{refBiblica}, </span>
+                                        <span style={{ color: "#bdbdbd" }}>{tipo}, </span>
+                                        <span>{p?.titulo}</span>
+                                      </div>
+                                    </div>
+                                  );
+                                })}
                             </div>
-                          ))}
-                        </div>
-                      )}
+                          );
+                        })}
                     </div>
-                  ))}
-                </div>
-              )}
+                  );
+                })}
             </div>
-          ))
-        )}
-      </div>
+          );
+        })}
     </section>
   );
 }

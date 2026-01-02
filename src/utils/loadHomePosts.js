@@ -1,141 +1,76 @@
 // src/utils/loadHomePosts.js
-// Carrega posts da HOME usando home-index.json para lookup O(1)
-// Versão v2 - Otimizado com índice
+// Versão v3.3 - Preserva lógica técnica e restaura Rótulos Visuais
+import { loadDevocionaisBiblia } from "./loadDevocionaisBiblia.js";
 
-import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
-import homeIndex from "@data/home-index.json";
+const ROTULOS_VISUAIS = {
+  "devocional": "DEVOCIONAL",
+  "mensagem-pastoral": "MENSAGEM PASTORAL",
+  "oracao": "ORAÇÃO"
+};
 
-// GLOB da home (lazy)
-const globHome = import.meta.glob("/src/content/home/**/*.md", {
-  query: "?raw",
-  import: "default",
-});
-
-// Criar índice inverso: slug → path (uma única vez)
-const slugToPath = {};
-for (const [tipo, items] of Object.entries(homeIndex)) {
-  for (const item of items) {
-    if (item.slug) {
-      slugToPath[item.slug] = `/src/content/home/${item.path}`;
-    }
-  }
-}
-
-console.log("🏠 Índice slug→path HOME criado:", Object.keys(slugToPath).length, "slugs");
-
-/**
- * Carrega os 3 posts ativos da HOME (raiz da pasta)
- * Ordem fixa: devocional, mensagem-pastoral, oracao
- */
 export async function getHomePosts() {
   try {
-    // Slugs dos 3 posts ativos (sempre na raiz)
-    const activeSlugs = [
-      "cristo-e-a-cana-quebrada-devocional",
-      "cristo-e-a-cana-quebrada",
-      "cristo-e-a-cana-quebrada-oracao"
-    ];
+    const todosBiblia = await loadDevocionaisBiblia();
 
-    const posts = [];
+    const porTipo = {
+      "devocional": [],
+      "mensagem-pastoral": [],
+      "oracao": []
+    };
 
-    for (const slug of activeSlugs) {
-      const path = slugToPath[slug];
-      
-      if (!path) {
-        console.warn(`⚠️ Slug não encontrado no índice: ${slug}`);
-        continue;
-      }
-
-      const loader = globHome[path];
-      
-      if (!loader) {
-        console.warn(`⚠️ Loader não encontrado: ${path}`);
-        continue;
-      }
-
-      const raw = await loader();
-      const { data, content } = parseFrontmatter(raw);
-
-      const tipo = (data.tipo || "").toLowerCase();
-
-      // Corrigir caminho da imagem
-      const imagem = data.imageUrl 
-        ? data.imageUrl.replace(/^\/src\/assets\//, '/assets/')
-        : null;
-
-      const html = markdownToHtml(content);
-
-      posts.push({
-        ...data,
-        tipo,
-        imagem,
-        imageUrl: imagem,
-        conteudo: content,
-        conteudoHtml: html,
-        slug: data.slug
-      });
+    for (const post of todosBiblia) {
+      const tipoOriginal = (post.tipo || "").toLowerCase();
+      if (porTipo[tipoOriginal]) porTipo[tipoOriginal].push(post);
     }
 
-    // Manter ordem fixa: devocional, mensagem-pastoral, oracao
-    const ordemFixa = ["devocional", "mensagem-pastoral", "oracao"];
-    
-    return posts.sort((a, b) => 
-      ordemFixa.indexOf(a.tipo) - ordemFixa.indexOf(b.tipo)
-    );
+    const postsFinal = [];
+    const tiposOrdenados = ["devocional", "mensagem-pastoral", "oracao"];
 
+    for (const tipoChave of tiposOrdenados) {
+      const lista = porTipo[tipoChave];
+      if (lista.length > 0) {
+        const maisRecente = lista[0]; 
+
+        postsFinal.push({
+          ...maisRecente,
+          // MANTÉM o tipo técnico para sorting e CSS (minúsculo)
+          tipo: tipoChave, 
+          // NOVO: Rótulo formatado para exibição visual nos cards
+          categoria: ROTULOS_VISUAIS[tipoChave] || tipoChave.toUpperCase(),
+          // Compatibilidade de data
+          data: maisRecente.dataOriginal || (maisRecente.data ? maisRecente.data.toLocaleDateString("pt-BR") : ""),
+          // Normalização de conteúdo
+          conteudo: maisRecente.raw || maisRecente.conteudo || "",
+          conteudoHtml: maisRecente.html || maisRecente.conteudoHtml || "",
+          imageUrl: maisRecente.imageUrl || maisRecente.imagem,
+          imagem: maisRecente.imageUrl || maisRecente.imagem
+        });
+      }
+    }
+
+    return postsFinal;
   } catch (err) {
     console.error("❌ ERRO em getHomePosts():", err);
     return [];
   }
 }
 
-/**
- * Carrega posts da HOME por tipo (para futuras expansões)
- * @param {string} tipo - "devocional", "mensagem-pastoral", "oracao"
- * @param {number} limit - Número máximo de posts (padrão: 10)
- */
 export async function getHomePostsByType(tipo, limit = 10) {
   try {
+    const todosBiblia = await loadDevocionaisBiblia();
     const normalizedTipo = tipo.toLowerCase();
-    const items = homeIndex[normalizedTipo] || [];
+    const filtrados = todosBiblia.filter(p => (p.tipo || "").toLowerCase() === normalizedTipo);
 
-    if (items.length === 0) {
-      return [];
-    }
-
-    const posts = [];
-
-    for (const item of items.slice(0, limit)) {
-      const path = `/src/content/home/${item.path}`;
-      const loader = globHome[path];
-      
-      if (!loader) {
-        console.warn(`⚠️ Loader não encontrado: ${path}`);
-        continue;
-      }
-
-      const raw = await loader();
-      const { data, content } = parseFrontmatter(raw);
-
-      const imagem = data.imageUrl 
-        ? data.imageUrl.replace(/^\/src\/assets\//, '/assets/')
-        : null;
-
-      const html = markdownToHtml(content);
-
-      posts.push({
-        ...data,
-        tipo: normalizedTipo,
-        imagem,
-        imageUrl: imagem,
-        conteudo: content,
-        conteudoHtml: html,
-        slug: data.slug
-      });
-    }
-
-    return posts;
-
+    return filtrados.slice(0, limit).map(post => ({
+      ...post,
+      tipo: normalizedTipo,
+      categoria: ROTULOS_VISUAIS[normalizedTipo] || normalizedTipo.toUpperCase(),
+      data: post.dataOriginal || (post.data ? post.data.toLocaleDateString("pt-BR") : ""),
+      conteudo: post.raw || post.conteudo || "",
+      conteudoHtml: post.html || post.conteudoHtml || "",
+      imageUrl: post.imageUrl || post.imagem,
+      imagem: post.imageUrl || post.imagem
+    }));
   } catch (err) {
     console.error(`❌ ERRO em getHomePostsByType(${tipo}):`, err);
     return [];

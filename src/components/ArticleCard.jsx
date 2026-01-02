@@ -7,6 +7,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
 
   // ======== DADOS =========
   const titulo = post.titulo || "(sem título)";
+  const categoria = post.categoria || ""; // Novo campo vindo do loader v3.3
   const slug = post.slug || "";
   const data = post.data || "";
   const readTime = post.readTime || "";
@@ -16,10 +17,9 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
   // ======== EXCERPT ========
   const gerarExcerpt = (texto) => {
     if (!texto) return "";
-
+    // Remove HTML e caracteres de Markdown
     const semHtml = texto.replace(/<\/?[^>]+(>|$)/g, "");
     const limpo = semHtml.replace(/[#>*_`~\-]/g, "").trim();
-
     return limpo.substring(0, 200) + "...";
   };
 
@@ -50,6 +50,17 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           transition: all 0.35s ease-out;
         }
 
+        .article-category {
+          font-family: 'Inter', sans-serif;
+          font-size: 1.1rem;
+          font-weight: 800;
+          color: #D4AF37;
+          letter-spacing: 0.2rem;
+          margin-bottom: 0.8rem;
+          display: block;
+          text-transform: uppercase;
+        }
+
         .article-card:hover {
           box-shadow: 0 0 22px rgba(212,175,55,0.35);
           transform: translateY(-3px);
@@ -58,7 +69,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
         .article-card img {
           width: 100%;
           display: block;
-          object-fit: contain;
+          object-fit: cover;
         }
 
         .image-top {
@@ -71,9 +82,10 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
 
         .article-title {
           font-family: 'Playfair Display', serif;
-          font-size: 1.8rem;
-          color: #D4AF37;
+          font-size: 2.2rem;
+          color: #fff;
           margin-bottom: 1rem;
+          line-height: 1.2;
         }
 
         .article-meta {
@@ -81,23 +93,23 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           gap: 1rem;
           font-size: 0.9rem;
           color: #aaa;
-          margin-bottom: 1rem;
+          margin-bottom: 1.5rem;
         }
 
         .article-text {
-          font-size: 1rem;
-          line-height: 1.6;
+          font-size: 1.1rem;
+          line-height: 1.7;
           color: #e5e5e5;
           text-align: justify;
         }
 
         .article-footer {
-          margin-top: 1.4rem;
+          margin-top: 1.8rem;
           display: flex;
           justify-content: space-between;
           align-items: center;
           border-top: 1px solid rgba(212,175,55,0.25);
-          padding-top: 1rem;
+          padding-top: 1.2rem;
         }
 
         .article-button {
@@ -132,6 +144,9 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
         )}
 
         <div className="article-content">
+          {/* RÓTULO EM DESTAQUE - Conforme solicitado */}
+          {categoria && <span className="article-category">{categoria}</span>}
+          
           <h2 className="article-title">{titulo}</h2>
 
           <div className="article-meta">

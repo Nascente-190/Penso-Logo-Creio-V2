@@ -1,6 +1,6 @@
 ---
 slug: "genesis-08-terminologias-chave"
-titulo: "Gênesis 8 - Terminologias-Chave"
+titulo: "Terminologias do Recomeço"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"

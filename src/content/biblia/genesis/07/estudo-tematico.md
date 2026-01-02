@@ -1,6 +1,6 @@
 ---
 slug: "genesis-07-estudo-tematico"
-titulo: "Gênesis 7: A Liturgia do Juízo — Des-Criação e a Arca que Flutua"
+titulo: "A Liturgia do Juízo — Des-Criação e a Arca que Flutua"
 tipo: "estudo-tematico"
 origem: "biblia"
 livro: "Gênesis"

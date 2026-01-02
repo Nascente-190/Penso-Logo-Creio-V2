@@ -1,6 +1,6 @@
 ---
 slug: "genesis-10-temas-controversos"
-titulo: "Gênesis 10: Questões Controversas sobre a Tabela das Nações"
+titulo: "Questões Controversas sobre a Tabela das Nações"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"

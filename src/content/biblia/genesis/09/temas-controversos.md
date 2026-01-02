@@ -1,6 +1,6 @@
 ---
 slug: "genesis-09-temas-controversos"
-titulo: "Questões Controversas em Gênesis 9: Maldição de Canaã, Pena Capital e Aliança Universal"
+titulo: "Maldição de Canaã, Pena Capital e Aliança Universal"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"

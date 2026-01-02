@@ -1,6 +1,6 @@
 ---
 slug: "genesis-03-temas-controversos"
-titulo: "O Epicentro da Ruptura: Controvérsias e Complexidades em Gênesis 3"
+titulo: "O Epicentro da Ruptura: Controvérsias e Complexidades"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"
