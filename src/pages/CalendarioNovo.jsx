@@ -20,9 +20,7 @@ export default function CalendarioNovo() {
     "estudo-tematico": "Estudo Temático",
     "exposicao-homiletica": "Exposição Homilética",
     "temas-controversos": "Temas Controversos",
-    "terminologias": "Terminologias",
-    "pregacao-tecnica": "Pregação Técnica",
-    "pregacao-tecnica-homiletica": "Pregação Técnica",
+    "terminologias": "Terminologias"
   };
 
   useEffect(() => {
@@ -30,12 +28,17 @@ export default function CalendarioNovo() {
       const tree = {};
 
       posts.forEach((p) => {
+        // 🛡️ FILTRO ADICIONAL: Ignora se a data for inválida ou o placeholder persistente
         if (!(p?.data instanceof Date)) return;
+
+        const isGhostDate = p.data.getFullYear() === 2025 && 
+                            p.data.getMonth() === 10 && 
+                            p.data.getDate() === 28;
+        if (isGhostDate) return;
 
         const ano = p.data.getFullYear();
         const mesIndex = p.data.getMonth();
         const mesNome = meses[mesIndex];
-
         const diaNum = p.data.getDate();
         const diaLabel = `${diaNum} de ${mesNome}`;
 
@@ -51,123 +54,71 @@ export default function CalendarioNovo() {
   }, []);
 
   const toggle = (k) => setOpen((o) => ({ ...o, [k]: !o[k] }));
-
-  const diaNumero = (diaLabel) => {
-    const n = parseInt(String(diaLabel).split(" ")[0], 10);
-    return Number.isFinite(n) ? n : 0;
-  };
+  const diaNumero = (diaLabel) => parseInt(String(diaLabel).split(" ")[0], 10) || 0;
 
   const totalAno = (ano) => {
-    const mesesAno = Object.keys(arvore[ano] || {});
-    return mesesAno.reduce((acc, m) => {
+    return Object.keys(arvore[ano] || {}).reduce((acc, m) => {
       const dias = Object.keys(arvore[ano][m] || {});
-      const totalMes = dias.reduce((a, d) => a + (arvore[ano][m][d]?.length || 0), 0);
-      return acc + totalMes;
+      return acc + dias.reduce((a, d) => a + (arvore[ano][m][d]?.length || 0), 0);
     }, 0);
   };
 
   return (
     <section style={{ background: "#111", color: "#eee", minHeight: "100vh", padding: "60px" }}>
-      <h3 style={{ fontWeight: "normal", marginBottom: "20px", letterSpacing: "1px" }}>
+      <h3 style={{ fontWeight: "normal", marginBottom: "40px", letterSpacing: "1px", color: "#d9a441" }}>
         POSTAGENS ANTERIORES
       </h3>
+
+      {Object.keys(arvore).length === 0 && <p>Nenhuma postagem encontrada.</p>}
 
       {Object.keys(arvore)
         .sort((a, b) => Number(b) - Number(a))
         .map((ano) => {
           const keyAno = String(ano);
-
-          const mesesDoAno = Object.keys(arvore[ano] || {}).sort((ma, mb) => {
-            const ia = meses.indexOf(ma);
-            const ib = meses.indexOf(mb);
-            return ib - ia;
-          });
+          const mesesDoAno = Object.keys(arvore[ano] || {}).sort((ma, mb) => meses.indexOf(mb) - meses.indexOf(ma));
 
           return (
-            <div key={ano}>
-              {/* ANO */}
-              <div
-                style={{ cursor: "pointer", color: "#d9a441" }}
-                onClick={() => toggle(keyAno)}
-              >
+            <div key={ano} style={{ marginBottom: "15px" }}>
+              <div style={{ cursor: "pointer", color: "#d9a441", fontSize: "1.2rem", fontWeight: "bold" }} onClick={() => toggle(keyAno)}>
                 {open[keyAno] ? "▾" : "▸"} {ano} ({totalAno(ano)})
               </div>
 
-              {open[keyAno] &&
-                mesesDoAno.map((mes) => {
-                  const keyMes = `${ano}-${mes}`;
+              {open[keyAno] && mesesDoAno.map((mes) => {
+                const keyMes = `${ano}-${mes}`;
+                const diasDoMes = Object.keys(arvore[ano][mes] || {}).sort((a, b) => diaNumero(b) - diaNumero(a));
+                const totalMes = diasDoMes.reduce((acc, d) => acc + (arvore[ano][mes][d]?.length || 0), 0);
 
-                  const diasDoMes = Object.keys(arvore[ano][mes] || {}).sort(
-                    (a, b) => diaNumero(b) - diaNumero(a)
-                  );
-
-                  const totalMes = diasDoMes.reduce(
-                    (acc, d) => acc + (arvore[ano][mes][d]?.length || 0),
-                    0
-                  );
-
-                  return (
-                    <div key={mes} style={{ marginLeft: "20px" }}>
-                      {/* MÊS */}
-                      <div
-                        style={{ cursor: "pointer", color: "#d9a441" }}
-                        onClick={() => toggle(keyMes)}
-                      >
-                        {open[keyMes] ? "▾" : "▸"} {mes} ({totalMes})
-                      </div>
-
-                      {open[keyMes] &&
-                        diasDoMes.map((dia) => {
-                          const keyDia = `${ano}-${mes}-${dia}`;
-                          const postsDia = arvore[ano][mes][dia] || [];
-
-                          return (
-                            <div key={dia} style={{ marginLeft: "20px" }}>
-                              {/* DIA */}
-                              <div
-                                style={{ cursor: "pointer", color: "#cfcfcf" }}
-                                onClick={() => toggle(keyDia)}
-                              >
-                                {open[keyDia] ? "▾" : "▸"} {dia} ({postsDia.length})
-                              </div>
-
-                              {/* POSTS */}
-                              {open[keyDia] &&
-                                postsDia.map((p, i) => {
-                                  const livro = p?.livro || "Livro não informado";
-                                  const cap = p?.capitulo;
-                                  const refBiblica = cap ? `${livro} ${cap}` : `${livro}`;
-
-                                  const tipoRaw = p?.tipo || "";
-                                  const tipo =
-                                    ROTULOS_TIPOS[tipoRaw] ||
-                                    (tipoRaw ? tipoRaw : "Tipo não informado");
-
-                                  // ORDEM: ENDEREÇO, TIPO, TÍTULO
-                                  return (
-                                    <div key={`${p?.slug || i}-${i}`} style={{ marginLeft: "20px" }}>
-                                      <div
-                                        style={{
-                                          color: "#f0a93b",
-                                          cursor: "pointer",
-                                          lineHeight: "1.6",
-                                          fontSize: "15px",
-                                        }}
-                                        onClick={() => navigate(`/artigo/${p.slug}`)}
-                                      >
-                                        <span style={{ color: "#8a8a8a" }}>{refBiblica}, </span>
-                                        <span style={{ color: "#bdbdbd" }}>{tipo}, </span>
-                                        <span>{p?.titulo}</span>
-                                      </div>
-                                    </div>
-                                  );
-                                })}
-                            </div>
-                          );
-                        })}
+                return (
+                  <div key={mes} style={{ marginLeft: "25px", marginTop: "10px" }}>
+                    <div style={{ cursor: "pointer", color: "#d9a441" }} onClick={() => toggle(keyMes)}>
+                      {open[keyMes] ? "▾" : "▸"} {mes} ({totalMes})
                     </div>
-                  );
-                })}
+
+                    {open[keyMes] && diasDoMes.map((dia) => {
+                      const keyDia = `${ano}-${mes}-${dia}`;
+                      const postsDia = arvore[ano][mes][dia] || [];
+
+                      return (
+                        <div key={dia} style={{ marginLeft: "25px", marginTop: "5px" }}>
+                          <div style={{ cursor: "pointer", color: "#cfcfcf" }} onClick={() => toggle(keyDia)}>
+                            {open[keyDia] ? "▾" : "▸"} {dia} ({postsDia.length})
+                          </div>
+
+                          {open[keyDia] && postsDia.map((p, i) => (
+                            <div key={`${p.slug}-${i}`} style={{ marginLeft: "25px", marginTop: "5px" }}>
+                              <div style={{ color: "#f0a93b", cursor: "pointer", fontSize: "14px" }} onClick={() => navigate(`/artigo/${p.slug}`)}>
+                                <span style={{ color: "#8a8a8a" }}>{p.livro} {p.capitulo}, </span>
+                                <span style={{ color: "#bdbdbd" }}>{ROTULOS_TIPOS[p.tipo] || p.tipo}, </span>
+                                <span>{p.titulo}</span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
+              })}
             </div>
           );
         })}

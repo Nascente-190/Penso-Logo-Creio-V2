@@ -15,7 +15,6 @@ tags: []
 
 
 # Gênesis 5 - Terminologias Chaves
-# O Livro da Memória: Terminologias da Vida, da Morte e da Transgressão da Mortalidade em Gênesis 5
 
 ## Introdução: A Linguagem do Tempo Medido e do Destino Inescapável
 

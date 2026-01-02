@@ -77,15 +77,21 @@ export async function loadDevocionaisBiblia() {
     });
   }
 
+  // Filtrar rascunhos (posts com data placeholder 2025-11-29)
+  const publicados = resultados.filter(post => {
+    const dataString = post.dataOriginal || "";
+    return dataString !== "2025-11-29";
+  });
+
   // Ordenação cronológica (mais recente primeiro)
-  resultados.sort((a, b) => {
+  publicados.sort((a, b) => {
     const da = a.data?.getTime?.() || 0;
     const db = b.data?.getTime?.() || 0;
     return db - da;
   });
 
-  cache.set(cacheKey, resultados);
-  return resultados;
+  cache.set(cacheKey, publicados);
+  return publicados;
 }
 
 // ========== FUNÇÕES AUXILIARES ==========
