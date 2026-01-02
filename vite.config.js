@@ -1,3 +1,4 @@
+// vite.config.js
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
@@ -13,14 +14,12 @@ export default defineConfig({
         // Criar pasta dist/data
         mkdirSync('dist/data', { recursive: true });
         
-        // Copiar tag-index.json
+        // Copiar tag-index.json (Continua necessário para a Bíblia)
         copyFileSync('src/data/tag-index.json', 'dist/data/tag-index.json');
         console.log('✅ tag-index.json copiado para dist/data/');
         
-        // Copiar home-index.json
-        copyFileSync('src/data/home-index.json', 'dist/data/home-index.json');
-        console.log('✅ home-index.json copiado para dist/data/');
-        
+        // REMOVIDO: Cópia do home-index.json (Arquivo órfão após faxina)
+
         // Copiar imagens otimizadas do carrossel
         mkdirSync('dist/assets/tags-optimized', { recursive: true });
         const tagsDir = 'src/assets/tags-optimized';

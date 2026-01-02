@@ -19,9 +19,6 @@ const Oracoes = lazy(() => import("./pages/Oracoes.jsx"));
 const Biblioteca = lazy(() => import("./pages/Biblioteca.jsx"));
 const CalendarioNovo = lazy(() => import("./pages/CalendarioNovo.jsx"));
 const AdminPublish = lazy(() => import("./pages/AdminPublish.jsx"));
-const Devocional = lazy(() => import("./pages/HomeView/Devocional.jsx"));
-const MensagemPastoral = lazy(() => import("./pages/HomeView/MensagemPastoral.jsx"));
-const Oracao = lazy(() => import("./pages/HomeView/Oracao.jsx"));
 const PaginaNaoEncontrada = lazy(() => import("./pages/PaginaNaoEncontrada.jsx"));
 
 function PageFallback() {
@@ -61,10 +58,6 @@ export default function AppRoutes() {
           ) : (
             <Route path="admin/publish" element={<Navigate to="/" replace />} />
           )}
-
-          <Route path="devocional" element={<Devocional />} />
-          <Route path="mensagem-pastoral" element={<MensagemPastoral />} />
-          <Route path="oracao" element={<Oracao />} />
         </Route>
         <Route path="*" element={<PaginaNaoEncontrada mensagem="Página não encontrada." />} />
       </Routes>
