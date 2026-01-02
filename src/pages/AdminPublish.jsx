@@ -1,133 +1,107 @@
 // src/pages/AdminPublish.jsx
-// Publica TODOS os conteúdos .md no Firestore (modularizado)
-// Versão universal — motor PLC v5 LTS
-
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { carregarFirestore } from "../modules/admin/carregarFirestore.js";
+import { parseFrontmatter } from "../utils/markdownProcessor.js";
 
-import { parseFrontmatter } from "../utils/markdownProcessor.js"; // motor universal
+// Carregamento instantâneo (8.323 arquivos na RAM)
+const globHome = import.meta.glob("../content/home/*.md", { eager: true, query: "?raw", import: "default" });
+const globBiblia = import.meta.glob("../content/biblia/**/*.md", { eager: true, query: "?raw", import: "default" });
 
-// =========================================
-// IMPORTAÇÃO DOS ARQUIVOS .MD
-// =========================================
-
-const globHome = import.meta.glob("../content/home/*.md", {
-  eager: true,
-  query: "?raw", import: "default",
-});
-
-const globBiblia = import.meta.glob("../content/biblia/**/*.md", {
-  eager: true,
-  query: "?raw", import: "default",
-});
-
-// =========================================
-// MODELO UNIFICADO PARA FIRESTORE
-// =========================================
-
-function montarDocumento(path, fm, content) {
-  const base = {
-    slug: fm.slug || "",
-    titulo: fm.titulo || "",
-    subtitulo: fm.subtitulo || "",
-    tipo: fm.tipo || "",
-    data: fm.data || "",
-    readTime: fm.readTime || "",
-    imageUrl: fm.imageUrl || "",
-    autor: fm.autor || "Capelão Nascente",
-    tema_principal: fm.tema_principal || "",
-    tags: Array.isArray(fm.tags) ? fm.tags : [],
-    referencia: fm.referencia || "",
-    texto: content || "",
-    origem: "",
-    livro: "",
-    capitulo: "",
-    pathOriginal: path,
-  };
-
-  // HOME
-  if (path.includes("/home/")) {
-    base.origem = "home";
-    return base;
+function gerarHash(str) {
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) {
+    hash = ((hash << 5) - hash) + str.charCodeAt(i);
+    hash |= 0; 
   }
-
-  // BÍBLIA
-  const partes = path.split("/");
-  const livro = partes[partes.length - 3];
-  const capitulo = partes[partes.length - 2];
-
-  base.origem = "biblia";
-  base.livro = livro;
-  base.capitulo = capitulo;
-
-  return base;
+  return hash.toString();
 }
-
-// =========================================
-// COMPONENTE PRINCIPAL
-// =========================================
 
 export default function AdminPublish() {
   const [log, setLog] = useState([]);
+  const [isPublishing, setIsPublishing] = useState(false);
+  const [countEditados, setCountEditados] = useState(0);
+  const logEndRef = useRef(null);
 
-  function escrever(msg) {
-    setLog((l) => [...l, msg]);
-  }
+  useEffect(() => {
+    if (logEndRef.current) logEndRef.current.scrollIntoView({ behavior: "smooth" });
+  }, [log]);
 
-  async function enviarTudo() {
-    setLog(["▶ Iniciando publicação…"]);
+  async function sincronizar() {
+    if (isPublishing) return;
+    setIsPublishing(true);
+    setCountEditados(0);
+    setLog(["🔍 Analisando biblioteca para detectar edições..."]);
+    
+    const todos = { ...globHome, ...globBiblia };
+    const caminhos = Object.keys(todos);
+    let novos = 0;
 
-    const todos = {
-      ...globHome,
-      ...globBiblia,
-    };
+    try {
+      const fb = await carregarFirestore();
 
-    const { doc, setDoc, collection, db } = await carregarFirestore();
-
-    for (const path in todos) {
-      try {
-        const raw = todos[path]; // string com markdown
-
+      for (const path of caminhos) {
+        const raw = todos[path];
         const { data, content } = parseFrontmatter(raw);
 
-        // validação mínima
-        if (!data.slug || !data.tipo || !data.data || !data.titulo) {
-          escrever(`⚠ Ignorado (front-matter incompleto): ${path}`);
-          continue;
+        if (data.slug && data.titulo) {
+          const hashLocal = gerarHash(raw);
+          const ref = fb.doc(fb.collection(fb.db, "publicacoes"), data.slug);
+          
+          // SINCRONISMO DIFERENCIAL
+          const snap = await fb.getDoc(ref);
+          
+          // Só publica se o arquivo for novo ou o conteúdo (hash) mudou
+          if (!snap.exists() || snap.data().hash !== hashLocal) {
+            await fb.setDoc(ref, { 
+              ...data, 
+              texto: content, 
+              hash: hashLocal,
+              modificadoEm: new Date().toISOString() 
+            }, { merge: true });
+
+            novos++;
+            setCountEditados(novos);
+            setLog(prev => [...prev, `✨ PUBLICADO: ${data.slug}`]);
+          }
         }
-
-        const documento = montarDocumento(path, data, content);
-
-        const ref = doc(collection(db, "publicacoes"), documento.slug);
-
-        await setDoc(ref, documento, { merge: true });
-
-        escrever(`✔ Publicado: ${documento.slug}`);
-      } catch (err) {
-        escrever(`❌ ERRO EM ${path}: ${err}`);
       }
+      setLog(prev => [...prev, `🏁 Sincronismo concluído. ${novos} atualizações feitas.`]);
+    } catch (err) {
+      setLog(prev => [...prev, `❌ ERRO: ${err.message}`]);
+    } finally {
+      setIsPublishing(false);
     }
-
-    escrever("🏁 Concluído.");
   }
 
   return (
-    <section className="min-h-screen bg-black text-[#EDEDED] p-12">
-      <h1 className="text-4xl mb-8 text-[#D4AF37] font-['Playfair_Display']">
-        Painel Administrativo de Publicação
-      </h1>
+    <section className="h-screen flex flex-col bg-[#010b0a] text-[#D4AF37] p-10 overflow-hidden font-serif">
+      <div className="flex justify-between items-center mb-10 border-b border-[#D4AF37]/30 pb-6">
+        <h1 className="text-4xl">Sincronismo Diferencial PLC</h1>
+        <button 
+          onClick={sincronizar} 
+          disabled={isPublishing}
+          className={`px-12 py-4 rounded border border-[#D4AF37] font-bold text-lg transition-all ${
+            isPublishing ? 'opacity-20 cursor-not-allowed' : 'hover:bg-[#D4AF37] hover:text-black'
+          }`}
+        >
+          {isPublishing ? "PROCESSANDO..." : "SINCRONIZAR AGORA"}
+        </button>
+      </div>
 
-      <button
-        onClick={enviarTudo}
-        className="px-6 py-3 bg-[#D4AF37]/20 border border-[#D4AF37] rounded-lg text-[#D4AF37] hover:bg-[#D4AF37]/40 transition"
-      >
-        Publicar TODOS os conteúdos no Firebase
-      </button>
+      <div className="mb-8">
+        <div className="inline-block p-6 bg-white/5 border border-white/10 rounded-xl">
+          <span className="text-xs uppercase opacity-40 block mb-1">Arquivos Alterados</span>
+          <div className="text-5xl font-bold font-mono">{countEditados}</div>
+        </div>
+      </div>
 
-      <div className="mt-10 text-sm whitespace-pre-wrap bg-black/30 border border-[#D4AF37]/30 p-6 rounded-lg font-mono">
-        {log.map((l, i) => (
-          <div key={i}>{l}</div>
-        ))}
+      <div className="flex-1 bg-black/40 border border-[#D4AF37]/10 rounded-xl p-6 font-mono text-sm overflow-y-auto">
+        {log.length <= 1 ? (
+          <div className="opacity-20 italic">// O log mostrará apenas as suas edições reais...</div>
+        ) : (
+          log.map((l, i) => <div key={i} className="mb-2 pb-1 border-b border-white/5">{l}</div>)
+        )}
+        <div ref={logEndRef} />
       </div>
     </section>
   );
