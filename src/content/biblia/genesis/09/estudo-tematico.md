@@ -13,7 +13,8 @@ tema_principal: "alianca noaica e reordenacao da criacao apos diluvio"
 tags: []
 ---
 
-# A Aliança do Arco-Íris
+# Gênesis 9 - Estudo Temático
+
 
 ## Pacto Universal e Ordem Pós-Diluviana em Gênesis 9
 

@@ -13,7 +13,8 @@ tema_principal: "criacao divina e dignidade humana como imagem de Deus"
 tags: []
 ---
 
-# Gênesis 1 — A Arquitetura da Criação: Temas Fundamentais da Revelação Primordial
+# Gênesis 1 - Estudo Temático
+## A Arquitetura da Criação: Temas Fundamentais da Revelação Primordial
 
 <br>
 

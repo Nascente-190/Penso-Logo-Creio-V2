@@ -13,8 +13,8 @@ tema_principal: "Intimidade com Deus, Vocação e Comunhão"
 tags: ["amor", "solidao", "mudanca", "sonho", "esperanca"]
 ---
 
+# Gênesis 2 - Oração
 
-# O Sopro da Vida
 
 
 Ó Divino Oleiro, cujas mãos moldaram o pó e cujos lábios sopraram a vida,

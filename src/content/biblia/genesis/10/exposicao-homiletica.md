@@ -13,7 +13,9 @@ tema_principal: "Soberania divina sobre as nações, a unidade da raça humana e
 tags: []
 ---
 
-# A Etnografia da Redenção: Soberania, Dispersão e a Missio Dei
+
+# Gênesis 10 - Pregação Expositiva
+
 
 ## Texto-base: Gênesis 10:1-32
 ## Eixo Teológico: A Unidade Ontológica da Raça Humana, a Tensão Escatológica entre Babilônia e Sião, e a Providência Divina na Geografia da História.

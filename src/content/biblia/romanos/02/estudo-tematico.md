@@ -13,8 +13,7 @@ tema_principal: "A imparcialidade do juízo divino, a insuficiência do conhecim
 tags: ["ansiedade", "mudanca", "perdao", "esperanca"]
 ---
 
-# Estudo Temático: Romanos 2
-## O Juízo Imparcial de Deus e a Falência da Autojustificação Religiosa
+# Romanos 2 - Estudo Temático
 
 ---
 

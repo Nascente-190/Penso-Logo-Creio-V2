@@ -13,8 +13,7 @@ tema_principal: "poder-evangelho-fe"
 tags: ["esperanca", "duvida", "medo", "ansiedade", "frustracao", "solidao", "futuro"]
 ---
 
-# Mensagem Pastoral: Romanos 1
-## "Não Tenho Vergonha: A Coragem de Crer num Mundo em Ruínas"
+# Romanos 1 - Mensagem Pastoral 
 
 ---
 

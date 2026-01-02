@@ -13,8 +13,7 @@ tema_principal: "A imago Dei, o Mandato Cultural e a Aliança Matrimonial na Ord
 tags: ["amor", "solidao"]
 ---
 
-
-# O Sopro da Eternidade: A Antropologia Pactual e a Liturgia da Criação
+# Gênesis 2 - Pregação Expositiva
 
 
 ## Texto-base: Gênesis 2:7, 15-18, 21-25

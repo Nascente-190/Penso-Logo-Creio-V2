@@ -13,8 +13,7 @@ tema_principal: ""
 tags: ["esperanca", "futuro", "medo", "duvida"]
 ---
 
-# Oração: Romanos 1
-## "Senhor da Luz que Nunca se Apaga"
+# Romanos 1 - Oração
 
 ---
 

@@ -13,11 +13,7 @@ tema_principal: "O reconhecimento da soberania de Deus para transformar o caos i
 tags: ["esperanca", "medo", "mudanca", "solidao"]
 ---
 
-[//]: # (Grupo PREGAÇÕES foram editadas pela Perplexity.)
-
-
-
-# Oração do Abismo: Um Clamor por Criação
+# Gênesis 1 - Oração
 
 
 ## Invocação ao Deus do Princípio

@@ -13,7 +13,7 @@ tema_principal: "Terminologia hebraica e teologia da corrupção"
 tags: [duvida, medo, perdao]
 ---
 
-# Gênesis 6: O Peso das Palavras — Uma Anatomia Lexical da Queda
+# Gênesis 6 - Terminologias Chaves
 
 ## Introdução: A Linguagem como Testemunha
 

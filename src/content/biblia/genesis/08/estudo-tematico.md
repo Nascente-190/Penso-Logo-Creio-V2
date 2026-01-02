@@ -14,7 +14,7 @@ tags: []
 ---
 
 
-# Gênesis 8: O Recomeço da Criação e a Teologia da Graça Sustentadora
+# Gênesis 8 - Estudo Temático
 
 <br>
 

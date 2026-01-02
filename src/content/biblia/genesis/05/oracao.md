@@ -13,8 +13,9 @@ tema_principal: "A entrega confiante do tempo humano à soberania eterna de Deus
 tags: ["medo", "perdao", "esperanca", "mudanca"]
 ---
 
+# Gênesis 5 - Oração
 
-# Oração da Caminhada em Tempos de Finitude
+## Oração da Caminhada em Tempos de Finitude
 
 
 

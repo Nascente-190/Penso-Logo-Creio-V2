@@ -13,7 +13,8 @@ tema_principal: "A análise exaustiva das tensões interpretativas de Gênesis 1
 tags: []
 ---
 
-# Gênesis 1 — Sombras e Tensões: As Grandes Controvérsias Interpretativas
+# Gênesis 1 - Temas Controversos e Complexos
+## Sombras e Tensões: As Grandes Controvérsias Interpretativas
 
 <br>
 

@@ -13,8 +13,8 @@ tema_principal: "Estudo lexical e semântico aprofundado dos termos gregos, hebr
 tags: ["mudanca"]
 ---
 
-# Terminologias Chave: Romanos 2
-## Léxico Teológico: Análise Linguística das Terminologias Essenciais
+# Romanos 2 - Terminologias Chaves
+
 
 ---
 

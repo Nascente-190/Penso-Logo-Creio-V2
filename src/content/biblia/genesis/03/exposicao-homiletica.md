@@ -13,11 +13,10 @@ tema_principal: "A entrada do pecado, a corrupção total da natureza humana e a
 tags: ["batalha", "perdao", "medo"]
 ---
 
-# O Colapso da Inocência e a Gênese do Evangelho
+# Gênesis 3 - Pregação Expositiva
 
 
-
-## Introdução Contextual
+# Introdução Contextual
 
 Se Gênesis 1 e 2 constituem o pórtico majestoso de uma catedral cósmica onde Deus e o homem coabitam em harmonia litúrgica, Gênesis 3 é o relato devastador de como esse templo foi profanado de dentro para fora. Não estamos diante de uma fábula infantil sobre frutas mágicas e animais falantes, mas da narrativa fundante que explica a esquizofrenia moral da condição humana. Este capítulo responde à pergunta mais angustiante da filosofia e da existência: "Se o mundo foi criado bom, por que sangramos?". Estamos lidando com a catástrofe que os teólogos chamam de Queda, um evento espaço-temporal que fraturou a realidade em três eixos: a relação do homem com Deus (teológica), consigo mesmo (psicológica) e com o próximo (sociológica). O texto não nos oferece uma explicação metafísica para a origem do mal — o mal permanece um mistério irracional, uma "intrusão absurda" como diria **C.S. Lewis** —, mas nos oferece uma fenomenologia do pecado. Ele descreve não apenas *o que* aconteceu, mas *como* acontece em nós todos os dias. A serpente não é apenas uma personagem histórica; ela é a voz externa que encontra eco em nossa ambição interna.
 

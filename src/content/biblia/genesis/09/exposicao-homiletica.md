@@ -13,7 +13,8 @@ tema_principal: "Aliança noética, santidade da vida, fragilidade humana e gra�
 tags: []
 ---
 
-# A Aliança da Graça e a Tragédia da Vinha: Uma Exegese da Restauração Humana
+# Gênesis 9 - Pregação Expositiva
+
 
 ## Texto-base: Gênesis 9:1-17, 20-27
 ## Eixo Teológico: A renovação do mandato cultural sob a sombra do dilúvio, a santidade da vida humana na aliança noética e a persistência do pecado original na família pactual.

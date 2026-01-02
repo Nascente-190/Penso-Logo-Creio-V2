@@ -13,7 +13,8 @@ tema_principal: "Mesmo sob a repetição da morte, Gênesis 5 revela que Deus pr
 tags: ["doenca-morte", "luto", "esperanca"]
 ---
 
-# Flores no Concreto: A Esperança no Meio da Rotina
+# Gênesis 5 - Devocional
+
 
 Há uma história sobre um homem que trabalhava em uma fábrica de relógios. Todos os dias, por trinta anos, ele apertava os mesmos parafusos, ouvia o mesmo barulho das máquinas e via os mesmos rostos cansados. Um dia, ao olhar para o calendário na parede, ele percebeu que sua vida estava passando tão rápido quanto os segundos que ele ajudava a montar. "Nascer, trabalhar, pagar contas e morrer. É só isso?", ele pensou. Esse sentimento de futilidade, de ser apenas mais um número em uma lista interminável, não é exclusivo dele. Pode ser o sentimento de uma mãe exausta trocando a milésima fralda, de um executivo preso no trânsito ou de alguém lidando com uma doença crônica. A vida, às vezes, parece um ciclo cinza de repetições que termina no túmulo.
 

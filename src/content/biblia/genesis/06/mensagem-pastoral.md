@@ -13,7 +13,8 @@ tema_principal: "A graça como refúgio seguro em meio à dor de Deus e à corru
 tags: ["luto","esperanca","duvida","solidao"]
 ---
 
-# O Coração Partido de Deus e o Abrigo da Graça
+# Gênesis 6 - Mensagem Pastoral
+
 
 
 ## Introdução: Quando a Dor do Mundo Toca o Céu

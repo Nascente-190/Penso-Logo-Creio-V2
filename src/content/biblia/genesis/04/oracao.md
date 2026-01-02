@@ -12,6 +12,10 @@ imageUrl: ""
 tema_principal: "Justiça Divina, Consciência e Misericórdia"
 tags: ["perdao", "luto", "medo", "frustracao", "batalha"]
 ---
+
+# Gênesis 4 - Oração
+
+
 Oração: O Grito do Sangue e a Face da Misericórdia
 Soberano Criador e Juiz de toda a Terra,
 

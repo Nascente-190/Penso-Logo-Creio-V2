@@ -13,7 +13,8 @@ tema_principal: "alianca perdao e fragilidade humana"
 tags: ["vicio", "perdao", "esperanca", "medo"]
 ---
 
-# A Tempestade Passou, mas o Chão Ainda Escorrega
+# Gênesis 9 - Devocional 
+
 
 
 ### Introdução Reflexiva

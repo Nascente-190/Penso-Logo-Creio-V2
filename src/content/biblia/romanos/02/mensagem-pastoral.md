@@ -13,8 +13,8 @@ tema_principal: "A imparcialidade do juízo divino que expõe nossa hipocrisia r
 tags: ["perdao", "mudanca", "esperanca"]
 ---
 
-# Mensagem Pastoral: Romanos 2
-## "O Juízo que Ninguém Escapa e a Graça que Ninguém Merece"
+# Romanos 2 - Mensagem Pastoral
+
 
 ---
 

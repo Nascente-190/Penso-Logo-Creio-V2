@@ -13,9 +13,9 @@ tema_principal: ""
 tags: ["esperanca", "futuro", "medo", "duvida"]
 ---
 
-# Devocional: A Luz que Nunca se Apaga
 
-*Baseada em Romanos 1*
+# Romanos 1 - Devocional
+
 
 ---
 

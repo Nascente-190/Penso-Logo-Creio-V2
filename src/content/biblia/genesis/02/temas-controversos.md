@@ -13,7 +13,7 @@ tema_principal: "Apologética, Criacionismo, Arqueologia e a Transição do Sáb
 tags: []
 ---
 
-# O Jardim das Controvérsias: Tensões Hermenêuticas em Gênesis 2
+# Gênesis 2 - Temas Controversos e Complexos
 
 <br>
 

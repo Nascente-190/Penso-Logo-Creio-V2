@@ -13,11 +13,8 @@ tema_principal: "A soberania criativa de Deus sobre o caos existencial e a resta
 tags: ["ansiedade", "duvida", "futuro"]
 ---
 
-[//]: # (Grupo PREGAÇÕES foram editadas pela Perplexity.)
 
-
-
-## Deus Começa Onde a Gente Só Enxerga Caos
+# Gênesis 1 - Mensagem Pastoral
 
 # Introdução: O Silêncio Antes da Luz
 

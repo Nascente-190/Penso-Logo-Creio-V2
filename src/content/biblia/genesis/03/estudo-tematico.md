@@ -13,9 +13,10 @@ tema_principal: "a queda da humanidade e suas consequencias cosmicas"
 tags: ["culpa","vergonha","medo","separacao","perdao","esperanca","mudanca","batalha"]
 ---
 
-# A Queda - Gênesis 3
+# Gênesis 3 - Estudo Temático
+## A Queda 
 
-## Quando o Jardim Parou de Cantar e o Coração Aprendeu a Tremer
+# Quando o Jardim Parou de Cantar e o Coração Aprendeu a Tremer
 
 ---
 

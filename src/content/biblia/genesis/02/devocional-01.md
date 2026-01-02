@@ -13,7 +13,8 @@ tema_principal: "A dignidade humana fundamentada na Imago Dei"
 tags: ["solidao", "frustracao", "sonho"]
 ---
 
-# O Artesão e o Sopro: Você Não é um Acidente
+# Gênesis 2 - Devocional
+
 
 Imagine um mestre ceramista em seu ateliê. Diferente de uma fábrica industrial onde milhares de peças são estampadas por máquinas frias em segundos, o ceramista trabalha devagar. Ele suja as mãos. Ele sente a textura da argila, pressiona com os dedos, alisa as imperfeições e dedica tempo a cada curva. Se a peça pudesse sentir, ela sentiria o calor das mãos do artista moldando-a. Não há pressa, não há produção em massa. Há apenas intenção e toque pessoal.
 

@@ -13,8 +13,8 @@ tema_principal: ""
 tags: ["esperanca", "medo", "duvida"]
 ---
 
-# Terminologias: Romanos 1
-## As Palavras que Carregam Mundos
+# Romanos 1 - Terminologias Chaves
+
 
 ---
 

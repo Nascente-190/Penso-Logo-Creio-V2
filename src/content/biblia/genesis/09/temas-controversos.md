@@ -13,7 +13,7 @@ tema_principal: "controversias interpretativas sobre maldicao canaanitica, pena 
 tags: []
 ---
 
-# Questões Controversas em Gênesis 9
+# Gênesis 9 - Temas Controversos e Complexos
 
 ## Maldição de Canaã, Pena Capital e Aliança Universal
 

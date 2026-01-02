@@ -13,7 +13,8 @@ tema_principal: "toledot goyim lashon gibbor analise terminologica tabela nacoes
 tags: []
 ---
 
-# Gênesis 10: Terminologias-Chave da Tabela das Nações
+
+# Gênesis 10 - Terminologias Chaves
 
 Gênesis 10, conhecido como "Tabela das Nações," apresenta vocabulário técnico que estrutura visão bíblica de etnografia, diversidade humana e soberania divina sobre povos. Quatro termos hebraicos fundamentam teologia e antropologia do capítulo: *toledot* (תּוֹלְדֹת, "gerações/descendentes"), que enquadra genealogia no esquema narrativo de Gênesis; *goyim* (גּוֹיִם, "nações"), termo central para povos não-israelitas que adquire ressonância teológica complexa; *lashon* (לָשׁוֹן, "língua"), que sinaliza diversidade linguística como marca de dispersão divina; e *gibbor* (גִּבֹּר, "poderoso/herói"), aplicado a Ninrode de forma ambígua. Investigação etimológica, uso contextual e ressonância teológica destes termos revela como Gênesis 10 fundamenta compreensão bíblica de unidade humana em meio à diversidade étnica, preparando terreno para eleição de Israel e, ultimamente, para missão universal da igreja.
 

@@ -13,8 +13,8 @@ tema_principal: "A vergonha da nudez espiritual e a esperança na redenção div
 tags: ["medo", "perdao", "esperanca", "mudanca"]
 ---
 
-# Oração: Gênesis 3
-## Oração das Folhas que Não Cobrem e da Voz que Ainda Caminha
+# Gênesis 3 - Oração
+
 
 ---
 

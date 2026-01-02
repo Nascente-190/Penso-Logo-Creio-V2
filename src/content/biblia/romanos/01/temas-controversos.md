@@ -13,8 +13,8 @@ tema_principal: ""
 tags: ["esperanca", "medo", "duvida"]
 ---
 
-# Temas Controversos e Complexos: Romanos 1
-## Navegando as Águas Profundas da Teologia Paulina
+# Romanos 1 - Temas Controversos e Complexos
+
 
 ---
 

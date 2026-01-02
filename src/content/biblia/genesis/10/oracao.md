@@ -13,9 +13,8 @@ tema_principal: "Confiança na soberania de Deus em meio à complexidade e dispe
 tags: ["solidao", "futuro", "esperanca", "medo"]
 ---
 
-# Oração: Gênesis 10
+# Gênesis 10 - Oração
 
-## Oração das Nações Dispersas e do Nome que Permanece
 
 ---
 

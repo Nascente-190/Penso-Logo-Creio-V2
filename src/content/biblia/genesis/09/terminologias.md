@@ -13,8 +13,8 @@ tema_principal: "analise etimologica e teologica de termos fundamentais da alian
 tags: []
 ---
 
-# Terminologias-Chave em Gênesis 9
 
+# Gênesis 9 - Terminologias Chaves
 
 
 ## Berit, Nephesh-Dam, Tselem e Qeshet na Aliança Noéica

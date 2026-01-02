@@ -13,9 +13,8 @@ tema_principal: ""
 tags: ["esperanca", "futuro", "medo", "duvida"]
 ---
 
-# Exposição Homilética: Romanos 1
+# Romanos 1 - Pregação Expositiva
 
-## "O Poder que Não se Envergonha"
 
 **Texto Base:** Romanos 1:16-17
 

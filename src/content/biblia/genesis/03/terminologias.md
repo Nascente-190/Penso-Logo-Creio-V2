@@ -13,9 +13,7 @@ tema_principal: "linguagem queda e alienacao"
 tags: []
 ---
 
-# Terminologias Chaves - Gênesis 3
-
-# Vocabulário da Ruptura: As Palavras-Fonte de Gênesis 3 e o Nascimento do Mundo Ferido
+# Gênesis 3 - Terminologias Chaves
 
 ## Prolegômenos: O Mundo Construído e Desfeito por Palavras
 

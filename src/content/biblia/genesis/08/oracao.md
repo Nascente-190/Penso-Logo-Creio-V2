@@ -13,7 +13,7 @@ tema_principal: "A Memória Divina, o Repouso da Arca e a Promessa Cósmica que 
 tags: ["esperanca","medo","ansiedade","gratidao"]
 ---
 
-# Oração das Águas que Cessaram e da Promessa que Permanece
+# Gênesis 8 - Oração
 
 
 Deus que Te lembras quando o mundo inteiro afunda em dilúvio,  

@@ -1,6 +1,7 @@
 // src/pages/DevocionalDiaria.jsx
 import React, { useEffect, useMemo, useState } from "react";
-import { loadDevocionaisHome } from "../utils/loadDevocionaisHome.js";
+// Substituição meticulosa na linha 3: troca do loader antigo pelo da Bíblia
+import { loadDevocionaisBiblia } from "../utils/loadDevocionaisBiblia.js";
 import CalendarioMensal from "../components/CalendarioMensal.jsx";
 import templateReadCard from "../assets/template-read-card-home.webp";
 
@@ -22,7 +23,8 @@ export default function DevocionalDiaria() {
     async function carregar() {
       try {
         setEstado("carregando");
-        const todos = await loadDevocionaisHome();
+        // Substituição meticulosa na linha 25: chamada da nova função da Bíblia
+        const todos = await loadDevocionaisBiblia();
         if (cancelado) return;
 
         const filtrados = (todos || []).filter((post) =>

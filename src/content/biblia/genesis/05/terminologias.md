@@ -1,6 +1,6 @@
 ---
 slug: "genesis-05-terminologias-chave"
-titulo: "Terminologias Hebraicas e Palavras-Chave de Gênesis 5"
+titulo: "Terminologias Hebraicas e Palavras-Chave"
 tipo: "terminologias-chave"
 origem: "biblia"
 livro: "genesis"
@@ -13,6 +13,8 @@ tema_principal: "Glossário técnico-teológico de termos hebraicos centrais em 
 tags: []
 ---
 
+
+# Gênesis 5 - Terminologias Chaves
 # O Livro da Memória: Terminologias da Vida, da Morte e da Transgressão da Mortalidade em Gênesis 5
 
 ## Introdução: A Linguagem do Tempo Medido e do Destino Inescapável

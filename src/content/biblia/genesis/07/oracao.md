@@ -15,7 +15,7 @@ tags: ["esperanca", "medo", "futuro", "batalha", "ansiedade"]
 ---
 
 
-# **Oração: Quando a Justiça Eterna Rompe os Diques**
+# Gênesis 7 - Oração 
 
 **Ó Deus Todo-Poderoso, Senhor das Comportas Celestes e do Grande Abismo,**
 

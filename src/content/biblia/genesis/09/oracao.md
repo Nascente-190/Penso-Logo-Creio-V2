@@ -13,7 +13,7 @@ tema_principal: "Confissão de fragilidade e confiança na aliança eterna."
 tags: ["oracao", "confissao", "alianca", "misericordia"]
 ---
 
-# Sob o Arco da Tua Misericórdia
+# Gênesis 9 - Oração
 
 
 ### Invocação

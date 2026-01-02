@@ -14,7 +14,7 @@ tags: []
 ---
 
 
-# Gênesis 8: Terminologias-Chave — O Vocabulário da Recriação
+# Gênesis 8 - Terminologias Chaves
 
 &nbsp;
 

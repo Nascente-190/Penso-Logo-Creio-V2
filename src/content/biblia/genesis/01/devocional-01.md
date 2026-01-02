@@ -13,10 +13,7 @@ tema_principal: "luz, ordem e repouso"
 tags: ["mudanca", "medo", "esperanca"]
 ---
 
-[//]: # (Grupo PREGAÇÕES foram editadas pela Perplexity.)
-
-
-# Quando a Vida Está Sem Forma e Vazia
+# Gênesis 1 - Devocional
 
 Imagine entrar em uma casa logo após uma mudança ou uma reforma desastrosa. Caixas espalhadas por todo lado, móveis fora do lugar, poeira cobrindo o chão e lâmpadas queimadas. Você olha ao redor e sente um aperto no peito. Por onde começar? A sensação de desordem externa muitas vezes reflete o nosso estado interno. Há momentos na vida em que tudo parece estar de cabeça para baixo — a carreira estagnada, os relacionamentos confusos, as emoções em turbilhão. Sentimo-nos perdidos em um mar de incertezas.
 

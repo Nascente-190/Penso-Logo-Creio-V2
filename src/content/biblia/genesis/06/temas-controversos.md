@@ -13,8 +13,7 @@ tema_principal: "Mistério, juízo e eleição na narrativa do dilúvio"
 tags: [duvida, medo, esperanca]
 ---
 
-# Gênesis 6: O Abismo e a Graça — Uma Travessia pelos Paradoxos do Texto Sagrado
-
+# Gênesis 6 - Temas Controversos e Complexos
 
 ## Prelúdio: Na Fronteira do Compreensível
 

@@ -13,7 +13,7 @@ tema_principal: "O dilúvio como reversão criacional e preservação da graça"
 tags: []
 ---
 
-# Gênesis 7: A Liturgia do Juízo — Des-Criação e a Arca que Flutua
+# Gênesis 7 - Estudo Temático
 
 ## Prelúdio: A Paciência que se Esgota
 

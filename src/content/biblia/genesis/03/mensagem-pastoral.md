@@ -13,6 +13,7 @@ tema_principal: "O cuidado pastoral de Deus ao lidar com o fracasso humano, ofer
 tags: ["frustracao", "medo", "perdao", "esperanca", "mudanca"]
 ---
 
+# Gênesis 3 - Mensagem Pastoral
 
 # Introdução: O Peso das Folhas de Figueira
 

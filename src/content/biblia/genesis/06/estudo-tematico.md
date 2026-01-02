@@ -13,7 +13,7 @@ tema_principal: "corrupcao humana pre-diluviana e graca preservadora de Deus"
 tags: []
 ---
 
-# O Colapso de um Mundo e a Geometria da Graça: Um Estudo Temático de Gênesis 6
+# Gênesis 6 - Estudo Temático
 
 
 ## Introdução: O Ponto de Inflexão da História Primordial

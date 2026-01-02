@@ -14,7 +14,7 @@ tags: []
 ---
 
 
-# O Livro das Gerações: Controvérsias Hermenêuticas na Genealogia de Adão a Noé
+# Gênesis 5 - Temas Controversos e Complexos
 
 ## Introdução: O Texto que Desafia Nossas Categorias
 

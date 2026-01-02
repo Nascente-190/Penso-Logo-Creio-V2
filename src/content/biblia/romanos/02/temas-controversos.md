@@ -13,8 +13,8 @@ tema_principal: "Análise aprofundada das controvérsias teológicas sobre o des
 tags: ["mudanca", "perdao"]
 ---
 
-# Temas Controversos: Romanos 2
-## Juízo Divino, Destino Humano e a Tensão Entre Graça e Responsabilidade
+# Romanos 2 - Temas Controversos e Complexos
+
 
 ---
 

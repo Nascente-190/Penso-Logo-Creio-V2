@@ -13,6 +13,7 @@ tema_principal: "O Cuidado Paternal de Deus, Valor Pessoal e a Cura da Solidão"
 tags: ["amor", "solidao", "ansiedade"]
 ---
 
+# Gênesis 2 - Mensagem Pastoral
 
 # Introdução: Quando a Teologia Toca o Chão
 

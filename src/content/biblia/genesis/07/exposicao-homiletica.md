@@ -13,6 +13,8 @@ tema_principal: "O dilúvio revela que a justiça de Deus não contradiz Sua mis
 tags: ["medo", "ansiedade", "duvida", "mudanca", "esperanca", "futuro", "batalha", "solidao", "luto", "frustracao"]
 ---
 
+# Gênesis 7 - Pregação Expositiva
+
 ## Introdução Contextual
 
 Há textos na Escritura que parecem ter sido escritos para aquecer o coração, e há textos que, à primeira leitura, parecem destinados a gelar a espinha. Gênesis 7 pertence, aparentemente, à segunda categoria. Aqui não vemos cânticos de libertação, nem visões de glória, mas água — muita água — cobrindo montes, engolindo cidades, apagando histórias. É o capítulo em que o mundo literalmente se desfaz diante dos olhos de uma família trancada dentro de um enorme caixote de madeira. Para muitos leitores modernos, essa narrativa é um dos maiores obstáculos para crer na bondade de Deus. Que tipo de Deus inundaria o planeta? Que tipo de amor permite que tantos morram? A cultura contemporânea adora falar de um Deus de amor difuso, mas tropeça em um Deus que julga. Entretanto, como lembrava **C.S. Lewis**, um amor que nunca se indigna com o mal não é amor, é indiferença polida.

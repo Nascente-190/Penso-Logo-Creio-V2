@@ -13,7 +13,8 @@ tema_principal: "proposito soberania e futuro"
 tags: ["futuro","mudanca","esperanca","solidao","duvida"]
 ---
 
-# Deus Está Escrevendo uma História Maior que a Sua
+# Gênesis 10 - Devocional
+
 
 
 ### Introdução Reflexiva

@@ -13,8 +13,7 @@ tema_principal: "Súplica por transformação interior genuína e libertação d
 tags: ["ansiedade", "medo", "esperanca", "perdao"]
 ---
 
-# Oração: Romanos 2
-## "Senhor, Circuncida Nosso Coração"
+# Romanos 2 - Oração
 
 ---
 

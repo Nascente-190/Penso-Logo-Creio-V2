@@ -13,6 +13,8 @@ tema_principal: "Gênesis 5 ensina que, mesmo sob a sombra inevitável da morte,
 tags: ["luto", "doenca-morte", "futuro"]
 ---
 
+# Gênesis 5 - Mensagem Pastoral
+
 # Introdução: O Desfile Monótono das Lápides
 
 Vivemos em uma cultura que tenta desesperadamente esconder a morte. Maquiamos os corpos, escondemos os cemitérios atrás de muros altos e evitamos falar sobre o fim, preferindo eufemismos confortáveis. No entanto, há momentos na vida em que a realidade da finitude rompe todas as nossas defesas — um diagnóstico médico, a perda de um emprego, o envelhecimento dos pais ou aquela sensação súbita, numa terça-feira comum, de que o tempo está escorrendo pelos dedos e não há nada que possamos fazer para segurá-lo. Gênesis 5 é o capítulo que se recusa a jogar esse jogo de esconde-esconde. Ele nos coloca sentados na primeira fila de um desfile fúnebre que atravessa os séculos.

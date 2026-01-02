@@ -13,7 +13,7 @@ tema_principal: "intimidade divino-humana e vocacao do homem no Eden"
 tags: []
 ---
 
-# Gênesis 2 — O Jardim da Intimidade: Relacionamento, Vocação e a Arquitetura do Éden
+# Gênesis 2 - Estudo Temático
 
 <br>
 

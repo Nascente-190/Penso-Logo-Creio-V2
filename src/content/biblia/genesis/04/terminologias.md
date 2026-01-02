@@ -13,7 +13,8 @@ tema_principal: "pecado e responsabilidade humana"
 tags: []
 ---
 
-# A Linguagem do Fratricídio: Terminologias-Chave de Gênesis 4 e a Institucionalização do Mal
+
+# Gênesis 4 - Terminologias Chaves
 
 ## Prelúdio: Do Jardim Fechado ao Campo Aberto da História
 

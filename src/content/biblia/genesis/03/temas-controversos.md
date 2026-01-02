@@ -13,7 +13,7 @@ tema_principal: "Análise profunda das controvérsias exegéticas, antropológic
 tags: []
 ---
 
-# Temas Controversos e Complexos: Gênesis 3
+# Gênesis 3 - Temas Controversos e Complexos
 
 ## Navegando as Águas Profundas da Queda e da Condição Humana
 

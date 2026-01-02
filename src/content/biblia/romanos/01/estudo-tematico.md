@@ -12,8 +12,9 @@ imageUrl: ""
 tema_principal: ""
 tags: ["esperanca", "futuro", "medo", "duvida"]
 ---
-# Estudo Temático: Romanos 1
-## O Evangelho, a Revelação e a Rebelião Humana
+
+
+# Romanos 1 - Estudo Temático
 
 ---
 

@@ -13,7 +13,8 @@ tema_principal: "Soberania divina em meio ao anonimato e a dispersão."
 tags: ["solidao", "futuro", "esperanca", "duvida"]
 ---
 
-# O Deus que Te Vê na Multidão: Esperança para Tempos de Anonimato
+
+# Gênesis 10 - Mensagem Pastoral
 
 
 ### Introdução Empática

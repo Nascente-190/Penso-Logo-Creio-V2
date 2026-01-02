@@ -13,8 +13,8 @@ tema_principal: "A complexidade moral de Caim, a criatividade paradoxal do mal, 
 tags: []
 ---
 
-
-# O Capítulo do Primeiro "Fora"
+# Gênesis 4 - Estudo Temático
+## O Capítulo do Primeiro "Fora"
 ## Quando a Humanidade Aprendeu a Matar o que Amava
 
 ---

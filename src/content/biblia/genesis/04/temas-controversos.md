@@ -13,8 +13,8 @@ tema_principal: "Análise exaustiva das seis grandes controvérsias de Gênesis 
 tags: []
 ---
 
-
-# Laboratório das Grandes Questões Humanas
+# Gênesis 4 - Temas Controversos e Complexos
+## Laboratório das Grandes Questões Humanas
 ## Por que Deus Aceitou Abel? Onde Caim Arranjou Esposa? E o que Significa a Marca que Nunca Vimos?
 
 ---

@@ -13,7 +13,8 @@ tema_principal: "A obediência solitária como instrumento de salvação em temp
 tags: ["duvida","medo","esperanca","mudanca"]
 ---
 
-# A Arca no Quintal da Dúvida
+# Gênesis 6 - Devocional
+
 
 
 ## Introdução Reflexiva

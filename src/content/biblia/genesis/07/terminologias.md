@@ -13,7 +13,8 @@ tema_principal: "Vocabulário hebraico da narrativa do dilúvio"
 tags: []
 ---
 
-# As Palavras do Dilúvio: Léxico do Juízo e do Refúgio em Gênesis 7
+# Gênesis 7 - Terminologias Chaves
+
 
 ## Introdução: A Anatomia Linguística de um Cataclismo
 

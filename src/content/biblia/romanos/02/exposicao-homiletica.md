@@ -13,8 +13,8 @@ tema_principal: "A imparcialidade do juízo divino que expõe a hipocrisia relig
 tags: ["perdao", "mudanca", "esperanca"]
 ---
 
-# Exposição Homilética: Romanos 2
-## "O Tribunal Onde Ninguém Escapa: Deus Julga o Coração, Não as Aparências"
+# Romanos 2 - Pregação Expositiva
+
 
 **Texto Base:** Romanos 2:28-29  
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."*

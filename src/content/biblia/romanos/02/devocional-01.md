@@ -14,8 +14,7 @@ tags: ["ansiedade", "medo", "esperanca", "perdao"]
 ---
 
 
-# Devocional: O Espelho que Não Mente
-## Baseada em Romanos 2
+# Romanos 2 - Devocional
 
 ---
 

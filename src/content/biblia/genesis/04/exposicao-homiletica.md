@@ -13,7 +13,7 @@ tema_principal: "A revelação da natureza corrompida que transforma a adoraçã
 tags: ["batalha", "frustracao", "perdao"]
 ---
 
-# O Sangue que Clama: Religião, Violência e a Marca da Graça
+# Gênesis 4 - Pregação Expositiva
 
 ## Introdução Contextual
 
