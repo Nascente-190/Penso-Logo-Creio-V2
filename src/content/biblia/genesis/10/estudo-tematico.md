@@ -16,9 +16,12 @@ tags: []
 # Gênesis 10 - Estudo Temático
 
 
+## A Tábua das Nações: Geografia, Genealogia e a Providência que Governa os Povos
+
+
 ---
 
-## Introdução: quando Deus escreve geografia com nomes
+## Introdução
 
 Há capítulos na Bíblia que, à primeira leitura, parecem desertos de monotonia — listas de nomes impronunciáveis, genealogias que atravessam gerações sem narrativa aparente, catálogos que testam a paciência até do leitor mais devoto. Gênesis 10 costuma ser classificado nessa categoria. Setenta nações. Dezenas de nomes. Geografia antiga. Nenhuma história dramática. Nenhum milagre visível. Apenas nomes.
 

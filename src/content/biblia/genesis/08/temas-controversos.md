@@ -16,9 +16,13 @@ tags: []
 
 # Gênesis 8 - Temas Controversos e Complexos
 
+
+## Temas Controversos e Complexidades Teológicas
+
+
 &nbsp;
 
-## Introdução: As Fraturas Necessárias do Texto
+## Introdução
 
 &nbsp;
 

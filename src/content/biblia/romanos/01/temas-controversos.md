@@ -16,6 +16,10 @@ tags: ["esperanca", "medo", "duvida"]
 # Romanos 1 - Temas Controversos e Complexos
 
 
+## Navegando as Águas Profundas da Teologia Paulina
+
+
+
 ---
 
 ## Introdução
@@ -410,5 +414,5 @@ Porque ao fim, o que une cristãos não é unanimidade em questões controversas
 
 *"Porque não me envergonho do evangelho, pois é o poder de Deus para salvação de todo aquele que crê."* — Romanos 1:16
 
-**Capelão Nascente**
+
 

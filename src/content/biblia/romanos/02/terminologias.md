@@ -16,9 +16,14 @@ tags: ["mudanca"]
 # Romanos 2 - Terminologias Chaves
 
 
+## Léxico Teológico: Análise Linguística das Terminologias Essenciais
+
+
+
 ---
 
 ## Prolegômenos: A Importância da Precisão Lexical
+
 
 A exegese fiel das Escrituras requer não apenas compreensão contextual e teológica, mas também precisão lexical rigorosa. Palavras são portadoras de mundos conceituais — cada termo grego carrega consigo história etimológica, campo semântico estabelecido pelo uso bíblico e extra-bíblico, e nuances que traduções vernaculares frequentemente obscurecem.
 
@@ -1062,4 +1067,3 @@ Que este léxico equipe pastores, mestres, estudantes e crentes sérios com prec
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."* — Romanos 2:28-29
 
-**Capelão Nascente**

@@ -17,7 +17,10 @@ tags: ["esperanca", "medo", "futuro", "batalha", "ansiedade"]
 
 # Gênesis 7 - Oração 
 
-**Ó Deus Todo-Poderoso, Senhor das Comportas Celestes e do Grande Abismo,**
+
+## Quando a Justiça Eterna Rompe os Diques
+
+
 
 Prostramo-nos diante de Ti, reconhecendo que houve um tempo em que as águas obedeciam silenciosas aos limites, mas que Tua santidade, ferida pela violência humana, rompeu os diques da paciência. Reconhecemos que não foi capricho, nem fúria descontrolada, mas a manifestação solene dAquele que "por muito tempo retém a Sua ira, mas não terá por inocente o culpado".
 

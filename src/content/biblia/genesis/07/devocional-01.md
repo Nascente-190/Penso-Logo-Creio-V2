@@ -15,6 +15,8 @@ tags: ["ansiedade","medo","esperanca","futuro"]
 
 # Gênesis 7 - Devocional
 
+## Quando Só Chove e Nada Muda
+
 
 
 Lucas trabalhava há anos na mesma empresa. Num mês difícil, começaram os cortes. Primeiro saíram os colegas de setor, depois o supervisor. Ele continuou. “Você é essencial”, diziam. Até que, numa sexta-feira chuvosa, o chamaram na sala de vidro. Em dez minutos, a mesa estava vazia, o crachá desativado e a vida organizada em uma caixa de papelão. No caminho para casa, a chuva batia no para-brisa como se o céu estivesse confirmando o que ele sentia por dentro: um dilúvio. Nos dias seguintes, vieram as notícias ruins em sequência: aluguel atrasado, filha ficando doente, casamento tensionado pela pressão financeira. Lucas orava, lia a Bíblia, fazia tudo o que sabia fazer. Mas, ao olhar pela “janela” da sua situação, tinha a impressão de que só chovia. Nenhuma resposta, nenhum milagre visível, apenas o nível das preocupações subindo. Em silêncio, ele pensava: “Eu obedeci. Entrei na ‘arca’ da fé. Por que a água só aumenta?”.

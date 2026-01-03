@@ -15,12 +15,17 @@ tags: ["frustracao", "medo", "duvida"]
 
 # Gênesis 4 - Mensagem Pastoral
 
-# Introdução: Quando o Altar Vira um Tribunal
+
+## A Fera, o Fracasso e o Deus que Protege
+
+
+
+# Introdução
 
 Todos nós conhecemos o sabor amargo de nos sentirmos rejeitados enquanto outra pessoa é aplaudida. A história de Caim e Abel não é apenas sobre um assassinato no campo; é sobre a morte silenciosa que acontece no coração quando achamos que Deus (ou a vida) foi injusto conosco. Talvez você já tenha se sentido como Caim: você se esforçou, fez o seu trabalho, apresentou o seu melhor, mas o reconhecimento foi para o seu irmão, para o seu colega, para aquela pessoa que parece ter uma "vida abençoada" sem esforço. O texto diz que o semblante de Caim "descaiu". É a face pesada da depressão espiritual, da inveja que corrói os ossos. Você começa a olhar para a vida com lentes de escassez — "se ele ganhou, eu perdi". E, de repente, o Deus que deveria ser o objeto da sua adoração torna-se o alvo da sua raiva silenciosa. Se você está carregando esse peso hoje — a sensação de que não é bom o suficiente, a raiva por não ser "o escolhido", o medo de que seu esforço seja invisível —, saiba que Deus não ignorou a face caída de Caim, e Ele não ignora a sua. Ele não vem com um raio para destruir você; Ele vem com uma conversa para salvar você de si mesmo.
 
 
-# Desenvolvimento Pastoral
+# Desenvolvimento 
 
 A ternura de Deus em Gênesis 4 é chocante. Caim está furioso, prestes a cometer um crime, e o Criador do universo para tudo para fazer uma sessão de aconselhamento: "Por que andas irado?". Deus valida a emoção, mas confronta a intenção. Ele vê a tempestade se formando dentro de Caim e oferece um alerta gracioso: "o pecado jaz à porta". Deus está dizendo: "Caim, a sua dor é real, mas a maneira como você vai lidar com ela pode destruir você. Não deixe a amargura entrar; ela é uma fera que promete justiça, mas entrega morte". Quantas vezes precisamos ouvir isso? A nossa mágoa, se alimentada, torna-se um monstro que devora não o nosso inimigo, mas a nossa própria alma. Deus está convidando você a "dominar" esse impulso não pela força de vontade bruta, mas pela honestidade de trazer essa raiva para a luz, conversando com Ele sobre a sua frustração antes que ela vire violência.
 

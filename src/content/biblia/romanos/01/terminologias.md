@@ -16,6 +16,10 @@ tags: ["esperanca", "medo", "duvida"]
 # Romanos 1 - Terminologias Chaves
 
 
+## As Palavras que Carregam Mundos
+
+
+
 ---
 
 ## Introdução
@@ -713,4 +717,4 @@ As palavras nos conduzem à Palavra. E a Palavra nos conduz ao Pai. Esta é a jo
 
 *"No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."* — João 1:1
 
-**Capelão Nascente**
+

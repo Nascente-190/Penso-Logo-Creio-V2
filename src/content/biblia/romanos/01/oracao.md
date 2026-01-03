@@ -15,6 +15,10 @@ tags: ["esperanca", "futuro", "medo", "duvida"]
 
 # Romanos 1 - Oração
 
+
+## Senhor da Luz que Nunca se Apaga
+
+
 ---
 
 Pai celestial, Criador do universo e Redentor de almas perdidas,
@@ -53,4 +57,4 @@ Amém e amém.
 
 *"Porque dele, e por meio dele, e para ele são todas as coisas. A ele, pois, a glória eternamente. Amém!"* — Romanos 11:36
 
-**Capelão Nascente**
+

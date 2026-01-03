@@ -17,6 +17,9 @@ tags: ["esperanca", "futuro", "medo", "duvida"]
 # Romanos 1 - Devocional
 
 
+## A Luz que Nunca se Apaga
+
+
 ---
 
 Há momentos em que o peso do dia nos curva, em que a ansiedade aperta como corda ao pescoço, em que olhamos para dentro e encontramos apenas sombras. Nessas horas, Romanos 1 nos sussurra uma verdade antiga e sempre nova: Deus nunca deixou de falar.
@@ -37,4 +40,4 @@ A luz nunca se apagou. Ela ainda brilha. E brilha para você.
 
 *"Porque não me envergonho do evangelho, pois é o poder de Deus para salvação de todo aquele que crê."* — Romanos 1:16
 
-**Capelão Nascente**
+## Amém

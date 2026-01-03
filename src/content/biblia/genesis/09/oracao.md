@@ -16,6 +16,10 @@ tags: ["oracao", "confissao", "alianca", "misericordia"]
 # Gênesis 9 - Oração
 
 
+## Sob o Arco da Tua Misericórdia
+
+
+
 ### Invocação
 
 Senhor da tempestade e da bonança, Deus que faz a terra tremer com o Teu juízo e a acalma com o Teu sopro. Chego a Ti não como quem reivindica direitos, mas como Noé descendo da arca: grato pela vida, mas ainda tremendo com a memória das águas. Tu és o Deus que se lembra. Lembraste-Te de Noé no meio do caos, e eu clamo para que Te lembres de mim hoje.

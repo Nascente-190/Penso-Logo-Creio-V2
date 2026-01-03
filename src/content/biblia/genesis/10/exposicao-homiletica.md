@@ -17,8 +17,15 @@ tags: []
 # Gênesis 10 - Pregação Expositiva
 
 
+
+## A Etnografia da Redenção: Soberania, Dispersão e a Missio Dei
+
+
+
 ## Texto-base: Gênesis 10:1-32
 ## Eixo Teológico: A Unidade Ontológica da Raça Humana, a Tensão Escatológica entre Babilônia e Sião, e a Providência Divina na Geografia da História.
+
+
 
 # Introdução
 
@@ -30,6 +37,7 @@ No entanto, tal negligência é um erro exegético e teológico grave. O renomad
 
 Este texto é o alicerce da antropologia bíblica e da missiologia cristã. Ele nos responde quem somos (uma família quebrada) e para onde vamos (a reunião de todas essas nações diante do Trono, conforme Apocalipse 7:9). O capítulo lista 70 nações — um número que na numerologia bíblica representa totalidade. O que temos aqui não é apenas geografia; é teologia cartográfica. É o mapa de como Deus governa a história, preparando o palco para a chamada de um homem, Abraão, através de quem todas essas famílias dispersas seriam abençoadas.
 
+
 # Proposição Inicial
 
 **Tese:** A Tabela das Nações em Gênesis 10 não é um mero registro demográfico, mas um manifesto teológico que estabelece a soberania de Deus sobre a expansão geopolítica, contrastando a construção imperialista da "Cidade do Homem" (representada por Nimrode) com a preservação messiânica da "Cidade de Deus" (na linhagem de Sem), demonstrando que a dispersão humana, embora marcada pelo pecado, é o palco onde a graça eletiva de Deus atuará.
@@ -38,6 +46,7 @@ Dividiremos nossa exposição em três movimentos, seguindo a estrutura dos trê
 1.  **A Expansão Jafética: A Periferia e o Horizonte Missionário** (vv. 2-5)
 2.  **A Rebelião Camítica: Nimrode e o Arquétipo do Anti-Reino** (vv. 6-20)
 3.  **A Preservação Semita: A Linhagem da Promessa e a Divisão da Terra** (vv. 21-32)
+
 
 # Desenvolvimento
 
@@ -77,7 +86,9 @@ Mas há algo mais profundo aqui. A linhagem de Sem não é marcada por grandes c
 
 A genealogia termina em Joctã e seus filhos (v. 26-29), nomes que se associam à Arábia. Mas a narrativa deixa a linha de Pelegue em suspenso, para ser retomada em 11:10, levando diretamente a Abraão. Gênesis 10 nos deixa na porta da eleição. As 70 nações estão dispersas, confusas, muitas delas sob o domínio do espírito de Nimrode. O mundo está quebrado. Quem consertará isso? A resposta não está em uma ONU antiga, mas na chamada de um homem no capítulo 12, através do qual "todas as famílias da terra (listadas em Gênesis 10) serão abençoadas".
 
-# Conclusão Pastoral e Teológica
+
+# Conclusão 
+
 
 Irmãos, ao fecharmos este mapa antigo, o que ele nos diz hoje?
 

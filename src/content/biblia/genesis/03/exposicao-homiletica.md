@@ -16,6 +16,10 @@ tags: ["batalha", "perdao", "medo"]
 # Gênesis 3 - Pregação Expositiva
 
 
+## O Colapso da Inocência e a Gênese do Evangelho
+
+
+
 # Introdução Contextual
 
 Se Gênesis 1 e 2 constituem o pórtico majestoso de uma catedral cósmica onde Deus e o homem coabitam em harmonia litúrgica, Gênesis 3 é o relato devastador de como esse templo foi profanado de dentro para fora. Não estamos diante de uma fábula infantil sobre frutas mágicas e animais falantes, mas da narrativa fundante que explica a esquizofrenia moral da condição humana. Este capítulo responde à pergunta mais angustiante da filosofia e da existência: "Se o mundo foi criado bom, por que sangramos?". Estamos lidando com a catástrofe que os teólogos chamam de Queda, um evento espaço-temporal que fraturou a realidade em três eixos: a relação do homem com Deus (teológica), consigo mesmo (psicológica) e com o próximo (sociológica). O texto não nos oferece uma explicação metafísica para a origem do mal — o mal permanece um mistério irracional, uma "intrusão absurda" como diria **C.S. Lewis** —, mas nos oferece uma fenomenologia do pecado. Ele descreve não apenas *o que* aconteceu, mas *como* acontece em nós todos os dias. A serpente não é apenas uma personagem histórica; ela é a voz externa que encontra eco em nossa ambição interna.
@@ -53,7 +57,7 @@ Aqui, pela primeira vez, a graça brilha nas trevas. Deus promete que a vitória
 
 
 
-## Conclusão Pastoral
+## Conclusão 
 
 A narrativa de Gênesis 3 não é apenas a história de como caímos; é a profecia de como seremos levantados. Ela nos despe de nossas pretensões de autonomia e nos deixa nus diante da verdade: somos rebeldes que quebraram o coração da realidade. Não podemos nos consertar com folhas de figueira modernas — sejam elas terapia, política, sucesso ou religiosidade. A nossa nudez é profunda demais para soluções superficiais. Precisamos de uma cobertura que venha de fora, uma justiça alheia (*iustitia aliena*, como dizia Lutero) que nos seja imputada.
 

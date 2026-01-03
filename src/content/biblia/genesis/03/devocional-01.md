@@ -16,6 +16,9 @@ tags: ["medo", "frustracao", "duvida"]
 # Gênesis 3 - Devocional
 
 
+## O Som dos Passos e o Medo de Ser Visto
+
+
 Há uma cena comum na infância que ilustra perfeitamente a condição humana. Uma criança está brincando na sala e, num movimento desajeitado, quebra o vaso favorito da mãe. O som da porcelana estilhaçando é seguido por um silêncio aterrorizante. Imediatamente, o instinto não é pedir desculpas, mas esconder os cacos embaixo do sofá ou correr para dentro do armário. Quando os passos da mãe ecoam no corredor, o coração da criança dispara. Aqueles passos, que antes significavam amor e colo, agora soam como a marcha de um juiz. O medo de ser descoberto é paralisante.
 
 Nós crescemos, mas muitas vezes continuamos sendo essa criança escondida no armário. Trocamos o vaso quebrado por erros maiores: um vício secreto, uma mentira no trabalho, um relacionamento ilícito ou uma falha moral que ninguém conhece. E, assim como Adão e Eva no Éden, quando ouvimos a "voz de Deus" — seja na consciência, num culto ou na leitura da Bíblia —, nosso primeiro impulso é correr para as árvores. Tentamos nos cobrir com desculpas, com ocupação excessiva ou com uma religiosidade de fachada. Sentimo-nos "nus" e vulneráveis, aterrorizados com a ideia de que, se Deus realmente nos vir, Ele nos rejeitará.

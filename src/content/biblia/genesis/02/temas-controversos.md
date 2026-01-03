@@ -1,6 +1,6 @@
 ---
 slug: "genesis-02-temas-controversos"
-titulo: "O Jardim das Controvérsias: Tensões Hermenêuticas."
+titulo: "O Jardim das Controvérsias: Tensões Hermenêuticas"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "genesis"
@@ -15,9 +15,13 @@ tags: []
 
 # Gênesis 2 - Temas Controversos e Complexos
 
+
+## O Jardim das Controvérsias: Tensões Hermenêuticas
+
+
 <br>
 
-## Introdução: O Idílio Inquietante
+## Introdução
 
 <br>
 

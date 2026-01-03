@@ -15,11 +15,11 @@ tags: []
 
 # Gênesis 3 - Temas Controversos e Complexos
 
-## Navegando as Águas Profundas da Queda e da Condição Humana
+## O Epicentro da Ruptura: Controvérsias e Complexidades
 
 ---
 
-## Introdução: O Eixo de Torção da Teologia
+## Introdução
 
 Gênesis 3 não é apenas um capítulo na Bíblia; é o eixo de torção sobre o qual gira toda a história da redenção e a antropologia ocidental. É, sem dúvida, um dos textos mais decisivos e debatidos da literatura mundial. Ele fornece a gramática fundamental para entendermos o mal, a liberdade, a sexualidade, o trabalho, a morte e a esperança.
 

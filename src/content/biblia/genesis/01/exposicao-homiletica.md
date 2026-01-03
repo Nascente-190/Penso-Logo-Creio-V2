@@ -15,6 +15,11 @@ tags: ["futuro", "esperanca"]
 
 # Gênesis 1 - Pregação Expositiva
 
+
+## A Sinfonia da Criação: Do Caos Primordial à Coroa da Imago Dei
+
+
+
 ## Introdução Contextual
 
 Estamos diante do pórtico de entrada das Escrituras, um texto que não serve apenas como relato de origens, mas como a lente fundamental através da qual toda a realidade deve ser lida. Gênesis 1 não é um documento científico moderno lutando para explicar a mecânica dos átomos; é uma liturgia teológica antiga proclamando a soberania da ordem sobre o caos. Historicamente, precisamos situar esta narrativa contra o pano de fundo do Antigo Oriente Próximo. Enquanto os vizinhos de Israel, na Babilônia e no Egito, narravam a criação como o subproduto violento de guerras entre deuses — como no *Enuma Elish*, onde o cosmos é forjado a partir do cadáver da deusa Tiamat —, o autor de Gênesis, movido pelo Espírito, apresenta uma polêmica monoteísta radical: não há luta, não há suor, não há rivais. Há apenas a Voz. Onde os mitos antigos viam o universo como um ciclo de violência, a revelação hebraica vê um ato de generosidade intencional. O termo hebraico *bara* (criar), utilizado logo no primeiro versículo, é exclusivo da ação divina; nunca na Bíblia um ser humano é sujeito deste verbo. Isso estabelece, desde a primeira linha, uma distinção ontológica absoluta: Deus é Aquele que convoca o "não-ser" à existência, enquanto nós somos apenas, como diria **Agostinho**, "aqueles que ouvem e respondem".

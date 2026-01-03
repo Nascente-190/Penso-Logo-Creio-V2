@@ -16,6 +16,10 @@ tags: ["medo", "perdao", "esperanca", "mudanca"]
 # Gênesis 6 - Pregação Expositiva
 
 
+## O Coração Divino Entre a Justiça e a Graça: Quando o Céu Chora e a Misericórdia Prevalece
+
+
+
 &nbsp;
 
 ## **Texto-base (perícope):** *Gênesis 6 — vv. 1–22*

@@ -15,8 +15,12 @@ tags: []
 
 # Gênesis 7 - Terminologias Chaves
 
+## As Palavras do Dilúvio: Léxico do Juízo e do Refúgio
 
-## Introdução: A Anatomia Linguística de um Cataclismo
+
+
+## Introdução
+
 
 Gênesis 7 não é apenas uma narrativa; é um *corpus* linguístico onde cada termo hebraico funciona como órgão vital de um organismo teológico maior. O capítulo opera com uma economia lexical precisa: verbos que descrevem movimentos divinos e humanos, substantivos que nomeiam realidades cósmicas, adjetivos que qualificam a intensidade do juízo. Estudar estas palavras é fazer uma disseção espiritual do texto — não para matar sua vitalidade, mas para compreender sua anatomia. Como observou o filósofo Ludwig Wittgenstein, “Os limites da minha linguagem significam os limites do meu mundo.” Em Gênesis 7, a linguagem hebraica expande os limites do nosso mundo para incluir realidades de juízo cósmico e graça específica que desafiam nossas categorias habituais. Este estudo percorre nove termos-chave que estruturam a narrativa, cada um uma janela para compreender como Deus age, como o homem responde e como a criação é simultaneamente julgada e preservada.
 

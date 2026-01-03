@@ -16,6 +16,9 @@ tags: ["esperanca","medo","ansiedade","gratidao"]
 # Gênesis 8 - Oração
 
 
+## Oração das Águas que Cessaram e da Promessa que Permanece
+
+
 Deus que Te lembras quando o mundo inteiro afunda em dilúvio,  
 **lembra-Te de nós** hoje, Senhor dos ventos que secam abismos.  
 Como Noé sentiu o casco ranger sob o peso das águas furiosas,  

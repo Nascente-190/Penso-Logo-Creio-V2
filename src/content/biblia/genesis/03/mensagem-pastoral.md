@@ -15,12 +15,16 @@ tags: ["frustracao", "medo", "perdao", "esperanca", "mudanca"]
 
 # Gênesis 3 - Mensagem Pastoral
 
-# Introdução: O Peso das Folhas de Figueira
+## O Deus que Nos Procura nas Sombras
+
+
+
+# Introdução
 
 Todos nós carregamos um segredo doloroso: a sensação de que, se as pessoas realmente soubessem quem somos, se vissem os nossos pensamentos mais escuros ou os nossos fracassos mais humilhantes, elas se afastariam. Gênesis 3 narra o momento histórico em que essa fratura aconteceu, mas a experiência se repete todas as manhãs diante do espelho. Adão e Eva, ao perceberem sua nudez, não correram para Deus; correram para as árvores. Eles fizeram o que todos nós fazemos instintivamente quando a culpa bate à porta: costuraram folhas de figueira. Tentaram criar uma cobertura própria, uma fachada de competência, de moralidade ou de sucesso, para esconder a insuportável vulnerabilidade de estar "nu". Talvez você esteja vivendo exatamente assim hoje — exausto de manter as aparências, cansado de segurar uma máscara que está ficando pesada demais, ou aterrorizado com a ideia de ser descoberto em sua fraqueza. Há uma solidão profunda em viver escondido. Mas a boa notícia que emerge deste texto trágico não é sobre a nossa habilidade de nos esconder, mas sobre a insistência de Deus em nos procurar. Se você sente que estragou tudo, que a sua vergonha é maior que a sua esperança, este texto é o abraço que você precisa: Deus não tem medo da sua bagunça, e Ele não desistiu de caminhar com você na viração do dia.
 
 
-# Desenvolvimento Pastoral
+# Desenvolvimento 
 
 A tragédia do Éden não foi apenas a desobediência, mas a ruptura da intimidade. O som dos passos de Deus, que antes era a música mais doce do jardim, tornou-se o som do terror. "Ouvi a tua voz... e tive medo". O pecado nos convence de que Deus é um juiz furioso procurando um motivo para nos destruir, quando, na verdade, Ele é um Pai com o coração partido procurando os filhos que ama. É fascinante notar que a primeira pergunta de Deus na Bíblia não é uma condenação, mas um convite relacional: "Onde estás?". Deus sabia a localização geográfica de Adão; Ele é onisciente. A pergunta visava o coração. Ele estava convidando Adão a sair do esconderijo, a parar com o jogo exaustivo de fingir que estava tudo bem. Como observa o pastor **Tim Keller**, "ser totalmente conhecido e totalmente rejeitado é o nosso maior medo; mas ser totalmente conhecido e totalmente amado é, bem, é muito parecido com ser amado por Deus". A cura para a nossa vergonha começa quando paramos de correr e permitimos que Deus nos veja — com nossas falhas, cicatrizes e medos.
 

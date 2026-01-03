@@ -16,7 +16,14 @@ tags: ["amor", "esperanca", "futuro", "gratidao", "perdao"]
 
 # Gênesis 8 - Pregação Expositiva
 
-## Introdução Contextual
+
+
+## Do Dilúvio ao Altar: A Lembrança Divina e o Aroma da Nova Criação
+
+
+
+
+## Introdução 
 
 
 Há momentos na história humana quando o silêncio de Deus parece mais ensurdecedor que qualquer trovão, quando Sua aparente ausência pesa mais que qualquer presença, quando os céus parecem bronze e a terra geme sob o peso do juízo divino. O dilúvio havia durado meses intermináveis — a arca flutuava sobre águas que cobriam montanhas, sepultavam civilizações, transformando o mundo num vasto cemitério líquido. Para Noé e sua família, confinados naquele santuário flutuante, cada dia devia ecoar perguntas angustiantes: "Deus Se esqueceu de nós? Pereceremos nestas águas?". 
@@ -62,7 +69,7 @@ Dimensão profética: não mais dilúvio aponta fogo final (2Pe 3:5-7). Preserva
 
 
 
-## Conclusão Pastoral
+## Conclusão 
 
 Gênesis 8 confronta: Deus silencioso jamais dorme; juízos justos, misericórdia eterna. Lembrança transforma tribulação em libertação; adoração move celestial; promessas sustentam. Do dilúvio à terra renovada, sinfonia da graça: Senhor que lembrou Noé lembra-nos; poder que cessou águas cessa tribulações; graça opera novo céu/terra. 
 

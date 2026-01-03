@@ -16,6 +16,10 @@ tags: []
 # Gênesis 9 - Pregação Expositiva
 
 
+## A Aliança da Graça e a Tragédia da Vinha: Uma Exegese da Restauração Humana
+
+
+
 ## Texto-base: Gênesis 9:1-17, 20-27
 ## Eixo Teológico: A renovação do mandato cultural sob a sombra do dilúvio, a santidade da vida humana na aliança noética e a persistência do pecado original na família pactual.
 
@@ -77,7 +81,7 @@ A resposta de Sem e Jafé é o modelo da verdadeira piedade. O versículo 23 diz
 A profecia final de Noé (vv. 25-27) não é uma explosão de raiva bêbada, mas um oráculo inspirado. Ele amaldiçoa Canaã (filho de Cam), profetizando que a cultura cananéia seria marcada pela servidão e baixeza moral — o que se confirmou na história de Israel [web:117]. Mas ele abençoa *Yahweh*, o Deus de Sem. De Sem viriam os patriarcas, Davi e, finalmente, Jesus. A salvação viria da tenda de Sem.
 
 
-# Conclusão Pastoral e Cristocêntrica
+# Conclusão 
 
 Irmãos, ao encerrarmos esta exposição, para onde este texto nos aponta? Ele nos grita que precisamos de um Salvador melhor que Noé.
 

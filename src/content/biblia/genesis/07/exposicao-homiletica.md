@@ -15,7 +15,12 @@ tags: ["medo", "ansiedade", "duvida", "mudanca", "esperanca", "futuro", "batalha
 
 # Gênesis 7 - Pregação Expositiva
 
-## Introdução Contextual
+
+## A Arca da Misericórdia: Quando o Julgamento Divino Revela a Graça Salvadora
+
+
+
+## Introdução 
 
 Há textos na Escritura que parecem ter sido escritos para aquecer o coração, e há textos que, à primeira leitura, parecem destinados a gelar a espinha. Gênesis 7 pertence, aparentemente, à segunda categoria. Aqui não vemos cânticos de libertação, nem visões de glória, mas água — muita água — cobrindo montes, engolindo cidades, apagando histórias. É o capítulo em que o mundo literalmente se desfaz diante dos olhos de uma família trancada dentro de um enorme caixote de madeira. Para muitos leitores modernos, essa narrativa é um dos maiores obstáculos para crer na bondade de Deus. Que tipo de Deus inundaria o planeta? Que tipo de amor permite que tantos morram? A cultura contemporânea adora falar de um Deus de amor difuso, mas tropeça em um Deus que julga. Entretanto, como lembrava **C.S. Lewis**, um amor que nunca se indigna com o mal não é amor, é indiferença polida.
 
@@ -59,7 +64,7 @@ A arca não era um cruzeiro confortável; era um abrigo funcional. O cheiro dos 
 
 Além disso, a arca carregava não apenas indivíduos, mas sementes — de animais, de plantas, de um mundo por vir. Ela era um útero flutuante, gestando uma nova criação. Do mesmo modo, a igreja, corpo de Cristo, atravessa as eras como uma arca no meio das tempestades culturais, carregando em si as sementes do Reino vindouro. Quando as águas do relativismo e da violência parecem cobrir os montes, a comunidade dos redimidos é chamada a ser sinal de que Deus ainda tem futuro para Sua criação. Como lembra **N. T. Wright**, a ressurreição de Jesus é o anúncio de que "o novo mundo de Deus já começou no meio do velho". Gênesis 7, então, não é apenas a história de como um mundo acabou, mas de como Deus se recusou a desistir da história. 
 
-## Conclusão Pastoral
+## Conclusão 
 
 Chegamos, assim, ao fim deste capítulo pesado e luminoso. Pesado, porque nos lembra que Deus leva o pecado a sério demais para varrê-lo para debaixo do tapete cósmico. Luminoso, porque nos mostra que, mesmo quando decide limpar a terra, Ele nunca o faz sem preservar um caminho de vida. O dilúvio é, ao mesmo tempo, o cemitério da rebelião e o berçário da esperança. 
 

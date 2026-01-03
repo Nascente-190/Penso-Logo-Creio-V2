@@ -16,9 +16,13 @@ tags: []
 
 # Gênesis 8 - Terminologias Chaves
 
+
+## Terminologias do Recomeço
+
+
 &nbsp;
 
-## Introdução: Quando as Palavras Carregam Mundos
+## Introdução
 
 &nbsp;
 

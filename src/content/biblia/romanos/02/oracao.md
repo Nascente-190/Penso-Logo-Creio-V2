@@ -15,6 +15,12 @@ tags: ["ansiedade", "medo", "esperanca", "perdao"]
 
 # Romanos 2 - Oração
 
+
+
+## Senhor, Circuncida Nosso Coração
+
+
+
 ---
 
 Pai celestial, Juiz de toda a terra, que sempre fazes o que é justo,
@@ -81,4 +87,3 @@ Amém e amém.
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."* — Romanos 2:28-29
 
-**Capelão Nascente**

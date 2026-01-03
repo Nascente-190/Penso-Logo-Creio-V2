@@ -16,7 +16,12 @@ tags: []
 
 # Gênesis 5 - Terminologias Chaves
 
-## Introdução: A Linguagem do Tempo Medido e do Destino Inescapável
+
+## Terminologias Hebraicas e Palavras-Chave
+
+
+
+## Introdução
 
 
 Gênesis 5 impõe-se ao leitor com uma solenidade administrativa. É o capítulo do registro, do arquivo, da contabilidade implacável do tempo humano. Após os dramas existenciais do Éden e do campo de Caim, a narrativa parece recolher-se à sala dos arquivos para inspecionar os livros-razão da humanidade. A primeira palavra hebraica, **סֵפֶר** (*sēfer*), "livro", estabelece o tom: isto é documentação oficial, história registrada. Mas que história? Não a das ações grandiosas ou dos discursos ardentes, mas a da biologia básica: nascimento, procriação e morte. O capítulo é construído sobre uma fórmula rígida, quase ritualística, que se repete como um mantra fúnebre. Este estudo terminológico não pretende desvendar o mistério das idades longevas (um campo para especulações históricas e literárias), mas sim escavar as poucas mas densíssimas palavras-chave que sustentam toda a estrutura do capítulo. Estas palavras não são dramáticas; são ontológicas. Elas falam do que significa ser humano sob o regime da morte decretada no Éden, mas ainda portador da imagem divina. Percorreremos o vocabulário que descreve a transmissão dessa imagem, a textura do tempo vivido, o ato final que a todos iguala, e a extraordinária exceção que rasga o tecido desse destino. São termos de cadência, de repetição, que no seu próprio ritmo monótono geram uma profunda meditação sobre a mortalidade e uma surpreendente esperança contra ela.

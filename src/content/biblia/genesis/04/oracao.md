@@ -15,6 +15,9 @@ tags: ["perdao", "luto", "medo", "frustracao", "batalha"]
 
 # Gênesis 4 - Oração
 
+## O Clamor da Terra e o Refúgio da Graça
+
+
 
 Oração: O Grito do Sangue e a Face da Misericórdia
 Soberano Criador e Juiz de toda a Terra,

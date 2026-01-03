@@ -15,6 +15,11 @@ tags: ["ansiedade", "mudanca", "perdao", "esperanca"]
 
 # Romanos 2 - Estudo Temático
 
+
+## O Juízo Imparcial de Deus e a Falência da Autojustificação Religiosa
+
+
+
 ---
 
 ## I. Prolegômenos: Contexto Literário e Teológico
@@ -1452,4 +1457,3 @@ Porque ao fim, como Paulo proclamará em Romanos 11:36:
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."* — Romanos 2:28-29
 
-**Capelão Nascente**

@@ -1,6 +1,6 @@
 ---
 slug: "genesis-06-estudo-tematico"
-titulo: "O Colapso de um Mundo e a Geometria da Graça: Um Estudo Temático de Gênesis 6"
+titulo: "O Colapso de um Mundo e a Geometria da Graça"
 tipo: "estudo-tematico"
 origem: "biblia"
 livro: "genesis"
@@ -15,8 +15,12 @@ tags: []
 
 # Gênesis 6 - Estudo Temático
 
+## O Colapso de um Mundo e a Geometria da Graça
 
-## Introdução: O Ponto de Inflexão da História Primordial
+
+
+## Introdução
+
 
 Gênesis 6 representa a culminação trágica de uma linha que começou com um desvio no Éden e se amplificou num grito de sangue no campo. Não é mais a história de uma família, mas o diagnóstico de uma civilização. Aqui, a narrativa bíblica atinge um ponto de inflexão solene, onde a paciência divina, esgotada diante da saturação moral da criação, encontra sua fronteira. O capítulo nos coloca diante de perguntas imensas: Como o pecado, a partir de uma centelha, transforma-se em um incêndio que consome toda uma era? Como o Deus de amor e justiça responde a tal corrupção total? E, no abismo desse juízo universal, que princípio de esperança pode subsistir? Este estudo temático trilhará três eixos fundamentais que estruturam a passagem do mundo antigo para o novo: a natureza qualitativa da corrupção antediluviana, a resposta divina que conjuga pathos, limite e juízo, e a figura de Noé como paradigma do remanescente e arquétipo da fidelidade que atravessa o fim de uma era. Através do diálogo com a grande tradição teológica—dos Padres da Igreja aos Reformadores, dos escolásticos aos avivalistas—buscaremos compreender não apenas a lógica do Dilúvio, mas os contornos da justiça e da misericórdia de Deus quando confrontadas com o mal plenamente desenvolvido.
 

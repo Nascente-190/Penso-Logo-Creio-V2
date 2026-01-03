@@ -16,6 +16,8 @@ tags: ["medo", "perdao", "esperanca", "mudanca"]
 # Gênesis 3 - Oração
 
 
+## Oração das Folhas que Não Cobrem e da Voz que Ainda Caminha
+
 ---
 
 Ó Deus que passeias no jardim ao cair da tarde,

@@ -16,6 +16,9 @@ tags: ["batalha", "sonho", "frustracao"]
 # Gênesis 4 - Devocional
 
 
+## O Veneno da Comparação e a Porta do Coração
+
+
 Imagine dois colegas de trabalho que começam na empresa no mesmo dia. Ambos se esforçam, ambos entregam seus projetos. Mas na reunião de fim de ano, apenas um é promovido e elogiado publicamente. O outro recebe apenas um aperto de mão protocolar. Naquele momento, algo azedo começa a brotar no estômago de quem não foi reconhecido. O sorriso fica forçado. O jantar de comemoração tem gosto de cinzas. E, no silêncio do quarto, a pergunta tóxica surge: "Por que ele? O que ele tem que eu não tenho?". Essa cena poderia acontecer em um escritório moderno, em uma sala de aula ou até em uma família, mas ela tem sua raiz na história mais antiga de conflito humano: Caim e Abel.
 
 Muitas vezes, focamos no assassinato, o ato final da tragédia. Mas a Bíblia nos convida a olhar para o momento *antes* do crime, o momento em que a face de Caim "descaiu". Ele não suportou ver o irmão ser aceito enquanto ele se sentia rejeitado. A inveja não é apenas querer o que o outro tem; é se sentir diminuído pelo sucesso do outro. É acreditar na mentira de que a bênção do meu irmão é a causa da minha maldição.

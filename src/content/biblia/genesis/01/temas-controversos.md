@@ -14,7 +14,9 @@ tags: []
 ---
 
 # Gênesis 1 - Temas Controversos e Complexos
-## Sombras e Tensões: As Grandes Controvérsias Interpretativas
+
+## A Criação sob a Lupa: As Grandes Perguntas que a Narrativa da Criação Não Evita
+
 
 <br>
 

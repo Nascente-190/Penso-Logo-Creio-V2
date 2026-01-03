@@ -15,6 +15,11 @@ tags: ["luto", "doenca-morte", "esperanca"]
 
 # Gênesis 5 - Pregação Expositiva
 
+
+## O Obituário da Esperança: Morte, Vida e a Caminhada com Deus
+
+
+
 ## Introdução Contextual
 
 
@@ -49,7 +54,7 @@ A genealogia termina focando em Noé, a décima geração. Seu pai, Lameque (nã
 Lameque viu em Noé um sinal de alívio. E, de fato, Noé traria um tipo de "descanso" através do juízo do Dilúvio, que limparia a terra da violência, e da preservação da humanidade na Arca. Mas a profecia de Lameque aponta para além de Noé. Noé foi um consolo temporário; ele plantou uma vinha e se embriagou, falhando em trazer o descanso definitivo. A profecia aponta tipologicamente para Jesus Cristo, o verdadeiro Noé. Cristo é aquele que diz: "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei" (Mt 11:28). O descanso que Lameque desejava — o fim da fadiga fútil do pecado — só é encontrado na obra consumada de Cristo. Gênesis 5, portanto, não é apenas um registro do passado; é um mapa que nos conduz da morte de Adão ao arrebatamento de Enoque e ao descanso de Noé, culminando na vitória de Cristo sobre a maldição.
 
 
-## Conclusão Pastoral
+## Conclusão 
 
 Este "obituário" nos confronta com a nossa própria mortalidade. A menos que o Senhor volte, o nosso nome também será seguido pela frase "e morreu". A biologia é implacável. Mas Gênesis 5 nos oferece duas rotas de escape do desespero niilista. A primeira é a rota de Enoque: a intimidade com Deus que transcende a morte. A vida cristã não é sobre longevidade, é sobre qualidade de caminhada. A segunda é a rota de Noé: a esperança de um Descanso que nos é dado pela graça, não pelo esforço de nossas mãos fatigadas.
 

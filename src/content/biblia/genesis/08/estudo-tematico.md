@@ -16,9 +16,14 @@ tags: []
 
 # Gênesis 8 - Estudo Temático
 
+
+
+## O Recomeço da Criação e a Teologia da Graça Sustentadora
+
+
 <br>
 
-## Introdução: Entre o Juízo e a Misericórdia
+## Introdução
 
 O oitavo capítulo de Gênesis ocupa uma posição singular na narrativa diluviana — não apenas como registro do recuo das águas, mas como **teologia narrativa da recriação**. Após o silêncio catastrófico que encerra o capítulo 7, emerge aqui um movimento duplo: Deus se lembra e age; a terra ressurge e respira. Mais que mero epílogo do juízo, este texto fundamenta a economia da graça comum, aquela misericórdia que sustenta o cosmos apesar da persistente inclinação humana ao mal. A estrutura literária espelha Gênesis 1, mas agora sob o signo da fragilidade recuperada. Se ali havia o *tohu vabohu* (caos primordial), aqui há o caos dissolvido pela memória ativa de Deus. O capítulo dialoga com tradições críticas, patrísticas, escolásticas, reformadas e contemporâneas, revelando camadas exegéticas que atravessam milênios sem se esgotar.
 

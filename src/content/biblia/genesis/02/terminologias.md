@@ -1,6 +1,6 @@
 ---
 slug: "genesis-02-terminologias-chaves"
-titulo: "A Gramática do Éden: Terminologias-Chave da Criação Relacional."
+titulo: "A Gramática do Éden: Terminologias-Chave da Criação Relacional"
 tipo: "terminologias-chaves"
 origem: "biblia"
 livro: "genesis"
@@ -15,7 +15,12 @@ tags: []
 
 # Gênesis 2 - Terminologias Chaves
 
-# Introdução: A Mudança de Registo Linguístico
+
+## A Gramática do Éden: Terminologias-Chave da Criação Relacional
+
+
+
+# Introdução
 
 
 Se Gênesis 1 é um hino cósmico, estruturado e majestoso, cantado ao ritmo do **Elohim** soberano, Gênesis 2 é uma conversa íntima, um sussurro tátil. O vocabulário muda radicalmente. A linguagem abandona a escala universal para focar no particular, no próximo, no que se pode tocar e nomear. O capítulo opera uma transição do Deus transcendente (**Elohim**) para o Deus relacional (**Yahweh**), da criação por decreto para a criação por contato, da humanidade como coroa da criação para a humanidade como centro de um drama relacional. Este estudo terminológico se debruça sobre as palavras-chave que compõem essa gramática íntima do Éden. São termos que descrevem não apenas atos, mas texturas; não apenas eventos, mas significados. Eles revelam uma antropologia surpreendente: o homem como obra de arte divina, a mulher como socorro existencial, o trabalho como liturgia, e o jardim como santuário. Percorreremos este léxico é o que nos permite escutar, por baixo da superfície narrativa, o sopro fundador de todas as relações humanas verdadeiras.

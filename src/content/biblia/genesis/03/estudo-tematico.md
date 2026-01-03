@@ -14,13 +14,17 @@ tags: ["culpa","vergonha","medo","separacao","perdao","esperanca","mudanca","bat
 ---
 
 # Gênesis 3 - Estudo Temático
-## A Queda 
 
-# Quando o Jardim Parou de Cantar e o Coração Aprendeu a Tremer
+
+## O Dia em que o Silêncio Caiu: Uma Anatomia da Ruptura que Ecoa em Cada Coração
+
+
+
+## A Queda 
 
 ---
 
-## Introdução: O Instante em que o Universo Parou de Respirar
+## Introdução
 
 Há capítulos na Escritura que funcionam como terremotos literários — antes deles, o mundo é uma coisa; depois, é irreversivelmente outra. Gênesis 3 é o epicentro do maior terremoto teológico da história humana. Aqui, em trinta e poucos versículos, a realidade se parte ao meio. Inocência morre. Vergonha nasce. Morte entra. Deus expulsa. E a humanidade, pela primeira vez, sabe o que é estar *fora* — fora do jardim, fora da presença, fora do shalom.
 

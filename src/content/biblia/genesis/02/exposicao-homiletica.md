@@ -15,6 +15,9 @@ tags: ["amor", "solidao"]
 
 # Gênesis 2 - Pregação Expositiva
 
+## O Sopro da Eternidade: A Antropologia Pactual e a Liturgia da Criação
+
+
 
 ## Texto-base: Gênesis 2:7, 15-18, 21-25
 ## Eixo Teológico: A Constituição do Ser Humano, a Sacralidade do Trabalho e a Instituição da Família como Pilares da Ordem Criacional.

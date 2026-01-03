@@ -15,7 +15,13 @@ tags: [duvida, medo, perdao]
 
 # Gênesis 6 - Terminologias Chaves
 
-## Introdução: A Linguagem como Testemunha
+
+## O Peso das Palavras — Uma Anatomia Lexical da Queda
+
+
+
+## Introdução
+
 
 Há textos que se leem com os olhos. E há textos, como Gênesis 6, que se devem ler com os ouvidos — escutando o peso específico de cada palavra hebraica, sua ressonância no silêncio que a cerca. Este capítulo é um campo lexical minado: cada termo carrega em si não apenas um significado, mas uma história interpretativa, uma carga teológica, um mistério que resiste à domesticação. Não estamos diante de meras palavras, mas de testemunhas linguísticas de uma catástrofe espiritual. Como observou o filósofo Martin Heidegger: *“A linguagem é a casa do ser.”* Em Gênesis 6, essa casa está em ruínas, e cada palavra é uma pedra tombada que ainda guarda a memória da estrutura original.
 

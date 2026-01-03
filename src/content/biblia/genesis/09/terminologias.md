@@ -17,6 +17,11 @@ tags: []
 # Gênesis 9 - Terminologias Chaves
 
 
+
+## Terminologias que validam a teologia - Berit, Nephesh-Dam, Tselem e Qeshet
+
+
+
 ## Berit, Nephesh-Dam, Tselem e Qeshet na Aliança Noéica
 
 Gênesis 9 é capítulo saturado de vocabulário teológico denso, termos que carregam peso etimológico, ressonância canônica e implicações doutrinárias profundas. Quatro terminologias emergem como essenciais para compreensão adequada do texto: *berit* (בְּרִית, "aliança"), *nephesh-dam* (נֶפֶשׁ־דָּם, "vida-sangue"), *tselem* (צֶלֶם, "imagem"), e *qeshet* (קֶשֶׁת, "arco/arco-íris"). Cada termo funciona como chave hermenêutica que abre dimensões teológicas específicas — aliança como estrutura pactual divino-humana, sangue como símbolo de vida sagrada, imagem como fundamento de dignidade humana, arco como sinal de promessa perpétua. Investigar etimologia, uso no Antigo Testamento, desenvolvimento no Novo Testamento e ressonância teológica destes termos é exercício que transforma leitura superficial em meditação profunda. Este estudo examina quatro terminologias centrais de Gênesis 9, explorando raízes linguísticas, contexto bíblico amplo e implicações teológicas contemporâneas.

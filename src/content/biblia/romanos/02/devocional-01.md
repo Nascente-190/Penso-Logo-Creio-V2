@@ -16,6 +16,10 @@ tags: ["ansiedade", "medo", "esperanca", "perdao"]
 
 # Romanos 2 - Devocional
 
+
+## O Espelho que Não Mente
+
+
 ---
 
 Há verdades que preferimos não ouvir porque nos expõem demais. Romanos 2 é uma dessas verdades — não porque Deus queira humilhar-nos gratuitamente, mas porque somente quando vemos nossa real condição podemos buscar remédio verdadeiro.
@@ -50,4 +54,4 @@ O espelho não mente. Mas a cruz também não. E ela diz que há esperança até
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra."* — Romanos 2:28-29
 
-**Capelão Nascente**
+## Amém

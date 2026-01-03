@@ -16,7 +16,9 @@ tags: []
 # Gênesis 9 - Estudo Temático
 
 
-## Pacto Universal e Ordem Pós-Diluviana em Gênesis 9
+## A Aliança do Arco-Íris: Pacto Universal e Ordem Pós-Diluviana
+
+
 
 Há capítulos nas Escrituras que funcionam como constituições cósmicas — documentos fundacionais que estabelecem ordem, direito, limite e esperança para toda humanidade subsequente. Gênesis 9 é precisamente isso. Após dilúvio devastador que apagou civilização inteira, Deus não simplesmente abandona Noé e filhos para reconstruírem sozinhos. Em vez disso, Ele estabelece aliança — primeira *berit* (בְּרִית) explícita e formalmente articulada na Escritura — não apenas com Noé ou descendentes humanos, mas com toda criação vivente (vv. 9-10, 12, 15-17). Esta é aliança de preservação, estabilidade cósmica, promessa de não-repetição do juízo aquático global.
 

@@ -15,6 +15,8 @@ tags: ["medo","esperanca","perdao","solidao","batalha"]
 
 # Gênesis 6 - Oração
 
+## Clamor de um Coração na Arca da Graça
+
 
 
 Senhor do Universo, Criador que Sente e Pai que Vê,

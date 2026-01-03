@@ -17,6 +17,8 @@ tags: []
 
 ## Maldição de Canaã, Pena Capital e Aliança Universal
 
+
+
 Gênesis 9 é capítulo que, apesar de estabelecer fundamentos de ordem pós-diluviana, carrega consigo alguns dos textos mais debatidos e mal interpretados de toda Escritura. Três controvérsias principais dominam discussão exegética e teológica: a natureza e razão da maldição de Canaã (vv. 20-27), a permanência ou revogação da pena capital instituída no versículo 6, e o alcance universal versus particular da aliança noéica (vv. 8-17). Estas questões não são meras curiosidades acadêmicas; têm implicações pastorais, éticas e hermenêuticas profundas. Explorá-las honestamente, apresentando múltiplas perspectivas interpretativas sem dogmatismo prematuro, é exercício de humildade exegética e rigor teológico. Este estudo examina três controvérsias centrais, expondo argumentos de diferentes correntes interpretativas e oferecendo princípios hermenêuticos para navegação responsável em águas turvas.
 
 

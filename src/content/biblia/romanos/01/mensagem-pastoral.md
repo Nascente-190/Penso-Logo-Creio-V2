@@ -15,6 +15,11 @@ tags: ["esperanca", "duvida", "medo", "ansiedade", "frustracao", "solidao", "fut
 
 # Romanos 1 - Mensagem Pastoral 
 
+
+
+## Não Tenho Vergonha: A Coragem de Crer num Mundo em Ruínas
+
+
 ---
 
 Amados irmãos em Cristo,
@@ -160,5 +165,5 @@ Amém.
 *"Porque não me envergonho do evangelho, pois é o poder de Deus para salvação de todo aquele que crê."*  
 — Romanos 1:16
 
-**Capelão Nascente**
+
 

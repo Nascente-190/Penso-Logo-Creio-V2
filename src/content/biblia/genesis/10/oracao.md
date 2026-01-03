@@ -16,6 +16,9 @@ tags: ["solidao", "futuro", "esperanca", "medo"]
 # Gênesis 10 - Oração
 
 
+## Oração das Nações Dispersas e do Nome que Permanece
+
+
 ---
 
 Ó Deus Soberano e Eterno, Senhor de todas as famílias da terra, que traçaste os limites das nações e contaste as estrelas do céu. Diante da Tua majestade, que abrange desde os impérios esquecidos até os confins inexplorados do mundo, eu me prostro. Reconheço que és o Arquiteto silencioso da história, Aquele que desenha genealogias com propósitos eternos e que vê, no meio da multidão de nomes estranhos, a vida singular de cada um de teus filhos.

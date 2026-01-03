@@ -16,12 +16,15 @@ tags: ["esperanca","medo","ansiedade","frustracao","futuro","mudanca"]
 # Gênesis 8 - Devocional
 
 
-## Introdução Reflexiva
+## Quando as Águas Começam a Baixar
+
+
+## Introdução 
 
 Carla esperava há 18 meses pelo divórcio do marido infiel. A arca da fé a sustentara na traição, nas noites chorando sozinha, nos dias fingindo força pros filhos. O juiz finalmente assinou a sentença — "chuva cessou" —, mas a vida ainda estava submersa. "Onde moro agora? Como explico pros meninos? Trabalho novo? Dividas?". Ela orava dentro do "casulo" apertado, vendo apenas água por todos os lados. Um dia, solta um currículo (o corvo) — sem resposta. Sete dias depois, outro (primeira pomba) — volta vazio. Mais sete dias, envia pro emprego dos sonhos — e volta com "entrevista marcada" (ramo de oliveira). Gênesis 8 é pra todos os Carlas: quando Deus lembra, mas as águas ainda não baixaram completamente.
 
 
-## Desenvolvimento Meditativo
+## Desenvolvimento 
 
 **"E lembrou-se Deus de Noé"** (v. 1). Não esquecimento divino, mas o momento exato da ação. O vento sopra, fontes se fecham, águas recuam — devagar. Carla sentia o mesmo: divórcio assinado, mas contas apertadas, ex-marido ameaçando pensão, filhos confusos. A dúvida sussurrava: "Deus lembrou, mas e agora?". Noé não forçou a porta; esperou os sinais. Carla não aceitou o primeiro emprego ruim; esperou o ramo verde da entrevista certa.
 
@@ -30,7 +33,7 @@ O corvo (v. 7) voa sem pouso — oportunidades vazias que não sustentam. A pomb
 Quando Noé sai (v. 20), não corre pro futuro; **constrói altar e adora**. Gratidão precede plantio. Carla fez o mesmo: primeiro salário novo, doou 10% pra igreja, escreveu diário agradecendo. A adoração selou o recomeço. Tua arca ainda range? As águas baixam devagar, mas o vento de Deus já sopra. Não forces a porta; observa o ramo que Ele manda.
 
 
-## Conclusão Oracional
+## Conclusão 
 
 Senhor que lembras no tempo exato, seca as águas de Carla, de Noé, das nossas arcas apertadas. Ensina-nos a esperar os sinais discretos, a adorar antes do chão firme. Amém.
 

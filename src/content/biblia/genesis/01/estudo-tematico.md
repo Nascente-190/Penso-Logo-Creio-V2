@@ -14,7 +14,11 @@ tags: []
 ---
 
 # Gênesis 1 - Estudo Temático
-## A Arquitetura da Criação: Temas Fundamentais da Revelação Primordial
+
+
+## A Gramática da Luz: Uma Leitura Teológica dos Seis Dias da Criação
+
+
 
 <br>
 

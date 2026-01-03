@@ -16,6 +16,10 @@ tags: ["doenca-morte", "luto", "esperanca"]
 # Gênesis 5 - Devocional
 
 
+## Flores no Concreto: A Esperança no Meio da Rotina
+
+
+
 Há uma história sobre um homem que trabalhava em uma fábrica de relógios. Todos os dias, por trinta anos, ele apertava os mesmos parafusos, ouvia o mesmo barulho das máquinas e via os mesmos rostos cansados. Um dia, ao olhar para o calendário na parede, ele percebeu que sua vida estava passando tão rápido quanto os segundos que ele ajudava a montar. "Nascer, trabalhar, pagar contas e morrer. É só isso?", ele pensou. Esse sentimento de futilidade, de ser apenas mais um número em uma lista interminável, não é exclusivo dele. Pode ser o sentimento de uma mãe exausta trocando a milésima fralda, de um executivo preso no trânsito ou de alguém lidando com uma doença crônica. A vida, às vezes, parece um ciclo cinza de repetições que termina no túmulo.
 
 Gênesis 5 é o capítulo da Bíblia que espelha essa realidade. É uma lista longa de nascimentos e óbitos. "Fulano viveu... e morreu". O ritmo é monótono, quase cruel. Mas, bem no meio dessa lista de lápides, a Bíblia destaca um homem chamado Enoque com uma frase que brilha como uma flor nascendo no concreto: **"Andou Enoque com Deus"**.

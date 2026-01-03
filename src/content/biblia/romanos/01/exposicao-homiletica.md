@@ -16,11 +16,16 @@ tags: ["esperanca", "futuro", "medo", "duvida"]
 # Romanos 1 - Pregação Expositiva
 
 
+## O Poder que Não se Envergonha
+
+
+
 **Texto Base:** Romanos 1:16-17
 
 "Porque não me envergonho do evangelho, pois é o poder de Deus para salvação de todo aquele que crê, primeiro do judeu e também do grego; visto que a justiça de Deus se revela no evangelho, de fé em fé, como está escrito: O justo viverá por fé."
 
 ---
+
 
 ## Introdução
 
@@ -45,6 +50,7 @@ Paulo nos mostrará, **primeiro**, que o evangelho não é filosofia humana suje
 Estes três pontos não são meramente tópicos teológicos para debate acadêmico, mas realidades vivas que tocam cada coração aqui presente. O poder do evangelho é para você. A revelação de Deus fala com você. A condição humana descreve você — a não ser que a graça de Deus tenha intervindo em sua vida. Portanto, ouçam com atenção, pois o que proclamarei não é palavra de homem, mas Palavra do Deus vivo.
 
 ---
+
 
 ## Desenvolvimento
 
@@ -174,6 +180,7 @@ Esta degradação humana clama por redenção! Este abismo de pecado necessita p
 
 ---
 
+
 ## Proposição Final
 
 Então, recapitulemos o que vimos nesta jornada pelo primeiro capítulo de Romanos. Paulo nos apresentou **o poder do evangelho** — *dynamis* de Deus, força explosiva celestial capaz de salvar todo aquele que crê, porque nele se revela a justiça de Deus de fé em fé. Vimos **a revelação de Deus** — clara na criação, inescapável na consciência, suficiente para tornar-nos inescusáveis, embora insuficiente para salvar-nos. E contemplamos **a degradação humana** — descida progressiva de rebelião a idolatria, de idolatria a impureza, de impureza a depravação mental e moral.
@@ -185,6 +192,7 @@ Como espelho, Romanos 1 reflete nossa verdadeira condição — não a versão e
 A questão agora não é teológica, mas pessoal: o que você fará com este evangelho? Como responderá a esta revelação? Continuará suprimindo verdade pela injustiça, ou se renderá finalmente ao poder transformador de Deus?
 
 ---
+
 
 ## Conclusão
 
@@ -203,6 +211,7 @@ Cristo não veio chamar justos, mas pecadores ao arrependimento. E se você é p
 Então, o que você fará? Continuará tentando salvar a si mesmo através de esforços próprios? Permanecerá em rebelião orgulhosa contra Deus? Seguirá suprimindo verdade que conhece? Ou renderá finalmente as armas, admitirá bancarrota espiritual, confiará inteiramente em Cristo e em sua obra consumada na cruz?
 
 ---
+
 
 ## Aplicação Pessoal
 
@@ -236,5 +245,5 @@ Que assim seja. Amém.
 
 *"Porque o evangelho é o poder de Deus para a salvação de todo aquele que crê, primeiro do judeu e também do grego; visto que a justiça de Deus se revela no evangelho, de fé em fé, como está escrito: O justo viverá por fé."* — Romanos 1:16-17
 
-**Capelão Nascente**
+
 

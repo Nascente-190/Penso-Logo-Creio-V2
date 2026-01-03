@@ -16,6 +16,11 @@ tags: ["perdao", "mudanca", "esperanca"]
 # Romanos 2 - Mensagem Pastoral
 
 
+
+## O Juízo que Ninguém Escapa e a Graça que Ninguém Merece
+
+
+
 ---
 
 Amados irmãos e irmãs em Cristo,
@@ -241,4 +246,3 @@ Para Sua glória eternamente. Amém.
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."* — Romanos 2:28-29
 
-**Capelão Nascente**

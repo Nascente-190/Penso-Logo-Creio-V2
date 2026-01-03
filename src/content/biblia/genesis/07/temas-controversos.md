@@ -16,9 +16,13 @@ tags: []
 
 # Gênesis 7 - Temas Controversos e Complexos
 
+
+## O Juízo que Divide — Cinco Controvérsias no Coração do Dilúvio
+
+
 <br>
 
-## Introdução: O Texto que Preserva Tensões
+## Introdução
 
 Gênesis 7 não é um relato simples. É uma narrativa estratificada que preserva deliberadamente tensões literárias e teológicas que têm desafiado exegetas desde a antiguidade. Estas tensões não são acidentes textuais, mas características de uma história que lida com realidades cósmicas — juízo divino, graça soberana, preservação milagrosa — que transcendem nossas categorias racionais. Como observou Agostinho, há textos que **"dão a pensar"** mais do que **"dão a saber"**. Gênesis 7 pertence a esta categoria. Suas aparentes contradições numéricas, cronológicas e narrativas não são problemas a serem resolvidos com violência hermenêutica, mas portais para uma compreensão mais profunda da natureza paradoxal da revelação divina. Este estudo percorre cinco controvérsias centrais, apresentando as principais posições históricas e teológicas sem impor falsas harmonizações onde o texto preserva mistério.
 

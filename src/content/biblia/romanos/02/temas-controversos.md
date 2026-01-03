@@ -16,6 +16,9 @@ tags: ["mudanca", "perdao"]
 # Romanos 2 - Temas Controversos e Complexos
 
 
+## Juízo Divino, Destino Humano e a Tensão Entre Graça e Responsabilidade
+
+
 ---
 
 ## Prolegômenos: Controvérsias Inevitáveis de um Texto Profundo
@@ -948,4 +951,3 @@ Que Deus nos conceda sabedoria para distinguir entre essencial e secundário, co
 
 *"Porque não é judeu quem o é apenas exteriormente, nem é circuncisão a que é somente na carne. Porém judeu é aquele que o é interiormente, e circuncisão, a que é do coração, no espírito, não segundo a letra, cujo louvor não procede dos homens, mas de Deus."* — Romanos 2:28-29
 
-**Capelão Nascente**

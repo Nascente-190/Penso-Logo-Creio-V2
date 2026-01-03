@@ -16,6 +16,11 @@ tags: ["esperanca", "futuro", "medo", "duvida"]
 
 # Romanos 1 - Estudo Temático
 
+
+## O Evangelho, a Revelação e a Rebelião Humana
+
+
+
 ---
 
 ## Contexto Histórico e Literário
@@ -450,4 +455,3 @@ O justo viverá pela fé. Esta é a essência. Esta é a esperança. Esta é a �
 *"Ora, ao que não trabalha, porém crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça."* — Romanos 4:5
 
 
-**Capelão Nascente**
