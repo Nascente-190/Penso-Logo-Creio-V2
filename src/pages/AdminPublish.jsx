@@ -3,9 +3,9 @@ import React, { useState, useRef, useEffect } from "react";
 import { carregarFirestore } from "../modules/admin/carregarFirestore.js";
 import { parseFrontmatter } from "../utils/markdownProcessor.js";
 
-// Carregamento instantâneo (8.323 arquivos na RAM)
-const globHome = import.meta.glob("../content/home/*.md", { eager: true, query: "?raw", import: "default" });
-const globBiblia = import.meta.glob("../content/biblia/**/*.md", { eager: true, query: "?raw", import: "default" });
+// 🚀 CARREGAMENTO PREGUIÇOSO: Não trava a memória ao abrir a página
+const globHome = import.meta.glob("../content/home/*.md", { query: "?raw", import: "default" });
+const globBiblia = import.meta.glob("../content/biblia/**/*.md", { query: "?raw", import: "default" });
 
 function gerarHash(str) {
   let hash = 0;
@@ -30,27 +30,27 @@ export default function AdminPublish() {
     if (isPublishing) return;
     setIsPublishing(true);
     setCountEditados(0);
-    setLog(["🔍 Analisando biblioteca para detectar edições..."]);
+    setLog(["🔍 Analisando biblioteca (Sincronismo Diferencial)..."]);
     
-    const todos = { ...globHome, ...globBiblia };
-    const caminhos = Object.keys(todos);
+    const todosCaminhos = { ...globHome, ...globBiblia };
+    const caminhos = Object.keys(todosCaminhos);
     let novos = 0;
 
     try {
       const fb = await carregarFirestore();
 
       for (const path of caminhos) {
-        const raw = todos[path];
+        // Carrega o conteúdo apenas do arquivo atual do loop
+        const carregarConteudo = todosCaminhos[path];
+        const raw = await carregarConteudo(); 
+        
         const { data, content } = parseFrontmatter(raw);
 
         if (data.slug && data.titulo) {
           const hashLocal = gerarHash(raw);
           const ref = fb.doc(fb.collection(fb.db, "publicacoes"), data.slug);
-          
-          // SINCRONISMO DIFERENCIAL
           const snap = await fb.getDoc(ref);
           
-          // Só publica se o arquivo for novo ou o conteúdo (hash) mudou
           if (!snap.exists() || snap.data().hash !== hashLocal) {
             await fb.setDoc(ref, { 
               ...data, 
@@ -76,7 +76,7 @@ export default function AdminPublish() {
   return (
     <section className="h-screen flex flex-col bg-[#010b0a] text-[#D4AF37] p-10 overflow-hidden font-serif">
       <div className="flex justify-between items-center mb-10 border-b border-[#D4AF37]/30 pb-6">
-        <h1 className="text-4xl">Sincronismo Diferencial PLC</h1>
+        <h1 className="text-4xl">Admin PLC (v19.0)</h1>
         <button 
           onClick={sincronizar} 
           disabled={isPublishing}
@@ -87,17 +87,15 @@ export default function AdminPublish() {
           {isPublishing ? "PROCESSANDO..." : "SINCRONIZAR AGORA"}
         </button>
       </div>
-
       <div className="mb-8">
         <div className="inline-block p-6 bg-white/5 border border-white/10 rounded-xl">
-          <span className="text-xs uppercase opacity-40 block mb-1">Arquivos Alterados</span>
-          <div className="text-5xl font-bold font-mono">{countEditados}</div>
+          <span className="text-xs uppercase opacity-40 block mb-1">Arquivos Indexados</span>
+          <div className="text-5xl font-bold font-mono text-white">{Object.keys({...globHome, ...globBiblia}).length}</div>
         </div>
       </div>
-
       <div className="flex-1 bg-black/40 border border-[#D4AF37]/10 rounded-xl p-6 font-mono text-sm overflow-y-auto">
         {log.length <= 1 ? (
-          <div className="opacity-20 italic">// O log mostrará apenas as suas edições reais...</div>
+          <div className="opacity-20 italic">// Aguardando comando...</div>
         ) : (
           log.map((l, i) => <div key={i} className="mb-2 pb-1 border-b border-white/5">{l}</div>)
         )}

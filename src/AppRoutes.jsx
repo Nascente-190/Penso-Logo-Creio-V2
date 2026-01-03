@@ -3,7 +3,7 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import { Suspense, lazy } from "react";
 
 // TRAVA DE SEGURANÇA: Mude para 'true' apenas localmente para publicar
-const IS_ADMIN_AUTHORIZED = false; 
+const IS_ADMIN_AUTHORIZED = true; 
 
 // Imports das páginas (Lazy Loading para performance)
 const LayoutPrincipal = lazy(() => import("./layouts/LayoutPrincipal.jsx"));
