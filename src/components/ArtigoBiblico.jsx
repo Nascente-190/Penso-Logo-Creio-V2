@@ -1,5 +1,7 @@
 // src/components/ArtigoBiblico.jsx
+// Versão v22.0 — Snapshot Seguro (Proteção contra XSS)
 import React from "react";
+import DOMPurify from "dompurify"; // 🛡️ Importação para sanitização (v22.0)
 
 export default function ArtigoBiblico({
   tipo,
@@ -8,6 +10,13 @@ export default function ArtigoBiblico({
   conteudoHtml,
 }) {
   const tipoLabel = tipo || "conteúdo";
+
+  /**
+   * 🛡️ SANITIZAÇÃO V22.0:
+   * Remove scripts maliciosos injetados que poderiam ser executados
+   * através da prop 'conteudoHtml'.
+   */
+  const htmlSeguro = conteudoHtml ? DOMPurify.sanitize(conteudoHtml) : "";
 
   return (
     <>
@@ -117,7 +126,8 @@ export default function ArtigoBiblico({
             textShadow: "0 0 1px rgba(255, 255, 255, 0)",
             textAlign: "justify",
           }}
-          dangerouslySetInnerHTML={{ __html: conteudoHtml || "" }}
+          // 🛡️ Renderiza apenas o HTML que já passou pelo filtro DOMPurify
+          dangerouslySetInnerHTML={{ __html: htmlSeguro }}
         />
       </div>
     </>

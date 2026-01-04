@@ -1,9 +1,10 @@
 // src/pages/PostPage.jsx
-// Versão universal — motor PLC v5 LTS
+// Versão v22.0 — Proteção Crítica contra XSS (Snapshot Seguro)
 // Exibe posts vindos do Firebase usando templates editoriais
 
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import DOMPurify from "dompurify"; // 🛡️ Importação para sanitização (v22.0)
 
 import { parseFrontmatter, markdownToHtml } from "../utils/markdownProcessor.js";
 import { getFirebaseDB } from "../firebase/config";
@@ -33,15 +34,19 @@ export default function PostPage() {
 
         const data = snap.data();
 
-        // Converte markdown em HTML (motor universal)
-        const fullHtml =
-          data.texto && typeof data.texto === "string"
-            ? markdownToHtml(data.texto)
-            : "";
+        /** * 🛡️ PROCESSAMENTO SEGURO V22.0:
+         * O motor universal 'markdownToHtml' já possui sanitização, mas aplicamos
+         * uma camada extra aqui para garantir integridade total dos dados do Firebase.
+         */
+        const rawHtml = data.texto && typeof data.texto === "string"
+          ? markdownToHtml(data.texto)
+          : "";
+          
+        const sanitizedHtml = DOMPurify.sanitize(rawHtml);
 
         setPost({
           ...data,
-          fullContent: fullHtml,
+          fullContent: sanitizedHtml,
         });
       } catch (err) {
         console.error("Erro ao carregar postagem:", err);
@@ -70,7 +75,7 @@ export default function PostPage() {
           titulo={post.titulo}
           subtitulo={post.subtitulo}
           versiculo={post.versiculo}
-          texto={post.fullContent} // AGORA SÍNCRONO COM O MOTOR
+          texto={post.fullContent} // Conteúdo já sanitizado acima
           autor={post.autor}
         />
       );
@@ -79,13 +84,18 @@ export default function PostPage() {
     case "pregacao":
     case "homilia_informal":
     case "homilia_tecnica":
+      /**
+       * 🛡️ NOTA TÉCNICA:
+       * Para os campos 'introducao' e 'conclusao', caso contenham Markdown,
+       * também devem ser passados pelo filtro.
+       */
       Conteudo = (
         <PregacaoTemplate
           titulo={post.titulo}
           referencia={post.referencia}
-          introducao={post.introducao}
+          introducao={DOMPurify.sanitize(post.introducao || "")}
           pontos={post.pontos}
-          conclusao={post.conclusao}
+          conclusao={DOMPurify.sanitize(post.conclusao || "")}
         />
       );
       break;
@@ -105,6 +115,7 @@ export default function PostPage() {
 
           <article
             className="whitespace-pre-line text-justify"
+            // 🛡️ Renderização segura com HTML já sanitizado pelo DOMPurify
             dangerouslySetInnerHTML={{ __html: post.fullContent }}
           />
         </div>

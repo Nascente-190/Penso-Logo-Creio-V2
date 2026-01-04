@@ -1,9 +1,10 @@
 // src/pages/Post.jsx
 // Página que exibe posts da HOME e posts vindos do Firebase
-// Versão universal — motor PLC v5 LTS refinado + véu de leitura
+// Versão v22.0 — Proteção Crítica contra XSS Integrada
 
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import DOMPurify from "dompurify"; // 🛡️ Importação essencial para sanitização
 import "../styles/post-page.css";
 
 import { parseFrontmatter, markdownToHtml } from "../utils/markdownProcessor.js";
@@ -40,6 +41,7 @@ export default function Post() {
         if (!ativo) return;
 
         if (local) {
+          // O conteúdo local já passa pelo markdownToHtml (que agora é seguro)
           setPost({
             ...local,
             fullContent: local.fullContent,
@@ -64,6 +66,11 @@ export default function Post() {
         if (snap.exists()) {
           const data = snap.data();
 
+          /**
+           * 🛡️ PROTEÇÃO V22.0:
+           * O conteúdo vindo do Firestore passa pelo processador que agora
+           * possui sanitização interna.
+           */
           const fullHtml =
             data.texto && typeof data.texto === "string"
               ? markdownToHtml(data.texto)
@@ -116,7 +123,15 @@ export default function Post() {
 
   // estado === "ok"
   const imagemHero = post.imageUrl || post.imagem || null;
-  const conteudoFinal = post.fullContent || "";
+  
+  /**
+   * 🛡️ SANITIZAÇÃO FINAL (Defense-in-Depth):
+   * Mesmo que o processador falhe, aplicamos uma limpeza final antes do 
+   * dangerouslySetInnerHTML para garantir 0% de chance de execução de scripts.
+   */
+  const conteudoFinal = post.fullContent 
+    ? DOMPurify.sanitize(post.fullContent) 
+    : "";
 
   return (
     <main

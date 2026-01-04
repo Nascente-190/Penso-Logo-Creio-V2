@@ -1,17 +1,18 @@
 // src/utils/markdownProcessor.js
+import DOMPurify from "dompurify";
 
 /**
  * ================================================================
- *  PLC Markdown Processor — v5.2 (LTS, com cache em memória)
+ * PLC Markdown Processor — v22.0 (SECURE)
  * ================================================================
- * - Parsing universal de front-matter (com suporte a arrays simples)
- * - Conversão simplificada de markdown → HTML
- * - Cache leve em memória para markdownToHtml
+ * - Parsing universal de front-matter
+ * - Conversão markdown → HTML com Sanitização (DOMPurify)
+ * - Cache em memória para performance
  * ================================================================
  */
 
 // ---------------------------------------------------------------
-// PARSER UNIVERSAL DE FRONT-MATTER (com suporte a arrays)
+// PARSER UNIVERSAL DE FRONT-MATTER (Mantido Conforme Original)
 // ---------------------------------------------------------------
 export function parseFrontmatter(raw) {
   if (!raw || typeof raw !== "string") {
@@ -20,12 +21,10 @@ export function parseFrontmatter(raw) {
 
   const txt = raw.trimStart();
 
-  // Sem front-matter
   if (!txt.startsWith("---")) {
     return { data: {}, content: raw.trim() };
   }
 
-  // Procura o fim do bloco front-matter
   const end = txt.indexOf("\n---", 3);
   if (end === -1) {
     return { data: {}, content: raw.trim() };
@@ -43,7 +42,6 @@ export function parseFrontmatter(raw) {
     const key = line.slice(0, idx).trim();
     let val = line.slice(idx + 1).trim();
 
-    // Suporte básico a arrays do tipo: tags: ["a", "b", "c"]
     if (val.startsWith("[") && val.endsWith("]")) {
       const inner = val.slice(1, -1).trim();
       if (!inner) {
@@ -64,7 +62,6 @@ export function parseFrontmatter(raw) {
       return;
     }
 
-    // Remove aspas simples ou duplas em valores escalares
     if (
       (val.startsWith('"') && val.endsWith('"')) ||
       (val.startsWith("'") && val.endsWith("'"))
@@ -79,36 +76,42 @@ export function parseFrontmatter(raw) {
 }
 
 // ---------------------------------------------------------------
-// CONVERSOR DE MARKDOWN → HTML (SIMPLIFICADO) + CACHE
+// CONVERSOR DE MARKDOWN → HTML SEGURO (V22.0)
 // ---------------------------------------------------------------
 
-// Cache simples em memória para conversões repetidas
 const markdownCache = new Map();
 
 export function markdownToHtml(md) {
   if (!md) return "";
 
-  // Se já foi processado, devolve do cache
   const existing = markdownCache.get(md);
   if (existing) return existing;
 
   let html = md;
 
-  // Headings
+  // Processamento via Regex (Seu motor original)
   html = html.replace(/^### (.*)$/gm, "<h3>$1</h3>");
   html = html.replace(/^## (.*)$/gm, "<h2>$1</h2>");
   html = html.replace(/^# (.*)$/gm, "<h1>$1</h1>");
-
-  // Negrito e itálico
   html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   html = html.replace(/\*(.+?)\*/g, "<em>$1</em>");
-
-  // Parágrafos (duas quebras)
   html = html.replace(/(?:\r?\n){2,}/g, "</p><p>");
   html = "<p>" + html + "</p>";
 
-  // Guarda no cache antes de retornar
-  markdownCache.set(md, html);
+  /**
+   * 🛡️ CAMADA DE SEGURANÇA (DOMPurify)
+   * Remove tags perigosas (<script>, <object>) e atributos de execução (onerror, onclick).
+   * Resolve o Risco Crítico #2 e #3 do Dossiê v21.0.
+   */
+  const cleanHtml = DOMPurify.sanitize(html, {
+    ALLOWED_TAGS: [
+      "b", "i", "em", "strong", "a", "p", "h1", "h2", "h3", "h4", "h5", "h6",
+      "ul", "ol", "li", "br", "hr", "blockquote", "img", "span", "div"
+    ],
+    ALLOWED_ATTR: ["href", "src", "alt", "title", "class", "id", "style", "target"]
+  });
 
-  return html;
+  markdownCache.set(md, cleanHtml);
+
+  return cleanHtml;
 }

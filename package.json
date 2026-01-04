@@ -16,6 +16,7 @@
     "index-tags": "node scripts/build-tag-index.mjs"
   },
   "dependencies": {
+    "dompurify": "^3.3.1",
     "firebase": "^12.7.0",
     "gray-matter": "^4.0.3",
     "gray-matter-browser": "^4.0.4",
@@ -31,10 +32,12 @@
   "devDependencies": {
     "@eslint/js": "^9.36.0",
     "@tailwindcss/postcss": "^4.1.16",
+    "@types/dompurify": "^3.0.5",
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.4",
     "autoprefixer": "^10.4.21",
+    "babel-plugin-transform-remove-console": "^6.9.4",
     "connect-history-api-fallback": "^2.0.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^9.0.0",
