@@ -16,7 +16,6 @@
     "index-tags": "node scripts/build-tag-index.mjs"
   },
   "dependencies": {
-    "@dataconnect/generated": "file:src/dataconnect-generated",
     "firebase": "^12.7.0",
     "gray-matter": "^4.0.3",
     "gray-matter-browser": "^4.0.4",

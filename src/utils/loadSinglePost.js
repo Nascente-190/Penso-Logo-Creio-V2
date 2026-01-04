@@ -1,23 +1,20 @@
 // src/utils/loadSinglePost.js
 // Carregador otimizado com lookup 100% confiável via tag-index.json
-// Versão v8 — Performance O(1) garantida
+// Versão v20.0 — Snapshot Integral
 
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
 import tagIndex from "@data/tag-index.json";
 
-// GLOB da home (lazy)
-const globHome = import.meta.glob("../content/home/*.md", {
-  query: "?raw", 
-  import: "default",
-});
-
-// GLOB da Bíblia (lazy)
+/**
+ * 🚀 CARREGAMENTO BÍBLICO (V20.0)
+ * Removido globHome (diretório fantasma identificado no Relatório Forense).
+ */
 const globBiblia = import.meta.glob("../content/biblia/**/*.md", {
   query: "?raw", 
   import: "default",
 });
 
-// Criar índice inverso: slug → path (uma única vez)
+// Criar índice inverso: slug → path (Eficiência O(1))
 const slugToPath = {};
 for (const [tag, items] of Object.entries(tagIndex)) {
   for (const item of items) {
@@ -27,75 +24,37 @@ for (const [tag, items] of Object.entries(tagIndex)) {
   }
 }
 
-console.log("📚 Índice slug→path criado:", Object.keys(slugToPath).length, "slugs");
-
-// Função auxiliar para resolver imagem
+// Função de resolução de imagens com fallback para assets otimizados
 function resolverImagemParaPost(data) {
-  if (data.imageUrl) {
-    return data.imageUrl.replace(/^\/src\/assets\//, '/assets/');
-  }
-  
-  if (data.imagem) {
-    return data.imagem.replace(/^\/src\/assets\//, '/assets/');
-  }
+  if (data.imageUrl) return data.imageUrl.replace(/^\/src\/assets\//, '/assets/');
+  if (data.imagem) return data.imagem.replace(/^\/src\/assets\//, '/assets/');
 
   const tipo = (data.tipo || "").toLowerCase();
   const slug = (data.slug || "").toLowerCase();
 
-  if (tipo === "devocional" || slug.includes("devocional")) {
-    return "/assets/devocional-home.webp";
-  }
-
+  // Fallbacks verificados como ativos no dossiê
+  if (tipo === "devocional" || slug.includes("devocional")) return "/assets/devocional-home.webp";
   if (tipo === "mensagem-pastoral" || tipo === "pregacao" || slug.includes("mensagem-pastoral")) {
     return "/assets/mensagem-pastoral-home.webp";
   }
-
-  if (tipo === "oracao" || slug.includes("oracao")) {
-    return "/assets/oracao-home.webp";
-  }
+  if (tipo === "oracao" || slug.includes("oracao")) return "/assets/oracao-home.webp";
 
   return null;
 }
 
 /**
- * Carrega post por slug com lookup direto 100% confiável
+ * Carrega post por slug com lookup direto 100% confiável (Bíblia)
  */
 export async function loadSinglePost(slug) {
-  console.log("🔍 loadSinglePost chamado com slug:", slug);
-  
   try {
-    // 1️⃣ PROCURAR NA HOME (rápido, poucos arquivos)
-    for (const [path, loader] of Object.entries(globHome)) {
-      const raw = await loader();
-      const { data, content } = parseFrontmatter(raw);
-
-      if (data.slug === slug) {
-        console.log("✅ Encontrado na HOME:", path);
-        const imageUrl = resolverImagemParaPost(data);
-        
-        return {
-          ...data,
-          imagem: imageUrl,
-          imageUrl,
-          content,
-          fullContent: markdownToHtml(content),
-          path,
-        };
-      }
-    }
-
-    // 2️⃣ LOOKUP DIRETO 100% CONFIÁVEL (O(1) - instantâneo!)
+    // 1️⃣ LOOKUP DIRETO (O(1) - Instantâneo!)
     const pathDireto = slugToPath[slug];
     
     if (pathDireto) {
-      console.log("🎯 Lookup direto bem-sucedido:", pathDireto);
-      
       const loader = globBiblia[pathDireto];
-      
       if (loader) {
         const raw = await loader();
         const { data, content } = parseFrontmatter(raw);
-        
         const imageUrl = resolverImagemParaPost(data);
         
         return {
@@ -106,23 +65,16 @@ export async function loadSinglePost(slug) {
           fullContent: markdownToHtml(content),
           path: pathDireto,
         };
-      } else {
-        console.warn("⚠️ Path encontrado no índice mas loader não existe:", pathDireto);
       }
     }
 
-    // 3️⃣ FALLBACK: Busca lenta (APENAS se não estiver no índice)
-    console.warn("⚠️ Slug não encontrado no índice, tentando busca completa...");
-    console.warn("⚠️ Isso indica que o arquivo não tem tags ou o índice está desatualizado!");
-    
+    // 2️⃣ FALLBACK: Busca completa (apenas se o índice estiver desatualizado)
     for (const [path, loader] of Object.entries(globBiblia)) {
       const raw = await loader();
       const { data, content } = parseFrontmatter(raw);
 
       if (data.slug === slug) {
-        console.log("✅ Encontrado via busca completa:", path);
         const imageUrl = resolverImagemParaPost(data);
-
         return {
           ...data,
           imagem: imageUrl,
@@ -134,9 +86,7 @@ export async function loadSinglePost(slug) {
       }
     }
 
-    console.error("❌ Slug não encontrado:", slug);
     return null;
-    
   } catch (err) {
     console.error("❌ ERRO em loadSinglePost():", err);
     return null;

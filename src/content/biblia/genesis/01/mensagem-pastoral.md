@@ -14,20 +14,20 @@ tags: ["ansiedade", "duvida", "futuro"]
 ---
 
 
-# Gênesis 1 - Mensagem Pastoral
+## Gênesis 1 - Mensagem Pastoral
 
 
-## Deus Começa Onde a Gente Só Enxerga Caos
+# Deus Começa Onde a Gente Só Enxerga Caos
 
 
 
-# Introdução
+## Introdução
 Muitas vezes, chegamos à igreja ou abrimos a Bíblia carregando um universo particular que parece estar colapsando. Talvez você tenha acordado hoje com a sensação pesada de que certas áreas da sua vida — seu casamento, sua carreira, sua saúde emocional — regrediram a um estado primitivo de desordem. A narrativa de Gênesis 1, antes de ser um hino de poder, começa com uma descrição de vulnerabilidade que raramente abraçamos: "A terra era sem forma e vazia; havia trevas sobre a face do abismo". Esta não é apenas a descrição física de um planeta em gestação; é a radiografia precisa da alma humana em tempos de crise. É o sentimento de que as estruturas que nos sustentavam se dissolveram, de que o roteiro que tínhamos para o futuro se tornou ilegível e de que estamos flutuando em um vácuo escuro e silencioso.
 
 É doloroso estar nesse lugar de "não-ser". Vivemos em uma cultura que exige plenitude, clareza e resultados imediatos. Quando nos deparamos com o nosso próprio *tohu wa-bohu* — o caos e o vazio —, a nossa primeira reação é o pânico. Achamos que o caos é a prova da ausência de Deus. Pensamos que, se Deus estivesse realmente conosco, tudo estaria organizado, limpo e iluminado. Mas o texto sagrado nos convida a uma perspectiva radicalmente curadora: o caos não é o fim da história, nem o lugar onde Deus nos abandona. Pelo contrário, o abismo é o ateliê preferido do Criador. É exatamente sobre a face das águas escuras, e não sobre um templo acabado, que o Espírito de Deus escolhe pairar. Se você se sente desconstruído hoje, sem forma e cercado de incertezas, quero lhe dizer que você não está longe de Deus; você está, na verdade, no ponto exato onde Ele começa as Suas maiores obras. O Gênesis da sua nova história não começa quando tudo está resolvido, mas agora, enquanto a escuridão ainda parece prevalecer.
 
 
-# Desenvolvimento 
+## Desenvolvimento 
 
 A beleza consoladora de Gênesis reside no fato de que Deus não se intimida com a nossa desordem. Observe a ternura implícita no texto: antes de haver luz, antes de haver qualquer coisa "útil" ou "bela", o Espírito de Deus já estava lá, movendo-se sobre a face das águas. O verbo hebraico sugere o movimento de uma ave chocando seus ovos, vibrando sobre eles com expectativa de vida. Isso significa que Deus está "chocando" o seu futuro mesmo quando você só enxerga o escuro do presente. Ele não espera você se arrumar para se aproximar. Ele entra na sua confusão, na sua ansiedade, no seu luto, e ali Ele permanece, presente e ativo, muito antes de você ver qualquer mudança concreta. Como escreveu o pastor e poeta **Eugene Peterson**, "Gênesis não é uma descrição de como Deus fez o mundo lá atrás; é uma promessa de como Ele está fazendo o mundo em nós agora". A criação é um verbo contínuo na vida do crente. Deus não é apenas o Criador; Ele é o Sustentador e o Recriador incansável das nossas esperanças frustradas.
 
@@ -38,7 +38,7 @@ Além disso, o texto nos ensina a fazer as pazes com o processo. Deus cria em et
 Portanto, não despreze o dia das pequenas coisas, nem o cenário caótico em que você se encontra. O inimigo das nossas almas quer nos convencer de que a desordem é final, de que "isso é tudo o que resta". Mas o Deus de Gênesis é o Deus que traça limites para o mar e diz: "Até aqui virás, e não mais adiante". Ele põe limites no seu sofrimento. A escuridão tem nome — Ele a chamou de Noite — e, portanto, tem domínio limitado; ela deve ceder lugar ao Dia. A sua dor tem um prazo de validade decretado pela soberania divina. O caos não é um monstro indomável para o Senhor; é apenas a matéria-prima. Ele pega os pedaços quebrados dos nossos sonhos, a massa informe das nossas falhas, e com a paciência de um Artista cósmico, começa a moldar algo que reflete a Sua glória de uma maneira nova. A desordem que você vê hoje pode ser, na verdade, a limpeza do terreno para uma construção muito mais magnífica do que a anterior.
 
 
-# Conclusão
+## Conclusão
 
 Minha oração por você hoje não é para que todos os seus problemas desapareçam magicamente ao sair desta leitura, mas para que a sua visão sobre eles seja transformada pela esperança do Gênesis. Que você possa olhar para o "sem forma e vazio" da sua vida não com o terror de quem vê um fim, mas com a expectativa de quem aguarda a Voz. Deus não terminou com você. O Espírito ainda paira. A Palavra ainda está sendo liberada. E, assim como houve uma primeira manhã para o mundo, haverá uma manhã de ressurreição para a sua alegria.
 
