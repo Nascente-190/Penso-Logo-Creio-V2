@@ -13,10 +13,19 @@ tema_principal: "proposito soberania e futuro"
 tags: ["futuro","mudanca","esperanca","solidao","duvida"]
 ---
 
-# Gênesis 10 - Devocional
+# DEVOCIONAL
+
+<br>
 
 
-## Deus Está Escrevendo uma História Maior que a Sua
+# Gênesis 10 
+
+<br>
+<br>
+
+## ***Deus Está Escrevendo uma História Maior que a Sua***
+
+<br>
 
 
 

@@ -13,11 +13,19 @@ tema_principal: "A esperança e a graça de Deus encontrando o ser humano em mei
 tags: ["medo", "frustracao", "duvida"]
 ---
 
-# Gênesis 3 - Devocional
 
+# DEVOCIONAL
 
-## O Som dos Passos e o Medo de Ser Visto
+<br>
 
+# Gênesis 3
+
+<br>
+<br>
+
+## ***O Som dos Passos e o Medo de Ser Visto***
+
+<br>
 
 Há uma cena comum na infância que ilustra perfeitamente a condição humana. Uma criança está brincando na sala e, num movimento desajeitado, quebra o vaso favorito da mãe. O som da porcelana estilhaçando é seguido por um silêncio aterrorizante. Imediatamente, o instinto não é pedir desculpas, mas esconder os cacos embaixo do sofá ou correr para dentro do armário. Quando os passos da mãe ecoam no corredor, o coração da criança dispara. Aqueles passos, que antes significavam amor e colo, agora soam como a marcha de um juiz. O medo de ser descoberto é paralisante.
 

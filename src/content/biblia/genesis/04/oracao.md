@@ -13,9 +13,16 @@ tema_principal: "Justiça Divina, Consciência e Misericórdia"
 tags: ["perdao", "luto", "medo", "frustracao", "batalha"]
 ---
 
-# Gênesis 4 - Oração
+# ORAÇÃO
 
-## O Clamor da Terra e o Refúgio da Graça
+<br>
+
+# Gênesis 4 
+
+<br>
+<br>
+
+## ***O Clamor da Terra e o Refúgio da Graça***
 
 
 

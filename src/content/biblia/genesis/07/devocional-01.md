@@ -13,9 +13,18 @@ tema_principal: "A fidelidade de Deus enquanto as águas ainda estão subindo."
 tags: ["ansiedade","medo","esperanca","futuro"]
 ---
 
-# Gênesis 7 - Devocional
+# DEVOCIONAL
 
-## Quando Só Chove e Nada Muda
+<br>
+
+# Gênesis 7 
+
+<br>
+<br>
+
+## ***Quando Só Chove e Nada Muda***
+
+<br>
 
 
 

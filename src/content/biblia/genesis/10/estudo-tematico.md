@@ -13,10 +13,19 @@ tema_principal: "dispersao dos povos e soberania divina sobre as nacoes"
 tags: []
 ---
 
-# Gênesis 10 - Estudo Temático
+# ESTUDO TEMÁTICO
+
+<br>
 
 
-## A Tábua das Nações: Geografia, Genealogia e a Providência que Governa os Povos
+# Gênesis 10 
+
+<br>
+<br>
+
+## ***A Tábua das Nações: Geografia, Genealogia e a Providência que Governa os Povos***
+
+<br>
 
 
 ---

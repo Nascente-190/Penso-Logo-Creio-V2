@@ -13,9 +13,19 @@ tema_principal: "Vocabulário hebraico da narrativa do dilúvio"
 tags: []
 ---
 
-# Gênesis 7 - Terminologias Chaves
+# TERMINOLOGIAS CHAVES
 
-## As Palavras do Dilúvio: Léxico do Juízo e do Refúgio
+<br>
+
+
+# Gênesis 7 
+
+<br>
+<br>
+
+## ***As Palavras do Dilúvio: Léxico do Juízo e do Refúgio***
+
+<br>
 
 
 

@@ -13,10 +13,18 @@ tema_principal: "A tensão santa entre a justiça inflexível de Deus contra o p
 tags: ["medo", "perdao", "esperanca", "mudanca"]
 ---
 
-# Gênesis 6 - Pregação Expositiva
+# PREGAÇÃO EXPOSITIVA
 
+<br>
 
-## O Coração Divino Entre a Justiça e a Graça: Quando o Céu Chora e a Misericórdia Prevalece
+# Gênesis 6 
+
+<br>
+<br>
+
+## ***O Coração Divino Entre a Justiça e a Graça: Quando o Céu Chora e a Misericórdia Prevalece***
+
+<br>
 
 
 

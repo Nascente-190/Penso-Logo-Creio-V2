@@ -13,12 +13,19 @@ tema_principal: "linguagem queda e alienacao"
 tags: []
 ---
 
-# Gênesis 3 - Terminologias Chaves
 
+# TERMINOLOGIAS
 
-## Vocabulário da Ruptura: As Palavras-Fonte e o Nascimento do Mundo Ferido
+<br>
 
+# Gênesis 3 
 
+<br>
+<br>
+
+## ***Vocabulário da Ruptura: As Palavras-Fonte e o Nascimento do Mundo Ferido***
+
+<br>
 
 Antes de qualquer gesto, houve uma frase. Antes da mordida no fruto, houve uma semente plantada no campo da linguagem. Gênesis 3 se apresenta não primeiramente como a crônica de um ato de desobediência, mas como a anatomia de uma conversa que desfigura a realidade. A queda não é um evento puramente físico ou jurídico; é, em sua essência mais profunda, um evento linguístico. Onde o capítulo primeiro da criação apresenta um Deus que fala (**’āmar**) mundos à existência, o capítulo terceiro apresenta uma criatura que fala a si mesma para fora do paraíso. A serpente não empunha uma arma; ela utiliza uma pergunta. E nesse deslocamento sutil – da declaração divina autoritativa para o questionamento insinuante – reside o princípio de toda corrupção subsequente. O filósofo alemão **Martin Heidegger** argumentaria, no século XX, que a linguagem é a casa do ser. Gênesis 3 mostra-nos o momento em que a humanidade, ainda habitando a mesma casa, começa a ler as inscrições nas paredes de forma distorcida, trocando a confiança pela hermenêutica da suspeita. Este estudo se debruça sobre as palavras-fonte desse terremoto existencial. Cada termo hebraico que analisaremos funciona como uma junta tectônica no texto; uma pressão sobre elas revela as falhas que atravessam a condição humana. Nosso percurso será lento e contemplativo, pois a rapidez é inimiga da compreensão quando se trata dos vocábulos que nos definiram.
 

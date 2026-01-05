@@ -13,12 +13,18 @@ tema_principal: "A genealogia adâmica revela a tensão entre a sentença divina
 tags: ["luto", "doenca-morte", "esperanca"]
 ---
 
-# Gênesis 5 - Pregação Expositiva
+# PREGAÇÃO EXPOSITIVA
 
+<br>
 
-## O Obituário da Esperança: Morte, Vida e a Caminhada com Deus
+# Gênesis 5 
 
+<br>
+<br>
 
+## ***O Obituário da Esperança: Morte, Vida e a Caminhada com Deus***
+
+<br>
 
 ## Introdução Contextual
 

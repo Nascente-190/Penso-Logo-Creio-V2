@@ -13,9 +13,18 @@ tema_principal: "Análise profunda das controvérsias exegéticas, antropológic
 tags: []
 ---
 
-# Gênesis 3 - Temas Controversos e Complexos
+# TEMAS COMPLEXOS E CONTROVERSOS
 
-## O Epicentro da Ruptura: Controvérsias e Complexidades
+<br>
+
+# Gênesis 3 
+
+<br>
+<br>
+
+## ***O Epicentro da Ruptura: Controvérsias e Complexidades***
+
+<br>
 
 ---
 

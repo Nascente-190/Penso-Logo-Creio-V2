@@ -13,12 +13,19 @@ tema_principal: "toledot goyim lashon gibbor analise terminologica tabela nacoes
 tags: []
 ---
 
+# TERMINOLOGIAS CHAVES
 
-# Gênesis 10 - Terminologias Chaves
+<br>
 
 
+# Gênesis 10 
+
+<br>
+<br>
 
 ## Terminologias-Chave da Tabela das Nações
+
+<br>
 
 
 

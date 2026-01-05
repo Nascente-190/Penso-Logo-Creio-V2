@@ -13,10 +13,19 @@ tema_principal: "A graça como refúgio seguro em meio à dor de Deus e à corru
 tags: ["luto","esperanca","duvida","solidao"]
 ---
 
-# Gênesis 6 - Mensagem Pastoral
+# MENSAGEM PASTORAL
+
+<br>
 
 
-## O Coração Partido de Deus e o Abrigo da Graça
+# Gênesis 6 
+
+<br>
+<br>
+
+## ***O Coração Partido de Deus e o Abrigo da Graça***
+
+<br>
 
 
 

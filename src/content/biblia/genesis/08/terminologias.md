@@ -14,13 +14,20 @@ tags: []
 ---
 
 
-# Gênesis 8 - Terminologias Chaves
+# TERMINOLOGIAS CHAVES
+
+<br>
 
 
-## Terminologias do Recomeço
+# Gênesis 8 
 
+<br>
+<br>
 
-&nbsp;
+## ***Terminologias do Recomeço***
+
+<br>
+
 
 ## Introdução
 

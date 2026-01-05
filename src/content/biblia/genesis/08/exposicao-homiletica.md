@@ -13,12 +13,19 @@ tema_principal: "A fidelidade de Deus em lembrar de Noé em meio ao juízo, o es
 tags: ["amor", "esperanca", "futuro", "gratidao", "perdao"]
 ---
 
+# PREGAÇÃO EXPOSITIVA
 
-# Gênesis 8 - Pregação Expositiva
+<br>
 
 
+# Gênesis 8 
 
-## Do Dilúvio ao Altar: A Lembrança Divina e o Aroma da Nova Criação
+<br>
+<br>
+
+## ***Do Dilúvio ao Altar: A Lembrança Divina e o Aroma da Nova Criação***
+
+<br>
 
 
 

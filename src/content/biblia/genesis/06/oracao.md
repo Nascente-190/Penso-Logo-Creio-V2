@@ -13,9 +13,18 @@ tema_principal: "Súplica por integridade e refúgio em tempos de corrupção."
 tags: ["medo","esperanca","perdao","solidao","batalha"]
 ---
 
-# Gênesis 6 - Oração
+# ORAÇÃO
 
-## Clamor de um Coração na Arca da Graça
+<br>
+
+# Gênesis 6 
+
+<br>
+<br>
+
+## ***Clamor de um Coração na Arca da Graça****
+
+<br>
 
 
 

@@ -13,11 +13,18 @@ tema_principal: "A complexidade moral de Caim, a criatividade paradoxal do mal, 
 tags: []
 ---
 
-# Gênesis 4 - Estudo Temático
+# ESTUDO TEMÁTICO
 
+<br>
 
+# Gênesis 4 
 
-## O Primeiro Grito na Terra Sem Jardim: Caim, Abel e o Sangue que Clama
+<br>
+<br>
+
+## ***O Primeiro Grito na Terra Sem Jardim: Caim, Abel e o Sangue que Clama***
+
+<br>
 
 ---
 

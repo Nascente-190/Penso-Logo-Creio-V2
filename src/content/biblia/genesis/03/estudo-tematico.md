@@ -13,12 +13,17 @@ tema_principal: "a queda da humanidade e suas consequencias cosmicas"
 tags: ["culpa","vergonha","medo","separacao","perdao","esperanca","mudanca","batalha"]
 ---
 
-# Gênesis 3 - Estudo Temático
 
+# ESTUDO TEMÁTICO
 
-## O Dia em que o Silêncio Caiu: Uma Anatomia da Ruptura que Ecoa em Cada Coração
+<br>
 
+# Gênesis 3 
 
+<br>
+<br>
+
+## ***O Dia em que o Silêncio gritou: Uma Anatomia da Ruptura que Ecoa em Cada Coração***
 
 ## A Queda 
 

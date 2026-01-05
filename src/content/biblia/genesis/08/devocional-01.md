@@ -13,10 +13,19 @@ tema_principal: "espera renovacao e esperanca"
 tags: ["esperanca","medo","ansiedade","frustracao","futuro","mudanca"]
 ---
 
-# Gênesis 8 - Devocional
+# DEVOCIONAL
+
+<br>
 
 
-## Quando as Águas Começam a Baixar
+# Gênesis 8 
+
+<br>
+<br>
+
+## ***Quando as Águas Começam a Baixar***
+
+<br>
 
 
 ## Introdução 

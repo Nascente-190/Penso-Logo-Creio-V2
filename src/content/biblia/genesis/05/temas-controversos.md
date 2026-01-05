@@ -13,11 +13,18 @@ tema_principal: "Exame crítico dos principais temas controversos de Gênesis 5 
 tags: []
 ---
 
+# TEMAS COMPLEXOS E CONTROVERSOS
 
-# Gênesis 5 - Temas Controversos e Complexos
+<br>
 
+# Gênesis 5 
 
-## O Livro das Gerações: Controvérsias Hermenêuticas na Genealogia de Adão a Noé
+<br>
+<br>
+
+## ***O Livro das Gerações: Controvérsias Hermenêuticas na Genealogia de Adão a Noé***
+
+<br>
 
 
 

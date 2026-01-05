@@ -13,12 +13,18 @@ tema_principal: "A revelação da natureza corrompida que transforma a adoraçã
 tags: ["batalha", "frustracao", "perdao"]
 ---
 
-# Gênesis 4 - Pregação Expositiva
+# PREGAÇÃO EXPOSITIVA
 
+<br>
 
-## O Sangue que Clama: Religião, Violência e a Marca da Graça
+# Gênesis 4 
 
+<br>
+<br>
 
+## ***O Sangue que Clama: Religião, Violência e a Marca da Graça***
+
+<br>
 
 ## Introdução Contextual
 

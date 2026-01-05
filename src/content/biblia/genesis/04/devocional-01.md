@@ -13,10 +13,18 @@ tema_principal: "A cura para a comparação, a inveja e a religiosidade vazia at
 tags: ["batalha", "sonho", "frustracao"]
 ---
 
-# Gênesis 4 - Devocional
+# DEVOCIONAL
 
+<br>
 
-## O Veneno da Comparação e a Porta do Coração
+# Gênesis 4 
+
+<br>
+<br>
+
+## ***O Veneno da Comparação e a Porta do Coração***
+
+<br>
 
 
 Imagine dois colegas de trabalho que começam na empresa no mesmo dia. Ambos se esforçam, ambos entregam seus projetos. Mas na reunião de fim de ano, apenas um é promovido e elogiado publicamente. O outro recebe apenas um aperto de mão protocolar. Naquele momento, algo azedo começa a brotar no estômago de quem não foi reconhecido. O sorriso fica forçado. O jantar de comemoração tem gosto de cinzas. E, no silêncio do quarto, a pergunta tóxica surge: "Por que ele? O que ele tem que eu não tenho?". Essa cena poderia acontecer em um escritório moderno, em uma sala de aula ou até em uma família, mas ela tem sua raiz na história mais antiga de conflito humano: Caim e Abel.

@@ -13,10 +13,18 @@ tema_principal: "Mesmo sob a repetição da morte, Gênesis 5 revela que Deus pr
 tags: ["doenca-morte", "luto", "esperanca"]
 ---
 
-# Gênesis 5 - Devocional
+# DEVOCIONAL
 
+<br>
 
-## Flores no Concreto: A Esperança no Meio da Rotina
+# Gênesis 5 
+
+<br>
+<br>
+
+## ***Flores no Concreto: A Esperança no Meio da Rotina***
+
+<br>
 
 
 

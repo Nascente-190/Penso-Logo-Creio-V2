@@ -13,12 +13,19 @@ tema_principal: "Soberania divina sobre as nações, a unidade da raça humana e
 tags: []
 ---
 
+# PREGAÇÃO EXPOSITIVA
 
-# Gênesis 10 - Pregação Expositiva
+<br>
 
 
+# Gênesis 10 
 
-## A Etnografia da Redenção: Soberania, Dispersão e a Missio Dei
+<br>
+<br>
+
+## ***A Etnografia da Redenção: Soberania, Dispersão e a Missio Dei***
+
+<br>
 
 
 

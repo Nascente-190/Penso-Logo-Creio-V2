@@ -13,14 +13,20 @@ tema_principal: "Dilemas exegéticos e teológicos na narrativa do dilúvio"
 tags: []
 ---
 
-
-# Gênesis 7 - Temas Controversos e Complexos
-
-
-## O Juízo que Divide — Cinco Controvérsias no Coração do Dilúvio
-
+# TEMAS COMPLEXOS E CONTROVERSOS
 
 <br>
+
+
+# Gênesis 7 
+
+<br>
+<br>
+
+## ***O Juízo que Divide — Cinco Controvérsias no Coração do Dilúvio***
+
+<br>
+
 
 ## Introdução
 

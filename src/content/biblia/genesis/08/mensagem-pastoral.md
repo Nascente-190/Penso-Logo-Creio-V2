@@ -13,11 +13,19 @@ tema_principal: "Consolo e esperança na lembrança de Deus em meio às crises, 
 tags: ["esperanca", "medo", "ansiedade", "futuro", "mudanca"]
 ---
 
+# MENSAGEM PASTORAL
 
-# Gênesis 8 - Mensagem Pastoral
+<br>
 
 
-## Quando Deus Se Lembra em Meio às Águas
+# Gênesis 8 
+
+<br>
+<br>
+
+## ***Quando Deus Se Lembra em Meio às Águas***
+
+<br>
 
 
 

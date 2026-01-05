@@ -13,13 +13,19 @@ tema_principal: "Análise exaustiva das seis grandes controvérsias de Gênesis 
 tags: []
 ---
 
-# Gênesis 4 - Temas Controversos e Complexos
+# TEMAS COMPLEXOS E CONTROVERSOS
+
+<br>
+
+# Gênesis 4 
  
+ <br>
+ <br>
 
-## O Sangue, a Marca e a Esposa: As Grandes Controvérsias
+## ***O Sangue, a Marca e a Esposa: As Grandes Controvérsias***
 
+<br>
 
----
 
 ## Introdução
 

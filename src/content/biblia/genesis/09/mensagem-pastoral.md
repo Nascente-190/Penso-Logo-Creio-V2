@@ -13,11 +13,19 @@ tema_principal: "Acolhimento da fragilidade humana sob a aliança da graça."
 tags: ["medo", "vicio", "esperanca"]
 ---
 
+# MENSAGEM PASTORAL
 
-# Gênesis 9 - Mensagem Pastoral
+<br>
 
 
-## O Deus dos Maltrapilhos e a Graça do Recomeço
+# Gênesis 9 
+
+<br>
+<br>
+
+## ***O Deus dos Maltrapilhos e a Graça do Recomeço***
+
+<br>
 
 
 ### Introdução 

@@ -13,11 +13,18 @@ tema_principal: "Mesmo quando o juízo avança e as portas se fecham, Deus conti
 tags: ["medo", "ansiedade", "luto", "mudanca", "esperanca", "futuro", "duvida"]
 ---
 
+# MENSAGEM PASTORAL
 
-# Gênesis 7 - Mensagem Pastoral
+<br>
 
+# Gênesis 7 
 
-## Quando Deus Fecha a Porta e Ainda Assim é Graça
+<br>
+<br>
+
+## ***Quando Deus Fecha a Porta e Ainda Assim é Graça***
+
+<br>
 
 
 

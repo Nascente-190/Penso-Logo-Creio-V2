@@ -13,10 +13,19 @@ tema_principal: "O dilúvio revela que a justiça de Deus não contradiz Sua mis
 tags: ["medo", "ansiedade", "duvida", "mudanca", "esperanca", "futuro", "batalha", "solidao", "luto", "frustracao"]
 ---
 
-# Gênesis 7 - Pregação Expositiva
+# PREGAÇÃO EXPOSITIVA
+
+<br>
+
+# Gênesis 7 
+
+<br>
+<br>
 
 
-## A Arca da Misericórdia: Quando o Julgamento Divino Revela a Graça Salvadora
+## ***A Arca da Misericórdia: Quando o Julgamento Divino Revela a Graça Salvadora***
+
+<br>
 
 
 

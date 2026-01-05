@@ -13,12 +13,16 @@ tema_principal: "Misericórdia que Adia, Não que Anula: A Tensão entre Graça 
 tags: []
 ---
 
+# ESTUDO TEMÁTICO
 
-# Gênesis 8 - Estudo Temático
+<br>
 
+# Gênesis 8 
 
+<br>
+<br>
 
-## O Recomeço da Criação e a Teologia da Graça Sustentadora
+## ***O Recomeço da Criação e a Teologia da Graça Sustentadora***
 
 
 <br>

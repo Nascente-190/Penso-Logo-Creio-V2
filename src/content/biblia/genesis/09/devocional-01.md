@@ -13,10 +13,19 @@ tema_principal: "alianca perdao e fragilidade humana"
 tags: ["vicio", "perdao", "esperanca", "medo"]
 ---
 
-# Gênesis 9 - Devocional 
+# DEVOCIONAL
+
+<br>
 
 
-## A Tempestade Passou, mas o Chão Ainda Escorrega
+# Gênesis 9 
+
+<br>
+<br>
+
+## ***A Tempestade Passou, mas o Chão Ainda Escorrega***
+
+<br>
 
 
 

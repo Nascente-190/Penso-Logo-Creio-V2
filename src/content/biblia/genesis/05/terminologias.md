@@ -13,11 +13,18 @@ tema_principal: "Glossário técnico-teológico de termos hebraicos centrais em 
 tags: []
 ---
 
+# TERMINOLOGIAS CHAVES 
 
-# Gênesis 5 - Terminologias Chaves
+<br>
 
+# Gênesis 5 
 
-## Terminologias Hebraicas e Palavras-Chave
+<br>
+<br>
+
+## ***Terminologias Hebraicas e Palavras-Chave***
+
+<br>
 
 
 
