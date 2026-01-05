@@ -1,5 +1,5 @@
 // src/AppRoutes.jsx
-// Versão v22.0 — SNAPSHOT FINAL DE SEGURANÇA
+// Versão v22.4 — SNAPSHOT FINAL DE SEGURANÇA + LEITOR BÍBLICO (JSON)
 // Proteção de Rotas com Firebase Auth e Custom Admin Claim
 
 import { Routes, Route, Navigate } from "react-router-dom";
@@ -18,6 +18,7 @@ const Post = lazy(() => import("./pages/Post.jsx"));
 const PostPage = lazy(() => import("./pages/PostPage.jsx"));
 const Oracoes = lazy(() => import("./pages/Oracoes.jsx"));
 const Biblioteca = lazy(() => import("./pages/Biblioteca.jsx"));
+const TextoBiblico = lazy(() => import("./pages/TextoBiblico.jsx")); // 📖 Novo módulo independente (JSON)
 const CalendarioNovo = lazy(() => import("./pages/CalendarioNovo.jsx"));
 const Login = lazy(() => import("./pages/Login.jsx")); // 🛡️ Nova rota de login
 const AdminPublish = lazy(() => import("./pages/AdminPublish.jsx"));
@@ -55,18 +56,20 @@ export default function AppRoutes() {
           <Route path="artigo/:slug" element={<Post />} />
           <Route path="post/:slug" element={<PostPage />} />
           <Route path="oracoes" element={<Oracoes />} />
+          
+          {/* 📖 ROTA INDEPENDENTE PARA O TEXTO BÍBLICO (JSON) */}
+          <Route path="texto-biblico" element={<TextoBiblico />} />
+          
+          {/* MANTIDO: Rotas de orações/bíblia baseadas em Markdown */}
           <Route path="biblia/:livro/:slug" element={<Post />} />
+          
           <Route path="biblioteca" element={<Biblioteca />} />
           <Route path="calendario" element={<CalendarioNovo />} />
           
           {/* 🛡️ ROTA DE ACESSO (LOGIN) */}
           <Route path="login" element={<Login />} />
 
-          {/* 🛡️ PROTEÇÃO DEFINITIVA DO ADMIN (V22.0)
-              A página de sincronismo só é renderizada se 'isAdmin' for verdadeiro.
-              Caso contrário, o intruso é redirecionado para a Home.
-              Resolve o Risco Crítico #1 do Relatório de Auditoria.
-          */}
+          {/* 🛡️ PROTEÇÃO DEFINITIVA DO ADMIN (V22.0) */}
           <Route 
             path="admin/publish" 
             element={isAdmin ? <AdminPublish /> : <Navigate to="/login" replace />} 

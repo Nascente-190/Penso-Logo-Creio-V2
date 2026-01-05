@@ -2,43 +2,51 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
 
+/* ==========================================================================
+   BACKUP DE SEGURANÇA (ESTADO ORIGINAL 04-01-2026) - REMOVER APÓS TESTE
+   Lógica original sem o item "Bíblia" preservada para restauração rápida.
+   const linksOriginal = [
+     { to: "/", label: "Início" },
+     { to: "/caminho-das-escrituras", label: "Homilia" },
+     { to: "/escadaria-do-conhecimento", label: "Estudos" },
+     { to: "/devocional-diaria", label: "Devocional Diária" },
+     { to: "/temas-da-vida", label: "Temas da Vida" },
+     { to: "/oracoes", label: "Oração" },
+     { to: "/contato", label: "Contato" },
+     { to: "/calendario", label: "🕰️ Calendário" },
+   ];
+   ==========================================================================
+*/
+
 const links = [
   { to: "/", label: "Início" },
   { to: "/caminho-das-escrituras", label: "Homilia" },
   { to: "/escadaria-do-conhecimento", label: "Estudos" },
   { to: "/devocional-diaria", label: "Devocional Diária" },
   { to: "/temas-da-vida", label: "Temas da Vida" },
+  { to: "/texto-biblico", label: "Bíblia" }, // 📖 Novo item inserido com cautela
   { to: "/oracoes", label: "Oração" },
   { to: "/contato", label: "Contato" },
   { to: "/calendario", label: "🕰️ Calendário" },
 ];
 
-// função que normaliza a rota atual para um "menu alvo"
 function getActiveRoot(pathname, locationState) {
   if (!pathname || pathname === "/") return "/";
 
-  // posts premium da home: /artigo/:slug
-  // Detectar origem pelo location.state
+  // 📖 Lógica para o novo módulo independente
+  if (pathname === "/texto-biblico") return "/texto-biblico";
+
   if (pathname.startsWith("/artigo/")) {
-    if (locationState?.from === 'temas-da-vida') {
-      return "/temas-da-vida";
-    }
-    return "/";  // Default: Home
-    if (locationState?.from === 'calendario') {
-      return "/calendario";
-    }
+    if (locationState?.from === 'temas-da-vida') return "/temas-da-vida";
+    if (locationState?.from === 'calendario') return "/calendario";
+    return "/"; 
   }
 
-  // posts Firebase: /post/:slug → Biblioteca (não há item, então nenhum ativo)
-
-  // orações bíblicas: /biblia/:livro/:slug → Oração
-  if (pathname.startsWith("/biblia/")) {
-    return "/oracoes";
-  }
+  // 🛡️ Mantido: Lógica original para Orações (Markdown)
+  if (pathname.startsWith("/biblia/")) return "/oracoes";
+  
   if (pathname.startsWith("/post/")) return null;
 
-  // demais rotas: usa o primeiro segmento como base
-  // ex.: /caminho-das-escrituras/lucas/5 → /caminho-das-escrituras
   const parts = pathname.split("/").filter(Boolean);
   if (parts.length === 0) return "/";
 
@@ -65,7 +73,6 @@ export default function NavBar() {
 
         const active =
           activeRoot === to ||
-          // preserva o comportamento anterior para rotas base
           (to !== "/" && path.startsWith(to));
 
         return (
@@ -216,15 +223,9 @@ export default function NavBar() {
         }
 
         @keyframes navRipple {
-          0% {
-            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
-          }
-          70% {
-            box-shadow: 0 0 0 12px rgba(212, 175, 55, 0);
-          }
-          100% {
-            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
-          }
+          0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+          70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+          100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
         }
 
         .nav-link:active {
@@ -232,28 +233,14 @@ export default function NavBar() {
         }
 
         @media (max-width: 1024px) {
-          .nav-label {
-            font-size: 1rem;
-            letter-spacing: 0.6px;
-          }
-
-          ul {
-            gap: 10px !important;
-          }
+          .nav-label { font-size: 1rem; letter-spacing: 0.6px; }
+          ul { gap: 10px !important; }
         }
 
         @media (max-width: 768px) {
-          ul {
-            gap: 8px !important;
-          }
-
-          .nav-label {
-            font-size: 0.95rem;
-          }
-
-          .calendar-link {
-            padding: 8px 8px;
-          }
+          ul { gap: 8px !important; }
+          .nav-label { font-size: 0.95rem; }
+          .calendar-link { padding: 8px 8px; }
         }
       `}</style>
     </ul>
