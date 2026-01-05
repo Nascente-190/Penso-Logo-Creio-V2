@@ -13,10 +13,16 @@ tema_principal: "A análise exaustiva das tensões interpretativas de Gênesis 1
 tags: []
 ---
 
-# Gênesis 1 - Temas Controversos e Complexos
+# TEMAS COMPLEXOS E CONTROVERSOS
 
-## A Criação sob a Lupa: As Grandes Perguntas que a Narrativa da Criação Não Evita
+<br>
 
+# Gênesis 1 
+
+<br>
+<br>
+
+## ***A Criação sob a Lupa: As Grandes Perguntas que a Narrativa da Criação Não Evita***
 
 <br>
 

@@ -13,10 +13,18 @@ tema_principal: "Análise lexical, exegética e teológica dos principais termos
 tags: []
 ---
 
-# Gênesis 1 - Terminologias Chaves
+# TERMINOLOGIAS CHAVES
 
-## As Palavras que Fundaram o Mundo
+<br>
 
+# Gênesis 1 
+
+<br>
+<br>
+
+## ***As Palavras que Fundaram o Mundo***
+
+<br>
 
 Gênesis 1 não é apenas um relato; é um artefato linguístico cuidadosamente cinzelado. Cada termo escolhido carrega um peso teológico monumental, funcionando como uma peça fundamental na construção de uma cosmovisão radicalmente distinta. Para acessar a profundidade deste capítulo, é necessário ir além das traduções e mergulhar nas palavras originais que moldaram a narrativa. Este estudo examina quatro termos hebraicos essenciais — **בָּרָא (bara’)**, **תֹּהוּ וָבֹהוּ (tohu wabohu)**, **צֶלֶם (tselem)** e **יֹום (yom)** — que atuam como pilares conceituais do texto. Através de sua etimologia, uso no contexto canônico e ressonância teológica, descobriremos como essas palavras não apenas descrevem eventos, mas constroem realidades, estabelecendo os alicerces para toda a doutrina da criação, da natureza de Deus e da identidade humana.
 

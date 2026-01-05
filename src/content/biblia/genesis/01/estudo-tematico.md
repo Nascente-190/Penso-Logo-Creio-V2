@@ -13,11 +13,16 @@ tema_principal: "criacao divina e dignidade humana como imagem de Deus"
 tags: []
 ---
 
-# Gênesis 1 - Estudo Temático
+# ESTUDO TEMÁTICO
 
+<br>
 
-## A Gramática da Luz: Uma Leitura Teológica dos Seis Dias da Criação
+# Gênesis 1 
 
+<br>
+<br>
+
+## ***A Gramática da Luz: Uma Leitura Teológica dos Seis Dias da Criação***
 
 
 <br>

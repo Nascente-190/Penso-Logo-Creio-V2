@@ -13,13 +13,22 @@ tema_principal: "O reconhecimento da soberania de Deus para transformar o caos i
 tags: ["esperanca", "medo", "mudanca", "solidao"]
 ---
 
-# Gênesis 1 - Oração
+# Oração
 
+<br>
 
-## Oração do Abismo: Um Clamor por Criação
+# Gênesis 01
+
+<br>
+<br>
+
+## ***Oração do Abismo: Um Clamor por Criação***
+
+<br>
 
 
 ### Invocação ao Deus do Princípio
+
 
 Ó Tu, que habitas a eternidade e que, antes do primeiro tique-taque do tempo, já eras a Plenitude. Eu me achego a Ti não com a ordem de um jardim pronto, mas com a honestidade de um abismo aberto. Senhor, Tu conheces o **"sem forma e vazio"** que muitas vezes habita o meu peito. Sabes que, por trás da máscara de competência que uso durante o dia, existem águas profundas e escuras onde meus medos navegam sem rumo. Hoje, não quero Te pedir coisas, mas sim a Tua própria ação criadora sobre a minha essência. Reconheço que sou incapaz de gerar luz própria; minhas tentativas de auto-organização apenas reorganizam o caos, sem nunca vencê-lo. Portanto, volto-me para Ti, o Grande Arquiteto que não despreza o nada, mas o usa como tela para a Tua arte.
 
