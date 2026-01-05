@@ -13,18 +13,25 @@ tema_principal: "A imago Dei, o Mandato Cultural e a Aliança Matrimonial na Ord
 tags: ["amor", "solidao"]
 ---
 
-# Gênesis 2 - Pregação Expositiva
 
-## O Sopro da Eternidade: A Antropologia Pactual e a Liturgia da Criação
+# PREGAÇÃO EXPOSITIVA
+<br>
 
+# Gênesis 2
 
+<br>
+<br>
 
-## Texto-base: Gênesis 2:7, 15-18, 21-25
-## Eixo Teológico: A Constituição do Ser Humano, a Sacralidade do Trabalho e a Instituição da Família como Pilares da Ordem Criacional.
+## ***O Sopro da Eternidade: A Antropologia Pactual e a Liturgia da Criação***
 
+<br>
 
+### Texto-base: Gênesis 2:7, 15-18, 21-25
+### Eixo Teológico: A Constituição do Ser Humano, a Sacralidade do Trabalho e a Instituição da Família como Pilares da Ordem Criacional.
 
-# Introdução
+<br>
+
+### Introdução
 
 Amada igreja, convido-os a abrirem as Escrituras Sagradas no livro das origens, Gênesis, capítulo 2.
 
@@ -36,7 +43,7 @@ Este texto é o fundamento para respondermos às crises mais profundas da nossa 
 
 
 
-# Proposição Inicial
+### Proposição Inicial
 
 Tese: O relato sagrado de Gênesis 2 estabelece que a dignidade, o propósito e a plenitude da existência humana não são construções sociais ou biológicas, mas derivam diretamente de três atos constitutivos de Deus: a infusão do Seu próprio fôlego que nos dá identidade, a concessão de uma vocação sacerdotal que nos dá propósito, e a instituição da aliança matrimonial que nos dá comunidade.
 
@@ -44,10 +51,10 @@ Nesta manhã, examinaremos essa verdade fundamental através de três movimentos
 
 
 
-# Desenvolvimento
+### Desenvolvimento
 
 
-## Primeiro Ponto — O Sopro Divino e a Identidade Ontológica do Ser Humano
+### Primeiro Ponto — O Sopro Divino e a Identidade Ontológica do Ser Humano
 
 O primeiro movimento que precisamos examinar com reverência exegética encontra-se no versículo 7: "Então, formou o Senhor Deus ao homem do pó da terra e lhe soprou nas narinas o fôlego de vida, e o homem passou a ser alma vivente."
 
@@ -59,7 +66,7 @@ Isso estabelece a sacralidade da vida humana de uma forma que nenhuma filosofia 
 
 
 
-## Segundo Ponto — A Vocação Sacerdotal e a Mordomia do Sagrado 
+### Segundo Ponto — A Vocação Sacerdotal e a Mordomia do Sagrado 
 
 O segundo movimento divino nos leva da nossa constituição para a nossa vocação. O versículo 15 nos diz: "Tomou, pois, o Senhor Deus ao homem e o colocou no jardim do Éden para o cultivar e o guardar."
 
@@ -71,7 +78,7 @@ Mas havia também o mandato de shamar — guardar. Guardar de quê? Guardar o sa
 
 
 
-## Terceiro Ponto — A Aliança Matrimonial e a Comunidade da Graça
+### Terceiro Ponto — A Aliança Matrimonial e a Comunidade da Graça
 
 O terceiro e último movimento deste texto aborda a consumação da sociedade humana. Pela primeira vez na narrativa da criação, Deus declara um veredito negativo: "Não é bom que o homem esteja só" (v. 18).
 

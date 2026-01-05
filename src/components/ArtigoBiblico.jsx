@@ -9,8 +9,6 @@ export default function ArtigoBiblico({
   imagemHero,
   conteudoHtml,
 }) {
-  const tipoLabel = tipo || "conteúdo";
-
   /**
    * 🛡️ SANITIZAÇÃO V22.0:
    * Remove scripts maliciosos injetados que poderiam ser executados
@@ -51,18 +49,6 @@ export default function ArtigoBiblico({
           textAlign: "center",
         }}
       >
-        <p
-          style={{
-            color: "#D4AF37",
-            fontSize: "0.95rem",
-            opacity: 0.85,
-            marginBottom: "0.35rem",
-            letterSpacing: "0.6px",
-          }}
-        >
-          Artigo • {tipoLabel}
-        </p>
-
         <h1
           style={{
             fontFamily: "Georgia, 'Times New Roman', serif",
@@ -80,8 +66,7 @@ export default function ArtigoBiblico({
         style={{
           maxWidth: "1100px",
           margin: "0 auto",
-          backgroundImage:
-            "url('/assets/template-read-card-home.webp')",
+          backgroundImage: "url('/assets/template-read-card-home.webp')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

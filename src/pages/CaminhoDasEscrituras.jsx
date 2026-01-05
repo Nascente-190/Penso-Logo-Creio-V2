@@ -12,12 +12,8 @@ import "../styles/editorial-grid.css";
 import "../styles/indice-biblico.css";
 
 export default function CaminhoDasEscrituras() {
-  const {
-    livro,
-    capitulo,
-    selecionarCapitulo,
-    limparSelecao,
-  } = useCapituloSelecionado();
+  const { livro, capitulo, selecionarCapitulo, limparSelecao } =
+    useCapituloSelecionado();
 
   const mensagemPastoral = {
     titulo: "Mensagem Pastoral",
@@ -26,7 +22,6 @@ export default function CaminhoDasEscrituras() {
     component: (
       <ConteudoDoDia
         tipo="mensagem-pastoral"
-        titulo="Mensagem Pastoral"
         livro={livro}
         capitulo={capitulo}
       />
@@ -40,7 +35,6 @@ export default function CaminhoDasEscrituras() {
     component: (
       <ConteudoDoDia
         tipo="pregacao-tecnica"
-        titulo="Pregação Técnico-Homilética"
         livro={livro}
         capitulo={capitulo}
       />
@@ -54,10 +48,7 @@ export default function CaminhoDasEscrituras() {
     >
       {/* CARDS DE HOMILIA */}
       <div className="mt-4">
-        <EditorialSwap
-          principal={mensagemPastoral}
-          alternativo={pregacaoTecnica}
-        />
+        <EditorialSwap principal={mensagemPastoral} alternativo={pregacaoTecnica} />
       </div>
 
       {capitulo && (

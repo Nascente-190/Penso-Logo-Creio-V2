@@ -1,14 +1,17 @@
 // src/pages/Post.jsx
 // Página que exibe posts da HOME e posts vindos do Firebase
-// Versão v22.0 — Proteção Crítica contra XSS Integrada
+// Versão v23.7 — Snapshot de Experiência do Utilizador (UX) + Segurança Máxima
 
 import React, { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom"; // 🛡️ Adicionado useNavigate para o fluxo de retorno
 import DOMPurify from "dompurify"; // 🛡️ Importação essencial para sanitização
 import "../styles/post-page.css";
 
 import { parseFrontmatter, markdownToHtml } from "../utils/markdownProcessor.js";
 import { getFirebaseDB } from "../firebase/config";
+
+// 🛡️ Importação do novo componente de carregamento refinado
+import Loading from "../components/Loading";
 
 // Loader-local LAZY
 async function carregarLoaderLocal() {
@@ -18,6 +21,7 @@ async function carregarLoaderLocal() {
 
 export default function Post() {
   const { slug } = useParams();
+  const navigate = useNavigate(); // 🛡️ Gancho para o botão voltar
 
   const [post, setPost] = useState(null);
   const [estado, setEstado] = useState("carregando"); // "carregando" | "ok" | "nao-encontrado"
@@ -102,20 +106,14 @@ export default function Post() {
     };
   }, [slug]);
 
+  // 🛡️ MUDANÇA: Agora utiliza o seu componente Loading de luxo
   if (estado === "carregando") {
-    return (
-      <main
-        className="min-h-[60vh] flex items-center justify-center text-gray-300 text-xl"
-        style={{ backgroundColor: "#010b0a" }}
-      >
-        Carregando conteúdo...
-      </main>
-    );
+    return <Loading />;
   }
 
   if (estado === "nao-encontrado") {
     return (
-      <div className="min-h-[60vh] flex items-center justify-center text-gray-400 text-xl italic">
+      <div className="min-h-[60vh] flex items-center justify-center text-gray-400 text-xl italic" style={{ backgroundColor: "#010b0a" }}>
         Postagem não encontrada.
       </div>
     );
@@ -237,11 +235,16 @@ export default function Post() {
           >
             <style>
               {`
+                /* 🛡️ TRAVA DE REDUNDÂNCIA: Oculta qualquer título H1 vindo de dentro do Markdown */
+                .post-content h1 {
+                   display: none !important;
+                }
+
                 .post-headings h2,
                 .post-headings h3 {
                   color: #0A0A0A !important;
-                  font-family: Georgia, 'Times New Roman', serif !important, bold;
-                  font-weight: 400 !important;
+                  font-family: Georgia, 'Times New Roman', serif !important;
+                  font-weight: 700 !important;
                   letter-spacing: 0.2px;
                   margin-top: 1.35rem;
                   margin-bottom: 0.55rem;
@@ -274,6 +277,24 @@ export default function Post() {
               dangerouslySetInnerHTML={{ __html: conteudoFinal }}
             />
           </div>
+        </div>
+
+        {/* 🛡️ Botão Voltar centralizado para fechar a experiência de leitura */}
+        <div style={{ textAlign: "center", marginTop: "40px" }}>
+           <button 
+             onClick={() => navigate(-1)}
+             style={{
+               background: "none",
+               border: "1px solid #D4AF37",
+               color: "#D4AF37",
+               padding: "10px 40px",
+               cursor: "pointer",
+               borderRadius: "4px",
+               fontFamily: "Georgia, serif"
+             }}
+           >
+             ← Voltar
+           </button>
         </div>
       </article>
     </main>

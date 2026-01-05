@@ -1,14 +1,15 @@
 // src/pages/CalendarioNovo.jsx
+// Versão v23.8 — Gatilho de Prioridade Visual Garantida
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { loadTodosBiblia } from "../utils/loadTodosBiblia.js";
-import Loading from "../components/Loading"; // 🛡️ Importação do carregador refinado
+import Loading from "../components/Loading"; 
 
 export default function CalendarioNovo() {
   const navigate = useNavigate();
   const [arvore, setArvore] = useState({});
   const [open, setOpen] = useState({});
-  const [loading, setLoading] = useState(true); // 🛡️ Estado inicial de carregamento
+  const [loading, setLoading] = useState(true); 
 
   const meses = [
     "janeiro","fevereiro","março","abril","maio","junho",
@@ -26,37 +27,46 @@ export default function CalendarioNovo() {
   };
 
   useEffect(() => {
-    // Inicia a busca dos dados
-    loadTodosBiblia().then((posts) => {
-      const tree = {};
+    /** * 🛡️ ESTRATÉGIA DE FLUXO:
+     * Aumentamos para 200ms. Este tempo é impercetível para o olho humano,
+     * mas é o "espaço de manobra" necessário para o navegador renderizar 
+     * o componente Loading.jsx completamente antes de iniciar o loop pesado 
+     * de 8000+ versículos/posts.
+     */
+    const timer = setTimeout(() => {
+      loadTodosBiblia().then((posts) => {
+        const tree = {};
 
-      posts.forEach((p) => {
-        if (!(p?.data instanceof Date)) return;
+        posts.forEach((p) => {
+          if (!(p?.data instanceof Date)) return;
 
-        const isGhostDate = p.data.getFullYear() === 2025 && 
-                            p.data.getMonth() === 10 && 
-                            p.data.getDate() === 28;
-        if (isGhostDate) return;
+          const isGhostDate = p.data.getFullYear() === 2025 && 
+                              p.data.getMonth() === 10 && 
+                              p.data.getDate() === 28;
+          if (isGhostDate) return;
 
-        const ano = p.data.getFullYear();
-        const mesIndex = p.data.getMonth();
-        const mesNome = meses[mesIndex];
-        const diaNum = p.data.getDate();
-        const diaLabel = `${diaNum} de ${mesNome}`;
+          const ano = p.data.getFullYear();
+          const mesIndex = p.data.getMonth();
+          const mesNome = meses[mesIndex];
+          const diaNum = p.data.getDate();
+          const diaLabel = `${diaNum} de ${mesNome}`;
 
-        if (!tree[ano]) tree[ano] = {};
-        if (!tree[ano][mesNome]) tree[ano][mesNome] = {};
-        if (!tree[ano][mesNome][diaLabel]) tree[ano][mesNome][diaLabel] = [];
+          if (!tree[ano]) tree[ano] = {};
+          if (!tree[ano][mesNome]) tree[ano][mesNome] = {};
+          if (!tree[ano][mesNome][diaLabel]) tree[ano][mesNome][diaLabel] = [];
 
-        tree[ano][mesNome][diaLabel].push(p);
+          tree[ano][mesNome][diaLabel].push(p);
+        });
+
+        setArvore(tree);
+        setLoading(false); 
       });
+    }, 200); 
 
-      setArvore(tree);
-      setLoading(false); // 🛡️ Finaliza o carregamento após processar a árvore
-    });
+    return () => clearTimeout(timer);
   }, []);
 
-  // 🛡️ Se ainda estiver a processar, exibe o carregador de luxo
+  // 🛡️ O componente Loading é retornado IMEDIATAMENTE.
   if (loading) {
     return <Loading />;
   }
