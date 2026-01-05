@@ -2,11 +2,13 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { loadTodosBiblia } from "../utils/loadTodosBiblia.js";
+import Loading from "../components/Loading"; // 🛡️ Importação do carregador refinado
 
 export default function CalendarioNovo() {
   const navigate = useNavigate();
   const [arvore, setArvore] = useState({});
   const [open, setOpen] = useState({});
+  const [loading, setLoading] = useState(true); // 🛡️ Estado inicial de carregamento
 
   const meses = [
     "janeiro","fevereiro","março","abril","maio","junho",
@@ -24,11 +26,11 @@ export default function CalendarioNovo() {
   };
 
   useEffect(() => {
+    // Inicia a busca dos dados
     loadTodosBiblia().then((posts) => {
       const tree = {};
 
       posts.forEach((p) => {
-        // 🛡️ FILTRO ADICIONAL: Ignora se a data for inválida ou o placeholder persistente
         if (!(p?.data instanceof Date)) return;
 
         const isGhostDate = p.data.getFullYear() === 2025 && 
@@ -50,8 +52,14 @@ export default function CalendarioNovo() {
       });
 
       setArvore(tree);
+      setLoading(false); // 🛡️ Finaliza o carregamento após processar a árvore
     });
   }, []);
+
+  // 🛡️ Se ainda estiver a processar, exibe o carregador de luxo
+  if (loading) {
+    return <Loading />;
+  }
 
   const toggle = (k) => setOpen((o) => ({ ...o, [k]: !o[k] }));
   const diaNumero = (diaLabel) => parseInt(String(diaLabel).split(" ")[0], 10) || 0;

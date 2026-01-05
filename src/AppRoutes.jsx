@@ -1,10 +1,13 @@
 // src/AppRoutes.jsx
-// Versão v22.4 — SNAPSHOT FINAL DE SEGURANÇA + LEITOR BÍBLICO (JSON)
-// Proteção de Rotas com Firebase Auth e Custom Admin Claim
+// Versão v23.1 — SNAPSHOT DE EXPERIÊNCIA DO UTILIZADOR (UX)
+// Integração de Carregamento Refinado e Proteção de Rotas v22.0
 
 import { Routes, Route, Navigate } from "react-router-dom";
 import { Suspense, lazy } from "react";
-import { useAuth } from "./firebase/useAuth"; // 🛡️ A sua nova chave eletrónica
+import { useAuth } from "./firebase/useAuth"; 
+
+// 🛡️ Importação do novo componente de carregamento refinado
+import Loading from "./components/Loading";
 
 // Imports das páginas (Lazy Loading)
 const LayoutPrincipal = lazy(() => import("./layouts/LayoutPrincipal.jsx"));
@@ -18,32 +21,21 @@ const Post = lazy(() => import("./pages/Post.jsx"));
 const PostPage = lazy(() => import("./pages/PostPage.jsx"));
 const Oracoes = lazy(() => import("./pages/Oracoes.jsx"));
 const Biblioteca = lazy(() => import("./pages/Biblioteca.jsx"));
-const TextoBiblico = lazy(() => import("./pages/TextoBiblico.jsx")); // 📖 Novo módulo independente (JSON)
+const TextoBiblico = lazy(() => import("./pages/TextoBiblico.jsx")); 
 const CalendarioNovo = lazy(() => import("./pages/CalendarioNovo.jsx"));
-const Login = lazy(() => import("./pages/Login.jsx")); // 🛡️ Nova rota de login
+const Login = lazy(() => import("./pages/Login.jsx")); 
 const AdminPublish = lazy(() => import("./pages/AdminPublish.jsx"));
 const PaginaNaoEncontrada = lazy(() => import("./pages/PaginaNaoEncontrada.jsx"));
 
-function PageFallback() {
-  return (
-    <div style={{
-      minHeight: "80vh", display: "flex", alignItems: "center", justifyContent: "center",
-      backgroundColor: "#010b0a", color: "#D4AF37", fontFamily: "'Playfair Display', serif",
-      fontSize: "1.3rem", textAlign: "center", padding: "0 1.5rem"
-    }}>
-      A validar acesso seguro...
-    </div>
-  );
-}
-
 export default function AppRoutes() {
-  const { isAdmin, loading } = useAuth(); // 🛡️ Monitora a identidade do utilizador
+  const { isAdmin, loading: authLoading } = useAuth(); 
 
-  // Enquanto o Firebase verifica quem é você, exibimos o fallback
-  if (loading) return <PageFallback />;
+  // 1. Substituição do Fallback durante a verificação do Firebase
+  if (authLoading) return <Loading />;
 
   return (
-    <Suspense fallback={<PageFallback />}>
+    // 2. O Suspense agora utiliza o componente Loading para transições de páginas pesadas
+    <Suspense fallback={<Loading />}>
       <Routes>
         <Route element={<LayoutPrincipal />}>
           <Route index element={<Home />} />
