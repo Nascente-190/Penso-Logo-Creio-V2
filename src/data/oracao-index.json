@@ -134,6 +134,59 @@
     "caminho": "/biblia/genesis/genesis-10-oracao"
   },
   {
+    "titulo": "Oração da Torre Caída e da Linguagem Restaurada",
+    "slug": "genesis-11-oracao",
+    "tags": [
+      "medo",
+      "frustracao",
+      "mudanca",
+      "esperanca",
+      "duvida"
+    ],
+    "livro": "genesis",
+    "capitulo": "11",
+    "caminho": "/biblia/genesis/genesis-11-oracao"
+  },
+  {
+    "titulo": "Oração do Chamado e da Partida",
+    "slug": "genesis-12-oracao",
+    "tags": [
+      "mudanca",
+      "esperanca",
+      "futuro",
+      "medo",
+      "duvida"
+    ],
+    "livro": "genesis",
+    "capitulo": "12",
+    "caminho": "/biblia/genesis/genesis-12-oracao"
+  },
+  {
+    "titulo": "Oração da Generosidade e da Visão da Promessa",
+    "slug": "genesis-13-oracao",
+    "tags": [
+      "mudanca",
+      "frustracao",
+      "esperanca",
+      "solidao"
+    ],
+    "livro": "genesis",
+    "capitulo": "13",
+    "caminho": "/biblia/genesis/genesis-13-oracao"
+  },
+  {
+    "titulo": "Oração do Resgate e da Fidelidade",
+    "slug": "genesis-14-oracao",
+    "tags": [
+      "batalha",
+      "esperanca",
+      "solidao"
+    ],
+    "livro": "genesis",
+    "capitulo": "14",
+    "caminho": "/biblia/genesis/genesis-14-oracao"
+  },
+  {
     "titulo": "Senhor da Luz que Nunca se Apaga",
     "slug": "romanos-01-oracao",
     "tags": [

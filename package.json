@@ -4,9 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "predev": "node scripts/build-tag-index.mjs",
+    "build-cache": "node scripts/build-biblia-cache.mjs",
+    "predev": "node scripts/build-tag-index.mjs && node scripts/build-biblia-cache.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-tag-index.mjs && node scripts/build-oracao-index.mjs",
+    "prebuild": "node scripts/build-tag-index.mjs && node scripts/build-oracao-index.mjs && node scripts/build-biblia-cache.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",

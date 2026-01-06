@@ -1,50 +1,33 @@
 // src/modules/admin/carregarFirestore.js
-import { collection, doc, writeBatch } from "firebase/firestore";
+import { collection, doc, writeBatch, getDoc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase/config";
 
-/**
- * Motor de sincronismo v22.3
- * Processa o cache local e envia para o Firestore em lotes de 500.
- */
 export async function carregarFirestore() {
-  if (!db) {
-    throw new Error("Erro Crítico: O banco de dados não foi inicializado.");
-  }
+  if (!db) throw new Error("Firestore não inicializado.");
+
+  const metaRef = doc(db, "metadata", "sincronismo_global");
+  const metaSnap = await getDoc(metaRef);
+  const últimaVez = metaSnap.exists() ? new Date(metaSnap.data().data) : new Date(0);
+
+  const response = await fetch('/data/biblia-posts.json');
+  const postsLocais = await response.json();
+
+  // 🛡️ Agora o filtro funciona porque o script acima gera o 'lastModified'
+  const editados = postsLocais.filter(p => new Date(p.lastModified) > últimaVez);
+
+  if (editados.length === 0) return { qtd: 0, lista: [] };
 
   const batch = writeBatch(db);
-  const bibliaRef = collection(db, "biblia");
-  
-  // 🛡️ Busca o cache JSON gerado pelo seu script de build
-  const response = await fetch('/data/biblia-posts.json');
-  if (!response.ok) throw new Error("Cache local não encontrado. Execute o script de build.");
-  
-  const postsLocais = await response.json();
-  const nomesArquivos = [];
-  let contadorSinc = 0;
+  const nomes = [];
 
-  // 🛡️ Preparação do Lote (Batch)
-  for (const post of postsLocais) {
-    const docRef = doc(bibliaRef, post.slug);
-    
-    batch.set(docRef, {
-      ...post,
-      ultimaSincronizacao: new Date().toISOString()
-    });
+  editados.forEach(post => {
+    const docRef = doc(collection(db, "biblia"), post.slug);
+    batch.set(docRef, { ...post, ultimaSincronizacao: new Date().toISOString() });
+    nomes.push(post.path);
+  });
 
-    // Registra o caminho/nome para o relatório do Admin
-    nomesArquivos.push(post.path || post.slug); 
-    contadorSinc++;
-
-    // Limite técnico do Firebase: 500 operações por commit
-    if (contadorSinc >= 499) break; 
-  }
-
-  // 🛡️ Gravação atômica na nuvem
   await batch.commit();
+  await setDoc(metaRef, { data: new Date().toISOString() });
 
-  return {
-    total: postsLocais.length,    // 8323
-    quantidadeSinc: contadorSinc, // Informação 1: Quantidade nesta sessão
-    nomesArquivos: nomesArquivos  // Informação 2: Lista de nomes processados
-  };
+  return { qtd: editados.length, lista: nomes };
 }
