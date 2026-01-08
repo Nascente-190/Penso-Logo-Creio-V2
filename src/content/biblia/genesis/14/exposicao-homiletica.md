@@ -89,3 +89,6 @@ Por fim, olhemos para o verdadeiro Abrão e o verdadeiro Melquisedeque, unidos n
 Que o Senhor nos conceda a graça de, após cada batalha, buscar primeiro a bênção do Rei de Salém e rejeitar firmemente as riquezas de Sodoma, para que o seu Nome, e somente o seu, seja glorificado.
 
 ## **Amém.**
+
+
+## Amém

@@ -9,7 +9,7 @@ import ArtigoBiblico from "./ArtigoBiblico.jsx";
  *
  * Props:
  * - tipo: string (ex.: "mensagem-pastoral", "pregacao-tecnica", "estudo-tematico",
- *         "terminologias-chave", "temas-controversos", "devocional", "oracao")
+ * "terminologias-chave", "temas-controversos", "devocional", "oracao")
  * - titulo: string opcional para o cabeçalho
  * - livro: string (nome do livro bíblico, ex.: "Romanos")
  * - capitulo: number | string (número do capítulo)
@@ -121,11 +121,16 @@ export default function ConteudoDoDia({
     return render(post);
   }
 
-  // renderização padrão agora com o layout de artigo da Home
+  /**
+   * ✅ FATO: Fluxo de dados corrigido. 
+   * Agora passa explicitamente livro e capitulo vindo do objeto 'post'.
+   */
   return (
     <ArtigoBiblico
       tipo={post.tipo}
       titulo={titulo || post.titulo}
+      livro={post.livro}
+      capitulo={post.capitulo}
       imagemHero={post.imageUrl || post.imagem || null}
       conteudoHtml={post.html}
     />

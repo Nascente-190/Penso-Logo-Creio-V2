@@ -42,6 +42,6 @@ Habita-me, Senhor, nessa tensão santa: coragem para a batalha do resgate, e dis
 
 Que assim seja.
 
-Amém.
+## Amém.
 
 > "Levantei minha mão ao Senhor, o Deus Altíssimo, o Possuidor dos céus e da terra, jurando que desde um fio até à correia de um sapato, não tomarei coisa alguma de tudo o que é teu; para que não digas: Eu enriqueci a Abrão." (Gênesis 14:22-23)

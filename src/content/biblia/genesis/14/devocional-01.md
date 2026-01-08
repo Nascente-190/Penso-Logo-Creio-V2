@@ -69,3 +69,5 @@ Em nome de Jesus, o verdadeiro Rei de Salém.
 Amém.
 
 > "Bendito seja Abrão pelo Deus Altíssimo, que possui os céus e a terra; e bendito seja o Deus Altíssimo, que entregou os teus adversários nas tuas mãos." (Gênesis 14:19-20)
+
+## Amém

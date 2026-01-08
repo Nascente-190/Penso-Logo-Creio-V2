@@ -59,3 +59,6 @@ Que em cada batalha que enfrentarmos, em cada resgate que empreendermos, nossa p
 Oremos. Deus Altíssimo, Possuidor dos céus e da terra, diante de Ti reconhecemos nossa pequenez e nossa total dependência. Agradecemos porque Tu és o Deus que ouve o clamor dos cativos e levanta libertadores. Dá-nos, Senhor, a coragem de Abrão para agir quando nossos irmãos estiverem em cativeiro. Dá-nos a sabedoria para discernir entre a bênção que vem de Ti e as ofertas contaminadas do mundo. Ajuda-nos a rejeitar tudo o que possa manchar o testemunho do Teu nome em nossas vidas. E acima de tudo, conduz-nos ao encontro com Jesus, nosso Melquisedeque eterno, para que dEle recebamos o pão e o vinho da Nova Aliança, e a Ele entreguemos o dízimo de toda a nossa vida em adoração. Em nome do Rei de Salém, Jesus Cristo, oramos. Amém.
 
 > "Bendito seja Abrão do Deus Altíssimo, o Possuidor dos céus e da terra; e bendito seja o Deus Altíssimo, que entregou os teus adversários nas tuas mãos." (Gênesis 14:19-20)
+
+
+## Amém
