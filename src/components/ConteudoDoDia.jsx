@@ -122,12 +122,14 @@ export default function ConteudoDoDia({
   }
 
   /**
-   * ✅ FATO: Fluxo de dados corrigido. 
-   * Agora passa explicitamente livro e capitulo vindo do objeto 'post'.
+   * ✅ FATO: Fluxo de dados corrigido e atualizado v32.4. 
+   * Agora passa explicitamente os metadados (data e readTime) extraídos do post local ou Firebase.
    */
   return (
     <ArtigoBiblico
       tipo={post.tipo}
+      data={post.data}           // ✨ Injetado: Data original do frontmatter/db
+      readTime={post.readTime}   // ✨ Injetado: Tempo de leitura calculado
       titulo={titulo || post.titulo}
       livro={post.livro}
       capitulo={post.capitulo}

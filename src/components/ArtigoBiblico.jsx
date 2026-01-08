@@ -20,8 +20,21 @@ export default function ArtigoBiblico({
   capitulo,    // 📖 Fato: Capítulo (ex: 14)
   imagemHero,
   conteudoHtml,
+  data,        // ✨ Novo Fato: Data da publicação
+  readTime,    // ✨ Novo Fato: Tempo de leitura
 }) {
   const navigate = useNavigate();
+
+  /**
+   * 🛡️ LÓGICA DE FORMATAÇÃO:
+   * Converte "mensagem-pastoral" para "Mensagem Pastoral"
+   */
+  const tipoFormatado = tipo
+    ? tipo
+        .split('-')
+        .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
+        .join(' ')
+    : null;
 
   /**
    * 🛡️ PROCESSAMENTO + SANITIZAÇÃO:
@@ -99,6 +112,21 @@ export default function ArtigoBiblico({
         >
           {titulo}
         </h1>
+
+        {/* ✨ METADADOS PREMIUM (Tipo • Data • Tempo) */}
+        <div style={{
+          color: "#9CA3AF",
+          fontFamily: "'Inter', sans-serif",
+          fontSize: "0.95rem",
+          marginTop: "0.8rem",
+          letterSpacing: "0.5px"
+        }}>
+          {tipoFormatado && <span>{tipoFormatado}</span>}
+          {tipoFormatado && (data || readTime) && <span> • </span>}
+          {data && <span>{data}</span>}
+          {data && readTime && <span> • </span>}
+          {readTime && <span>{readTime}</span>}
+        </div>
       </div>
 
       {/* TEMPLATE DE PERGAMINHO (Fundo Claro) */}
