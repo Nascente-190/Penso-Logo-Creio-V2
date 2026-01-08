@@ -1,5 +1,5 @@
 // src/pages/Post.jsx
-// Versão v32.3 — Homologada: Endereço Bíblico + Pergaminho + Estética Dourada + Botão Elegante
+// Versão v32.4 — Homologada: Tipo de Conteúdo + Endereço Bíblico + Pergaminho + Estética Dourada
 
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
@@ -87,6 +87,14 @@ export default function Post() {
   if (estado === "carregando") return <Loading />;
   if (estado === "nao-encontrado") return <div className="no-post">Postagem não encontrada.</div>;
 
+  // ✨ FATO: Formatação do Tipo de Conteúdo (Kebab-case para Title Case)
+  const tipoFormatado = post.tipo
+    ? post.tipo
+        .split('-')
+        .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
+        .join(' ')
+    : null;
+
   const imagemHero = post.imageUrl || post.imagem || null;
   // Fallback entre fullContent (Firebase) e html (Local)
   const conteudoCru = post.fullContent || post.html || ""; 
@@ -116,7 +124,12 @@ export default function Post() {
             </h2>
           )}
           <h1 className="post-title-main">{post.titulo}</h1>
-          <div className="post-meta-data">{post.data} • {post.readTime}</div>
+          
+          {/* ✨ METADADOS ATUALIZADOS: Tipo • Data • Tempo */}
+          <div className="post-meta-data">
+            {tipoFormatado && <>{tipoFormatado} • </>}
+            {post.data} • {post.readTime}
+          </div>
         </div>
       </section>
 

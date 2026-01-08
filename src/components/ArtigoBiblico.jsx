@@ -1,5 +1,5 @@
 // src/components/ArtigoBiblico.jsx
-// Versão v22.4 — Snapshot Seguro + Botão Elegante + Endereço Bíblico Único
+// Versão v28.0 — Snapshot Seguro + Metadados Premium + Endereço Bíblico Único
 
 import React from "react";
 import { useNavigate } from "react-router-dom";
@@ -15,14 +15,27 @@ const removerH1Duplicado = (html) => {
 };
 
 export default function ArtigoBiblico({
-  tipo, // Recebido para lógica interna, mas ignorado no header para evitar redundância
+  tipo, 
   titulo,
   livro,       // 📖 Fato: Livro (ex: Gênesis)
   capitulo,    // 📖 Fato: Capítulo (ex: 14)
   imagemHero,
   conteudoHtml,
+  data,        // ✨ Novo Fato: Data da publicação
+  readTime,    // ✨ Novo Fato: Tempo de leitura
 }) {
   const navigate = useNavigate();
+
+  /**
+   * 🛡️ LÓGICA DE FORMATAÇÃO:
+   * Converte "mensagem-pastoral" para "Mensagem Pastoral"
+   */
+  const tipoFormatado = tipo
+    ? tipo
+        .split('-')
+        .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
+        .join(' ')
+    : null;
 
   /**
    * 🛡️ PROCESSAMENTO + SANITIZAÇÃO:
@@ -97,6 +110,21 @@ export default function ArtigoBiblico({
         >
           {titulo}
         </h1>
+
+        {/* ✨ METADADOS PREMIUM (Tipo • Data • Tempo) */}
+        <div style={{
+          color: "#9CA3AF",
+          fontFamily: "'Inter', sans-serif",
+          fontSize: "0.95rem",
+          marginTop: "0.8rem",
+          letterSpacing: "0.5px"
+        }}>
+          {tipoFormatado && <span>{tipoFormatado}</span>}
+          {tipoFormatado && (data || readTime) && <span> • </span>}
+          {data && <span>{data}</span>}
+          {data && readTime && <span> • </span>}
+          {readTime && <span>{readTime}</span>}
+        </div>
       </div>
 
       {/* TEMPLATE DE PERGAMINHO (Fundo Claro) */}
@@ -137,7 +165,7 @@ export default function ArtigoBiblico({
             .artigo-biblico-headings p {
               color: #0A0A0A !important; 
               font-family: 'Inter', sans-serif;
-              font-size: 1.00rem !important; /* Fato: Fonte diminuída para elegância editorial */
+              font-size: 1.00rem !important; 
               line-height: 1.7;
               text-align: justify !important;
               margin-bottom: 1.5rem !important;
@@ -159,7 +187,7 @@ export default function ArtigoBiblico({
         />
       </div>
 
-      {/* ✨ NAVEGAÇÃO PADRONIZADA (Botão Elegante aprovado em print) */}
+      {/* ✨ NAVEGAÇÃO PADRONIZADA */}
       <div style={{ textAlign: "center", marginTop: "3rem", paddingBottom: "4rem" }}>
         <button onClick={() => navigate(-1)} className="btn-back-library">
           ← Voltar
