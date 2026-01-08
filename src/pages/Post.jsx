@@ -1,5 +1,5 @@
 // src/pages/Post.jsx
-// Versão v32.0 — Homologada: Endereço Bíblico + Pergaminho + Estética Dourada
+// Versão v32.3 — Homologada: Endereço Bíblico + Pergaminho + Estética Dourada + Botão Elegante
 
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
@@ -10,7 +10,7 @@ import { markdownToHtml } from "../utils/markdownProcessor.js";
 import { getFirebaseDB } from "../firebase/config";
 import Loading from "../components/Loading";
 
-// Loader-local LAZY
+// Loader-local LAZY para performance
 async function carregarLoaderLocal() {
   const { loadSinglePost } = await import("../utils/loadSinglePost.js");
   return loadSinglePost;
@@ -23,6 +23,7 @@ export default function Post() {
   const [post, setPost] = useState(null);
   const [estado, setEstado] = useState("carregando");
 
+  // Garante que a página inicie no topo
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [slug]);
@@ -34,7 +35,7 @@ export default function Post() {
       setEstado("carregando");
       setPost(null);
 
-      // 1) CONTEÚDO LOCAL
+      // 1) CONTEÚDO LOCAL (MD Files)
       try {
         const loadSinglePost = await carregarLoaderLocal();
         const local = await loadSinglePost(slug);
@@ -47,7 +48,7 @@ export default function Post() {
         console.error("Erro ao carregar post local:", err);
       }
 
-      // 2) CONTEÚDO FIREBASE
+      // 2) CONTEÚDO FIREBASE (Backup/Nuvem)
       try {
         const db = await getFirebaseDB();
         const { doc, getDoc } = await import("firebase/firestore");
@@ -76,7 +77,7 @@ export default function Post() {
     return () => { ativo = false; };
   }, [slug]);
 
-  // 🛡️ Remove H1 redundante do corpo para não repetir o título da página
+  // 🛡️ FATO: Remove H1 redundante do corpo para não repetir o título da página
   const removerH1Duplicado = (html) => {
     if (!html) return html;
     const regex = /<h1[^>]*>.*?<\/h1>/i;
@@ -87,16 +88,18 @@ export default function Post() {
   if (estado === "nao-encontrado") return <div className="no-post">Postagem não encontrada.</div>;
 
   const imagemHero = post.imageUrl || post.imagem || null;
-  const conteudoProcessado = removerH1Duplicado(post.fullContent);
+  // Fallback entre fullContent (Firebase) e html (Local)
+  const conteudoCru = post.fullContent || post.html || ""; 
+  const conteudoProcessado = removerH1Duplicado(conteudoCru);
   const conteudoFinal = conteudoProcessado ? DOMPurify.sanitize(conteudoProcessado) : "";
 
-  // 📖 Formatação do Endereço Bíblico (Ex: Genesis 09)
+  // 📖 FATO: Formatação do Endereço Bíblico (Ex: Genesis 09)
   const nomeLivro = post.livro ? post.livro.charAt(0).toUpperCase() + post.livro.slice(1) : "";
   const enderecoBiblico = nomeLivro && post.capitulo ? `${nomeLivro} ${post.capitulo}` : "";
 
   return (
     <main className="post-page-main">
-      {/* === CABEÇALHO HERO === */}
+      {/* === CABEÇALHO HERO - Imagem Inteira (Contain) === */}
       <section className="post-header-section-bg">
         {imagemHero && (
           <div className="post-hero-container">
@@ -106,7 +109,7 @@ export default function Post() {
         )}
 
         <div className="post-header-content">
-          {/* 📖 ENDEREÇO BÍBLICO (Dourado e Itálico) */}
+          {/* 📖 ENDEREÇO BÍBLICO (Dourado e Itálico conforme v32.0) */}
           {enderecoBiblico && (
             <h2 className="post-biblical-address">
               {enderecoBiblico}
@@ -126,6 +129,7 @@ export default function Post() {
           />
         </div>
 
+        {/* ✨ FATO: Navegação de Retorno Padronizada e Elegante conforme aprovado em print */}
         <div className="post-navigation-back">
            <button onClick={() => navigate(-1)} className="btn-back-library">
              ← Voltar

@@ -1,4 +1,6 @@
 // src/pages/EscadariaDoConhecimento.jsx
+// Versão v23.9 — Homologada: Remoção de redundância e manutenção integral da estrutura triple
+
 import React from "react";
 import EditorialLayout from "../layouts/EditorialLayout.jsx";
 import IndiceBiblico from "../components/IndiceBiblico.jsx";
@@ -19,6 +21,7 @@ export default function EscadariaDoConhecimento() {
   return (
     <EditorialLayout
       titulo="Escadaria do Conhecimento"
+      // 🛡️ INTERFACE: Índice Bíblico para navegação por capítulos
       indice={<IndiceBiblico onSelecionarCapitulo={selecionarCapitulo} />}
     >
       {/* SEM CAPÍTULO SELECIONADO → CONTEÚDO DO DIA */}
@@ -41,32 +44,28 @@ export default function EscadariaDoConhecimento() {
 
       {/* COM CAPÍTULO SELECIONADO → CONTEÚDO DO LIVRO */}
       {capitulo && (
-        <>
-          <EditorialSwapTriple
-            principal={{
-              tipo: "estudo-tematico",
-              titulo: "Estudo Temático Geral",
-            }}
-            lateral1={{
-              tipo: "terminologias-chave",
-              titulo: "Terminologias-Chave",
-            }}
-            lateral2={{
-              tipo: "temas-controversos",
-              titulo: "Temas Controversos",
-            }}
-            livro={livro}
-            capitulo={capitulo}
-          />
-
-          <button
-            onClick={limparSelecao}
-            className="mt-12 text-sm text-[#D4AF37] underline opacity-80 hover:opacity-100"
-          >
-            Voltar para o Conteúdo do Dia
-          </button>
-        </>
+        <EditorialSwapTriple
+          principal={{
+            tipo: "estudo-tematico",
+            titulo: "Estudo Temático Geral",
+          }}
+          lateral1={{
+            tipo: "terminologias-chave",
+            titulo: "Terminologias-Chave",
+          }}
+          lateral2={{
+            tipo: "temas-controversos",
+            titulo: "Temas Controversos",
+          }}
+          livro={livro}
+          capitulo={capitulo}
+        />
       )}
+
+      {/* 🛡️ FATO: O botão manual "Voltar para o Conteúdo do Dia" foi removido. 
+          A navegação elegante (btn-back-library) agora é provida nativamente 
+          pelos componentes internos, eliminando a duplicidade visual e 
+          preservando a elegância do EditorialLayout. */}
     </EditorialLayout>
   );
 }

@@ -51,14 +51,9 @@ export default function CaminhoDasEscrituras() {
         <EditorialSwap principal={mensagemPastoral} alternativo={pregacaoTecnica} />
       </div>
 
-      {capitulo && (
-        <button
-          onClick={limparSelecao}
-          className="mt-12 text-sm text-[#D4AF37] underline opacity-80 hover:opacity-100"
-        >
-          Voltar para o Conteúdo do Dia
-        </button>
-      )}
+      {/* 🛡️ FATO: O botão simples manual "Voltar para o Conteúdo do Dia" foi removido. 
+          A navegação elegante agora é provida nativamente pelo componente ArtigoBiblico,
+          mantendo a integridade visual e funcional da página. */}
     </EditorialLayout>
   );
 }

@@ -58,14 +58,8 @@ export default function DevocionalDiaria() {
         />
       </div>
 
-      {capitulo && (
-        <button
-          onClick={limparSelecao}
-          className="mt-12 text-sm text-[#D4AF37] underline opacity-80 hover:opacity-100"
-        >
-          Voltar para a Visão Geral
-        </button>
-      )}
+      {/* 🛡️ FATO: O botão simples manual foi removido. 
+          A navegação elegante agora é provida nativamente pelo ArtigoBiblico. */}
     </EditorialLayout>
   );
 }

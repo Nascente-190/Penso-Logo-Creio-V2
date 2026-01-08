@@ -14,6 +14,10 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
   const imagem = post.imagem || post.imageUrl || null;
   const conteudoHtml = post.conteudoHtml || post.html || "";
 
+  /**
+   * 🛡️ FATO: Processamento de Excerpt Rico
+   * Remove H1 duplicado e trunca o HTML para a vitrine
+   */
   const gerarExcerptRico = (html) => {
     if (!html) return "";
     const tempDiv = document.createElement('div');
@@ -30,6 +34,10 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
 
   const excerptFinal = gerarExcerptRico(conteudoHtml);
 
+  /**
+   * ✨ LÓGICA DO FAROLZINHO:
+   * Captura as coordenadas do mouse para o efeito de iluminação dinâmica
+   */
   const handleMouseMove = (e) => {
     const card = e.currentTarget;
     const rect = card.getBoundingClientRect();
@@ -47,27 +55,57 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           animation: slideInUp 0.8s ease-out both; overflow: hidden;
           position: relative; cursor: pointer; transition: all 0.35s ease-out;
         }
-        .article-category {
-          font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 800;
-          color: #D4AF37; letter-spacing: 0.2rem; margin-bottom: 0.8rem;
-          display: block; text-transform: uppercase;
+
+        /* ✨ O EFEITO FAROLZINHO (SPOTLIGHT) - ALTA INTENSIDADE E FOCO */
+        .article-card::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: radial-gradient(
+            350px circle at var(--mouse-x) var(--mouse-y), 
+            rgba(212, 175, 55, 0.35), 
+            transparent 80%
+          );
+          z-index: 3;
+          pointer-events: none;
+          opacity: 0;
+          transition: opacity 0.4s ease;
         }
-        .article-card:hover { box-shadow: 0 0 22px rgba(212,175,55,0.35); transform: translateY(-3px); }
+
+        .article-card:hover::before {
+          opacity: 1;
+        }
+
+        .article-card:hover { 
+          box-shadow: 0 0 40px rgba(212,175,55,0.3); 
+          transform: translateY(-5px); 
+          border-color: rgba(212,175,55,0.8);
+        }
         
-        /* 🖼️ Fato: Imagem inteira (contain) com fundo preto para preencher espaços */
+        /* 🖼️ Fato: Imagem inteira (contain) preservada */
         .article-card img { 
           width: 100%; 
           display: block; 
           object-fit: contain !important; 
           background: #000;
+          position: relative;
+          z-index: 2;
         }
         
         .image-top { max-height: 400px; }
-        .article-content { padding: 2rem; }
+        .article-content { padding: 2rem; position: relative; z-index: 4; }
+        
+        .article-category {
+          font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 800;
+          color: #D4AF37; letter-spacing: 0.2rem; margin-bottom: 0.8rem;
+          display: block; text-transform: uppercase;
+        }
+
         .article-title {
           font-family: 'Playfair Display', serif; font-size: 2rem;
           color: #fff; margin-bottom: 0.8rem; line-height: 1.2;
         }
+
         .article-meta { display: flex; gap: 1rem; font-size: 0.85rem; color: #aaa; margin-bottom: 1.2rem; }
         
         .article-excerpt-rico h2, .article-excerpt-rico h3 {
@@ -75,7 +113,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           font-size: 1.15rem; margin: 0.8rem 0 0.4rem; font-weight: 600;
         }
         
-        /* ✍️ Fato: Fonte diminuída para elegância */
+        /* ✍️ Fato: Fonte refinada */
         .article-excerpt-rico p { 
           font-size: 0.95rem; 
           line-height: 1.6; 
@@ -87,14 +125,24 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           margin-top: 1.5rem; display: flex; justify-content: space-between;
           align-items: center; border-top: 1px solid rgba(212,175,55,0.2); padding-top: 1rem;
         }
+
         .article-button {
           font-size: 0.8rem; padding: 0.5rem 1.2rem; border-radius: 0.4rem;
           background: transparent; color: #D4AF37; border: 1px solid rgba(212,175,55,0.5);
           transition: all 0.3s ease;
         }
+
+        .article-button:hover {
+          background: #D4AF37;
+          color: #000;
+        }
       `}</style>
 
-      <article className="article-card" style={{ animationDelay: `${delay}s` }} onMouseMove={handleMouseMove}>
+      <article 
+        className="article-card" 
+        style={{ animationDelay: `${delay}s` }} 
+        onMouseMove={handleMouseMove}
+      >
         {imagem && <img src={imagem} alt={titulo} className="image-top" loading="lazy" />}
 
         <div className="article-content">

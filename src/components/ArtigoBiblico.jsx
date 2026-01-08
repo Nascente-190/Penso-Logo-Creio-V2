@@ -1,7 +1,8 @@
 // src/components/ArtigoBiblico.jsx
-// Versão v22.3 — Snapshot Seguro + H1 removido + Playfair Display + Endereço Bíblico Único
+// Versão v22.4 — Snapshot Seguro + Botão Elegante + Endereço Bíblico Único
 
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import DOMPurify from "dompurify";
 
 /**
@@ -14,22 +15,24 @@ const removerH1Duplicado = (html) => {
 };
 
 export default function ArtigoBiblico({
-  tipo, // Fato: Recebido mas ignorado na renderização para evitar repetição do tipo
+  tipo, // Recebido para lógica interna, mas ignorado no header para evitar redundância
   titulo,
-  livro,       // 📖 Fato: Novo dado - Livro (ex: Gênesis)
-  capitulo,    // 📖 Fato: Novo dado - Capítulo (ex: 14)
+  livro,       // 📖 Fato: Livro (ex: Gênesis)
+  capitulo,    // 📖 Fato: Capítulo (ex: 14)
   imagemHero,
   conteudoHtml,
 }) {
+  const navigate = useNavigate();
+
   /**
    * 🛡️ PROCESSAMENTO + SANITIZAÇÃO:
-   * 1. Remove H1 duplicado vindo do Markdown para evitar repetição no pergaminho
-   * 2. Sanitiza HTML para segurança máxima
+   * 1. Remove H1 duplicado vindo do Markdown
+   * 2. Sanitiza HTML para segurança máxima (XSS)
    */
   const htmlProcessado = removerH1Duplicado(conteudoHtml);
   const htmlSeguro = htmlProcessado ? DOMPurify.sanitize(htmlProcessado) : "";
 
-  // 📖 Fato: Formata o endereço bíblico apenas se ambos os dados existirem
+  // 📖 Fato: Formata o endereço bíblico (ex: Gênesis 14)
   const nomeLivro = livro ? livro.charAt(0).toUpperCase() + livro.slice(1) : "";
   const enderecoBiblico = nomeLivro && capitulo ? `${nomeLivro} ${capitulo}` : "";
 
@@ -43,7 +46,7 @@ export default function ArtigoBiblico({
             marginBottom: "1.5rem",
             display: "flex",
             justifyContent: "center",
-            backgroundColor: "#000", /* Fundo preto para as bordas da imagem inteira */
+            backgroundColor: "#000",
             borderRadius: "0.5rem",
             overflow: "hidden"
           }}
@@ -69,12 +72,12 @@ export default function ArtigoBiblico({
           textAlign: "center",
         }}
       >
-        {/* 📖 ENDEREÇO BÍBLICO (Inclusão Homologada) */}
+        {/* 📖 ENDEREÇO BÍBLICO (Dourado e Itálico conforme homologação) */}
         {enderecoBiblico && (
           <h2 style={{
             fontFamily: "'Playfair Display', serif",
             fontSize: "1.8rem",
-            color: "#D4AF37", /* Dourado da Vitrine */
+            color: "#D4AF37",
             fontWeight: "700",
             fontStyle: "italic",
             marginBottom: "0.5rem"
@@ -113,12 +116,8 @@ export default function ArtigoBiblico({
       >
         <style>
           {`
-            /* 🛡️ FATO: Oculta H1 interno do Markdown (redundância) */
-            .artigo-biblico-headings h1 {
-              display: none !important;
-            }
+            .artigo-biblico-headings h1 { display: none !important; }
 
-            /* ✅ H2/H3 DOURADOS - A "Beleza" Restaurada */
             .artigo-biblico-headings h2,
             .artigo-biblico-headings h3 {
               color: #D4AF37 !important;
@@ -135,11 +134,10 @@ export default function ArtigoBiblico({
             .artigo-biblico-headings h2 { font-size: 1.6rem !important; }
             .artigo-biblico-headings h3 { font-size: 1.3rem !important; }
 
-            /* ✅ TEXTO DO CORPO - Fato: Fonte reduzida para 1rem */
             .artigo-biblico-headings p {
               color: #0A0A0A !important; 
               font-family: 'Inter', sans-serif;
-              font-size: 1.00rem !important;
+              font-size: 1.00rem !important; /* Fato: Fonte diminuída para elegância editorial */
               line-height: 1.7;
               text-align: justify !important;
               margin-bottom: 1.5rem !important;
@@ -159,6 +157,13 @@ export default function ArtigoBiblico({
           className="artigo-biblico-headings"
           dangerouslySetInnerHTML={{ __html: htmlSeguro }}
         />
+      </div>
+
+      {/* ✨ NAVEGAÇÃO PADRONIZADA (Botão Elegante aprovado em print) */}
+      <div style={{ textAlign: "center", marginTop: "3rem", paddingBottom: "4rem" }}>
+        <button onClick={() => navigate(-1)} className="btn-back-library">
+          ← Voltar
+        </button>
       </div>
     </>
   );
