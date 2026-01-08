@@ -1,5 +1,4 @@
-// src/components/ArtigoBiblico.jsx
-// Versão v22.4 — Snapshot Seguro + Botão Elegante + Endereço Bíblico Único
+// Versão v28.0 — Snapshot Estável + Exibição de Tipo de Conteúdo Integrada
 
 import React from "react";
 import { useNavigate } from "react-router-dom";
@@ -15,7 +14,7 @@ const removerH1Duplicado = (html) => {
 };
 
 export default function ArtigoBiblico({
-  tipo, // Recebido para lógica interna, mas ignorado no header para evitar redundância
+  tipo,        // Recebido para exibição no topo do pergaminho
   titulo,
   livro,       // 📖 Fato: Livro (ex: Gênesis)
   capitulo,    // 📖 Fato: Capítulo (ex: 14)
@@ -35,6 +34,9 @@ export default function ArtigoBiblico({
   // 📖 Fato: Formata o endereço bíblico (ex: Gênesis 14)
   const nomeLivro = livro ? livro.charAt(0).toUpperCase() + livro.slice(1) : "";
   const enderecoBiblico = nomeLivro && capitulo ? `${nomeLivro} ${capitulo}` : "";
+
+  // Formata o tipo de conteúdo (ex: "mensagem-pastoral" -> "MENSAGEM PASTORAL")
+  const labelTipo = tipo ? tipo.replace(/-/g, " ").toUpperCase() : "";
 
   return (
     <>
@@ -137,7 +139,7 @@ export default function ArtigoBiblico({
             .artigo-biblico-headings p {
               color: #0A0A0A !important; 
               font-family: 'Inter', sans-serif;
-              font-size: 1.00rem !important; /* Fato: Fonte diminuída para elegância editorial */
+              font-size: 1.00rem !important;
               line-height: 1.7;
               text-align: justify !important;
               margin-bottom: 1.5rem !important;
@@ -153,13 +155,32 @@ export default function ArtigoBiblico({
           `}
         </style>
 
+        {/* 🏷️ TAG DO TIPO DE CONTEÚDO (Selo editorial no topo do pergaminho) */}
+        {labelTipo && (
+          <div style={{
+            textAlign: "center",
+            marginBottom: "2rem",
+            fontFamily: "'Inter', sans-serif",
+            fontSize: "0.75rem",
+            fontWeight: "800",
+            letterSpacing: "3px",
+            color: "#D4AF37",
+            borderBottom: "1px solid rgba(212, 175, 55, 0.2)",
+            display: "inline-block",
+            width: "100%",
+            paddingBottom: "0.5rem"
+          }}>
+            {labelTipo}
+          </div>
+        )}
+
         <div
           className="artigo-biblico-headings"
           dangerouslySetInnerHTML={{ __html: htmlSeguro }}
         />
       </div>
 
-      {/* ✨ NAVEGAÇÃO PADRONIZADA (Botão Elegante aprovado em print) */}
+      {/* ✨ NAVEGAÇÃO PADRONIZADA */}
       <div style={{ textAlign: "center", marginTop: "3rem", paddingBottom: "4rem" }}>
         <button onClick={() => navigate(-1)} className="btn-back-library">
           ← Voltar

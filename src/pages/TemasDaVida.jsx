@@ -193,7 +193,7 @@ export default function TemasDaVida() {
               onClick={() => setTipoSelecionado("devocional")}
               style={{
                 fontFamily: "'Playfair Display', serif",
-                fontSize: "1.2rem",
+                fontSize: "1.5rem",
                 color: tipoSelecionado === "devocional" ? "#D4AF37" : "#718096",
                 background: "none",
                 border: "none",
@@ -213,7 +213,7 @@ export default function TemasDaVida() {
               onClick={() => setTipoSelecionado("oracao")}
               style={{
                 fontFamily: "'Playfair Display', serif",
-                fontSize: "1.2rem",
+                fontSize: "1.5rem",
                 color: tipoSelecionado === "oracao" ? "#D4AF37" : "#718096",
                 background: "none",
                 border: "none",
