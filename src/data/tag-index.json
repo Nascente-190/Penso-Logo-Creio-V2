@@ -43,6 +43,70 @@
     {
       "path": "genesis/14/temas-controversos.md",
       "slug": "genesis-14-temas-controversos"
+    },
+    {
+      "path": "genesis/14/terminologias.md",
+      "slug": "genesis-14-terminologias-chave"
+    },
+    {
+      "path": "genesis/15/estudo-tematico.md",
+      "slug": "genesis-15-estudo-tematico"
+    },
+    {
+      "path": "genesis/15/temas-controversos.md",
+      "slug": "genesis-15-temas-controversos"
+    },
+    {
+      "path": "genesis/15/terminologias.md",
+      "slug": "genesis-15-terminologias-chave"
+    },
+    {
+      "path": "genesis/16/estudo-tematico.md",
+      "slug": "genesis-16-estudo-tematico"
+    },
+    {
+      "path": "genesis/16/temas-controversos.md",
+      "slug": "genesis-16-temas-controversos"
+    },
+    {
+      "path": "genesis/16/terminologias.md",
+      "slug": "genesis-16-terminologias-chave"
+    },
+    {
+      "path": "genesis/17/estudo-tematico.md",
+      "slug": "genesis-17-estudo-tematico"
+    },
+    {
+      "path": "genesis/17/temas-controversos.md",
+      "slug": "genesis-17-temas-controversos"
+    },
+    {
+      "path": "genesis/17/terminologias.md",
+      "slug": "genesis-17-terminologias-chave"
+    },
+    {
+      "path": "genesis/18/estudo-tematico.md",
+      "slug": "genesis-18-estudo-tematico"
+    },
+    {
+      "path": "genesis/18/temas-controversos.md",
+      "slug": "genesis-18-temas-controversos"
+    },
+    {
+      "path": "genesis/18/terminologias.md",
+      "slug": "genesis-18-terminologias-chave"
+    },
+    {
+      "path": "genesis/19/estudo-tematico.md",
+      "slug": "genesis-19-estudo-tematico"
+    },
+    {
+      "path": "genesis/19/temas-controversos.md",
+      "slug": "genesis-19-temas-controversos"
+    },
+    {
+      "path": "genesis/19/terminologias.md",
+      "slug": "genesis-19-terminologias-chave"
     }
   ],
   "alianca": [
@@ -67,6 +131,10 @@
     {
       "path": "genesis/08/exposicao-homiletica.md",
       "slug": "genesis-08-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/18/mensagem-pastoral.md",
+      "slug": "genesis-18-mensagem-pastoral"
     }
   ],
   "ansiedade": [
@@ -171,10 +239,6 @@
     {
       "path": "genesis/14/oracao.md",
       "slug": "genesis-14-oracao"
-    },
-    {
-      "path": "genesis/14/terminologias.md",
-      "slug": "genesis-14-terminologias-chave"
     }
   ],
   "confissao": [
@@ -275,6 +339,54 @@
     {
       "path": "genesis/12/oracao.md",
       "slug": "genesis-12-oracao"
+    },
+    {
+      "path": "genesis/15/devocional-01.md",
+      "slug": "genesis-15-devocional"
+    },
+    {
+      "path": "genesis/15/exposicao-homiletica.md",
+      "slug": "genesis-15-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/15/mensagem-pastoral.md",
+      "slug": "genesis-15-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/15/oracao.md",
+      "slug": "genesis-15-oracao"
+    },
+    {
+      "path": "genesis/17/devocional-01.md",
+      "slug": "genesis-17-devocional"
+    },
+    {
+      "path": "genesis/17/exposicao-homiletica.md",
+      "slug": "genesis-17-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/17/mensagem-pastoral.md",
+      "slug": "genesis-17-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/17/oracao.md",
+      "slug": "genesis-17-oracao"
+    },
+    {
+      "path": "genesis/18/devocional-01.md",
+      "slug": "genesis-18-devocional"
+    },
+    {
+      "path": "genesis/18/exposicao-homiletica.md",
+      "slug": "genesis-18-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/18/mensagem-pastoral.md",
+      "slug": "genesis-18-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/18/oracao.md",
+      "slug": "genesis-18-oracao"
     },
     {
       "path": "romanos/01/devocional-01.md",
@@ -483,8 +595,80 @@
       "slug": "genesis-14-oracao"
     },
     {
-      "path": "genesis/14/terminologias.md",
-      "slug": "genesis-14-terminologias-chave"
+      "path": "genesis/15/devocional-01.md",
+      "slug": "genesis-15-devocional"
+    },
+    {
+      "path": "genesis/15/exposicao-homiletica.md",
+      "slug": "genesis-15-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/15/mensagem-pastoral.md",
+      "slug": "genesis-15-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/15/oracao.md",
+      "slug": "genesis-15-oracao"
+    },
+    {
+      "path": "genesis/16/devocional-01.md",
+      "slug": "genesis-16-devocional"
+    },
+    {
+      "path": "genesis/16/exposicao-homiletica.md",
+      "slug": "genesis-16-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/16/mensagem-pastoral.md",
+      "slug": "genesis-16-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/16/oracao.md",
+      "slug": "genesis-16-oracao"
+    },
+    {
+      "path": "genesis/17/devocional-01.md",
+      "slug": "genesis-17-devocional"
+    },
+    {
+      "path": "genesis/17/exposicao-homiletica.md",
+      "slug": "genesis-17-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/17/mensagem-pastoral.md",
+      "slug": "genesis-17-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/17/oracao.md",
+      "slug": "genesis-17-oracao"
+    },
+    {
+      "path": "genesis/18/devocional-01.md",
+      "slug": "genesis-18-devocional"
+    },
+    {
+      "path": "genesis/18/exposicao-homiletica.md",
+      "slug": "genesis-18-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/18/mensagem-pastoral.md",
+      "slug": "genesis-18-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/18/oracao.md",
+      "slug": "genesis-18-oracao"
+    },
+    {
+      "path": "genesis/19/exposicao-homiletica.md",
+      "slug": "genesis-19-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/19/mensagem-pastoral.md",
+      "slug": "genesis-19-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/19/oracao.md",
+      "slug": "genesis-19-oracao"
     },
     {
       "path": "romanos/01/devocional-01.md",
@@ -609,6 +793,26 @@
       "slug": "genesis-14-devocional"
     },
     {
+      "path": "genesis/16/devocional-01.md",
+      "slug": "genesis-16-devocional"
+    },
+    {
+      "path": "genesis/16/exposicao-homiletica.md",
+      "slug": "genesis-16-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/16/mensagem-pastoral.md",
+      "slug": "genesis-16-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/16/oracao.md",
+      "slug": "genesis-16-oracao"
+    },
+    {
+      "path": "genesis/19/devocional-01.md",
+      "slug": "genesis-19-devocional"
+    },
+    {
       "path": "romanos/01/mensagem-pastoral.md",
       "slug": "romanos-01-mensagem-pastoral"
     }
@@ -685,6 +889,86 @@
     {
       "path": "genesis/14/devocional-01.md",
       "slug": "genesis-14-devocional"
+    },
+    {
+      "path": "genesis/15/devocional-01.md",
+      "slug": "genesis-15-devocional"
+    },
+    {
+      "path": "genesis/15/exposicao-homiletica.md",
+      "slug": "genesis-15-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/15/mensagem-pastoral.md",
+      "slug": "genesis-15-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/15/oracao.md",
+      "slug": "genesis-15-oracao"
+    },
+    {
+      "path": "genesis/16/devocional-01.md",
+      "slug": "genesis-16-devocional"
+    },
+    {
+      "path": "genesis/16/exposicao-homiletica.md",
+      "slug": "genesis-16-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/16/mensagem-pastoral.md",
+      "slug": "genesis-16-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/16/oracao.md",
+      "slug": "genesis-16-oracao"
+    },
+    {
+      "path": "genesis/17/devocional-01.md",
+      "slug": "genesis-17-devocional"
+    },
+    {
+      "path": "genesis/17/exposicao-homiletica.md",
+      "slug": "genesis-17-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/17/mensagem-pastoral.md",
+      "slug": "genesis-17-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/17/oracao.md",
+      "slug": "genesis-17-oracao"
+    },
+    {
+      "path": "genesis/18/devocional-01.md",
+      "slug": "genesis-18-devocional"
+    },
+    {
+      "path": "genesis/18/exposicao-homiletica.md",
+      "slug": "genesis-18-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/18/mensagem-pastoral.md",
+      "slug": "genesis-18-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/18/oracao.md",
+      "slug": "genesis-18-oracao"
+    },
+    {
+      "path": "genesis/19/devocional-01.md",
+      "slug": "genesis-19-devocional"
+    },
+    {
+      "path": "genesis/19/exposicao-homiletica.md",
+      "slug": "genesis-19-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/19/mensagem-pastoral.md",
+      "slug": "genesis-19-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/19/oracao.md",
+      "slug": "genesis-19-oracao"
     },
     {
       "path": "romanos/01/devocional-01.md",
@@ -881,6 +1165,34 @@
       "slug": "genesis-12-oracao"
     },
     {
+      "path": "genesis/15/devocional-01.md",
+      "slug": "genesis-15-devocional"
+    },
+    {
+      "path": "genesis/18/exposicao-homiletica.md",
+      "slug": "genesis-18-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/18/oracao.md",
+      "slug": "genesis-18-oracao"
+    },
+    {
+      "path": "genesis/19/devocional-01.md",
+      "slug": "genesis-19-devocional"
+    },
+    {
+      "path": "genesis/19/exposicao-homiletica.md",
+      "slug": "genesis-19-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/19/mensagem-pastoral.md",
+      "slug": "genesis-19-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/19/oracao.md",
+      "slug": "genesis-19-oracao"
+    },
+    {
       "path": "romanos/01/devocional-01.md",
       "slug": "romanos-01-devocional"
     },
@@ -1029,6 +1341,26 @@
       "slug": "genesis-13-oracao"
     },
     {
+      "path": "genesis/17/devocional-01.md",
+      "slug": "genesis-17-devocional"
+    },
+    {
+      "path": "genesis/17/exposicao-homiletica.md",
+      "slug": "genesis-17-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/17/mensagem-pastoral.md",
+      "slug": "genesis-17-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/17/oracao.md",
+      "slug": "genesis-17-oracao"
+    },
+    {
+      "path": "genesis/18/devocional-01.md",
+      "slug": "genesis-18-devocional"
+    },
+    {
       "path": "romanos/02/estudo-tematico.md",
       "slug": "romanos-02-estudo-tematico"
     },
@@ -1133,6 +1465,22 @@
     {
       "path": "genesis/03/estudo-tematico.md",
       "slug": "genesis-03-estudo-tematico"
+    },
+    {
+      "path": "genesis/19/devocional-01.md",
+      "slug": "genesis-19-devocional"
+    },
+    {
+      "path": "genesis/19/exposicao-homiletica.md",
+      "slug": "genesis-19-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/19/mensagem-pastoral.md",
+      "slug": "genesis-19-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/19/oracao.md",
+      "slug": "genesis-19-oracao"
     }
   ],
   "solidao": [
@@ -1209,8 +1557,20 @@
       "slug": "genesis-14-oracao"
     },
     {
-      "path": "genesis/14/terminologias.md",
-      "slug": "genesis-14-terminologias-chave"
+      "path": "genesis/16/devocional-01.md",
+      "slug": "genesis-16-devocional"
+    },
+    {
+      "path": "genesis/16/exposicao-homiletica.md",
+      "slug": "genesis-16-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/16/mensagem-pastoral.md",
+      "slug": "genesis-16-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/16/oracao.md",
+      "slug": "genesis-16-oracao"
     },
     {
       "path": "romanos/01/mensagem-pastoral.md",

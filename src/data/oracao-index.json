@@ -187,6 +187,70 @@
     "caminho": "/biblia/genesis/genesis-14-oracao"
   },
   {
+    "titulo": "Oração da Promessa nas Estrelas e do Pacto no Sangue",
+    "slug": "genesis-15-oracao",
+    "tags": [
+      "esperanca",
+      "futuro",
+      "duvida"
+    ],
+    "livro": "genesis",
+    "capitulo": "15",
+    "caminho": "/biblia/genesis/genesis-15-oracao"
+  },
+  {
+    "titulo": "Oração da Escrava Vista: No Deserto dos Nossos Atalhos, o Poço do Deus que Vê",
+    "slug": "genesis-16-oracao",
+    "tags": [
+      "frustracao",
+      "esperanca",
+      "solidao",
+      "futuro"
+    ],
+    "livro": "genesis",
+    "capitulo": "16",
+    "caminho": "/biblia/genesis/genesis-16-oracao"
+  },
+  {
+    "titulo": "Oração da Aliança na Carne: Do Riso da Dúvida à Marca da Identidade Eterna",
+    "slug": "genesis-17-oracao",
+    "tags": [
+      "mudanca",
+      "futuro",
+      "duvida",
+      "esperanca"
+    ],
+    "livro": "genesis",
+    "capitulo": "17",
+    "caminho": "/biblia/genesis/genesis-17-oracao"
+  },
+  {
+    "titulo": "Oração da Tenda Aberta: Entre o Riso da Dúvida e a Súplica pela Cidade",
+    "slug": "genesis-18-oracao",
+    "tags": [
+      "duvida",
+      "esperanca",
+      "medo",
+      "futuro"
+    ],
+    "livro": "genesis",
+    "capitulo": "18",
+    "caminho": "/biblia/genesis/genesis-18-oracao"
+  },
+  {
+    "titulo": "Oração da Fuga Urgente: Entre a Mão que Arranca e o Coração que Olha Para Trás",
+    "slug": "genesis-19-oracao",
+    "tags": [
+      "medo",
+      "separacao",
+      "esperanca",
+      "futuro"
+    ],
+    "livro": "genesis",
+    "capitulo": "19",
+    "caminho": "/biblia/genesis/genesis-19-oracao"
+  },
+  {
     "titulo": "Senhor da Luz que Nunca se Apaga",
     "slug": "romanos-01-oracao",
     "tags": [

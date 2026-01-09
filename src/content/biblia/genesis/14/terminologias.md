@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "25 min de leitura"
 imageUrl: ""
 tema_principal: "Análise linguístico-teológica dos termos hebraicos que estruturam a guerra dos reis, o resgate de Ló, o encontro com Melquisedeque e a integridade de Abraão em Gênesis 14."
-tags: ["batalha", "esperanca", "solidao"]
+tags: [""]
 ---
 
 # TERMINOLOGIAS CHAVES
