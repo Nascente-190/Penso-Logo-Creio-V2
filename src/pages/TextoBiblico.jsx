@@ -8,8 +8,8 @@ const gruposBiblicos = {
   'Pentateuco (Torá)': ['Gênesis', 'Êxodo', 'Levítico', 'Números', 'Deuteronômio'],
   'Livros Históricos': ['Josué', 'Juízes', 'Rute', '1 Samuel', '2 Samuel', '1 Reis', '2 Reis', '1 Crônicas', '2 Crônicas', 'Esdras', 'Neemias', 'Ester'],
   'Livros Poéticos e de Sabedoria': ['Jó', 'Salmos', 'Provérbios', 'Eclesiastes', 'Cânticos'],
-  'Profetas Maiores': ['Isaías', 'Jeremias', 'Lamentações', 'Ezequiel', 'Daniel'],
-  'Profetas Menores': ['Oseias', 'Joel', 'Amós', 'Obadias', 'Jonas', 'Miquéias', 'Naum', 'Habacuque', 'Sofonias', 'Ageu', 'Zacarias', 'Malaquias'],
+  'Profetas Maiores': ['Isaías', 'Jeremias', 'Lamentações de Jeremias', 'Ezequiel', 'Daniel'],
+  'Profetas Menores': ['Oséias', 'Joel', 'Amós', 'Obadias', 'Jonas', 'Miquéias', 'Naum', 'Habacuque', 'Sofonias', 'Ageu', 'Zacarias', 'Malaquias'],
   'Evangelhos': ['Mateus', 'Marcos', 'Lucas', 'João'],
   'História da Igreja Primitiva': ['Atos'],
   'Epístolas Paulinas': ['Romanos', '1 Coríntios', '2 Coríntios', 'Gálatas', 'Efésios', 'Filipenses', 'Colossenses', '1 Tessalonicenses', '2 Tessalonicenses', '1 Timóteo', '2 Timóteo', 'Tito', 'Filemom'],
@@ -853,9 +853,9 @@ export default function TextoBiblico() {
           border-radius: 3rem;
           color: #0a2926;
           font-family: "'Cormorant Garamond', serif";
-          line-height: 1.65;
-          font-size: 1.125rem;
-          backdrop-filter: blur(10px);
+          lineHeight: 1.65;
+          fontSize: 1.125rem;
+          backdropFilter: blur(10px);
           transition: opacity 0.6s ease, transform 0.6s ease;
         }
 
@@ -1096,13 +1096,13 @@ export default function TextoBiblico() {
 
           h2 {
             font-size: 1.8rem !important;
-            letter-spacing: 3px !important;
+            letterSpacing: 3px !important;
           }
 
           .page-content {
             padding: 50px 40px !important;
             font-size: 1.05rem !important;
-            line-height: 1.6 !important;
+            lineHeight: 1.6 !important;
           }
 
           .dropdown-container {
