@@ -228,100 +228,175 @@ export default function TextoBiblico() {
   };
 
   // Conteúdo do capítulo para o flipbook
-  const ConteudoCapitulo = () => (
-    <div style={{
-      lineHeight: '1.65',
-      fontSize: '1.125rem',
-      fontFamily: "'Cormorant Garamond', serif",
-      padding: '40px 0',
-      position: 'relative'
-    }}>
-      <h2 style={{
-        textAlign: 'center',
-        fontFamily: "'Playfair Display', serif",
-        textTransform: 'uppercase',
-        letterSpacing: '4px',
-        color: '#2a9d8f',
-        fontSize: '2.2rem',
-        marginBottom: '60px',
-        fontWeight: '700',
-        textShadow: '0 2px 4px rgba(10, 41, 38, 0.15)',
-        position: 'relative',
-        paddingBottom: '25px'
-      }}>
-        <span style={{
-          position: 'absolute',
-          bottom: 0,
-          left: '30%',
-          right: '30%',
-          height: '2px',
-          background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
-          borderRadius: '1px'
-        }} />
-        {selecao.livro} <span style={{ color: '#40c9a2', fontWeight: '800' }}>{selecao.cap}</span>
-      </h2>
+  const ConteudoCapitulo = () => {
+    const contentRef = useRef(null);
+    const columnsRef = useRef(null);
+    const [showColumnNav, setShowColumnNav] = useState(false);
 
-      <div style={{
-        columnCount: window.innerWidth > 1200 ? 2 : 1,
-        columnGap: '60px',
-        columnFill: 'balance'
-      }}>
+    const scrollToSecondColumn = () => {
+      if (columnsRef.current) {
+        // Pega a posição exata do início das colunas (onde está o primeiro versículo)
+        const columnsRect = columnsRef.current.getBoundingClientRect();
+        const absoluteTop = columnsRect.top + window.pageYOffset;
+
+        // Scroll para o topo das colunas (início do primeiro versículo)
+        // O offset negativo garante que o início da segunda coluna fique visível no topo
+        window.scrollTo({
+          top: absoluteTop - 80, // -80px para dar um espaço do topo da janela
+          behavior: 'smooth'
+        });
+      }
+    };
+
+    return (
+      <div
+        ref={contentRef}
+        style={{
+          lineHeight: '1.65',
+          fontSize: '1.125rem',
+          fontFamily: "'Cormorant Garamond', serif",
+          padding: '40px 0',
+          position: 'relative'
+        }}
+      >
+        <h2 style={{
+          textAlign: 'center',
+          fontFamily: "'Playfair Display', serif",
+          textTransform: 'uppercase',
+          letterSpacing: '4px',
+          color: '#2a9d8f',
+          fontSize: '2.2rem',
+          marginBottom: '60px',
+          fontWeight: '700',
+          textShadow: '0 2px 4px rgba(10, 41, 38, 0.15)',
+          position: 'relative',
+          paddingBottom: '25px'
+        }}>
+          <span style={{
+            position: 'absolute',
+            bottom: 0,
+            left: '30%',
+            right: '30%',
+            height: '2px',
+            background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
+            borderRadius: '1px'
+          }} />
+          {selecao.livro} <span style={{ color: '#40c9a2', fontWeight: '800' }}>{selecao.cap}</span>
+        </h2>
+
+        <div
+          ref={columnsRef}
+          style={{
+            columnCount: window.innerWidth > 1200 ? 2 : 1,
+            columnGap: '60px',
+            columnFill: 'balance',
+            position: 'relative'
+          }}
+          className="bible-columns"
+        >
           {versiculos.map((v, i) => (
-          <p 
-            key={i} 
-            style={{ 
-              marginBottom: '1.25rem',
-              textAlign: 'justify',
-              position: 'relative',
-              breakInside: 'avoid',
-              paddingLeft: i % 10 === 0 ? '22px' : '0',
-              paddingRight: '10px',
-              hyphens: 'auto',
-              fontSize: '1.125rem',
-              lineHeight: '1.65'
+            <p
+              key={i}
+              style={{
+                marginBottom: '1.25rem',
+                textAlign: 'justify',
+                position: 'relative',
+                breakInside: 'avoid',
+                paddingLeft: i % 10 === 0 ? '22px' : '0',
+                paddingRight: '10px',
+                hyphens: 'auto',
+                fontSize: '1.125rem',
+                lineHeight: '1.65'
+              }}
+            >
+              {i % 10 === 0 && (
+                <div style={{
+                  position: 'absolute',
+                  left: 0,
+                  top: '5px',
+                  bottom: '5px',
+                  width: '3px',
+                  background: 'linear-gradient(to bottom, transparent, #40c9a2, #2a9d8f, transparent)',
+                  borderRadius: '1.5px',
+                  opacity: 0.7
+                }} />
+              )}
+              <span style={{
+                color: '#2a9d8f',
+                fontWeight: '800',
+                fontSize: '0.85rem',
+                marginRight: '10px',
+                display: 'inline-block',
+                minWidth: '24px',
+                textAlign: 'center',
+                background: 'rgba(42, 157, 143, 0.08)',
+                padding: '1px 5px',
+                borderRadius: '3px',
+                verticalAlign: 'top',
+                fontFeatureSettings: '"tnum"',
+                fontVariantNumeric: 'tabular-nums'
+              }}>
+                {i + 1}
+              </span>
+              <span style={{
+                display: 'inline-block',
+                width: 'calc(100% - 40px)',
+                verticalAlign: 'top'
+              }}>
+                {v}
+              </span>
+            </p>
+          ))}
+        </div>
+
+        {/* Botão de navegação para segunda coluna - visível apenas em telas grandes */}
+        {window.innerWidth > 1200 && (
+          <button
+            onClick={scrollToSecondColumn}
+            className="column-nav-button"
+            title="Ir para o início da segunda coluna"
+            style={{
+              position: 'absolute',
+              bottom: '20px',
+              left: 'calc(25% - 75px)',
+              background: 'linear-gradient(145deg, rgba(64, 201, 162, 0.95), rgba(42, 157, 143, 0.95))',
+              backdropFilter: 'blur(10px)',
+              border: '1px solid rgba(255, 255, 255, 0.4)',
+              color: '#ffffff',
+              padding: '12px 24px',
+              borderRadius: '50px',
+              fontSize: '0.8rem',
+              fontFamily: "'Inter', sans-serif",
+              fontWeight: '700',
+              cursor: 'pointer',
+              boxShadow: '0 4px 12px rgba(10, 41, 38, 0.25)',
+              transition: 'all 0.3s ease',
+              zIndex: 10,
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px',
+              letterSpacing: '0.8px',
+              textTransform: 'uppercase',
+              whiteSpace: 'nowrap'
+            }}
+            onMouseOver={(e) => {
+              e.currentTarget.style.transform = 'translateY(-3px) scale(1.05)';
+              e.currentTarget.style.boxShadow = '0 8px 20px rgba(10, 41, 38, 0.4), 0 0 20px rgba(64, 201, 162, 0.3)';
+              e.currentTarget.style.background = 'linear-gradient(145deg, rgba(78, 210, 181, 0.98), rgba(53, 179, 157, 0.98))';
+            }}
+            onMouseOut={(e) => {
+              e.currentTarget.style.transform = 'translateY(0) scale(1)';
+              e.currentTarget.style.boxShadow = '0 4px 12px rgba(10, 41, 38, 0.25)';
+              e.currentTarget.style.background = 'linear-gradient(145deg, rgba(64, 201, 162, 0.95), rgba(42, 157, 143, 0.95))';
             }}
           >
-            {i % 10 === 0 && (
-              <div style={{
-                position: 'absolute',
-                left: 0,
-                top: '5px',
-                bottom: '5px',
-                width: '3px',
-                background: 'linear-gradient(to bottom, transparent, #40c9a2, #2a9d8f, transparent)',
-                borderRadius: '1.5px',
-                opacity: 0.7
-              }} />
-            )}
-            <span style={{ 
-              color: '#2a9d8f', 
-              fontWeight: '800', 
-              fontSize: '0.85rem', 
-              marginRight: '10px', 
-              display: 'inline-block',
-              minWidth: '24px',
-              textAlign: 'center',
-              background: 'rgba(42, 157, 143, 0.08)',
-              padding: '1px 5px',
-              borderRadius: '3px',
-              verticalAlign: 'top',
-              fontFeatureSettings: '"tnum"',
-              fontVariantNumeric: 'tabular-nums'
-            }}>
-              {i + 1}
-            </span>
-            <span style={{ 
-              display: 'inline-block',
-              width: 'calc(100% - 40px)',
-              verticalAlign: 'top'
-            }}>
-              {v}
-            </span>
-          </p>
-        ))}
+            <span style={{ fontSize: '1rem' }}>↑</span>
+            <span>Segunda coluna</span>
+          </button>
+        )}
       </div>
-    </div>
-  );
+    );
+  };
 
   return (
     <div style={{ 
@@ -874,6 +949,74 @@ export default function TextoBiblico() {
           background: radial-gradient(circle at 100% 50%,
                       rgba(0,0,0,0.15) 0%,
                       transparent 50%);
+        }
+
+        /* Efeito de lombada entre colunas */
+        .bible-columns {
+          column-rule: 1px solid rgba(42, 157, 143, 0.15);
+          position: relative;
+        }
+
+        @media (min-width: 1201px) {
+          /* Sombra/profundidade da lombada */
+          .bible-columns::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 40px;
+            transform: translateX(-50%);
+            background: linear-gradient(
+              to right,
+              transparent 0%,
+              rgba(10, 41, 38, 0.03) 15%,
+              rgba(10, 41, 38, 0.08) 35%,
+              rgba(42, 157, 143, 0.12) 50%,
+              rgba(10, 41, 38, 0.08) 65%,
+              rgba(10, 41, 38, 0.03) 85%,
+              transparent 100%
+            );
+            pointer-events: none;
+            z-index: 1;
+          }
+
+          /* Linha de costura da lombada */
+          .bible-columns::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 5%;
+            bottom: 5%;
+            width: 2px;
+            transform: translateX(-50%);
+            background: repeating-linear-gradient(
+              to bottom,
+              rgba(42, 157, 143, 0.25) 0px,
+              rgba(42, 157, 143, 0.25) 8px,
+              transparent 8px,
+              transparent 16px
+            );
+            pointer-events: none;
+            z-index: 2;
+            box-shadow:
+              0 0 8px rgba(42, 157, 143, 0.15),
+              inset 0 0 2px rgba(10, 41, 38, 0.2);
+          }
+        }
+
+        /* Botão de navegação entre colunas */
+        .column-nav-button {
+          animation: pulseGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes pulseGlow {
+          0%, 100% {
+            box-shadow: 0 4px 12px rgba(10, 41, 38, 0.25);
+          }
+          50% {
+            box-shadow: 0 4px 20px rgba(64, 201, 162, 0.5), 0 0 15px rgba(42, 157, 143, 0.3);
+          }
         }
 
         /* Barra de rolagem harmonizada */
