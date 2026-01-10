@@ -1,48 +1,34 @@
 // src/pages/TextoBiblico.jsx
-// Versão v32.0 — Premium Bible Reader (Ergonomic Edition)
+// Versão v33.0 — Premium Bible Reader with Flipbook Animation
 import React, { useState, useEffect, useRef } from 'react';
 import { bibliaService } from '../utils/bibliaService';
 
 // Grupos de livros bíblicos organizados por categoria
 const gruposBiblicos = {
-  'Pentateuco (Torá)': [
-    'Gênesis', 'Êxodo', 'Levítico', 'Números', 'Deuteronômio'
-  ],
-  'Livros Históricos': [
-    'Josué', 'Juízes', 'Rute', '1 Samuel', '2 Samuel',
-    '1 Reis', '2 Reis', '1 Crônicas', '2 Crônicas',
-    'Esdras', 'Neemias', 'Ester'
-  ],
-  'Livros Poéticos e de Sabedoria': [
-    'Jó', 'Salmos', 'Provérbios', 'Eclesiastes', 'Cânticos'
-  ],
-  'Profetas Maiores': [
-    'Isaías', 'Jeremias', 'Lamentações', 'Ezequiel', 'Daniel'
-  ],
-  'Profetas Menores': [
-    'Oseias', 'Joel', 'Amós', 'Obadias', 'Jonas',
-    'Miquéias', 'Naum', 'Habacuque', 'Sofonias',
-    'Ageu', 'Zacarias', 'Malaquias'
-  ],
-  'Evangelhos': [
-    'Mateus', 'Marcos', 'Lucas', 'João'
-  ],
-  'História da Igreja Primitiva': [
-    'Atos'
-  ],
-  'Epístolas Paulinas': [
-    'Romanos', '1 Coríntios', '2 Coríntios', 'Gálatas', 'Efésios',
-    'Filipenses', 'Colossenses', '1 Tessalonicenses', '2 Tessalonicenses',
-    '1 Timóteo', '2 Timóteo', 'Tito', 'Filemom'
-  ],
-  'Epístolas Gerais': [
-    'Hebreus', 'Tiago', '1 Pedro', '2 Pedro',
-    '1 João', '2 João', '3 João', 'Judas'
-  ],
-  'Livro Profético': [
-    'Apocalipse'
-  ]
+  'Pentateuco (Torá)': ['Gênesis', 'Êxodo', 'Levítico', 'Números', 'Deuteronômio'],
+  'Livros Históricos': ['Josué', 'Juízes', 'Rute', '1 Samuel', '2 Samuel', '1 Reis', '2 Reis', '1 Crônicas', '2 Crônicas', 'Esdras', 'Neemias', 'Ester'],
+  'Livros Poéticos e de Sabedoria': ['Jó', 'Salmos', 'Provérbios', 'Eclesiastes', 'Cânticos'],
+  'Profetas Maiores': ['Isaías', 'Jeremias', 'Lamentações', 'Ezequiel', 'Daniel'],
+  'Profetas Menores': ['Oseias', 'Joel', 'Amós', 'Obadias', 'Jonas', 'Miquéias', 'Naum', 'Habacuque', 'Sofonias', 'Ageu', 'Zacarias', 'Malaquias'],
+  'Evangelhos': ['Mateus', 'Marcos', 'Lucas', 'João'],
+  'História da Igreja Primitiva': ['Atos'],
+  'Epístolas Paulinas': ['Romanos', '1 Coríntios', '2 Coríntios', 'Gálatas', 'Efésios', 'Filipenses', 'Colossenses', '1 Tessalonicenses', '2 Tessalonicenses', '1 Timóteo', '2 Timóteo', 'Tito', 'Filemom'],
+  'Epístolas Gerais': ['Hebreus', 'Tiago', '1 Pedro', '2 Pedro', '1 João', '2 João', '3 João', 'Judas'],
+  'Livro Profético': ['Apocalipse']
 };
+
+// Componente Flipbook interno
+const FlipbookEffect = ({ children, isAnimating, direction }) => (
+  <div className="flipbook-container">
+    <div className={`flipbook-page ${isAnimating ? (direction === 'backward' ? 'page-flip-backward' : 'page-flip-forward') : ''}`}>
+      <div className="page page-front">
+        <div className="page-content">
+          {children}
+        </div>
+      </div>
+    </div>
+  </div>
+);
 
 export default function TextoBiblico() {
   const [dados, setDados] = useState(null);
@@ -51,9 +37,10 @@ export default function TextoBiblico() {
   const [versiculos, setVersiculos] = useState([]);
   const [menuAberto, setMenuAberto] = useState(false);
   const [gruposAbertos, setGruposAbertos] = useState({});
+  const [isAnimating, setIsAnimating] = useState(false);
+  const [animationDirection, setAnimationDirection] = useState('forward'); // 'forward' ou 'backward'
   const menuRef = useRef(null);
-  
-  const topoTextoRef = useRef(null);
+  const flipbookContainerRef = useRef(null);
 
   useEffect(() => {
     bibliaService.carregar().then(d => {
@@ -65,7 +52,6 @@ export default function TextoBiblico() {
       }
     });
     
-    // Fechar menu ao clicar fora
     const handleClickOutside = (event) => {
       if (menuRef.current && !menuRef.current.contains(event.target)) {
         setMenuAberto(false);
@@ -76,71 +62,58 @@ export default function TextoBiblico() {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  const handleTroca = (novoLivro, novoCap) => {
-    setMenuAberto(false); // Fecha o menu após seleção
-    
-    if (topoTextoRef.current) {
-      topoTextoRef.current.style.transition = 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)';
-      topoTextoRef.current.style.opacity = '0.5';
-      topoTextoRef.current.style.transform = 'perspective(1500px) rotateX(2deg) translateY(20px)';
-    }
+  const handleTroca = (novoLivro, novoCap, direction = 'forward') => {
+    setMenuAberto(false);
 
+    // Define a direção da animação
+    setAnimationDirection(direction);
+
+    // Inicia a animação
+    setIsAnimating(true);
+
+    // Aguarda a animação antes de trocar o conteúdo
     setTimeout(() => {
       setSelecao({ livro: novoLivro, cap: novoCap });
       setVersiculos(bibliaService.obterCapitulo(dados, novoLivro, novoCap));
-      
-      if (topoTextoRef.current) {
+
+      // Finaliza a animação
+      setTimeout(() => {
+        setIsAnimating(false);
+      }, 600);
+
+      if (flipbookContainerRef.current) {
         const yOffset = -60;
-        const y = topoTextoRef.current.getBoundingClientRect().top + window.pageYOffset + yOffset;
-        
+        const y = flipbookContainerRef.current.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
         window.scrollTo({
           top: y,
           behavior: 'smooth'
         });
-
-        setTimeout(() => {
-          if (topoTextoRef.current) {
-            topoTextoRef.current.style.transition = 'all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1)';
-            topoTextoRef.current.style.opacity = '1';
-            topoTextoRef.current.style.transform = 'perspective(1500px) rotateX(2deg) translateY(0)';
-            
-            setTimeout(() => {
-              if (topoTextoRef.current) {
-                const originalBoxShadow = topoTextoRef.current.style.boxShadow;
-                topoTextoRef.current.style.boxShadow = originalBoxShadow + ', 0 0 40px rgba(64, 201, 162, 0.25)';
-                
-                setTimeout(() => {
-                  if (topoTextoRef.current) {
-                    topoTextoRef.current.style.boxShadow = originalBoxShadow;
-                  }
-                }, 400);
-              }
-            }, 100);
-          }
-        }, 350);
       }
-    }, 250);
+    }, 800);
   };
 
   const irParaProximo = () => {
+    if (isAnimating) return; // Bloqueia se já estiver animando
     const indexLivroAtual = livros.findIndex(l => l.name === selecao.livro);
     if (indexLivroAtual === -1) return;
     const totalCapitulosAtual = livros[indexLivroAtual].totalCapitulos;
     if (selecao.cap < totalCapitulosAtual) {
-      handleTroca(selecao.livro, selecao.cap + 1);
+      handleTroca(selecao.livro, selecao.cap + 1, 'forward');
     } else if (indexLivroAtual < livros.length - 1) {
-      handleTroca(livros[indexLivroAtual + 1].name, 1);
+      handleTroca(livros[indexLivroAtual + 1].name, 1, 'forward');
     }
   };
 
   const irParaAnterior = () => {
+    if (isAnimating) return; // Bloqueia se já estiver animando
     const indexLivroAtual = livros.findIndex(l => l.name === selecao.livro);
     if (indexLivroAtual === -1) return;
     if (selecao.cap > 1) {
-      handleTroca(selecao.livro, selecao.cap - 1);
+      handleTroca(selecao.livro, selecao.cap - 1, 'backward');
     } else if (indexLivroAtual > 0) {
       const livroAnterior = livros[indexLivroAtual - 1];
-      handleTroca(livroAnterior.name, livroAnterior.totalCapitulos);
+      handleTroca(livroAnterior.name, livroAnterior.totalCapitulos, 'backward');
     }
   };
 
@@ -154,7 +127,6 @@ export default function TextoBiblico() {
   const toggleMenu = () => {
     setMenuAberto(!menuAberto);
     if (!menuAberto) {
-      // Resetar grupos abertos quando abre o menu
       setGruposAbertos({});
     }
   };
@@ -173,11 +145,7 @@ export default function TextoBiblico() {
     textTransform: 'uppercase',
     cursor: 'pointer',
     outline: 'none',
-    boxShadow: `
-      8px 8px 16px rgba(139, 197, 181, 0.3),
-      -8px -8px 16px rgba(197, 255, 243, 0.3),
-      inset 1px 1px 2px rgba(255, 255, 255, 0.8)
-    `,
+    boxShadow: `8px 8px 16px rgba(139, 197, 181, 0.3), -8px -8px 16px rgba(197, 255, 243, 0.3), inset 1px 1px 2px rgba(255, 255, 255, 0.8)`,
     transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
     position: 'relative',
     minWidth: '200px',
@@ -185,32 +153,6 @@ export default function TextoBiblico() {
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center'
-  };
-
-  // 💎 ESTILO 3D: Botões flutuantes premium refinados
-  const estiloBotaoFlutuante = {
-    position: 'fixed',
-    top: '50%',
-    transform: 'translateY(-50%)',
-    background: 'linear-gradient(145deg, #40c9a2, #2a9d8f)',
-    border: '1px solid rgba(255, 255, 255, 0.2)',
-    color: '#0a2926',
-    width: '65px',
-    height: '65px',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    cursor: 'pointer',
-    borderRadius: '100%',
-    fontSize: '1.8rem',
-    zIndex: 100,
-    boxShadow: `
-      0 20px 40px rgba(10, 41, 38, 0.35),
-      inset 0 -4px 8px rgba(0, 0, 0, 0.15),
-      inset 0 4px 8px rgba(255, 255, 255, 0.4),
-      0 0 0 1px rgba(255, 255, 255, 0.1)
-    `,
-    transition: 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)'
   };
 
   // 💎 ESTILO 3D: Dropdown de livros com acordeão
@@ -222,11 +164,7 @@ export default function TextoBiblico() {
     backdropFilter: 'blur(25px) saturate(180%)',
     borderRadius: '2rem',
     border: '1px solid rgba(255, 255, 255, 0.7)',
-    boxShadow: `
-      0 40px 80px rgba(10, 41, 38, 0.4),
-      inset 0 1px 1px rgba(255, 255, 255, 0.9),
-      0 0 0 1px rgba(255, 255, 255, 0.3)
-    `,
+    boxShadow: `0 40px 80px rgba(10, 41, 38, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.3)`,
     zIndex: 1000,
     minWidth: '300px',
     maxWidth: '90vw',
@@ -289,6 +227,102 @@ export default function TextoBiblico() {
     minWidth: '120px'
   };
 
+  // Conteúdo do capítulo para o flipbook
+  const ConteudoCapitulo = () => (
+    <div style={{
+      lineHeight: '1.65',
+      fontSize: '1.125rem',
+      fontFamily: "'Cormorant Garamond', serif",
+      padding: '40px 0',
+      position: 'relative'
+    }}>
+      <h2 style={{
+        textAlign: 'center',
+        fontFamily: "'Playfair Display', serif",
+        textTransform: 'uppercase',
+        letterSpacing: '4px',
+        color: '#2a9d8f',
+        fontSize: '2.2rem',
+        marginBottom: '60px',
+        fontWeight: '700',
+        textShadow: '0 2px 4px rgba(10, 41, 38, 0.15)',
+        position: 'relative',
+        paddingBottom: '25px'
+      }}>
+        <span style={{
+          position: 'absolute',
+          bottom: 0,
+          left: '30%',
+          right: '30%',
+          height: '2px',
+          background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
+          borderRadius: '1px'
+        }} />
+        {selecao.livro} <span style={{ color: '#40c9a2', fontWeight: '800' }}>{selecao.cap}</span>
+      </h2>
+
+      <div style={{
+        columnCount: window.innerWidth > 1200 ? 2 : 1,
+        columnGap: '60px',
+        columnFill: 'balance'
+      }}>
+          {versiculos.map((v, i) => (
+          <p 
+            key={i} 
+            style={{ 
+              marginBottom: '1.25rem',
+              textAlign: 'justify',
+              position: 'relative',
+              breakInside: 'avoid',
+              paddingLeft: i % 10 === 0 ? '22px' : '0',
+              paddingRight: '10px',
+              hyphens: 'auto',
+              fontSize: '1.125rem',
+              lineHeight: '1.65'
+            }}
+          >
+            {i % 10 === 0 && (
+              <div style={{
+                position: 'absolute',
+                left: 0,
+                top: '5px',
+                bottom: '5px',
+                width: '3px',
+                background: 'linear-gradient(to bottom, transparent, #40c9a2, #2a9d8f, transparent)',
+                borderRadius: '1.5px',
+                opacity: 0.7
+              }} />
+            )}
+            <span style={{ 
+              color: '#2a9d8f', 
+              fontWeight: '800', 
+              fontSize: '0.85rem', 
+              marginRight: '10px', 
+              display: 'inline-block',
+              minWidth: '24px',
+              textAlign: 'center',
+              background: 'rgba(42, 157, 143, 0.08)',
+              padding: '1px 5px',
+              borderRadius: '3px',
+              verticalAlign: 'top',
+              fontFeatureSettings: '"tnum"',
+              fontVariantNumeric: 'tabular-nums'
+            }}>
+              {i + 1}
+            </span>
+            <span style={{ 
+              display: 'inline-block',
+              width: 'calc(100% - 40px)',
+              verticalAlign: 'top'
+            }}>
+              {v}
+            </span>
+          </p>
+        ))}
+      </div>
+    </div>
+  );
+
   return (
     <div style={{ 
       background: `
@@ -334,66 +368,13 @@ export default function TextoBiblico() {
         zIndex: 0
       }} />
       
-      <button 
-        onClick={irParaAnterior} 
-        style={{ ...estiloBotaoFlutuante, left: 'calc(50% - 520px)', zIndex: 101 }}
-        onMouseOver={(e) => { 
-          e.currentTarget.style.transform = 'translateY(-50%) scale(1.15) rotate(-10deg)';
-          e.currentTarget.style.boxShadow = `
-            0 25px 50px rgba(10, 41, 38, 0.5),
-            inset 0 -4px 8px rgba(0, 0, 0, 0.2),
-            inset 0 4px 8px rgba(255, 255, 255, 0.5),
-            0 0 25px rgba(64, 201, 162, 0.35)
-          `;
-          e.currentTarget.style.background = 'linear-gradient(145deg, #4ed2b5, #35b39d)';
-        }}
-        onMouseOut={(e) => { 
-          e.currentTarget.style.transform = 'translateY(-50%) scale(1) rotate(0)';
-          e.currentTarget.style.boxShadow = `
-            0 20px 40px rgba(10, 41, 38, 0.35),
-            inset 0 -4px 8px rgba(0, 0, 0, 0.15),
-            inset 0 4px 8px rgba(255, 255, 255, 0.4),
-            0 0 0 1px rgba(255, 255, 255, 0.1)
-          `;
-          e.currentTarget.style.background = 'linear-gradient(145deg, #40c9a2, #2a9d8f)';
-        }}
-      >
-        ‹
-      </button>
-
-      <button 
-        onClick={irParaProximo} 
-        style={{ ...estiloBotaoFlutuante, right: 'calc(50% - 520px)', zIndex: 101 }}
-        onMouseOver={(e) => { 
-          e.currentTarget.style.transform = 'translateY(-50%) scale(1.15) rotate(10deg)';
-          e.currentTarget.style.boxShadow = `
-            0 25px 50px rgba(10, 41, 38, 0.5),
-            inset 0 -4px 8px rgba(0, 0, 0, 0.2),
-            inset 0 4px 8px rgba(255, 255, 255, 0.5),
-            0 0 25px rgba(64, 201, 162, 0.35)
-          `;
-          e.currentTarget.style.background = 'linear-gradient(145deg, #4ed2b5, #35b39d)';
-        }}
-        onMouseOut={(e) => { 
-          e.currentTarget.style.transform = 'translateY(-50%) scale(1) rotate(0)';
-          e.currentTarget.style.boxShadow = `
-            0 20px 40px rgba(10, 41, 38, 0.35),
-            inset 0 -4px 8px rgba(0, 0, 0, 0.15),
-            inset 0 4px 8px rgba(255, 255, 255, 0.4),
-            0 0 0 1px rgba(255, 255, 255, 0.1)
-          `;
-          e.currentTarget.style.background = 'linear-gradient(145deg, #40c9a2, #2a9d8f)';
-        }}
-      >
-        ›
-      </button>
-
-      <div style={{ 
-        maxWidth: '1100px', 
-        margin: '0 auto', 
-        position: 'relative', 
+      <div style={{
+        maxWidth: '1100px',
+        margin: '0 auto',
+        position: 'relative',
         zIndex: 1,
-        padding: '0 20px'
+        padding: '0 20px',
+        paddingBottom: '60px'
       }}>
         <header style={{ 
           textAlign: 'center', 
@@ -592,148 +573,130 @@ export default function TextoBiblico() {
           </div>
         </header>
 
-        {/* 📜 PERGAMINHO DE LEITURA PREMIUM OTIMIZADO */}
-        <article 
-          ref={topoTextoRef}
-          style={{ 
-            lineHeight: '1.65',
-            fontSize: '1.125rem',
-            fontFamily: "'Cormorant Garamond', serif", 
-            padding: '70px 80px',
-            // ✅ CORREÇÃO APLICADA - IMAGEM DO PERGAMINHO NO FUNDO (caminho público)
-            background: `linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('/assets/pergaminho-biblia.png') center/cover no-repeat, linear-gradient(to bottom, #f5e8c8 0%, #e6d2a5 100%)`,
-            color: '#0a2926',                       
-            borderRadius: '3.5rem',
+        {/* Botão flutuante anterior */}
+        <button
+          onClick={irParaAnterior}
+          disabled={isAnimating}
+          style={{
+            position: 'fixed',
+            top: '50%',
+            left: 'calc(50% - 560px)',
+            transform: 'translateY(-50%)',
+            background: 'linear-gradient(145deg, #40c9a2, #2a9d8f)',
+            border: '1px solid rgba(255, 255, 255, 0.2)',
+            color: '#0a2926',
+            width: '65px',
+            height: '65px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            cursor: isAnimating ? 'not-allowed' : 'pointer',
+            borderRadius: '100%',
+            fontSize: '1.8rem',
+            zIndex: 101,
+            opacity: isAnimating ? 0.5 : 1,
             boxShadow: `
-              0 40px 120px rgba(10, 41, 38, 0.3),
-              inset 0 1px 0 rgba(255, 255, 255, 0.9),
-              inset 0 -1px 0 rgba(10, 41, 38, 0.08),
-              0 8px 24px rgba(10, 41, 38, 0.12),
-              0 0 0 1px rgba(255, 255, 255, 0.4)
+              0 20px 40px rgba(10, 41, 38, 0.35),
+              inset 0 -4px 8px rgba(0, 0, 0, 0.15),
+              inset 0 4px 8px rgba(255, 255, 255, 0.4),
+              0 0 0 1px rgba(255, 255, 255, 0.1)
             `,
-            border: '1px solid rgba(255, 255, 255, 0.7)',
-            transform: 'perspective(1400px) rotateX(1.5deg)',
-            position: 'relative',
-            overflow: 'hidden',
-            opacity: '1',
-            transition: 'all 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
-            willChange: 'transform, opacity, box-shadow'
+            transition: 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)'
+          }}
+          onMouseOver={(e) => {
+            if (!isAnimating) {
+              e.currentTarget.style.transform = 'translateY(-50%) scale(1.15) rotate(-10deg)';
+              e.currentTarget.style.boxShadow = `
+                0 25px 50px rgba(10, 41, 38, 0.5),
+                inset 0 -4px 8px rgba(0, 0, 0, 0.2),
+                inset 0 4px 8px rgba(255, 255, 255, 0.5),
+                0 0 25px rgba(64, 201, 162, 0.35)
+              `;
+              e.currentTarget.style.background = 'linear-gradient(145deg, #4ed2b5, #35b39d)';
+            }
+          }}
+          onMouseOut={(e) => {
+            if (!isAnimating) {
+              e.currentTarget.style.transform = 'translateY(-50%) scale(1) rotate(0)';
+              e.currentTarget.style.boxShadow = `
+                0 20px 40px rgba(10, 41, 38, 0.35),
+                inset 0 -4px 8px rgba(0, 0, 0, 0.15),
+                inset 0 4px 8px rgba(255, 255, 255, 0.4),
+                0 0 0 1px rgba(255, 255, 255, 0.1)
+              `;
+              e.currentTarget.style.background = 'linear-gradient(145deg, #40c9a2, #2a9d8f)';
+            }
           }}
         >
-          {/* Efeito de brilho interno premium */}
-          <div style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            height: '3px',
-            background: 'linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent)',
-            zIndex: 2
-          }} />
-          
-          {/* Gradiente lateral sutil - inspirado em páginas de Bíblia */}
-          <div style={{
-            position: 'absolute',
-            top: 0,
-            left: '50%',
-            bottom: 0,
-            width: '1px',
-            background: 'linear-gradient(to bottom, transparent, rgba(42, 157, 143, 0.15), transparent)',
-            transform: 'translateX(-50%)',
-            zIndex: 1
-          }} />
-          
-          <h2 style={{ 
-            textAlign: 'center', 
-            fontFamily: "'Playfair Display', serif",
-            textTransform: 'uppercase',
-            letterSpacing: '4px',
-            color: '#2a9d8f', 
-            fontSize: '2.2rem', 
-            marginBottom: '60px', 
-            fontWeight: '700',
-            textShadow: '0 2px 4px rgba(10, 41, 38, 0.15)',
-            position: 'relative',
-            paddingBottom: '25px'
-          }}>
-            <span style={{
-              position: 'absolute',
-              bottom: 0,
-              left: '30%',
-              right: '30%',
-              height: '2px',
-              background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
-              borderRadius: '1px'
-            }} />
-            {selecao.livro} <span style={{ color: '#40c9a2', fontWeight: '800' }}>{selecao.cap}</span>
-          </h2>
-          
-          <div style={{
-            columnCount: window.innerWidth > 1200 ? 2 : 1,
-            columnGap: '60px',
-            columnFill: 'balance'
-          }}>
-            {versiculos.map((v, i) => (
-              <p 
-                key={i} 
-                style={{ 
-                  marginBottom: '1.25rem',
-                  textAlign: 'justify',
-                  position: 'relative',
-                  breakInside: 'avoid',
-                  paddingLeft: i % 10 === 0 ? '22px' : '0',
-                  paddingRight: '10px',
-                  hyphens: 'auto',
-                  fontSize: '1.125rem',
-                  lineHeight: '1.65'
-                }}
-              >
-                {i % 10 === 0 && (
-                  <div style={{
-                    position: 'absolute',
-                    left: 0,
-                    top: '5px',
-                    bottom: '5px',
-                    width: '3px',
-                    background: 'linear-gradient(to bottom, transparent, #40c9a2, #2a9d8f, transparent)',
-                    borderRadius: '1.5px',
-                    opacity: 0.7
-                  }} />
-                )}
-                <span style={{ 
-                  color: '#2a9d8f', 
-                  fontWeight: '800', 
-                  fontSize: '0.85rem', 
-                  marginRight: '10px', 
-                  display: 'inline-block',
-                  minWidth: '24px',
-                  textAlign: 'center',
-                  background: 'rgba(42, 157, 143, 0.08)',
-                  padding: '1px 5px',
-                  borderRadius: '3px',
-                  verticalAlign: 'top',
-                  fontFeatureSettings: '"tnum"',
-                  fontVariantNumeric: 'tabular-nums'
-                }}>
-                  {i + 1}
-                </span>
-                <span style={{ 
-                  display: 'inline-block',
-                  width: 'calc(100% - 40px)',
-                  verticalAlign: 'top'
-                }}>
-                  {v}
-                </span>
-              </p>
-            ))}
-          </div>
-        </article>
+          ‹
+        </button>
 
-        <footer style={{ 
-          marginTop: '80px', 
-          textAlign: 'center', 
-          color: '#0a2926', 
-          fontSize: '0.85rem', 
+        {/* Botão flutuante próximo */}
+        <button
+          onClick={irParaProximo}
+          disabled={isAnimating}
+          style={{
+            position: 'fixed',
+            top: '50%',
+            right: 'calc(50% - 520px)',
+            transform: 'translateY(-50%)',
+            background: 'linear-gradient(145deg, #40c9a2, #2a9d8f)',
+            border: '1px solid rgba(255, 255, 255, 0.2)',
+            color: '#0a2926',
+            width: '65px',
+            height: '65px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            cursor: isAnimating ? 'not-allowed' : 'pointer',
+            borderRadius: '100%',
+            fontSize: '1.8rem',
+            zIndex: 101,
+            opacity: isAnimating ? 0.5 : 1,
+            boxShadow: `
+              0 20px 40px rgba(10, 41, 38, 0.35),
+              inset 0 -4px 8px rgba(0, 0, 0, 0.15),
+              inset 0 4px 8px rgba(255, 255, 255, 0.4),
+              0 0 0 1px rgba(255, 255, 255, 0.1)
+            `,
+            transition: 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)'
+          }}
+          onMouseOver={(e) => {
+            e.currentTarget.style.transform = 'translateY(-50%) scale(1.15) rotate(10deg)';
+            e.currentTarget.style.boxShadow = `
+              0 25px 50px rgba(10, 41, 38, 0.5),
+              inset 0 -4px 8px rgba(0, 0, 0, 0.2),
+              inset 0 4px 8px rgba(255, 255, 255, 0.5),
+              0 0 25px rgba(64, 201, 162, 0.35)
+            `;
+            e.currentTarget.style.background = 'linear-gradient(145deg, #4ed2b5, #35b39d)';
+          }}
+          onMouseOut={(e) => {
+            e.currentTarget.style.transform = 'translateY(-50%) scale(1) rotate(0)';
+            e.currentTarget.style.boxShadow = `
+              0 20px 40px rgba(10, 41, 38, 0.35),
+              inset 0 -4px 8px rgba(0, 0, 0, 0.15),
+              inset 0 4px 8px rgba(255, 255, 255, 0.4),
+              0 0 0 1px rgba(255, 255, 255, 0.1)
+            `;
+            e.currentTarget.style.background = 'linear-gradient(145deg, #40c9a2, #2a9d8f)';
+          }}
+        >
+          ›
+        </button>
+
+        {/* 📜 FLIPBOOK DE LEITURA PREMIUM */}
+        <div ref={flipbookContainerRef}>
+          <FlipbookEffect isAnimating={isAnimating} direction={animationDirection}>
+            <ConteudoCapitulo />
+          </FlipbookEffect>
+        </div>
+
+        <footer style={{
+          marginTop: '80px',
+          textAlign: 'center',
+          color: '#0a2926',
+          fontSize: '0.85rem',
           letterSpacing: '5px',
           textTransform: 'uppercase',
           fontWeight: '800',
@@ -761,7 +724,159 @@ export default function TextoBiblico() {
           }
         }
 
-        /* Barra de rolagem harmonizada para dropdown */
+        /* Flipbook styles */
+        .flipbook-container {
+          position: relative;
+          width: 100%;
+          perspective: 2000px;
+          margin: 40px 0;
+        }
+
+        .flipbook-page {
+          position: relative;
+          width: 100%;
+          transform-style: preserve-3d;
+          transition: transform 0.8s cubic-bezier(0.645, 0.045, 0.355, 1);
+          transform-origin: left center;
+          box-shadow: 0 40px 120px rgba(10, 41, 38, 0.3),
+                      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+                      inset 0 -1px 0 rgba(10, 41, 38, 0.08),
+                      0 8px 24px rgba(10, 41, 38, 0.12),
+                      0 0 0 1px rgba(255, 255, 255, 0.4);
+          border-radius: 3.5rem;
+          border: 1px solid rgba(255, 255, 255, 0.7);
+          background: linear-gradient(145deg, rgba(168, 230, 207, 0.95), rgba(110, 211, 184, 0.90));
+          overflow: visible;
+        }
+
+        .flipbook-page.turning {
+          z-index: 100;
+        }
+
+        .page {
+          width: 100%;
+          backface-visibility: hidden;
+          border-radius: 3.5rem;
+        }
+
+        .page-front {
+          transform: rotateY(0deg);
+          z-index: 2;
+        }
+
+        .page-back {
+          transform: rotateY(180deg);
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+
+        .page-content {
+          padding: 70px 80px;
+          position: relative;
+          background: linear-gradient(145deg, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.25));
+          border-radius: 3rem;
+          color: #0a2926;
+          font-family: "'Cormorant Garamond', serif";
+          line-height: 1.65;
+          font-size: 1.125rem;
+          backdrop-filter: blur(10px);
+          transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .page-flip-forward .page-content,
+        .page-flip-backward .page-content {
+          animation: contentFade 1.4s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+        }
+
+        @keyframes contentFade {
+          0% {
+            opacity: 1;
+          }
+          50% {
+            opacity: 0.3;
+          }
+          100% {
+            opacity: 1;
+          }
+        }
+
+        .flipbook-page.turn-next {
+          animation: turnNext 0.8s cubic-bezier(0.645, 0.045, 0.355, 1) forwards;
+        }
+
+        .flipbook-page.turn-prev {
+          animation: turnPrev 0.8s cubic-bezier(0.645, 0.045, 0.355, 1) forwards;
+        }
+
+        @keyframes turnNext {
+          0% {
+            transform: rotateY(0deg);
+          }
+          25% {
+            transform: rotateY(-15deg);
+          }
+          50% {
+            transform: rotateY(-90deg);
+          }
+          75% {
+            transform: rotateY(-165deg);
+          }
+          100% {
+            transform: rotateY(-180deg);
+          }
+        }
+
+        @keyframes turnPrev {
+          0% {
+            transform: rotateY(-180deg);
+          }
+          25% {
+            transform: rotateY(-165deg);
+          }
+          50% {
+            transform: rotateY(-90deg);
+          }
+          75% {
+            transform: rotateY(-15deg);
+          }
+          100% {
+            transform: rotateY(0deg);
+          }
+        }
+
+        .page-shadow {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          pointer-events: none;
+          z-index: 3;
+          opacity: 0;
+          transition: opacity 0.3s ease;
+          background: radial-gradient(circle at 50% 50%,
+                      rgba(0,0,0,0.1) 0%,
+                      transparent 50%);
+        }
+
+        .flipbook-page.turning .page-shadow {
+          opacity: 1;
+        }
+
+        .flipbook-page.turn-next .page-shadow {
+          background: radial-gradient(circle at 0% 50%,
+                      rgba(0,0,0,0.15) 0%,
+                      transparent 50%);
+        }
+
+        .flipbook-page.turn-prev .page-shadow {
+          background: radial-gradient(circle at 100% 50%,
+                      rgba(0,0,0,0.15) 0%,
+                      transparent 50%);
+        }
+
+        /* Barra de rolagem harmonizada */
         .bible-dropdown {
           scrollbar-width: thin !important;
           scrollbar-color: rgba(42, 157, 143, 0.6) rgba(168, 230, 207, 0.2) !important;
@@ -796,62 +911,165 @@ export default function TextoBiblico() {
 
         /* Responsividade premium */
         @media (max-width: 1350px) {
-          button { 
+          button[style*="position: fixed"] {
             transform: translateY(-50%) scale(0.9) !important;
             width: 55px !important;
             height: 55px !important;
             font-size: 1.5rem !important;
           }
-          
-          button:hover {
+
+          button[style*="position: fixed"]:hover {
             transform: translateY(-50%) scale(1) !important;
           }
         }
 
         @media (max-width: 1200px) {
-          article {
-            padding: 60px 50px !important;
-            border-radius: 3rem !important;
-          }
-          
           h1 {
             font-size: 3.2rem !important;
           }
-          
+
           h2 {
             font-size: 2rem !important;
             margin-bottom: 50px !important;
           }
+
+          .page-content {
+            padding: 60px 50px !important;
+          }
+
+          button[style*="position: fixed"][style*="left"] {
+            left: 20px !important;
+          }
+
+          button[style*="position: fixed"][style*="right"] {
+            right: 20px !important;
+          }
         }
 
         @media (max-width: 768px) {
-          article {
-            padding: 50px 40px !important;
-            border-radius: 2.5rem !important;
-            font-size: 1.05rem !important;
-            line-height: 1.6 !important;
-          }
-          
           h1 {
             font-size: 2.8rem !important;
           }
-          
+
           h2 {
             font-size: 1.8rem !important;
-            letter-spacing: '3px' !important;
+            letter-spacing: 3px !important;
           }
-          
+
+          .page-content {
+            padding: 50px 40px !important;
+            font-size: 1.05rem !important;
+            line-height: 1.6 !important;
+          }
+
           .dropdown-container {
             min-width: 250px !important;
             max-width: 85vw !important;
           }
-          
+
           .botao-livro {
             flex: 1 0 calc(100% - 16px) !important;
             min-width: 100% !important;
           }
-          
-          button { display: none !important; }
+
+          /* Esconder botões flutuantes em mobile */
+          button[style*="position: fixed"] {
+            display: none !important;
+          }
+        }
+
+        @keyframes flipIn {
+          from {
+            opacity: 0;
+            transform: perspective(1000px) rotateY(-10deg) translateY(20px);
+          }
+          to {
+            opacity: 1;
+            transform: perspective(1000px) rotateY(0deg) translateY(0);
+          }
+        }
+
+        .flipbook-container {
+          animation: flipIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        /* Animações suaves de virada de página */
+        .page-flip-forward {
+          animation: pageFlipForward 1.4s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+        }
+
+        .page-flip-backward {
+          animation: pageFlipBackward 1.4s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+        }
+
+        @keyframes pageFlipForward {
+          0% {
+            opacity: 1;
+            transform: perspective(2000px) rotateY(0deg) scale(1);
+            filter: blur(0px);
+          }
+          25% {
+            opacity: 0.9;
+            transform: perspective(2000px) rotateY(-5deg) scale(0.98);
+            filter: blur(0.5px);
+          }
+          50% {
+            opacity: 0.6;
+            transform: perspective(2000px) rotateY(-8deg) scale(0.96);
+            filter: blur(1.5px);
+          }
+          75% {
+            opacity: 0.9;
+            transform: perspective(2000px) rotateY(-3deg) scale(0.98);
+            filter: blur(0.5px);
+          }
+          100% {
+            opacity: 1;
+            transform: perspective(2000px) rotateY(0deg) scale(1);
+            filter: blur(0px);
+          }
+        }
+
+        @keyframes pageFlipBackward {
+          0% {
+            opacity: 1;
+            transform: perspective(2000px) rotateY(0deg) scale(1);
+            filter: blur(0px);
+          }
+          25% {
+            opacity: 0.9;
+            transform: perspective(2000px) rotateY(5deg) scale(0.98);
+            filter: blur(0.5px);
+          }
+          50% {
+            opacity: 0.6;
+            transform: perspective(2000px) rotateY(8deg) scale(0.96);
+            filter: blur(1.5px);
+          }
+          75% {
+            opacity: 0.9;
+            transform: perspective(2000px) rotateY(3deg) scale(0.98);
+            filter: blur(0.5px);
+          }
+          100% {
+            opacity: 1;
+            transform: perspective(2000px) rotateY(0deg) scale(1);
+            filter: blur(0px);
+          }
+        }
+
+        /* Efeito de desfoque durante a virada */
+        .flipbook-page.turning .page-content {
+          animation: contentBlur 0.8s ease;
+        }
+
+        @keyframes contentBlur {
+          0%, 100% {
+            filter: blur(0px);
+          }
+          50% {
+            filter: blur(1px);
+          }
         }
       `}</style>
     </div>
