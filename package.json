@@ -1,7 +1,7 @@
 {
   "name": "PensoLogoCreio",
   "private": true,
-  "version": "1.0.0",
+  "version": "29.0.0",
   "type": "module",
   "scripts": {
     "build-cache": "node scripts/build-biblia-cache.mjs",
