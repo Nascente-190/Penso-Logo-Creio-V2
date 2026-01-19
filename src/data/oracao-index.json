@@ -1,5 +1,437 @@
 [
   {
+    "titulo": "Das Cinzas do Cativeiro, Um Grito por Avivamento",
+    "slug": "exodo-1-oracao",
+    "tags": [
+      "amor",
+      "ansiedade",
+      "batalha",
+      "desemprego",
+      "luto"
+    ],
+    "livro": "exodo",
+    "capitulo": "1",
+    "caminho": "/biblia/exodo/exodo-1-oracao"
+  },
+  {
+    "titulo": "Das Águas do Nilo às Lágrimas do Arrependimento",
+    "slug": "exodo-2-oracao",
+    "tags": [
+      "amor",
+      "ansiedade"
+    ],
+    "livro": "exodo",
+    "capitulo": "2",
+    "caminho": "/biblia/exodo/exodo-2-oracao"
+  },
+  {
+    "titulo": "Das Chamas do Espinheiro às Chamas do Coração",
+    "slug": "exodo-3-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "3",
+    "caminho": "/biblia/exodo/exodo-3-oracao"
+  },
+  {
+    "titulo": "O Fogo da Voz e a Lama do Coração",
+    "slug": "exodo-4-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "4",
+    "caminho": "/biblia/exodo/exodo-4-oracao"
+  },
+  {
+    "titulo": "Das Cinzas da Resistência, o Fogo do Teu Avivamento",
+    "slug": "exodo-5-oracao",
+    "tags": [
+      "amor",
+      "batalha"
+    ],
+    "livro": "exodo",
+    "capitulo": "5",
+    "caminho": "/biblia/exodo/exodo-5-oracao"
+  },
+  {
+    "titulo": "Das Cinzas do Cativeiro, o Fogo do Teu Nome",
+    "slug": "exodo-6-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "6",
+    "caminho": "/biblia/exodo/exodo-6-oracao"
+  },
+  {
+    "titulo": "O Coração Endurecido e a Mão Estendida",
+    "slug": "exodo-7-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "7",
+    "caminho": "/biblia/exodo/exodo-7-oracao"
+  },
+  {
+    "titulo": "Das Rãs ao Coração: Um Clamor por Avivamento",
+    "slug": "exodo-8-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "8",
+    "caminho": "/biblia/exodo/exodo-8-oracao"
+  },
+  {
+    "titulo": "Das Pragas ao Coração: Um Clamor por Avivamento",
+    "slug": "exodo-9-oracao",
+    "tags": [
+      "amor",
+      "futuro"
+    ],
+    "livro": "exodo",
+    "capitulo": "9",
+    "caminho": "/biblia/exodo/exodo-9-oracao"
+  },
+  {
+    "titulo": "Das Trevas da Rebeldia à Luz do Teu Avivamento",
+    "slug": "exodo-10-oracao",
+    "tags": [
+      "futuro"
+    ],
+    "livro": "exodo",
+    "capitulo": "10",
+    "caminho": "/biblia/exodo/exodo-10-oracao"
+  },
+  {
+    "titulo": "A Última Noite Antes do Amanhecer",
+    "slug": "exodo-11-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "11",
+    "caminho": "/biblia/exodo/exodo-11-oracao"
+  },
+  {
+    "titulo": "O Sangue na Verga e o Fogo no Céu",
+    "slug": "exodo-12-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "12",
+    "caminho": "/biblia/exodo/exodo-12-oracao"
+  },
+  {
+    "titulo": "Das Cinzas da Rotina ao Fogo da Consagração",
+    "slug": "exodo-13-oracao",
+    "tags": [
+      "amor",
+      "ansiedade",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "13",
+    "caminho": "/biblia/exodo/exodo-13-oracao"
+  },
+  {
+    "titulo": "Entre o Faraó e o Abismo",
+    "slug": "exodo-14-oracao",
+    "tags": [
+      "ansiedade",
+      "batalha",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "14",
+    "caminho": "/biblia/exodo/exodo-14-oracao"
+  },
+  {
+    "titulo": "Cântico no Deserto, Fogo no Altar",
+    "slug": "exodo-15-oracao",
+    "tags": [
+      "amor",
+      "sonho"
+    ],
+    "livro": "exodo",
+    "capitulo": "15",
+    "caminho": "/biblia/exodo/exodo-15-oracao"
+  },
+  {
+    "titulo": "O Pão que Desce do Céu e o Coração que se Recusa a Subir",
+    "slug": "exodo-16-oracao",
+    "tags": [
+      "amor",
+      "ansiedade",
+      "duvida",
+      "futuro",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "16",
+    "caminho": "/biblia/exodo/exodo-16-oracao"
+  },
+  {
+    "titulo": "Das Rochas Secas aos Rios de Graça",
+    "slug": "exodo-17-oracao",
+    "tags": [
+      "batalha"
+    ],
+    "livro": "exodo",
+    "capitulo": "17",
+    "caminho": "/biblia/exodo/exodo-17-oracao"
+  },
+  {
+    "titulo": "O Fogo do Conselho e o Pó do Caminho",
+    "slug": "exodo-18-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "18",
+    "caminho": "/biblia/exodo/exodo-18-oracao"
+  },
+  {
+    "titulo": "O Fogo do Monte e o Coração de Argila",
+    "slug": "exodo-19-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "19",
+    "caminho": "/biblia/exodo/exodo-19-oracao"
+  },
+  {
+    "titulo": "Ó Lei que Revela o Coração, Ó Graça que nos Atinge",
+    "slug": "exodo-20-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "20",
+    "caminho": "/biblia/exodo/exodo-20-oracao"
+  },
+  {
+    "titulo": "Das Tábuas da Lei ao Coração de Carne",
+    "slug": "exodo-21-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "21",
+    "caminho": "/biblia/exodo/exodo-21-oracao"
+  },
+  {
+    "titulo": "Ó Fogo da Tua Lei, Derrama-Te em Graça!",
+    "slug": "exodo-22-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "22",
+    "caminho": "/biblia/exodo/exodo-22-oracao"
+  },
+  {
+    "titulo": "O Fogo da Tua Lei e o Orvalho da Tua Graça",
+    "slug": "exodo-23-oracao",
+    "tags": [
+      "ansiedade",
+      "batalha"
+    ],
+    "livro": "exodo",
+    "capitulo": "23",
+    "caminho": "/biblia/exodo/exodo-23-oracao"
+  },
+  {
+    "titulo": "O Fogo do Pacto e a Espera do Milagre",
+    "slug": "exodo-24-oracao",
+    "tags": [
+      "esperanca",
+      "fe"
+    ],
+    "livro": "exodo",
+    "capitulo": "24",
+    "caminho": "/biblia/exodo/exodo-24-oracao"
+  },
+  {
+    "titulo": "O Tabernáculo do Coração: Uma Súplica por Habitação",
+    "slug": "exodo-25-oracao",
+    "tags": [
+      "amor",
+      "ansiedade",
+      "medo",
+      "sonho"
+    ],
+    "livro": "exodo",
+    "capitulo": "25",
+    "caminho": "/biblia/exodo/exodo-25-oracao"
+  },
+  {
+    "titulo": "Das Cortinas ao Coração: Um Clamor por Avivamento",
+    "slug": "exodo-26-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "26",
+    "caminho": "/biblia/exodo/exodo-26-oracao"
+  },
+  {
+    "titulo": "O Altar e o Fogo: Uma Súplica por Avivamento",
+    "slug": "exodo-27-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "27",
+    "caminho": "/biblia/exodo/exodo-27-oracao"
+  },
+  {
+    "titulo": "Das Vestes Sagradas ao Coração Nu",
+    "slug": "exodo-28-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "28",
+    "caminho": "/biblia/exodo/exodo-28-oracao"
+  },
+  {
+    "titulo": "Ó Fogo Consagrador, Desce!",
+    "slug": "exodo-29-oracao",
+    "tags": [
+      "luto"
+    ],
+    "livro": "exodo",
+    "capitulo": "29",
+    "caminho": "/biblia/exodo/exodo-29-oracao"
+  },
+  {
+    "titulo": "O Incenso e o Altar: Uma Oração pelo Fogo da Tua Presença",
+    "slug": "exodo-30-oracao",
+    "tags": [
+      "esperanca",
+      "fe"
+    ],
+    "livro": "exodo",
+    "capitulo": "30",
+    "caminho": "/biblia/exodo/exodo-30-oracao"
+  },
+  {
+    "titulo": "Ó Espírito, Sopro do Milagre",
+    "slug": "exodo-31-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "31",
+    "caminho": "/biblia/exodo/exodo-31-oracao"
+  },
+  {
+    "titulo": "O Bezerro de Ouro e o Coração de Pedra",
+    "slug": "exodo-32-oracao",
+    "tags": [
+      "amor",
+      "ansiedade"
+    ],
+    "livro": "exodo",
+    "capitulo": "32",
+    "caminho": "/biblia/exodo/exodo-32-oracao"
+  },
+  {
+    "titulo": "A Tenda do Encontro e o Fogo da Tua Presença",
+    "slug": "exodo-33-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "33",
+    "caminho": "/biblia/exodo/exodo-33-oracao"
+  },
+  {
+    "titulo": "Ó Rosto Escondido, Mostra-Te!",
+    "slug": "exodo-34-oracao",
+    "tags": [
+      "ansiedade"
+    ],
+    "livro": "exodo",
+    "capitulo": "34",
+    "caminho": "/biblia/exodo/exodo-34-oracao"
+  },
+  {
+    "titulo": "O Fogo da Oferta e o Silêncio do Coração",
+    "slug": "exodo-35-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "35",
+    "caminho": "/biblia/exodo/exodo-35-oracao"
+  },
+  {
+    "titulo": "Ó Deus do Tabernáculo e do Coração",
+    "slug": "exodo-36-oracao",
+    "tags": [
+      "amor",
+      "sonho"
+    ],
+    "livro": "exodo",
+    "capitulo": "36",
+    "caminho": "/biblia/exodo/exodo-36-oracao"
+  },
+  {
+    "titulo": "O Incêndio da Beleza",
+    "slug": "exodo-37-oracao",
+    "tags": [
+      "amor",
+      "ansiedade"
+    ],
+    "livro": "exodo",
+    "capitulo": "37",
+    "caminho": "/biblia/exodo/exodo-37-oracao"
+  },
+  {
+    "titulo": "O Altar do Coração e o Fogo do Avivamento",
+    "slug": "exodo-38-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "exodo",
+    "capitulo": "38",
+    "caminho": "/biblia/exodo/exodo-38-oracao"
+  },
+  {
+    "titulo": "Das Vestes ao Coração: Um Clamor por Santidade",
+    "slug": "exodo-39-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "39",
+    "caminho": "/biblia/exodo/exodo-39-oracao"
+  },
+  {
+    "titulo": "Quando a Glória Desce: Uma Oração por Tenda, Fogo e Avivamento",
+    "slug": "exodo-40-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "exodo",
+    "capitulo": "40",
+    "caminho": "/biblia/exodo/exodo-40-oracao"
+  },
+  {
     "titulo": "Oração do Abismo: Um Clamor por Criação",
     "slug": "genesis-01-oracao",
     "tags": [
@@ -249,6 +681,348 @@
     "livro": "genesis",
     "capitulo": "19",
     "caminho": "/biblia/genesis/genesis-19-oracao"
+  },
+  {
+    "titulo": "O Milagre da Intercessão Imperfeita",
+    "slug": "genesis-20-oracao",
+    "tags": [
+      "desemprego",
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "20",
+    "caminho": "/biblia/genesis/genesis-20-oracao"
+  },
+  {
+    "titulo": "O Risco do Riso e o Dom da Dádiva: Uma Oração sobre o Cumprimento da Promessa",
+    "slug": "genesis-21-oracao",
+    "tags": [
+      "luto"
+    ],
+    "livro": "genesis",
+    "capitulo": "21",
+    "caminho": "/biblia/genesis/genesis-21-oracao"
+  },
+  {
+    "titulo": "No Monte do Fornecimento",
+    "slug": "genesis-22-oracao",
+    "tags": [
+      "amor",
+      "duvida",
+      "futuro",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "22",
+    "caminho": "/biblia/genesis/genesis-22-oracao"
+  },
+  {
+    "titulo": "O Preço da Terra da Promessa",
+    "slug": "genesis-23-oracao",
+    "tags": [
+      "futuro",
+      "luto"
+    ],
+    "livro": "genesis",
+    "capitulo": "23",
+    "caminho": "/biblia/genesis/genesis-23-oracao"
+  },
+  {
+    "titulo": "O Servo que Busca, o Poço que Espera, o Coração que Se Rende",
+    "slug": "genesis-24-oracao",
+    "tags": [
+      "ansiedade",
+      "duvida",
+      "futuro"
+    ],
+    "livro": "genesis",
+    "capitulo": "24",
+    "caminho": "/biblia/genesis/genesis-24-oracao"
+  },
+  {
+    "titulo": "Ó Abraão de Nossas Almas",
+    "slug": "genesis-25-oracao",
+    "tags": [
+      "amor",
+      "batalha"
+    ],
+    "livro": "genesis",
+    "capitulo": "25",
+    "caminho": "/biblia/genesis/genesis-25-oracao"
+  },
+  {
+    "titulo": "Das Sementes na Seca ao Cântico no Deserto",
+    "slug": "genesis-26-oracao",
+    "tags": [
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "26",
+    "caminho": "/biblia/genesis/genesis-26-oracao"
+  },
+  {
+    "titulo": "Ó Deus de Jacó, Deus de Esaú",
+    "slug": "genesis-27-oracao",
+    "tags": [
+      "batalha"
+    ],
+    "livro": "genesis",
+    "capitulo": "27",
+    "caminho": "/biblia/genesis/genesis-27-oracao"
+  },
+  {
+    "titulo": "Ó Escada de Betel, Desce Até Nós",
+    "slug": "genesis-28-oracao",
+    "tags": [
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "28",
+    "caminho": "/biblia/genesis/genesis-28-oracao"
+  },
+  {
+    "titulo": "Ó Deus dos Poços e das Lágrimas",
+    "slug": "genesis-29-oracao",
+    "tags": [
+      "amor"
+    ],
+    "livro": "genesis",
+    "capitulo": "29",
+    "caminho": "/biblia/genesis/genesis-29-oracao"
+  },
+  {
+    "titulo": "Ó Deus dos Poços Abertos e dos Ventres Fechados",
+    "slug": "genesis-30-oracao",
+    "tags": [
+      "amor",
+      "ansiedade"
+    ],
+    "livro": "genesis",
+    "capitulo": "30",
+    "caminho": "/biblia/genesis/genesis-30-oracao"
+  },
+  {
+    "titulo": "O Deus Que Vê a Opressão e Sonda o Coração",
+    "slug": "genesis-31-oracao",
+    "tags": [
+      "luto",
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "31",
+    "caminho": "/biblia/genesis/genesis-31-oracao"
+  },
+  {
+    "titulo": "O Vau do Jaboque: Onde o Nome é Arrancado e o Coração é Dado",
+    "slug": "genesis-32-oracao",
+    "tags": [
+      "amor",
+      "futuro",
+      "luto"
+    ],
+    "livro": "genesis",
+    "capitulo": "32",
+    "caminho": "/biblia/genesis/genesis-32-oracao"
+  },
+  {
+    "titulo": "O Encontro que Rasga o Céu e Amolece a Terra",
+    "slug": "genesis-33-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "33",
+    "caminho": "/biblia/genesis/genesis-33-oracao"
+  },
+  {
+    "titulo": "Das Cinzas de Siquém, Um Cântico de Sangue e Graça",
+    "slug": "genesis-34-oracao",
+    "tags": [
+      "esperanca",
+      "fe"
+    ],
+    "livro": "genesis",
+    "capitulo": "34",
+    "caminho": "/biblia/genesis/genesis-34-oracao"
+  },
+  {
+    "titulo": "O Altar da Memória e o Milagre do Retorno",
+    "slug": "genesis-35-oracao",
+    "tags": [
+      "amor",
+      "luto",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "35",
+    "caminho": "/biblia/genesis/genesis-35-oracao"
+  },
+  {
+    "titulo": "Das Raízes Secas aos Ramos do Teu Espírito",
+    "slug": "genesis-36-oracao",
+    "tags": [
+      "amor",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "36",
+    "caminho": "/biblia/genesis/genesis-36-oracao"
+  },
+  {
+    "titulo": "Das Cisternas da Inveja aos Poços da Providência",
+    "slug": "genesis-37-oracao",
+    "tags": [
+      "amor",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "37",
+    "caminho": "/biblia/genesis/genesis-37-oracao"
+  },
+  {
+    "titulo": "Das Cinzas de Judá, Um Cântico de Graça",
+    "slug": "genesis-38-oracao",
+    "tags": [
+      "esperanca",
+      "fe"
+    ],
+    "livro": "genesis",
+    "capitulo": "38",
+    "caminho": "/biblia/genesis/genesis-38-oracao"
+  },
+  {
+    "titulo": "Das Masmorras ao Milagre: Uma Oração de Rendição",
+    "slug": "genesis-39-oracao",
+    "tags": [
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "39",
+    "caminho": "/biblia/genesis/genesis-39-oracao"
+  },
+  {
+    "titulo": "Das Masmorras da Alma ao Palácio da Graça",
+    "slug": "genesis-40-oracao",
+    "tags": [
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "40",
+    "caminho": "/biblia/genesis/genesis-40-oracao"
+  },
+  {
+    "titulo": "Das Trevas do Poço ao Brilho do Trono: Uma Oração por Sonhos Restaurados",
+    "slug": "genesis-41-oracao",
+    "tags": [
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "41",
+    "caminho": "/biblia/genesis/genesis-41-oracao"
+  },
+  {
+    "titulo": "Das Trevas do Desespero ao Alvorecer da Graça",
+    "slug": "genesis-42-oracao",
+    "tags": [
+      "amor",
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "42",
+    "caminho": "/biblia/genesis/genesis-42-oracao"
+  },
+  {
+    "titulo": "O Cálice da Prova e o Milagre da Graça",
+    "slug": "genesis-43-oracao",
+    "tags": [
+      "amor",
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "43",
+    "caminho": "/biblia/genesis/genesis-43-oracao"
+  },
+  {
+    "titulo": "O Cálice da Revelação e o Milagre do Arrependimento",
+    "slug": "genesis-44-oracao",
+    "tags": [
+      "esperanca",
+      "fe"
+    ],
+    "livro": "genesis",
+    "capitulo": "44",
+    "caminho": "/biblia/genesis/genesis-44-oracao"
+  },
+  {
+    "titulo": "O Milagre das Lágrimas que Curam",
+    "slug": "genesis-45-oracao",
+    "tags": [
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "45",
+    "caminho": "/biblia/genesis/genesis-45-oracao"
+  },
+  {
+    "titulo": "O Descer que é um Subir",
+    "slug": "genesis-46-oracao",
+    "tags": [
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "46",
+    "caminho": "/biblia/genesis/genesis-46-oracao"
+  },
+  {
+    "titulo": "Das Mãos Vazias ao Celeiro da Graça",
+    "slug": "genesis-47-oracao",
+    "tags": [
+      "amor",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "47",
+    "caminho": "/biblia/genesis/genesis-47-oracao"
+  },
+  {
+    "titulo": "Ó Jacó, Ó Israel: A Bênção que Não Se Contém",
+    "slug": "genesis-48-oracao",
+    "tags": [
+      "amor",
+      "futuro",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "48",
+    "caminho": "/biblia/genesis/genesis-48-oracao"
+  },
+  {
+    "titulo": "Das Cinzas da Profecia, o Fogo do Teu Espírito",
+    "slug": "genesis-49-oracao",
+    "tags": [
+      "futuro",
+      "medo"
+    ],
+    "livro": "genesis",
+    "capitulo": "49",
+    "caminho": "/biblia/genesis/genesis-49-oracao"
+  },
+  {
+    "titulo": "Das Cinzas do Desespero, o Fogo do Teu Propósito",
+    "slug": "genesis-50-oracao",
+    "tags": [
+      "medo",
+      "sonho"
+    ],
+    "livro": "genesis",
+    "capitulo": "50",
+    "caminho": "/biblia/genesis/genesis-50-oracao"
   },
   {
     "titulo": "Senhor da Luz que Nunca se Apaga",

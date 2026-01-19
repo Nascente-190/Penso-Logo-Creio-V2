@@ -117,6 +117,414 @@
   ],
   "amor": [
     {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/01/oracao.md",
+      "slug": "exodo-1-oracao"
+    },
+    {
+      "path": "exodo/02/exposicao-homiletica.md",
+      "slug": "exodo-2-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/02/mensagem-pastoral.md",
+      "slug": "exodo-2-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/02/oracao.md",
+      "slug": "exodo-2-oracao"
+    },
+    {
+      "path": "exodo/03/mensagem-pastoral.md",
+      "slug": "exodo-3-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/03/oracao.md",
+      "slug": "exodo-3-oracao"
+    },
+    {
+      "path": "exodo/04/mensagem-pastoral.md",
+      "slug": "exodo-4-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/04/oracao.md",
+      "slug": "exodo-4-oracao"
+    },
+    {
+      "path": "exodo/05/mensagem-pastoral.md",
+      "slug": "exodo-5-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/05/oracao.md",
+      "slug": "exodo-5-oracao"
+    },
+    {
+      "path": "exodo/06/exposicao-homiletica.md",
+      "slug": "exodo-6-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/06/oracao.md",
+      "slug": "exodo-6-oracao"
+    },
+    {
+      "path": "exodo/07/devocional-01.md",
+      "slug": "exodo-7-devocional"
+    },
+    {
+      "path": "exodo/07/mensagem-pastoral.md",
+      "slug": "exodo-7-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/07/oracao.md",
+      "slug": "exodo-7-oracao"
+    },
+    {
+      "path": "exodo/08/mensagem-pastoral.md",
+      "slug": "exodo-8-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/08/oracao.md",
+      "slug": "exodo-8-oracao"
+    },
+    {
+      "path": "exodo/09/devocional-01.md",
+      "slug": "exodo-9-devocional"
+    },
+    {
+      "path": "exodo/09/mensagem-pastoral.md",
+      "slug": "exodo-9-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/09/oracao.md",
+      "slug": "exodo-9-oracao"
+    },
+    {
+      "path": "exodo/11/exposicao-homiletica.md",
+      "slug": "exodo-11-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/11/mensagem-pastoral.md",
+      "slug": "exodo-11-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/11/oracao.md",
+      "slug": "exodo-11-oracao"
+    },
+    {
+      "path": "exodo/12/devocional-01.md",
+      "slug": "exodo-12-devocional"
+    },
+    {
+      "path": "exodo/12/oracao.md",
+      "slug": "exodo-12-oracao"
+    },
+    {
+      "path": "exodo/13/oracao.md",
+      "slug": "exodo-13-oracao"
+    },
+    {
+      "path": "exodo/14/exposicao-homiletica.md",
+      "slug": "exodo-14-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/15/exposicao-homiletica.md",
+      "slug": "exodo-15-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/15/oracao.md",
+      "slug": "exodo-15-oracao"
+    },
+    {
+      "path": "exodo/16/exposicao-homiletica.md",
+      "slug": "exodo-16-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/16/mensagem-pastoral.md",
+      "slug": "exodo-16-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/16/oracao.md",
+      "slug": "exodo-16-oracao"
+    },
+    {
+      "path": "exodo/17/exposicao-homiletica.md",
+      "slug": "exodo-17-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/18/devocional-01.md",
+      "slug": "exodo-18-devocional"
+    },
+    {
+      "path": "exodo/18/exposicao-homiletica.md",
+      "slug": "exodo-18-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/18/mensagem-pastoral.md",
+      "slug": "exodo-18-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/18/oracao.md",
+      "slug": "exodo-18-oracao"
+    },
+    {
+      "path": "exodo/19/devocional-01.md",
+      "slug": "exodo-19-devocional"
+    },
+    {
+      "path": "exodo/19/exposicao-homiletica.md",
+      "slug": "exodo-19-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/19/mensagem-pastoral.md",
+      "slug": "exodo-19-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/19/oracao.md",
+      "slug": "exodo-19-oracao"
+    },
+    {
+      "path": "exodo/20/devocional-01.md",
+      "slug": "exodo-20-devocional"
+    },
+    {
+      "path": "exodo/20/exposicao-homiletica.md",
+      "slug": "exodo-20-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/20/mensagem-pastoral.md",
+      "slug": "exodo-20-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/20/oracao.md",
+      "slug": "exodo-20-oracao"
+    },
+    {
+      "path": "exodo/21/devocional-01.md",
+      "slug": "exodo-21-devocional"
+    },
+    {
+      "path": "exodo/21/exposicao-homiletica.md",
+      "slug": "exodo-21-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/21/mensagem-pastoral.md",
+      "slug": "exodo-21-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/21/oracao.md",
+      "slug": "exodo-21-oracao"
+    },
+    {
+      "path": "exodo/22/devocional-01.md",
+      "slug": "exodo-22-devocional"
+    },
+    {
+      "path": "exodo/22/exposicao-homiletica.md",
+      "slug": "exodo-22-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/22/mensagem-pastoral.md",
+      "slug": "exodo-22-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/22/oracao.md",
+      "slug": "exodo-22-oracao"
+    },
+    {
+      "path": "exodo/23/mensagem-pastoral.md",
+      "slug": "exodo-23-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/24/devocional-01.md",
+      "slug": "exodo-24-devocional"
+    },
+    {
+      "path": "exodo/24/exposicao-homiletica.md",
+      "slug": "exodo-24-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/25/devocional-01.md",
+      "slug": "exodo-25-devocional"
+    },
+    {
+      "path": "exodo/25/exposicao-homiletica.md",
+      "slug": "exodo-25-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/25/mensagem-pastoral.md",
+      "slug": "exodo-25-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/25/oracao.md",
+      "slug": "exodo-25-oracao"
+    },
+    {
+      "path": "exodo/26/exposicao-homiletica.md",
+      "slug": "exodo-26-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/26/mensagem-pastoral.md",
+      "slug": "exodo-26-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/26/oracao.md",
+      "slug": "exodo-26-oracao"
+    },
+    {
+      "path": "exodo/27/exposicao-homiletica.md",
+      "slug": "exodo-27-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/27/mensagem-pastoral.md",
+      "slug": "exodo-27-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/27/oracao.md",
+      "slug": "exodo-27-oracao"
+    },
+    {
+      "path": "exodo/28/devocional-01.md",
+      "slug": "exodo-28-devocional"
+    },
+    {
+      "path": "exodo/28/oracao.md",
+      "slug": "exodo-28-oracao"
+    },
+    {
+      "path": "exodo/29/devocional-01.md",
+      "slug": "exodo-29-devocional"
+    },
+    {
+      "path": "exodo/29/exposicao-homiletica.md",
+      "slug": "exodo-29-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/29/mensagem-pastoral.md",
+      "slug": "exodo-29-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/30/devocional-01.md",
+      "slug": "exodo-30-devocional"
+    },
+    {
+      "path": "exodo/31/devocional-01.md",
+      "slug": "exodo-31-devocional"
+    },
+    {
+      "path": "exodo/31/oracao.md",
+      "slug": "exodo-31-oracao"
+    },
+    {
+      "path": "exodo/32/devocional-01.md",
+      "slug": "exodo-32-devocional"
+    },
+    {
+      "path": "exodo/32/exposicao-homiletica.md",
+      "slug": "exodo-32-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/32/oracao.md",
+      "slug": "exodo-32-oracao"
+    },
+    {
+      "path": "exodo/33/exposicao-homiletica.md",
+      "slug": "exodo-33-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/33/mensagem-pastoral.md",
+      "slug": "exodo-33-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/33/oracao.md",
+      "slug": "exodo-33-oracao"
+    },
+    {
+      "path": "exodo/34/devocional-01.md",
+      "slug": "exodo-34-devocional"
+    },
+    {
+      "path": "exodo/34/exposicao-homiletica.md",
+      "slug": "exodo-34-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/34/mensagem-pastoral.md",
+      "slug": "exodo-34-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/35/devocional-01.md",
+      "slug": "exodo-35-devocional"
+    },
+    {
+      "path": "exodo/35/exposicao-homiletica.md",
+      "slug": "exodo-35-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/35/mensagem-pastoral.md",
+      "slug": "exodo-35-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/35/oracao.md",
+      "slug": "exodo-35-oracao"
+    },
+    {
+      "path": "exodo/36/devocional-01.md",
+      "slug": "exodo-36-devocional"
+    },
+    {
+      "path": "exodo/36/mensagem-pastoral.md",
+      "slug": "exodo-36-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/36/oracao.md",
+      "slug": "exodo-36-oracao"
+    },
+    {
+      "path": "exodo/37/devocional-01.md",
+      "slug": "exodo-37-devocional"
+    },
+    {
+      "path": "exodo/37/exposicao-homiletica.md",
+      "slug": "exodo-37-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/37/mensagem-pastoral.md",
+      "slug": "exodo-37-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/37/oracao.md",
+      "slug": "exodo-37-oracao"
+    },
+    {
+      "path": "exodo/38/oracao.md",
+      "slug": "exodo-38-oracao"
+    },
+    {
+      "path": "exodo/39/devocional-01.md",
+      "slug": "exodo-39-devocional"
+    },
+    {
+      "path": "exodo/39/exposicao-homiletica.md",
+      "slug": "exodo-39-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/39/oracao.md",
+      "slug": "exodo-39-oracao"
+    },
+    {
+      "path": "exodo/40/devocional-01.md",
+      "slug": "exodo-40-devocional"
+    },
+    {
+      "path": "exodo/40/mensagem-pastoral.md",
+      "slug": "exodo-40-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/40/oracao.md",
+      "slug": "exodo-40-oracao"
+    },
+    {
       "path": "genesis/02/exposicao-homiletica.md",
       "slug": "genesis-02-pregacao-tecnica"
     },
@@ -135,9 +543,349 @@
     {
       "path": "genesis/18/mensagem-pastoral.md",
       "slug": "genesis-18-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/20/devocional-01.md",
+      "slug": "genesis-20-devocional"
+    },
+    {
+      "path": "genesis/22/exposicao-homiletica.md",
+      "slug": "genesis-22-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/22/mensagem-pastoral.md",
+      "slug": "genesis-22-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/22/oracao.md",
+      "slug": "genesis-22-oracao"
+    },
+    {
+      "path": "genesis/23/devocional-01.md",
+      "slug": "genesis-23-devocional"
+    },
+    {
+      "path": "genesis/24/exposicao-homiletica.md",
+      "slug": "genesis-24-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/24/mensagem-pastoral.md",
+      "slug": "genesis-24-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/25/mensagem-pastoral.md",
+      "slug": "genesis-25-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/25/oracao.md",
+      "slug": "genesis-25-oracao"
+    },
+    {
+      "path": "genesis/26/exposicao-homiletica.md",
+      "slug": "genesis-26-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/27/devocional-01.md",
+      "slug": "genesis-27-devocional"
+    },
+    {
+      "path": "genesis/28/exposicao-homiletica.md",
+      "slug": "genesis-28-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/29/devocional-01.md",
+      "slug": "genesis-29-devocional"
+    },
+    {
+      "path": "genesis/29/exposicao-homiletica.md",
+      "slug": "genesis-29-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/29/mensagem-pastoral.md",
+      "slug": "genesis-29-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/29/oracao.md",
+      "slug": "genesis-29-oracao"
+    },
+    {
+      "path": "genesis/30/exposicao-homiletica.md",
+      "slug": "genesis-30-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/30/mensagem-pastoral.md",
+      "slug": "genesis-30-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/30/oracao.md",
+      "slug": "genesis-30-oracao"
+    },
+    {
+      "path": "genesis/31/exposicao-homiletica.md",
+      "slug": "genesis-31-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/31/mensagem-pastoral.md",
+      "slug": "genesis-31-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/32/oracao.md",
+      "slug": "genesis-32-oracao"
+    },
+    {
+      "path": "genesis/33/exposicao-homiletica.md",
+      "slug": "genesis-33-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/33/oracao.md",
+      "slug": "genesis-33-oracao"
+    },
+    {
+      "path": "genesis/34/devocional-01.md",
+      "slug": "genesis-34-devocional"
+    },
+    {
+      "path": "genesis/34/exposicao-homiletica.md",
+      "slug": "genesis-34-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/34/mensagem-pastoral.md",
+      "slug": "genesis-34-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/35/devocional-01.md",
+      "slug": "genesis-35-devocional"
+    },
+    {
+      "path": "genesis/35/exposicao-homiletica.md",
+      "slug": "genesis-35-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/35/mensagem-pastoral.md",
+      "slug": "genesis-35-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/35/oracao.md",
+      "slug": "genesis-35-oracao"
+    },
+    {
+      "path": "genesis/36/devocional-01.md",
+      "slug": "genesis-36-devocional"
+    },
+    {
+      "path": "genesis/36/mensagem-pastoral.md",
+      "slug": "genesis-36-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/36/oracao.md",
+      "slug": "genesis-36-oracao"
+    },
+    {
+      "path": "genesis/37/devocional-01.md",
+      "slug": "genesis-37-devocional"
+    },
+    {
+      "path": "genesis/37/exposicao-homiletica.md",
+      "slug": "genesis-37-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/37/oracao.md",
+      "slug": "genesis-37-oracao"
+    },
+    {
+      "path": "genesis/39/devocional-01.md",
+      "slug": "genesis-39-devocional"
+    },
+    {
+      "path": "genesis/40/mensagem-pastoral.md",
+      "slug": "genesis-40-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/41/exposicao-homiletica.md",
+      "slug": "genesis-41-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/41/mensagem-pastoral.md",
+      "slug": "genesis-41-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/exposicao-homiletica.md",
+      "slug": "genesis-42-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/42/mensagem-pastoral.md",
+      "slug": "genesis-42-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/oracao.md",
+      "slug": "genesis-42-oracao"
+    },
+    {
+      "path": "genesis/43/exposicao-homiletica.md",
+      "slug": "genesis-43-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/43/mensagem-pastoral.md",
+      "slug": "genesis-43-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/43/oracao.md",
+      "slug": "genesis-43-oracao"
+    },
+    {
+      "path": "genesis/44/devocional-01.md",
+      "slug": "genesis-44-devocional"
+    },
+    {
+      "path": "genesis/44/exposicao-homiletica.md",
+      "slug": "genesis-44-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/44/mensagem-pastoral.md",
+      "slug": "genesis-44-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/45/exposicao-homiletica.md",
+      "slug": "genesis-45-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/47/oracao.md",
+      "slug": "genesis-47-oracao"
+    },
+    {
+      "path": "genesis/48/exposicao-homiletica.md",
+      "slug": "genesis-48-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/48/oracao.md",
+      "slug": "genesis-48-oracao"
+    },
+    {
+      "path": "genesis/49/devocional-01.md",
+      "slug": "genesis-49-devocional"
+    },
+    {
+      "path": "genesis/49/mensagem-pastoral.md",
+      "slug": "genesis-49-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/50/exposicao-homiletica.md",
+      "slug": "genesis-50-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/50/mensagem-pastoral.md",
+      "slug": "genesis-50-mensagem-pastoral"
+    },
+    {
+      "path": "levitico/01/mensagem-pastoral.md",
+      "slug": "levitico-1-mensagem-pastoral"
     }
   ],
   "ansiedade": [
+    {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/01/mensagem-pastoral.md",
+      "slug": "exodo-1-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/01/oracao.md",
+      "slug": "exodo-1-oracao"
+    },
+    {
+      "path": "exodo/02/oracao.md",
+      "slug": "exodo-2-oracao"
+    },
+    {
+      "path": "exodo/03/mensagem-pastoral.md",
+      "slug": "exodo-3-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/04/exposicao-homiletica.md",
+      "slug": "exodo-4-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/13/oracao.md",
+      "slug": "exodo-13-oracao"
+    },
+    {
+      "path": "exodo/14/devocional-01.md",
+      "slug": "exodo-14-devocional"
+    },
+    {
+      "path": "exodo/14/mensagem-pastoral.md",
+      "slug": "exodo-14-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/14/oracao.md",
+      "slug": "exodo-14-oracao"
+    },
+    {
+      "path": "exodo/16/devocional-01.md",
+      "slug": "exodo-16-devocional"
+    },
+    {
+      "path": "exodo/16/mensagem-pastoral.md",
+      "slug": "exodo-16-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/16/oracao.md",
+      "slug": "exodo-16-oracao"
+    },
+    {
+      "path": "exodo/20/devocional-01.md",
+      "slug": "exodo-20-devocional"
+    },
+    {
+      "path": "exodo/23/oracao.md",
+      "slug": "exodo-23-oracao"
+    },
+    {
+      "path": "exodo/25/oracao.md",
+      "slug": "exodo-25-oracao"
+    },
+    {
+      "path": "exodo/26/devocional-01.md",
+      "slug": "exodo-26-devocional"
+    },
+    {
+      "path": "exodo/28/devocional-01.md",
+      "slug": "exodo-28-devocional"
+    },
+    {
+      "path": "exodo/30/devocional-01.md",
+      "slug": "exodo-30-devocional"
+    },
+    {
+      "path": "exodo/31/exposicao-homiletica.md",
+      "slug": "exodo-31-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/32/exposicao-homiletica.md",
+      "slug": "exodo-32-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/32/mensagem-pastoral.md",
+      "slug": "exodo-32-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/32/oracao.md",
+      "slug": "exodo-32-oracao"
+    },
+    {
+      "path": "exodo/33/devocional-01.md",
+      "slug": "exodo-33-devocional"
+    },
+    {
+      "path": "exodo/34/oracao.md",
+      "slug": "exodo-34-oracao"
+    },
+    {
+      "path": "exodo/37/oracao.md",
+      "slug": "exodo-37-oracao"
+    },
     {
       "path": "genesis/01/mensagem-pastoral.md",
       "slug": "genesis-01-mensagem-pastoral"
@@ -175,6 +923,50 @@
       "slug": "genesis-08-oracao"
     },
     {
+      "path": "genesis/21/mensagem-pastoral.md",
+      "slug": "genesis-21-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/24/exposicao-homiletica.md",
+      "slug": "genesis-24-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/24/oracao.md",
+      "slug": "genesis-24-oracao"
+    },
+    {
+      "path": "genesis/28/devocional-01.md",
+      "slug": "genesis-28-devocional"
+    },
+    {
+      "path": "genesis/28/mensagem-pastoral.md",
+      "slug": "genesis-28-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/30/devocional-01.md",
+      "slug": "genesis-30-devocional"
+    },
+    {
+      "path": "genesis/30/oracao.md",
+      "slug": "genesis-30-oracao"
+    },
+    {
+      "path": "genesis/40/devocional-01.md",
+      "slug": "genesis-40-devocional"
+    },
+    {
+      "path": "genesis/41/devocional-01.md",
+      "slug": "genesis-41-devocional"
+    },
+    {
+      "path": "genesis/43/mensagem-pastoral.md",
+      "slug": "genesis-43-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/46/mensagem-pastoral.md",
+      "slug": "genesis-46-mensagem-pastoral"
+    },
+    {
       "path": "romanos/01/mensagem-pastoral.md",
       "slug": "romanos-01-mensagem-pastoral"
     },
@@ -192,6 +984,66 @@
     }
   ],
   "batalha": [
+    {
+      "path": "exodo/01/oracao.md",
+      "slug": "exodo-1-oracao"
+    },
+    {
+      "path": "exodo/05/exposicao-homiletica.md",
+      "slug": "exodo-5-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/05/oracao.md",
+      "slug": "exodo-5-oracao"
+    },
+    {
+      "path": "exodo/06/mensagem-pastoral.md",
+      "slug": "exodo-6-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/09/mensagem-pastoral.md",
+      "slug": "exodo-9-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/11/exposicao-homiletica.md",
+      "slug": "exodo-11-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/14/devocional-01.md",
+      "slug": "exodo-14-devocional"
+    },
+    {
+      "path": "exodo/14/oracao.md",
+      "slug": "exodo-14-oracao"
+    },
+    {
+      "path": "exodo/15/exposicao-homiletica.md",
+      "slug": "exodo-15-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/17/devocional-01.md",
+      "slug": "exodo-17-devocional"
+    },
+    {
+      "path": "exodo/17/exposicao-homiletica.md",
+      "slug": "exodo-17-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/17/mensagem-pastoral.md",
+      "slug": "exodo-17-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/17/oracao.md",
+      "slug": "exodo-17-oracao"
+    },
+    {
+      "path": "exodo/23/exposicao-homiletica.md",
+      "slug": "exodo-23-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/23/oracao.md",
+      "slug": "exodo-23-oracao"
+    },
     {
       "path": "genesis/03/estudo-tematico.md",
       "slug": "genesis-03-estudo-tematico"
@@ -239,6 +1091,62 @@
     {
       "path": "genesis/14/oracao.md",
       "slug": "genesis-14-oracao"
+    },
+    {
+      "path": "genesis/24/mensagem-pastoral.md",
+      "slug": "genesis-24-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/25/exposicao-homiletica.md",
+      "slug": "genesis-25-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/25/oracao.md",
+      "slug": "genesis-25-oracao"
+    },
+    {
+      "path": "genesis/26/mensagem-pastoral.md",
+      "slug": "genesis-26-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/27/oracao.md",
+      "slug": "genesis-27-oracao"
+    },
+    {
+      "path": "genesis/30/devocional-01.md",
+      "slug": "genesis-30-devocional"
+    },
+    {
+      "path": "genesis/30/exposicao-homiletica.md",
+      "slug": "genesis-30-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/30/mensagem-pastoral.md",
+      "slug": "genesis-30-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/31/exposicao-homiletica.md",
+      "slug": "genesis-31-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/33/exposicao-homiletica.md",
+      "slug": "genesis-33-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/33/mensagem-pastoral.md",
+      "slug": "genesis-33-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/38/exposicao-homiletica.md",
+      "slug": "genesis-38-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/39/devocional-01.md",
+      "slug": "genesis-39-devocional"
+    },
+    {
+      "path": "genesis/44/exposicao-homiletica.md",
+      "slug": "genesis-44-pregacao-tecnica"
     }
   ],
   "confissao": [
@@ -251,6 +1159,24 @@
     {
       "path": "genesis/03/estudo-tematico.md",
       "slug": "genesis-03-estudo-tematico"
+    }
+  ],
+  "desemprego": [
+    {
+      "path": "exodo/01/oracao.md",
+      "slug": "exodo-1-oracao"
+    },
+    {
+      "path": "genesis/20/oracao.md",
+      "slug": "genesis-20-oracao"
+    },
+    {
+      "path": "genesis/37/mensagem-pastoral.md",
+      "slug": "genesis-37-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/41/devocional-01.md",
+      "slug": "genesis-41-devocional"
     }
   ],
   "doenca-morte": [
@@ -268,6 +1194,42 @@
     }
   ],
   "duvida": [
+    {
+      "path": "exodo/07/exposicao-homiletica.md",
+      "slug": "exodo-7-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/07/mensagem-pastoral.md",
+      "slug": "exodo-7-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/10/devocional-01.md",
+      "slug": "exodo-10-devocional"
+    },
+    {
+      "path": "exodo/15/devocional-01.md",
+      "slug": "exodo-15-devocional"
+    },
+    {
+      "path": "exodo/16/devocional-01.md",
+      "slug": "exodo-16-devocional"
+    },
+    {
+      "path": "exodo/16/oracao.md",
+      "slug": "exodo-16-oracao"
+    },
+    {
+      "path": "exodo/17/devocional-01.md",
+      "slug": "exodo-17-devocional"
+    },
+    {
+      "path": "exodo/17/exposicao-homiletica.md",
+      "slug": "exodo-17-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/37/exposicao-homiletica.md",
+      "slug": "exodo-37-pregacao-tecnica"
+    },
     {
       "path": "genesis/01/mensagem-pastoral.md",
       "slug": "genesis-01-mensagem-pastoral"
@@ -389,6 +1351,22 @@
       "slug": "genesis-18-oracao"
     },
     {
+      "path": "genesis/22/oracao.md",
+      "slug": "genesis-22-oracao"
+    },
+    {
+      "path": "genesis/24/oracao.md",
+      "slug": "genesis-24-oracao"
+    },
+    {
+      "path": "genesis/27/devocional-01.md",
+      "slug": "genesis-27-devocional"
+    },
+    {
+      "path": "genesis/27/exposicao-homiletica.md",
+      "slug": "genesis-27-pregacao-tecnica"
+    },
+    {
       "path": "romanos/01/devocional-01.md",
       "slug": "romanos-01-devocional"
     },
@@ -418,6 +1396,86 @@
     }
   ],
   "esperanca": [
+    {
+      "path": "exodo/05/devocional-01.md",
+      "slug": "exodo-5-devocional"
+    },
+    {
+      "path": "exodo/06/devocional-01.md",
+      "slug": "exodo-6-devocional"
+    },
+    {
+      "path": "exodo/09/exposicao-homiletica.md",
+      "slug": "exodo-9-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/12/exposicao-homiletica.md",
+      "slug": "exodo-12-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/12/mensagem-pastoral.md",
+      "slug": "exodo-12-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/13/devocional-01.md",
+      "slug": "exodo-13-devocional"
+    },
+    {
+      "path": "exodo/23/devocional-01.md",
+      "slug": "exodo-23-devocional"
+    },
+    {
+      "path": "exodo/24/mensagem-pastoral.md",
+      "slug": "exodo-24-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/24/oracao.md",
+      "slug": "exodo-24-oracao"
+    },
+    {
+      "path": "exodo/27/devocional-01.md",
+      "slug": "exodo-27-devocional"
+    },
+    {
+      "path": "exodo/28/exposicao-homiletica.md",
+      "slug": "exodo-28-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/28/mensagem-pastoral.md",
+      "slug": "exodo-28-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/30/exposicao-homiletica.md",
+      "slug": "exodo-30-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/30/mensagem-pastoral.md",
+      "slug": "exodo-30-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/30/oracao.md",
+      "slug": "exodo-30-oracao"
+    },
+    {
+      "path": "exodo/36/exposicao-homiletica.md",
+      "slug": "exodo-36-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/38/devocional-01.md",
+      "slug": "exodo-38-devocional"
+    },
+    {
+      "path": "exodo/38/exposicao-homiletica.md",
+      "slug": "exodo-38-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/38/mensagem-pastoral.md",
+      "slug": "exodo-38-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/39/mensagem-pastoral.md",
+      "slug": "exodo-39-mensagem-pastoral"
+    },
     {
       "path": "genesis/01/devocional-01.md",
       "slug": "genesis-01-devocional"
@@ -671,6 +1729,46 @@
       "slug": "genesis-19-oracao"
     },
     {
+      "path": "genesis/24/devocional-01.md",
+      "slug": "genesis-24-devocional"
+    },
+    {
+      "path": "genesis/25/devocional-01.md",
+      "slug": "genesis-25-devocional"
+    },
+    {
+      "path": "genesis/34/oracao.md",
+      "slug": "genesis-34-oracao"
+    },
+    {
+      "path": "genesis/38/devocional-01.md",
+      "slug": "genesis-38-devocional"
+    },
+    {
+      "path": "genesis/38/mensagem-pastoral.md",
+      "slug": "genesis-38-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/38/oracao.md",
+      "slug": "genesis-38-oracao"
+    },
+    {
+      "path": "genesis/39/mensagem-pastoral.md",
+      "slug": "genesis-39-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/devocional-01.md",
+      "slug": "genesis-42-devocional"
+    },
+    {
+      "path": "genesis/44/oracao.md",
+      "slug": "genesis-44-oracao"
+    },
+    {
+      "path": "genesis/45/mensagem-pastoral.md",
+      "slug": "genesis-45-mensagem-pastoral"
+    },
+    {
       "path": "romanos/01/devocional-01.md",
       "slug": "romanos-01-devocional"
     },
@@ -717,6 +1815,128 @@
     {
       "path": "romanos/02/oracao.md",
       "slug": "romanos-02-oracao"
+    }
+  ],
+  "fe": [
+    {
+      "path": "exodo/05/devocional-01.md",
+      "slug": "exodo-5-devocional"
+    },
+    {
+      "path": "exodo/06/devocional-01.md",
+      "slug": "exodo-6-devocional"
+    },
+    {
+      "path": "exodo/09/exposicao-homiletica.md",
+      "slug": "exodo-9-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/12/exposicao-homiletica.md",
+      "slug": "exodo-12-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/12/mensagem-pastoral.md",
+      "slug": "exodo-12-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/13/devocional-01.md",
+      "slug": "exodo-13-devocional"
+    },
+    {
+      "path": "exodo/23/devocional-01.md",
+      "slug": "exodo-23-devocional"
+    },
+    {
+      "path": "exodo/24/mensagem-pastoral.md",
+      "slug": "exodo-24-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/24/oracao.md",
+      "slug": "exodo-24-oracao"
+    },
+    {
+      "path": "exodo/27/devocional-01.md",
+      "slug": "exodo-27-devocional"
+    },
+    {
+      "path": "exodo/28/exposicao-homiletica.md",
+      "slug": "exodo-28-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/28/mensagem-pastoral.md",
+      "slug": "exodo-28-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/30/exposicao-homiletica.md",
+      "slug": "exodo-30-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/30/mensagem-pastoral.md",
+      "slug": "exodo-30-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/30/oracao.md",
+      "slug": "exodo-30-oracao"
+    },
+    {
+      "path": "exodo/36/exposicao-homiletica.md",
+      "slug": "exodo-36-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/38/devocional-01.md",
+      "slug": "exodo-38-devocional"
+    },
+    {
+      "path": "exodo/38/exposicao-homiletica.md",
+      "slug": "exodo-38-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/38/mensagem-pastoral.md",
+      "slug": "exodo-38-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/39/mensagem-pastoral.md",
+      "slug": "exodo-39-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/24/devocional-01.md",
+      "slug": "genesis-24-devocional"
+    },
+    {
+      "path": "genesis/25/devocional-01.md",
+      "slug": "genesis-25-devocional"
+    },
+    {
+      "path": "genesis/34/oracao.md",
+      "slug": "genesis-34-oracao"
+    },
+    {
+      "path": "genesis/38/devocional-01.md",
+      "slug": "genesis-38-devocional"
+    },
+    {
+      "path": "genesis/38/mensagem-pastoral.md",
+      "slug": "genesis-38-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/38/oracao.md",
+      "slug": "genesis-38-oracao"
+    },
+    {
+      "path": "genesis/39/mensagem-pastoral.md",
+      "slug": "genesis-39-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/devocional-01.md",
+      "slug": "genesis-42-devocional"
+    },
+    {
+      "path": "genesis/44/oracao.md",
+      "slug": "genesis-44-oracao"
+    },
+    {
+      "path": "genesis/45/mensagem-pastoral.md",
+      "slug": "genesis-45-mensagem-pastoral"
     }
   ],
   "frustracao": [
@@ -819,6 +2039,130 @@
   ],
   "futuro": [
     {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/01/exposicao-homiletica.md",
+      "slug": "exodo-1-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/01/mensagem-pastoral.md",
+      "slug": "exodo-1-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/02/devocional-01.md",
+      "slug": "exodo-2-devocional"
+    },
+    {
+      "path": "exodo/02/exposicao-homiletica.md",
+      "slug": "exodo-2-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/03/devocional-01.md",
+      "slug": "exodo-3-devocional"
+    },
+    {
+      "path": "exodo/03/exposicao-homiletica.md",
+      "slug": "exodo-3-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/03/mensagem-pastoral.md",
+      "slug": "exodo-3-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/04/devocional-01.md",
+      "slug": "exodo-4-devocional"
+    },
+    {
+      "path": "exodo/06/exposicao-homiletica.md",
+      "slug": "exodo-6-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/09/oracao.md",
+      "slug": "exodo-9-oracao"
+    },
+    {
+      "path": "exodo/10/devocional-01.md",
+      "slug": "exodo-10-devocional"
+    },
+    {
+      "path": "exodo/10/mensagem-pastoral.md",
+      "slug": "exodo-10-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/10/oracao.md",
+      "slug": "exodo-10-oracao"
+    },
+    {
+      "path": "exodo/11/devocional-01.md",
+      "slug": "exodo-11-devocional"
+    },
+    {
+      "path": "exodo/11/mensagem-pastoral.md",
+      "slug": "exodo-11-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/13/exposicao-homiletica.md",
+      "slug": "exodo-13-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/13/mensagem-pastoral.md",
+      "slug": "exodo-13-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/15/exposicao-homiletica.md",
+      "slug": "exodo-15-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/16/devocional-01.md",
+      "slug": "exodo-16-devocional"
+    },
+    {
+      "path": "exodo/16/exposicao-homiletica.md",
+      "slug": "exodo-16-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/16/mensagem-pastoral.md",
+      "slug": "exodo-16-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/16/oracao.md",
+      "slug": "exodo-16-oracao"
+    },
+    {
+      "path": "exodo/17/exposicao-homiletica.md",
+      "slug": "exodo-17-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/22/devocional-01.md",
+      "slug": "exodo-22-devocional"
+    },
+    {
+      "path": "exodo/23/exposicao-homiletica.md",
+      "slug": "exodo-23-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/24/exposicao-homiletica.md",
+      "slug": "exodo-24-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/26/devocional-01.md",
+      "slug": "exodo-26-devocional"
+    },
+    {
+      "path": "exodo/32/devocional-01.md",
+      "slug": "exodo-32-devocional"
+    },
+    {
+      "path": "exodo/33/devocional-01.md",
+      "slug": "exodo-33-devocional"
+    },
+    {
+      "path": "exodo/35/devocional-01.md",
+      "slug": "exodo-35-devocional"
+    },
+    {
       "path": "genesis/01/exposicao-homiletica.md",
       "slug": "genesis-01-pregacao-tecnica"
     },
@@ -971,6 +2315,174 @@
       "slug": "genesis-19-oracao"
     },
     {
+      "path": "genesis/20/mensagem-pastoral.md",
+      "slug": "genesis-20-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/22/devocional-01.md",
+      "slug": "genesis-22-devocional"
+    },
+    {
+      "path": "genesis/22/exposicao-homiletica.md",
+      "slug": "genesis-22-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/22/oracao.md",
+      "slug": "genesis-22-oracao"
+    },
+    {
+      "path": "genesis/23/devocional-01.md",
+      "slug": "genesis-23-devocional"
+    },
+    {
+      "path": "genesis/23/exposicao-homiletica.md",
+      "slug": "genesis-23-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/23/mensagem-pastoral.md",
+      "slug": "genesis-23-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/23/oracao.md",
+      "slug": "genesis-23-oracao"
+    },
+    {
+      "path": "genesis/24/exposicao-homiletica.md",
+      "slug": "genesis-24-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/24/oracao.md",
+      "slug": "genesis-24-oracao"
+    },
+    {
+      "path": "genesis/26/devocional-01.md",
+      "slug": "genesis-26-devocional"
+    },
+    {
+      "path": "genesis/27/devocional-01.md",
+      "slug": "genesis-27-devocional"
+    },
+    {
+      "path": "genesis/27/exposicao-homiletica.md",
+      "slug": "genesis-27-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/28/devocional-01.md",
+      "slug": "genesis-28-devocional"
+    },
+    {
+      "path": "genesis/28/exposicao-homiletica.md",
+      "slug": "genesis-28-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/28/mensagem-pastoral.md",
+      "slug": "genesis-28-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/29/mensagem-pastoral.md",
+      "slug": "genesis-29-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/30/exposicao-homiletica.md",
+      "slug": "genesis-30-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/32/devocional-01.md",
+      "slug": "genesis-32-devocional"
+    },
+    {
+      "path": "genesis/32/exposicao-homiletica.md",
+      "slug": "genesis-32-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/32/mensagem-pastoral.md",
+      "slug": "genesis-32-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/32/oracao.md",
+      "slug": "genesis-32-oracao"
+    },
+    {
+      "path": "genesis/34/exposicao-homiletica.md",
+      "slug": "genesis-34-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/36/exposicao-homiletica.md",
+      "slug": "genesis-36-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/38/exposicao-homiletica.md",
+      "slug": "genesis-38-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/41/devocional-01.md",
+      "slug": "genesis-41-devocional"
+    },
+    {
+      "path": "genesis/41/exposicao-homiletica.md",
+      "slug": "genesis-41-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/42/exposicao-homiletica.md",
+      "slug": "genesis-42-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/43/devocional-01.md",
+      "slug": "genesis-43-devocional"
+    },
+    {
+      "path": "genesis/43/mensagem-pastoral.md",
+      "slug": "genesis-43-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/46/devocional-01.md",
+      "slug": "genesis-46-devocional"
+    },
+    {
+      "path": "genesis/46/mensagem-pastoral.md",
+      "slug": "genesis-46-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/47/exposicao-homiletica.md",
+      "slug": "genesis-47-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/48/devocional-01.md",
+      "slug": "genesis-48-devocional"
+    },
+    {
+      "path": "genesis/48/exposicao-homiletica.md",
+      "slug": "genesis-48-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/48/mensagem-pastoral.md",
+      "slug": "genesis-48-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/48/oracao.md",
+      "slug": "genesis-48-oracao"
+    },
+    {
+      "path": "genesis/49/exposicao-homiletica.md",
+      "slug": "genesis-49-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/49/mensagem-pastoral.md",
+      "slug": "genesis-49-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/49/oracao.md",
+      "slug": "genesis-49-oracao"
+    },
+    {
+      "path": "genesis/50/devocional-01.md",
+      "slug": "genesis-50-devocional"
+    },
+    {
+      "path": "genesis/50/exposicao-homiletica.md",
+      "slug": "genesis-50-pregacao-tecnica"
+    },
+    {
       "path": "romanos/01/devocional-01.md",
       "slug": "romanos-01-devocional"
     },
@@ -1003,6 +2515,90 @@
   ],
   "luto": [
     {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/01/exposicao-homiletica.md",
+      "slug": "exodo-1-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/01/mensagem-pastoral.md",
+      "slug": "exodo-1-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/01/oracao.md",
+      "slug": "exodo-1-oracao"
+    },
+    {
+      "path": "exodo/03/mensagem-pastoral.md",
+      "slug": "exodo-3-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/05/exposicao-homiletica.md",
+      "slug": "exodo-5-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/08/exposicao-homiletica.md",
+      "slug": "exodo-8-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/09/mensagem-pastoral.md",
+      "slug": "exodo-9-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/10/exposicao-homiletica.md",
+      "slug": "exodo-10-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/11/mensagem-pastoral.md",
+      "slug": "exodo-11-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/22/exposicao-homiletica.md",
+      "slug": "exodo-22-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/23/exposicao-homiletica.md",
+      "slug": "exodo-23-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/23/mensagem-pastoral.md",
+      "slug": "exodo-23-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/25/exposicao-homiletica.md",
+      "slug": "exodo-25-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/25/mensagem-pastoral.md",
+      "slug": "exodo-25-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/26/devocional-01.md",
+      "slug": "exodo-26-devocional"
+    },
+    {
+      "path": "exodo/29/oracao.md",
+      "slug": "exodo-29-oracao"
+    },
+    {
+      "path": "exodo/33/devocional-01.md",
+      "slug": "exodo-33-devocional"
+    },
+    {
+      "path": "exodo/33/exposicao-homiletica.md",
+      "slug": "exodo-33-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/33/mensagem-pastoral.md",
+      "slug": "exodo-33-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/40/exposicao-homiletica.md",
+      "slug": "exodo-40-pregacao-tecnica"
+    },
+    {
       "path": "genesis/04/oracao.md",
       "slug": "genesis-04-oracao"
     },
@@ -1029,9 +2625,329 @@
     {
       "path": "genesis/07/mensagem-pastoral.md",
       "slug": "genesis-07-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/21/exposicao-homiletica.md",
+      "slug": "genesis-21-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/21/oracao.md",
+      "slug": "genesis-21-oracao"
+    },
+    {
+      "path": "genesis/22/mensagem-pastoral.md",
+      "slug": "genesis-22-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/23/devocional-01.md",
+      "slug": "genesis-23-devocional"
+    },
+    {
+      "path": "genesis/23/exposicao-homiletica.md",
+      "slug": "genesis-23-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/23/mensagem-pastoral.md",
+      "slug": "genesis-23-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/23/oracao.md",
+      "slug": "genesis-23-oracao"
+    },
+    {
+      "path": "genesis/27/devocional-01.md",
+      "slug": "genesis-27-devocional"
+    },
+    {
+      "path": "genesis/27/exposicao-homiletica.md",
+      "slug": "genesis-27-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/27/mensagem-pastoral.md",
+      "slug": "genesis-27-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/28/mensagem-pastoral.md",
+      "slug": "genesis-28-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/29/mensagem-pastoral.md",
+      "slug": "genesis-29-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/30/mensagem-pastoral.md",
+      "slug": "genesis-30-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/31/oracao.md",
+      "slug": "genesis-31-oracao"
+    },
+    {
+      "path": "genesis/32/devocional-01.md",
+      "slug": "genesis-32-devocional"
+    },
+    {
+      "path": "genesis/32/exposicao-homiletica.md",
+      "slug": "genesis-32-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/32/mensagem-pastoral.md",
+      "slug": "genesis-32-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/32/oracao.md",
+      "slug": "genesis-32-oracao"
+    },
+    {
+      "path": "genesis/33/exposicao-homiletica.md",
+      "slug": "genesis-33-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/33/mensagem-pastoral.md",
+      "slug": "genesis-33-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/34/devocional-01.md",
+      "slug": "genesis-34-devocional"
+    },
+    {
+      "path": "genesis/34/exposicao-homiletica.md",
+      "slug": "genesis-34-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/34/mensagem-pastoral.md",
+      "slug": "genesis-34-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/35/devocional-01.md",
+      "slug": "genesis-35-devocional"
+    },
+    {
+      "path": "genesis/35/exposicao-homiletica.md",
+      "slug": "genesis-35-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/35/oracao.md",
+      "slug": "genesis-35-oracao"
+    },
+    {
+      "path": "genesis/37/exposicao-homiletica.md",
+      "slug": "genesis-37-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/41/devocional-01.md",
+      "slug": "genesis-41-devocional"
+    },
+    {
+      "path": "genesis/41/mensagem-pastoral.md",
+      "slug": "genesis-41-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/43/exposicao-homiletica.md",
+      "slug": "genesis-43-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/43/mensagem-pastoral.md",
+      "slug": "genesis-43-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/44/exposicao-homiletica.md",
+      "slug": "genesis-44-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/46/devocional-01.md",
+      "slug": "genesis-46-devocional"
+    },
+    {
+      "path": "genesis/47/devocional-01.md",
+      "slug": "genesis-47-devocional"
+    },
+    {
+      "path": "genesis/48/exposicao-homiletica.md",
+      "slug": "genesis-48-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/49/exposicao-homiletica.md",
+      "slug": "genesis-49-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/50/devocional-01.md",
+      "slug": "genesis-50-devocional"
+    },
+    {
+      "path": "genesis/50/exposicao-homiletica.md",
+      "slug": "genesis-50-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/50/mensagem-pastoral.md",
+      "slug": "genesis-50-mensagem-pastoral"
     }
   ],
   "medo": [
+    {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/01/exposicao-homiletica.md",
+      "slug": "exodo-1-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/01/mensagem-pastoral.md",
+      "slug": "exodo-1-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/02/devocional-01.md",
+      "slug": "exodo-2-devocional"
+    },
+    {
+      "path": "exodo/02/exposicao-homiletica.md",
+      "slug": "exodo-2-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/02/mensagem-pastoral.md",
+      "slug": "exodo-2-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/03/devocional-01.md",
+      "slug": "exodo-3-devocional"
+    },
+    {
+      "path": "exodo/03/oracao.md",
+      "slug": "exodo-3-oracao"
+    },
+    {
+      "path": "exodo/04/exposicao-homiletica.md",
+      "slug": "exodo-4-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/04/oracao.md",
+      "slug": "exodo-4-oracao"
+    },
+    {
+      "path": "exodo/06/oracao.md",
+      "slug": "exodo-6-oracao"
+    },
+    {
+      "path": "exodo/08/devocional-01.md",
+      "slug": "exodo-8-devocional"
+    },
+    {
+      "path": "exodo/08/oracao.md",
+      "slug": "exodo-8-oracao"
+    },
+    {
+      "path": "exodo/09/devocional-01.md",
+      "slug": "exodo-9-devocional"
+    },
+    {
+      "path": "exodo/10/devocional-01.md",
+      "slug": "exodo-10-devocional"
+    },
+    {
+      "path": "exodo/10/mensagem-pastoral.md",
+      "slug": "exodo-10-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/11/devocional-01.md",
+      "slug": "exodo-11-devocional"
+    },
+    {
+      "path": "exodo/11/mensagem-pastoral.md",
+      "slug": "exodo-11-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/13/mensagem-pastoral.md",
+      "slug": "exodo-13-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/13/oracao.md",
+      "slug": "exodo-13-oracao"
+    },
+    {
+      "path": "exodo/14/devocional-01.md",
+      "slug": "exodo-14-devocional"
+    },
+    {
+      "path": "exodo/14/exposicao-homiletica.md",
+      "slug": "exodo-14-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/14/mensagem-pastoral.md",
+      "slug": "exodo-14-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/14/oracao.md",
+      "slug": "exodo-14-oracao"
+    },
+    {
+      "path": "exodo/15/exposicao-homiletica.md",
+      "slug": "exodo-15-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/16/devocional-01.md",
+      "slug": "exodo-16-devocional"
+    },
+    {
+      "path": "exodo/16/mensagem-pastoral.md",
+      "slug": "exodo-16-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/16/oracao.md",
+      "slug": "exodo-16-oracao"
+    },
+    {
+      "path": "exodo/20/exposicao-homiletica.md",
+      "slug": "exodo-20-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/20/oracao.md",
+      "slug": "exodo-20-oracao"
+    },
+    {
+      "path": "exodo/25/oracao.md",
+      "slug": "exodo-25-oracao"
+    },
+    {
+      "path": "exodo/26/devocional-01.md",
+      "slug": "exodo-26-devocional"
+    },
+    {
+      "path": "exodo/28/devocional-01.md",
+      "slug": "exodo-28-devocional"
+    },
+    {
+      "path": "exodo/30/devocional-01.md",
+      "slug": "exodo-30-devocional"
+    },
+    {
+      "path": "exodo/31/mensagem-pastoral.md",
+      "slug": "exodo-31-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/34/devocional-01.md",
+      "slug": "exodo-34-devocional"
+    },
+    {
+      "path": "exodo/34/exposicao-homiletica.md",
+      "slug": "exodo-34-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/34/mensagem-pastoral.md",
+      "slug": "exodo-34-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/35/devocional-01.md",
+      "slug": "exodo-35-devocional"
+    },
+    {
+      "path": "exodo/35/oracao.md",
+      "slug": "exodo-35-oracao"
+    },
+    {
+      "path": "exodo/38/oracao.md",
+      "slug": "exodo-38-oracao"
+    },
     {
       "path": "genesis/01/devocional-01.md",
       "slug": "genesis-01-devocional"
@@ -1191,6 +3107,234 @@
     {
       "path": "genesis/19/oracao.md",
       "slug": "genesis-19-oracao"
+    },
+    {
+      "path": "genesis/20/devocional-01.md",
+      "slug": "genesis-20-devocional"
+    },
+    {
+      "path": "genesis/20/exposicao-homiletica.md",
+      "slug": "genesis-20-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/20/mensagem-pastoral.md",
+      "slug": "genesis-20-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/20/oracao.md",
+      "slug": "genesis-20-oracao"
+    },
+    {
+      "path": "genesis/23/exposicao-homiletica.md",
+      "slug": "genesis-23-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/26/exposicao-homiletica.md",
+      "slug": "genesis-26-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/26/oracao.md",
+      "slug": "genesis-26-oracao"
+    },
+    {
+      "path": "genesis/27/devocional-01.md",
+      "slug": "genesis-27-devocional"
+    },
+    {
+      "path": "genesis/27/mensagem-pastoral.md",
+      "slug": "genesis-27-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/28/devocional-01.md",
+      "slug": "genesis-28-devocional"
+    },
+    {
+      "path": "genesis/28/exposicao-homiletica.md",
+      "slug": "genesis-28-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/28/mensagem-pastoral.md",
+      "slug": "genesis-28-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/28/oracao.md",
+      "slug": "genesis-28-oracao"
+    },
+    {
+      "path": "genesis/30/devocional-01.md",
+      "slug": "genesis-30-devocional"
+    },
+    {
+      "path": "genesis/30/mensagem-pastoral.md",
+      "slug": "genesis-30-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/31/devocional-01.md",
+      "slug": "genesis-31-devocional"
+    },
+    {
+      "path": "genesis/31/exposicao-homiletica.md",
+      "slug": "genesis-31-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/31/mensagem-pastoral.md",
+      "slug": "genesis-31-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/31/oracao.md",
+      "slug": "genesis-31-oracao"
+    },
+    {
+      "path": "genesis/32/mensagem-pastoral.md",
+      "slug": "genesis-32-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/33/devocional-01.md",
+      "slug": "genesis-33-devocional"
+    },
+    {
+      "path": "genesis/33/exposicao-homiletica.md",
+      "slug": "genesis-33-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/33/mensagem-pastoral.md",
+      "slug": "genesis-33-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/33/oracao.md",
+      "slug": "genesis-33-oracao"
+    },
+    {
+      "path": "genesis/34/devocional-01.md",
+      "slug": "genesis-34-devocional"
+    },
+    {
+      "path": "genesis/34/exposicao-homiletica.md",
+      "slug": "genesis-34-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/34/mensagem-pastoral.md",
+      "slug": "genesis-34-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/35/exposicao-homiletica.md",
+      "slug": "genesis-35-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/35/mensagem-pastoral.md",
+      "slug": "genesis-35-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/38/exposicao-homiletica.md",
+      "slug": "genesis-38-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/39/devocional-01.md",
+      "slug": "genesis-39-devocional"
+    },
+    {
+      "path": "genesis/39/oracao.md",
+      "slug": "genesis-39-oracao"
+    },
+    {
+      "path": "genesis/40/devocional-01.md",
+      "slug": "genesis-40-devocional"
+    },
+    {
+      "path": "genesis/41/oracao.md",
+      "slug": "genesis-41-oracao"
+    },
+    {
+      "path": "genesis/42/exposicao-homiletica.md",
+      "slug": "genesis-42-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/42/mensagem-pastoral.md",
+      "slug": "genesis-42-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/oracao.md",
+      "slug": "genesis-42-oracao"
+    },
+    {
+      "path": "genesis/43/devocional-01.md",
+      "slug": "genesis-43-devocional"
+    },
+    {
+      "path": "genesis/43/exposicao-homiletica.md",
+      "slug": "genesis-43-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/43/mensagem-pastoral.md",
+      "slug": "genesis-43-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/43/oracao.md",
+      "slug": "genesis-43-oracao"
+    },
+    {
+      "path": "genesis/44/devocional-01.md",
+      "slug": "genesis-44-devocional"
+    },
+    {
+      "path": "genesis/44/exposicao-homiletica.md",
+      "slug": "genesis-44-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/45/devocional-01.md",
+      "slug": "genesis-45-devocional"
+    },
+    {
+      "path": "genesis/45/oracao.md",
+      "slug": "genesis-45-oracao"
+    },
+    {
+      "path": "genesis/46/devocional-01.md",
+      "slug": "genesis-46-devocional"
+    },
+    {
+      "path": "genesis/46/exposicao-homiletica.md",
+      "slug": "genesis-46-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/46/mensagem-pastoral.md",
+      "slug": "genesis-46-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/46/oracao.md",
+      "slug": "genesis-46-oracao"
+    },
+    {
+      "path": "genesis/47/mensagem-pastoral.md",
+      "slug": "genesis-47-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/49/oracao.md",
+      "slug": "genesis-49-oracao"
+    },
+    {
+      "path": "genesis/50/devocional-01.md",
+      "slug": "genesis-50-devocional"
+    },
+    {
+      "path": "genesis/50/exposicao-homiletica.md",
+      "slug": "genesis-50-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/50/mensagem-pastoral.md",
+      "slug": "genesis-50-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/50/oracao.md",
+      "slug": "genesis-50-oracao"
+    },
+    {
+      "path": "levitico/01/devocional-01.md",
+      "slug": "levitico-1-devocional"
+    },
+    {
+      "path": "levitico/01/mensagem-pastoral.md",
+      "slug": "levitico-1-mensagem-pastoral"
     },
     {
       "path": "romanos/01/devocional-01.md",
@@ -1579,6 +3723,74 @@
   ],
   "sonho": [
     {
+      "path": "exodo/01/mensagem-pastoral.md",
+      "slug": "exodo-1-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/02/devocional-01.md",
+      "slug": "exodo-2-devocional"
+    },
+    {
+      "path": "exodo/03/devocional-01.md",
+      "slug": "exodo-3-devocional"
+    },
+    {
+      "path": "exodo/03/exposicao-homiletica.md",
+      "slug": "exodo-3-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/06/mensagem-pastoral.md",
+      "slug": "exodo-6-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/10/exposicao-homiletica.md",
+      "slug": "exodo-10-pregacao-tecnica"
+    },
+    {
+      "path": "exodo/10/mensagem-pastoral.md",
+      "slug": "exodo-10-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/12/devocional-01.md",
+      "slug": "exodo-12-devocional"
+    },
+    {
+      "path": "exodo/13/mensagem-pastoral.md",
+      "slug": "exodo-13-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/15/mensagem-pastoral.md",
+      "slug": "exodo-15-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/15/oracao.md",
+      "slug": "exodo-15-oracao"
+    },
+    {
+      "path": "exodo/25/mensagem-pastoral.md",
+      "slug": "exodo-25-mensagem-pastoral"
+    },
+    {
+      "path": "exodo/25/oracao.md",
+      "slug": "exodo-25-oracao"
+    },
+    {
+      "path": "exodo/26/devocional-01.md",
+      "slug": "exodo-26-devocional"
+    },
+    {
+      "path": "exodo/32/devocional-01.md",
+      "slug": "exodo-32-devocional"
+    },
+    {
+      "path": "exodo/35/devocional-01.md",
+      "slug": "exodo-35-devocional"
+    },
+    {
+      "path": "exodo/36/oracao.md",
+      "slug": "exodo-36-oracao"
+    },
+    {
       "path": "genesis/02/devocional-01.md",
       "slug": "genesis-02-devocional"
     },
@@ -1589,6 +3801,218 @@
     {
       "path": "genesis/04/devocional-01.md",
       "slug": "genesis-04-devocional"
+    },
+    {
+      "path": "genesis/20/devocional-01.md",
+      "slug": "genesis-20-devocional"
+    },
+    {
+      "path": "genesis/20/exposicao-homiletica.md",
+      "slug": "genesis-20-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/20/mensagem-pastoral.md",
+      "slug": "genesis-20-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/20/oracao.md",
+      "slug": "genesis-20-oracao"
+    },
+    {
+      "path": "genesis/21/devocional-01.md",
+      "slug": "genesis-21-devocional"
+    },
+    {
+      "path": "genesis/21/mensagem-pastoral.md",
+      "slug": "genesis-21-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/22/devocional-01.md",
+      "slug": "genesis-22-devocional"
+    },
+    {
+      "path": "genesis/22/exposicao-homiletica.md",
+      "slug": "genesis-22-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/22/oracao.md",
+      "slug": "genesis-22-oracao"
+    },
+    {
+      "path": "genesis/23/mensagem-pastoral.md",
+      "slug": "genesis-23-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/28/devocional-01.md",
+      "slug": "genesis-28-devocional"
+    },
+    {
+      "path": "genesis/28/exposicao-homiletica.md",
+      "slug": "genesis-28-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/28/oracao.md",
+      "slug": "genesis-28-oracao"
+    },
+    {
+      "path": "genesis/29/exposicao-homiletica.md",
+      "slug": "genesis-29-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/29/mensagem-pastoral.md",
+      "slug": "genesis-29-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/30/devocional-01.md",
+      "slug": "genesis-30-devocional"
+    },
+    {
+      "path": "genesis/30/exposicao-homiletica.md",
+      "slug": "genesis-30-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/30/mensagem-pastoral.md",
+      "slug": "genesis-30-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/31/devocional-01.md",
+      "slug": "genesis-31-devocional"
+    },
+    {
+      "path": "genesis/31/exposicao-homiletica.md",
+      "slug": "genesis-31-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/32/devocional-01.md",
+      "slug": "genesis-32-devocional"
+    },
+    {
+      "path": "genesis/34/devocional-01.md",
+      "slug": "genesis-34-devocional"
+    },
+    {
+      "path": "genesis/35/exposicao-homiletica.md",
+      "slug": "genesis-35-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/35/mensagem-pastoral.md",
+      "slug": "genesis-35-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/35/oracao.md",
+      "slug": "genesis-35-oracao"
+    },
+    {
+      "path": "genesis/36/oracao.md",
+      "slug": "genesis-36-oracao"
+    },
+    {
+      "path": "genesis/37/devocional-01.md",
+      "slug": "genesis-37-devocional"
+    },
+    {
+      "path": "genesis/37/exposicao-homiletica.md",
+      "slug": "genesis-37-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/37/mensagem-pastoral.md",
+      "slug": "genesis-37-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/37/oracao.md",
+      "slug": "genesis-37-oracao"
+    },
+    {
+      "path": "genesis/39/exposicao-homiletica.md",
+      "slug": "genesis-39-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/40/devocional-01.md",
+      "slug": "genesis-40-devocional"
+    },
+    {
+      "path": "genesis/40/exposicao-homiletica.md",
+      "slug": "genesis-40-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/40/mensagem-pastoral.md",
+      "slug": "genesis-40-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/40/oracao.md",
+      "slug": "genesis-40-oracao"
+    },
+    {
+      "path": "genesis/41/devocional-01.md",
+      "slug": "genesis-41-devocional"
+    },
+    {
+      "path": "genesis/41/exposicao-homiletica.md",
+      "slug": "genesis-41-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/41/mensagem-pastoral.md",
+      "slug": "genesis-41-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/41/oracao.md",
+      "slug": "genesis-41-oracao"
+    },
+    {
+      "path": "genesis/42/exposicao-homiletica.md",
+      "slug": "genesis-42-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/42/mensagem-pastoral.md",
+      "slug": "genesis-42-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/42/oracao.md",
+      "slug": "genesis-42-oracao"
+    },
+    {
+      "path": "genesis/45/exposicao-homiletica.md",
+      "slug": "genesis-45-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/45/oracao.md",
+      "slug": "genesis-45-oracao"
+    },
+    {
+      "path": "genesis/47/exposicao-homiletica.md",
+      "slug": "genesis-47-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/47/oracao.md",
+      "slug": "genesis-47-oracao"
+    },
+    {
+      "path": "genesis/48/exposicao-homiletica.md",
+      "slug": "genesis-48-pregacao-tecnica"
+    },
+    {
+      "path": "genesis/48/oracao.md",
+      "slug": "genesis-48-oracao"
+    },
+    {
+      "path": "genesis/50/devocional-01.md",
+      "slug": "genesis-50-devocional"
+    },
+    {
+      "path": "genesis/50/mensagem-pastoral.md",
+      "slug": "genesis-50-mensagem-pastoral"
+    },
+    {
+      "path": "genesis/50/oracao.md",
+      "slug": "genesis-50-oracao"
+    },
+    {
+      "path": "levitico/01/devocional-01.md",
+      "slug": "levitico-1-devocional"
+    },
+    {
+      "path": "levitico/01/mensagem-pastoral.md",
+      "slug": "levitico-1-mensagem-pastoral"
     }
   ],
   "vergonha": [
