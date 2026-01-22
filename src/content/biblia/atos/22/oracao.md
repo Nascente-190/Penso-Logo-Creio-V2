@@ -1,16 +1,24 @@
 ---
 slug: "atos-22-oracao"
-titulo: ""
+titulo: "Das Pedras ao Pranto: Uma Oração pelo Milagre da Conversão"
 tipo: "oracao"
 origem: "biblia"
 livro: "atos"
 capitulo: "22"
-data: "2025-11-29"
+data: "2026-01-21"
 autor: "Capelão Nascente"
-readTime: "7 min de leitura"
+readTime: "5 min de leitura"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "ORAÇÃO  Atos 22  Das Pedras ao Pranto: Uma Oração pelo Milagre da Conversão  Senhor, nós nos prostramos diante de Ti, não no pó da estrada de Damasco, mas no pó de nossos próprios..."
+tags: ["batalha"]
 ---
 
+# ORAÇÃO
+# Atos 22
+## ***Das Pedras ao Pranto: Uma Oração pelo Milagre da Conversão***
 
+Senhor, nós nos prostramos diante de Ti, não no pó da estrada de Damasco, mas no pó de nossos próprios caminhos, tão certos, tão cegos, tão cheios de pedras de convicção que nunca foram pedras de fundamento. Contemplamos, neste capítulo sagrado, um homem de pedra, Saulo, cujo zelo era uma muralha impenetrável, cuja verdade era uma espada afiada para dividir e destruir. Ele viajava, Senhor, carregando sentenças de morte, e o barulho que o acompanhava era o tinir de correntes que ele preparava para outros. Até que a Tua luz, mais fulgurante que o sol do meio-dia, não iluminou seu caminho—ela o demoliu. Ela não o orientou; ela o cegou. Ela não confirmou sua força; ela o derrubou no chão, impotente, tremendo, perguntando pelo nome Daquele a quem perseguia. Este é o Teu milagre primordial, ó Deus: não começar com um acréscimo, mas com um desmoronamento. Não com um sussurro, mas com um golpe de graça que quebra a espinha dorsal de nossa autossuficiência. Nós Te clamamos por este mesmo terremoto divino. Faze cair por terra, Senhor, as fortalezas de racionalismo soberbo, as muralhas de tradição vazia, os castelos de moralidade autoconfiante que erguemos no lugar do Calvário. Cega-nos para a glória de nossos próprios feitos, para que, na escuridão da humilhação, possamos finalmente ouvir, claríssima, a pergunta que muda tudo: “Saulo, Saulo, por que me persegues?”
+
+Ó Cristo, Cabeça da Igreja, que choras por aqueles que, pensando servir a Deus, golpeiam Teu corpo, nós Te suplicamos lágrimas. Lágrimas de Ananias, o discípulo simples de Damasco, que recebeu em visão o nome do seu próprio perseguidor e, em vez de fugir, foi. Foi com tremor, sim, mas foi com obediência. Foi colocar as mãos sobre os olhos que viam apenas trevas e chamar aquele homem estrangulado pelo legalismo de “irmão”. Este é o segundo milagre, Senhor: o milagre da reconciliação que brota da Tua iniciativa assustadora. Tu não apenas derrubas o perseguidor; Tu envias a vítima para restaurá-lo. Tu transformas o campo de batalha em família. Nós Te pedimos este milagre de compaixão corajosa em nossa geração. Levanta Ananias em nossos corações. Homens e mulheres que, cheios do Teu Espírito, sejam capazes de enxergar, por detrás das fachadas de hostilidade e agressão, a alma cega e caída que Tu estás chamando. Dá-nos a graça de ir. De ir ao ateúo intelectual, não com argumentos áridos, mas com as mãos estendidas da irmandade. De ir ao familiar ferido, não com recriminações, mas com o óleo do perdão que antecipa o Teu juízo. De ir ao nosso próprio coração farisaico e chamá-lo de “irmão”, entregando-o à Tua luz curadora. Faze-nos instrumentos do Teu batismo, não de água apenas, mas do batismo do Espírito que lava as escamas do orgulho e nos faz ver, finalmente, a Justiça que é um Homem crucificado.
+
+Senhor do Encontro, nós escutamos, atônitos, a defesa de Paulo perante a turba enfurecida. Ele não apresenta credenciais; ele narra um encontro. Ele não debate doutrinas; ele testemunha uma voz. Ele não se defende com retórica; ele se rende a uma ordem: “Levanta-te!”. A conversão, percebemos, não é um ponto de chegada; é um ponto de partida com uma missão inscrita na alma. “Vai, porque te enviarei para longe, aos gentios.” A luz que derruba é a mesma que levanta para um caminho de sofrimento e glória. E aqui, ó Deus, nós vemos o pranto. O pranto de um povo que ouviu a palavra “gentios” e, num instante, trocou a curiosidade pela fúria assassina. As pedras que seriam o fim de Paulo tornaram-se o selo de sua vocação. Nós Te clamamos, Espírito Santo, por um avivamento que seja medido não pelo volume de nosso canto, mas pela torrente de nosso pranto. Pranto por uma Igreja que, às vezes, prefere atirar pedras de julgamento a estender as mãos da missão. Pranto por nossa cegueira sectária, que se escandaliza mais com a Tua graça ampla do que com o nosso próprio pecado. Pranto por cada “Saulo” que está, neste exato momento, respirando ameaças, e por cada “Ananias” que hesita em ir. Arranca de nós, Pai, a dureza do coração de pedra. Amolece-nos com as lágrimas do Teu Filho, que chorou sobre Jerusalém. Converte-nos, diariamente, da perseguição à compaixão, da cegueira à visão, da morte à vida. Que nossa história não seja uma coleção de argumentos vencedores, mas um único, contínuo e lírico testemunho: “Eu era cego, e agora vejo. Eu era inimigo, e agora sou filho. Eu carregava pedras, e agora carrego Teu nome.” Em nome Daquele que interceptou Saulo na estrada e nos intercepta em cada esquina de nossa alma, Jesus Cristo, oramos. Amém.

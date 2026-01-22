@@ -1,33 +1,69 @@
-// src/modules/admin/carregarFirestore.js
+// src/modules/admin/carregarFirestore.js - VERSÃO RESTAURADA
 import { collection, doc, writeBatch, getDoc, setDoc } from "firebase/firestore";
 import { db } from "../../firebase/config";
 
 export async function carregarFirestore() {
-  if (!db) throw new Error("Firestore não inicializado.");
-
+  console.log("🔧 Iniciando sincronização...");
+  
+  if (!db) throw new Error("Firestore não inicializado");
+  
+  // 1. Buscar última sincronização
   const metaRef = doc(db, "metadata", "sincronismo_global");
   const metaSnap = await getDoc(metaRef);
-  const últimaVez = metaSnap.exists() ? new Date(metaSnap.data().data) : new Date(0);
-
+  const ultimaVez = metaSnap.exists() ? new Date(metaSnap.data().data) : new Date(0);
+  
+  console.log("📅 Última sincronização:", ultimaVez.toISOString());
+  
+  // 2. Buscar posts locais - CORREÇÃO DO CAMINHO
   const response = await fetch('/data/biblia-posts.json');
+  if (!response.ok) {
+    throw new Error(`Arquivo não encontrado: ${response.status}`);
+  }
+  
   const postsLocais = await response.json();
-
-  // 🛡️ Agora o filtro funciona porque o script acima gera o 'lastModified'
-  const editados = postsLocais.filter(p => new Date(p.lastModified) > últimaVez);
-
-  if (editados.length === 0) return { qtd: 0, lista: [] };
-
-  const batch = writeBatch(db);
+  console.log(`📚 Total de posts locais: ${postsLocais.length}`);
+  
+  // 3. Filtrar posts editados
+  const editados = postsLocais.filter(p => new Date(p.lastModified) > ultimaVez);
+  console.log(`🔄 Posts a sincronizar: ${editados.length}`);
+  
+  if (editados.length === 0) {
+    return { qtd: 0, lista: [] };
+  }
+  
+  // 4. Dividir em batches de 500 (limite do Firestore)
+  const BATCH_LIMIT = 500;
   const nomes = [];
-
-  editados.forEach(post => {
-    const docRef = doc(collection(db, "biblia"), post.slug);
-    batch.set(docRef, { ...post, ultimaSincronizacao: new Date().toISOString() });
-    nomes.push(post.path);
+  let totalProcessados = 0;
+  
+  for (let i = 0; i < editados.length; i += BATCH_LIMIT) {
+    const batch = writeBatch(db);
+    const chunk = editados.slice(i, i + BATCH_LIMIT);
+    
+    chunk.forEach(post => {
+      const docRef = doc(collection(db, "biblia"), post.slug);
+      batch.set(docRef, { 
+        ...post, 
+        ultimaSincronizacao: new Date().toISOString() 
+      });
+      nomes.push(post.path);
+    });
+    
+    await batch.commit();
+    totalProcessados += chunk.length;
+    console.log(`✅ Batch ${Math.floor(i/BATCH_LIMIT) + 1} completado: ${totalProcessados}/${editados.length}`);
+  }
+  
+  // 5. Atualizar metadata
+  await setDoc(metaRef, { 
+    data: new Date().toISOString(),
+    totalSincronizado: editados.length
   });
-
-  await batch.commit();
-  await setDoc(metaRef, { data: new Date().toISOString() });
-
-  return { qtd: editados.length, lista: nomes };
+  
+  console.log(`🎉 Sincronização completa: ${editados.length} posts`);
+  
+  return { 
+    qtd: editados.length, 
+    lista: nomes.slice(0, 20) // Limita a 20 itens para não sobrecarregar
+  };
 }
