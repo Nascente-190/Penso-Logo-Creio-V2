@@ -742,7 +742,7 @@
   }
 
   .homilia-parchment-background {
-    padding: 1.5rem 1.2rem !important;
+    padding: 1.5rem 1rem !important;
     /* Mais compacto no mobile */
     box-shadow: none !important;
     /* Leveza no mobile */
@@ -750,6 +750,9 @@
     /* Fundo limpo ou simplificado */
     background-color: #FDFBF7 !important;
     /* Cor do pergaminho */
+    border: 1px solid #e5e5e5 !important;
+    /* Borda simples */
+    border-radius: 8px !important;
   }
 
   /* Ajuste de tipografia mobile para Homilia */
