@@ -1,47 +1,54 @@
-# v41: Penso Logo Creio - Projeto Concluído
+# v29.0: Penso Logo Creio - Migração Responsiva Completa
 
-> **Estado Atual:** 99% Finalizado (Inviolável)
-> **Versão:** 41.0.0
-> **Marco:** `MARCO-99-POR-CENTO-FINALIZADO`
+> **Estado Atual:** MIGRAÇÃO CONCLUÍDA (Botão Salvador Ativo)
+> **Versão:** 29.0.0 (Responsiva)
+> **Data:** 26/01/2026
 
-Este repositório contém o código fonte e conteúdo completo do projeto **Penso Logo Creio**. O projeto atingiu seu marco de conclusão de conteúdo bíblico e estabilidade estrutural.
+Este repositório contém agora a versão oficial e modernizada do projeto **Penso Logo Creio**, resultante da fusão bem-sucedida entre o conteúdo legado e a nova estrutura de código responsivo.
 
-## 🏛 Estrutura do Projeto
+## 🛡️ Arquitetura de Segurança e Recuperação
 
-O projeto é construído sobre uma base sólida de conteúdo Markdown, organizado por livros bíblicos, capítulos e seções teológicas.
+Para garantir a segurança absoluta do processo de migração, foram estabelecidos pontos de restauração imutáveis no GitHub. Use estas referências para navegar ou recuperar o projeto.
 
-### Estatísticas de Conteúdo
--   **Abrangência:** Antigo e Novo Testamento Completos.
--   **Diretório Principal:** `src/content/biblia/`
--   **Volume:** +3000 arquivos de conteúdo processados e estruturados.
+### 1. 🛑 O "Botão Salvador" (Snapshot de Segurança)
+Este é o ponto exato da migração, contendo todo o código novo sem nenhuma alteração posterior. É o seu porto seguro.
+*   **Branch:** `SNAPSHOT-V29-MIGRACAO-RESPONSIVA-COMPLETA`
+*   **Tag:** `BOTAO-SALVADOR-V29-MIGRACAO`
+*   **Commit:** "feat: MIGRACAO COMPLETA RESPONSIVA - V29.0 (Botão Salvador)"
+*   **Objetivo:** Backup intocável. Não deve receber novos commits.
 
-## 🛡 Arquitetura de Segurança de Dados
+### 2. 🚧 Branch de Trabalho (Continuidade)
+Esta é a branch onde o desenvolvimento continua a partir de agora.
+*   **Branch:** `SEGURANCA-v29-CONTINUACAO`
+*   **Base:** Criada a partir do `SNAPSHOT-V29`
+*   **Objetivo:** Receber novas funcionalidades, correções e atualizações diárias sem comprometer o backup.
 
-Para garantir a integridade perpétua deste marco, o projeto adotou uma estratégia de versionamento inviolável:
+## 📁 Detalhes da Migração (v29.0)
 
-1.  **Backup Inviolável (Snapshot)**
-    *   **Branch:** `backup/v40-snapshot-integral-local`
-    *   **Tag:** `MARCO-99-POR-CENTO-FINALIZADO`
-    *   *Descrição:* Contém o estado exato do projeto no momento da conclusão de 99%, congelado para posteridade.
+A versão 29.0 realizou um "transplante" completo de tecnologia mantendo a identidade do projeto:
 
-2.  **Desenvolvimento Contínuo (Working Branch)**
-    *   **Branch Atual:** `v41-Projeto-Concluido-Biblia-Completa`
-    *   *Descrição:* Branch "gêmea" do backup, destinada a refinamentos finais, correções e polimento (o 1% restante), sem risco de comprometer o snapshot histórico.
+*   **Infraestrutura Mantida:**
+    *   Conexão GitHub (`nascente-pensologocreio/Penso-Logo-Creio.`)
+    *   Hospedagem Firebase (`pensologocreio-id-firebase`)
+    *   Banco de Dados Firestore (Devocionais/Bíblia/Estudos)
+*   **Novo Motor (Código):**
+    *   Interface totalmente responsiva (Mobile/Desktop)
+    *   React + Vite Moderno
+    *   Sistema de Calendário/Plano de Leitura integrado
+    *   +4800 arquivos de conteúdo migrados com sucesso
 
-## 🚀 Como Utilizar
+## 🚀 Como Trabalhar
 
-Para clonar e trabalhar na versão mais recente:
-
+**Para continuar desenvolvendo (Padrão):**
 ```bash
-git clone https://github.com/nascente-pensologocreio/Penso-Logo-Creio..git
-git checkout v41-Projeto-Concluido-Biblia-Completa
+git checkout SEGURANCA-v29-CONTINUACAO
+npm run dev
 ```
 
-Para inspecionar o marco histórico de 99%:
-
+**Para acionar o "Botão Salvador" (Emergência):**
 ```bash
-git checkout MARCO-99-POR-CENTO-FINALIZADO
+git checkout BOTAO-SALVADOR-V29-MIGRACAO
 ```
 
 ---
-*Gerado automaticamente via CORTEX - Automação de Infraestrutura de Versão.*
+*Documentação gerada automaticamente após protocolo de segurança bem-sucedido.*
