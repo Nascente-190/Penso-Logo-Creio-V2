@@ -27,7 +27,7 @@ const links = [
   { to: "/texto-biblico", label: "Bíblia" }, // 📖 Novo item inserido com cautela
   { to: "/oracoes", label: "Oração" },
   { to: "/contato", label: "Contato" },
-  { to: "/calendario", label: "🕰️ Calendário" },
+  { to: "/calendario", label: "📖 Leitura Diária" },
 ];
 
 function getActiveRoot(pathname, locationState) {
@@ -39,12 +39,12 @@ function getActiveRoot(pathname, locationState) {
   if (pathname.startsWith("/artigo/")) {
     if (locationState?.from === 'temas-da-vida') return "/temas-da-vida";
     if (locationState?.from === 'calendario') return "/calendario";
-    return "/"; 
+    return "/";
   }
 
   // 🛡️ Mantido: Lógica original para Orações (Markdown)
   if (pathname.startsWith("/biblia/")) return "/oracoes";
-  
+
   if (pathname.startsWith("/post/")) return null;
 
   const parts = pathname.split("/").filter(Boolean);
@@ -79,9 +79,8 @@ export default function NavBar() {
           <li key={to} style={{ margin: 0, padding: 0 }}>
             <Link
               to={to}
-              className={`nav-link ${active ? "active" : ""} ${
-                isCalendario ? "calendar-link" : ""
-              }`}
+              className={`nav-link ${active ? "active" : ""} ${isCalendario ? "calendar-link" : ""
+                }`}
               style={{ textDecoration: "none" }}
             >
               <span className="nav-label">{label}</span>
