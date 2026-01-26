@@ -7,7 +7,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
   if (!post || typeof post !== "object") return null;
 
   const titulo = post.titulo || "(sem título)";
-  const categoria = post.categoria || ""; 
+  const categoria = post.categoria || "";
   const slug = post.slug || "";
   const data = post.data || "";
   const readTime = post.readTime || "";
@@ -28,7 +28,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
 
     const htmlLimpo = tempDiv.innerHTML;
     const truncado = htmlLimpo.length > 400 ? htmlLimpo.substring(0, 400) + "..." : htmlLimpo;
-    
+
     return DOMPurify.sanitize(truncado);
   };
 
@@ -138,9 +138,9 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
         }
       `}</style>
 
-      <article 
-        className="article-card" 
-        style={{ animationDelay: `${delay}s` }} 
+      <article
+        className="article-card"
+        style={{ animationDelay: `${delay}s` }}
         onMouseMove={handleMouseMove}
       >
         {imagem && <img src={imagem} alt={titulo} className="image-top" loading="lazy" />}
@@ -156,7 +156,14 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
           <div className="article-excerpt-rico" dangerouslySetInnerHTML={{ __html: excerptFinal }} />
 
           <div className="article-footer">
-            <Link to={`/artigo/${slug}`} className="article-button" style={{ textDecoration: "none" }}>Ler Mais</Link>
+            <Link
+              to={`/artigo/${slug}`}
+              state={{ from: window.location.pathname }}
+              className="article-button"
+              style={{ textDecoration: "none" }}
+            >
+              Ler Mais
+            </Link>
             <span style={{ fontSize: "0.8rem", color: "#D4AF37", fontWeight: "600" }}>{readTime}</span>
           </div>
         </div>

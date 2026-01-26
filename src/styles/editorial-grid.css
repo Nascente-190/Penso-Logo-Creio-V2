@@ -23,7 +23,7 @@
    ================================================ */
 .editorial-grid-no-left {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) 320px; /* coluna principal controlada + índice fixo */
+  grid-template-columns: 1fr 320px; /* coluna principal livre + índice fixo */
   gap: 2.5rem;
   align-items: start;
 }
@@ -97,8 +97,14 @@
   border-top: 1px solid rgba(212, 175, 55, 0.3);
   padding-top: 2rem;
   padding-bottom: 2rem;
-  max-width: 980px;       /* largura base confortável */
-  margin: 0 auto;         /* centraliza o ArtigoBiblico dentro da coluna */
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Força o pergaminho a ocupar toda a largura disponível */
+.editorial-main-wrapper > div {
+  max-width: 100% !important;
+  width: 100% !important;
 }
 
 /* Card central mais largo quando não há coluna esquerda */

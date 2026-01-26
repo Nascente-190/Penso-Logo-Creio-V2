@@ -7,6 +7,7 @@ import { HelmetProvider } from "react-helmet-async";
 import AppRoutes from "./AppRoutes.jsx";
 import "./index.css";
 import "./styles/animations.css";
+import "./styles/responsive-mobile.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>

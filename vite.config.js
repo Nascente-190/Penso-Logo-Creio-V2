@@ -22,11 +22,11 @@ export default defineConfig({
         mkdirSync('dist/data', { recursive: true });
         copyFileSync('src/data/tag-index.json', 'dist/data/tag-index.json');
         console.log('✅ tag-index.json copiado para dist/data/');
-        
+
         mkdirSync('dist/assets/tags-optimized', { recursive: true });
         const tagsDir = 'src/assets/tags-optimized';
         const files = readdirSync(tagsDir);
-        
+
         let count = 0;
         files.forEach(file => {
           if (file.endsWith('.webp')) {
@@ -37,7 +37,7 @@ export default defineConfig({
             count++;
           }
         });
-        
+
         console.log(`✅ ${count} imagens otimizadas copiadas para dist/assets/tags-optimized/`);
       }
     }
@@ -69,7 +69,7 @@ export default defineConfig({
     minify: true,
     // 🛡️ PROTEÇÃO V22.0: Desabilita source maps em produção (CVSS 5.3)
     // Resolve a vulnerabilidade 2.2 do Relatório Forense
-    sourcemap: false, 
+    sourcemap: false,
     chunkSizeWarningLimit: 1000,
 
     rollupOptions: {
@@ -77,7 +77,9 @@ export default defineConfig({
         manualChunks: {
           "react-vendor": ["react", "react-dom", "react-router-dom"],
           "firebase-core": ["firebase/app", "firebase/firestore", "firebase/auth", "firebase/storage"],
-          "markdown-bundle": ["markdown-it"]
+          "markdown-bundle": ["markdown-it"],
+          "biblia-data": ["./src/data/versiculos-nvi.js"],
+          "tag-index": ["./src/data/tag-index.json"]
         }
       }
     }

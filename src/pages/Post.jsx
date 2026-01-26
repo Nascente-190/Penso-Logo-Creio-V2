@@ -1,8 +1,8 @@
 // src/pages/Post.jsx
-// Versão v32.4 — Homologada: Tipo de Conteúdo + Endereço Bíblico + Pergaminho + Estética Dourada
+// Versão v32.5 — Fix: Botão sempre volta para Home
 
 import React, { useEffect, useState } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, useLocation } from "react-router-dom";
 import DOMPurify from "dompurify";
 import "../styles/post-page.css";
 
@@ -19,6 +19,17 @@ async function carregarLoaderLocal() {
 export default function Post() {
   const { slug } = useParams();
   const navigate = useNavigate();
+  const location = useLocation();
+
+  const handleVoltar = () => {
+    // Se veio de alguma página específica (Homilia, Estudos), volta para ela.
+    // Se não (acesso direto), vai para a Home.
+    if (location.state && location.state.from) {
+      navigate(location.state.from);
+    } else {
+      navigate("/");
+    }
+  };
 
   const [post, setPost] = useState(null);
   const [estado, setEstado] = useState("carregando");
@@ -90,14 +101,14 @@ export default function Post() {
   // ✨ FATO: Formatação do Tipo de Conteúdo (Kebab-case para Title Case)
   const tipoFormatado = post.tipo
     ? post.tipo
-        .split('-')
-        .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
-        .join(' ')
+      .split('-')
+      .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
+      .join(' ')
     : null;
 
   const imagemHero = post.imageUrl || post.imagem || null;
   // Fallback entre fullContent (Firebase) e html (Local)
-  const conteudoCru = post.fullContent || post.html || ""; 
+  const conteudoCru = post.fullContent || post.html || "";
   const conteudoProcessado = removerH1Duplicado(conteudoCru);
   const conteudoFinal = conteudoProcessado ? DOMPurify.sanitize(conteudoProcessado) : "";
 
@@ -124,7 +135,7 @@ export default function Post() {
             </h2>
           )}
           <h1 className="post-title-main">{post.titulo}</h1>
-          
+
           {/* ✨ METADADOS ATUALIZADOS: Tipo • Data • Tempo */}
           <div className="post-meta-data">
             {tipoFormatado && <>{tipoFormatado} • </>}
@@ -142,11 +153,11 @@ export default function Post() {
           />
         </div>
 
-        {/* ✨ FATO: Navegação de Retorno Padronizada e Elegante conforme aprovado em print */}
+        {/* ✨ NAVEGAÇÃO INTELIGENTE - VOLTA PARA A PÁGINA ANTERIOR */}
         <div className="post-navigation-back">
-           <button onClick={() => navigate(-1)} className="btn-back-library">
-             ← Voltar
-           </button>
+          <button onClick={handleVoltar} className="btn-back-library">
+            ← Voltar
+          </button>
         </div>
       </article>
     </main>
