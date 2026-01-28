@@ -7,7 +7,6 @@ import DOMPurify from "dompurify";
 import "../styles/post-page.css";
 
 import { markdownToHtml } from "../utils/markdownProcessor.js";
-import { getFirebaseDB } from "../firebase/config";
 import Loading from "../components/Loading";
 
 // Loader-local LAZY para performance
@@ -61,8 +60,11 @@ export default function Post() {
 
       // 2) CONTEÚDO FIREBASE (Backup/Nuvem)
       try {
-        const db = await getFirebaseDB();
+        // 🛡️ FATO: Importação DINÂMICA para evitar crash se o bloqueador de anúncios vetar o script do Firebase no iníco
+        const { getFirebaseDB } = await import("../firebase/config");
         const { doc, getDoc } = await import("firebase/firestore");
+
+        const db = await getFirebaseDB();
         const ref = doc(db, "publicacoes", slug);
         const snap = await getDoc(ref);
 
@@ -79,6 +81,13 @@ export default function Post() {
         }
       } catch (err) {
         console.error("Erro Firebase:", err);
+        // Detecção de bloqueio (Edge/Safari/AdBlock)
+        const msg = String(err.message || "").toLowerCase();
+        // Se falhar no import dinâmico ou na conexão
+        if (msg.includes("transport errored") || msg.includes("offline") || msg.includes("unavailable") || msg.includes("failed to fetch") || msg.includes("module")) {
+          if (ativo) setEstado("bloqueado-rede");
+          return;
+        }
       }
 
       if (ativo) setEstado("nao-encontrado");
@@ -96,6 +105,22 @@ export default function Post() {
   };
 
   if (estado === "carregando") return <Loading />;
+
+  // Tratamento de Erros Específicos
+  if (estado === "bloqueado-rede") {
+    return (
+      <div className="no-post" style={{ textAlign: 'center', padding: '2rem' }}>
+        <h2 style={{ color: '#D4AF37', marginBottom: '1rem' }}>Conexão Bloqueada</h2>
+        <p>O navegador impediu a conexão com nosso banco de dados.</p>
+        <p style={{ fontSize: '0.9rem', opacity: 0.8 }}>Sugestão: Desative o bloqueador de rastreamento ou use o Chrome.</p>
+        <br />
+        <button onClick={() => window.location.reload()} className="btn-back-library">
+          Tentar Novamente
+        </button>
+      </div>
+    );
+  }
+
   if (estado === "nao-encontrado") return <div className="no-post">Postagem não encontrada.</div>;
 
   // ✨ FATO: Formatação do Tipo de Conteúdo (Kebab-case para Title Case)

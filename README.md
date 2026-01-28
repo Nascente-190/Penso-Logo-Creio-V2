@@ -1,8 +1,8 @@
 # v29.0: Penso Logo Creio - Migração Responsiva Completa
 
-> **Estado Atual:** MIGRAÇÃO CONCLUÍDA (Botão Salvador Ativo)
-> **Versão:** 29.0.0 (Responsiva)
-> **Data:** 26/01/2026
+> **Estado Atual:** REFINAMENTO UI & BACKUP INDEPENDENTE
+> **Versão:** 30.0.0 (UI Premium / Contato / Índice Bíblico)
+> **Data:** 28/01/2026
 
 Este repositório contém agora a versão oficial e modernizada do projeto **Penso Logo Creio**, resultante da fusão bem-sucedida entre o conteúdo legado e a nova estrutura de código responsivo.
 
@@ -17,11 +17,15 @@ Este é o ponto exato da migração, contendo todo o código novo sem nenhuma al
 *   **Commit:** "feat: MIGRACAO COMPLETA RESPONSIVA - V29.0 (Botão Salvador)"
 *   **Objetivo:** Backup intocável. Não deve receber novos commits.
 
-### 2. 🚧 Branch de Trabalho (Continuidade)
-Esta é a branch onde o desenvolvimento continua a partir de agora.
-*   **Branch:** `SEGURANCA-v29-CONTINUACAO`
-*   **Base:** Criada a partir do `SNAPSHOT-V29`
-*   **Objetivo:** Receber novas funcionalidades, correções e atualizações diárias sem comprometer o backup.
+### 3. 🎨 Branch de Refinamento UI (v30.0)
+Este backup contém as melhorias visuais solicitadas em 28/01/2026.
+*   **Branch:** `backup/v30-ui-refinements`
+*   **Tag:** `v30.0-REFIMANENTO-UI`
+*   **Alterações:**
+    *   Novo Índice Bíblico (2 colunas, sem acordeão, sempre visível).
+    *   Cores "Premium" e "Papel" para modos Dark/Light no Calendário.
+    *   Página de Contato simplificada (Apenas E-mail) com nova citação.
+    *   Ajustes de UX na navegação de capítulos.
 
 ## 📁 Detalhes da Migração (v29.0)
 

@@ -24,6 +24,7 @@ export default function CaminhoDasEscrituras() {
         tipo="mensagem-pastoral"
         livro={livro}
         capitulo={capitulo}
+        onVoltar={limparSelecao}
       />
     ),
   };
@@ -37,6 +38,7 @@ export default function CaminhoDasEscrituras() {
         tipo="pregacao-tecnica"
         livro={livro}
         capitulo={capitulo}
+        onVoltar={limparSelecao}
       />
     ),
   };

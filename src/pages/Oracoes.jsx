@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import oracaoPaginaImg from "../assets/oracao-pagina.webp";
-import { versiculosNVI } from "../data/versiculos-nvi.js";
+import { versiculosChave } from "../data/versiculos-chaves.js";
 import oracoesIndex from "../data/oracao-index.json";
 
 export default function Oracoes() {
@@ -28,13 +28,13 @@ export default function Oracoes() {
       const oracaoAleatoria = listaOracoes[Math.floor(Math.random() * listaOracoes.length)];
 
       // Buscar versículo compatível com tags da oração
-      const versiculosCompativeis = versiculosNVI.filter(v =>
+      const versiculosCompativeis = versiculosChave.filter(v =>
         v.tags.some(tag => oracaoAleatoria.tags.includes(tag))
       );
 
       const versiculoAleatorio = versiculosCompativeis.length > 0
         ? versiculosCompativeis[Math.floor(Math.random() * versiculosCompativeis.length)]
-        : versiculosNVI[Math.floor(Math.random() * versiculosNVI.length)];
+        : versiculosChave[Math.floor(Math.random() * versiculosChave.length)];
 
       setOracao(oracaoAleatoria);
       setVersiculo(versiculoAleatorio);
@@ -44,7 +44,7 @@ export default function Oracoes() {
 
   const abrirOracao = () => {
     if (oracao?.caminho) {
-      navigate(oracao.caminho);
+      navigate(oracao.caminho, { state: { from: "/oracoes" } });
     }
   };
 

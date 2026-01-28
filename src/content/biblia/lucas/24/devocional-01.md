@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Lucas 24   O Caminho que se Abre na Desilusão   Introdução  Ela caminhava pelo corredor do hospital com a sensação de que o chão havia desaparecido. O diagnóstico fina..."
-tags: ["amor", "futuro", "luto", "sonho"]
+tags: ["amor", "futuro", "luto", "sonho", "depressao"]
 ---
 
 # DEVOCIONAL

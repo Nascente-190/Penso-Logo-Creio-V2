@@ -59,6 +59,7 @@ export default function EscadariaDoConhecimento() {
           }}
           livro={livro}
           capitulo={capitulo}
+          onVoltar={limparSelecao}
         />
       )}
 

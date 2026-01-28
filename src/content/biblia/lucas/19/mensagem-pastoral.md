@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 19  O Homem que Subiu à Árvore e o Rei que Desceu do Trono   Introdução  Há uma espécie de solidão que não se mede pela ausência de pessoas, mas pela pres..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "dividas"]
 ---
 
 # MENSAGEM PASTORAL

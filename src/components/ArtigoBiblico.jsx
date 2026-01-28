@@ -24,6 +24,7 @@ export default function ArtigoBiblico({
   conteudoHtml,
   data,        // ✨ Novo Fato: Data da publicação                                                               
   readTime,    // ✨ Novo Fato: Tempo de leitura                                                                 
+  onVoltar,    // ✨ Novo Fato: Função opcional para customizar o botão Voltar
 }) {
   const navigate = useNavigate();
 
@@ -222,7 +223,17 @@ export default function ArtigoBiblico({
 
         {/* ✨ NAVEGAÇÃO INTELIGENTE - VOLTA PARA A PÁGINA ANTERIOR */}
         <div className="post-navigation-back" style={{ textAlign: "center", marginTop: "3rem", paddingBottom: "2rem" }}>
-          <button onClick={() => navigate(-1)} className="btn-back-library">
+          <button
+            onClick={() => {
+              if (onVoltar) {
+                onVoltar();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              } else {
+                navigate(-1);
+              }
+            }}
+            className="btn-back-library"
+          >
             ← Voltar
           </button>
         </div>

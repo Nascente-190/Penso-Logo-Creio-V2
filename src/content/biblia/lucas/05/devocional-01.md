@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Lucas 5  Onde a Rede se Rasga e a Vida Começa   Introdução Era o fim de uma noite que parecia não ter fim. Pedro, com os braços dormentes e o cheiro de peixe e suor im..."
-tags: ["desemprego", "futuro", "medo", "sonho"]
+tags: ["desemprego", "futuro", "medo", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

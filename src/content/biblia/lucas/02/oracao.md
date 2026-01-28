@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Lucas 2  O Verbo em Fraldas, o Mundo em Silêncio  Senhor, nós nos prostramos diante do mistério que cala todas as nossas palavras. O Verbo eterno, aquele por quem os mundo..."
-tags: ["esperanca", "fe"]
+tags: ["esperanca", "fe", "insonia"]
 ---
 
 # ORAÇÃO

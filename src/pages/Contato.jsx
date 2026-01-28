@@ -52,19 +52,19 @@ export default function Contato() {
 
   return (
     <section className="contato-section">
-      
+
       {/* =======================
           COLUNA ESQUERDA
       ======================== */}
       <div className="contato-texto-coluna">
-        
+
         <h1 className="contato-titulo">Contate-nos</h1>
 
-        <p className="frase-principal"> 
-          “Escrever é uma forma de oração. E, quando a oração nasce de um desabafo sincero, 
-          a alma respira e o espírito sussurra — inexprimível — aos ouvidos do Deus Eterno. 
-          Não há palavra verdadeira que Ele não escute: às vezes responde com o silêncio, 
-          outras, com alguém que te lê. Hoje, aqui estou eu, ao teu dispor. 
+        <p className="frase-principal">
+          “Escrever é uma forma de oração. E, quando a oração nasce de um desabafo sincero,
+          a alma respira e o espírito sussurra — inexprimível — aos ouvidos do Deus Eterno.
+          Não há palavra verdadeira que Ele não escute: às vezes responde com o silêncio,
+          outras, com alguém que te lê. Hoje, aqui estou eu, ao teu dispor.
           Capelão Nascente.”
         </p>
 
@@ -79,24 +79,11 @@ export default function Contato() {
             </a>
           </div>
 
-          <div>
-            <p className="info-titulo">💬 WhatsApp</p>
-            <a
-              href="https://wa.me/5534991046358"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="info-link"
-            >
-              (34) 99104-6358
-            </a>
-            <p className="nota-rodape">
-              Somente mensagens — sem chamadas.
-            </p>
-          </div>
+
         </div>
 
-        <p className="frase-rodape"> 
-          “Toda boa conversa começa com silêncio e termina em luz.”
+        <p className="frase-rodape">
+          “Há abismos na alma que só a Graça preenche, e silêncios que só Deus compreende. Mas não caminhe só: partilhar o fardo é, muitas vezes, o segredo da cura. Escreva-me.”
         </p>
       </div>
 
@@ -105,7 +92,7 @@ export default function Contato() {
       ======================== */}
       <div className="contato-formulario-coluna">
         <div className="contato-formulario-wrapper">
-          
+
           <h2 className="formulario-titulo">Envie sua mensagem</h2>
 
           <form onSubmit={handleSubmit} className="formulario-contato">

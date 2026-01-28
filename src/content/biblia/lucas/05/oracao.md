@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Lucas 5   Das Águas Profundas ao Coração de Pedra  Senhor, Deus da pesca milagrosa e do perdão que desce como um raio em dia claro, nós nos prostramos diante de Ti. Nossos..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "doenca-morte"]
 ---
 
 # ORAÇÃO

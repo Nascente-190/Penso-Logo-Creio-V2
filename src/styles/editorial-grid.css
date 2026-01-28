@@ -2,9 +2,11 @@
    CONTAINER PRINCIPAL
    ================================================ */
 .editorial-grid-container {
-  max-width: 1400px;
+  max-width: 1800px;
+  /* Aumentado de 1400px para usar mais tela */
   margin: 0 auto;
-  padding: 2rem;
+  padding: 1rem 2rem;
+  /* Reduzido padding vertical */
 }
 
 /* ================================================
@@ -13,8 +15,8 @@
    ================================================ */
 .editorial-grid-2cols {
   display: grid;
-  grid-template-columns: 1.2fr 3fr; /* antes 1fr 2.5fr → mais espaço para o texto */
-  gap: 2.5rem;                      /* um pouco mais de respiro entre colunas */
+  grid-template-columns: 1.2fr 3fr;
+  gap: 2rem;
 }
 
 /* ================================================
@@ -23,8 +25,9 @@
    ================================================ */
 .editorial-grid-no-left {
   display: grid;
-  grid-template-columns: 1fr 320px; /* coluna principal livre + índice fixo */
-  gap: 2.5rem;
+  grid-template-columns: 1fr 650px;
+  /* Índice ainda maior (de 550px para 650px) */
+  gap: 3rem;
   align-items: start;
 }
 
@@ -69,7 +72,8 @@
 .editorial-box {
   background: rgba(0, 0, 0, 0.35);
   border: 1px solid rgba(212, 175, 55, 0.3);
-  padding: 1.6rem 1.8rem; /* +padding para o texto respirar melhor */
+  padding: 1.6rem 1.8rem;
+  /* +padding para o texto respirar melhor */
   border-radius: 10px;
   backdrop-filter: blur(2px);
   transition: 0.25s ease-in-out;
@@ -90,7 +94,8 @@
    ÁREA PRINCIPAL DO ARTIGO / PREGACAO / ESTUDO
    ================================================ */
 .editorial-main {
-  padding: 0.5rem 0.75rem; /* menos recuo lateral → card pode crescer mais */
+  padding: 0.5rem 0.75rem;
+  /* menos recuo lateral → card pode crescer mais */
 }
 
 .editorial-main-wrapper {
@@ -102,14 +107,15 @@
 }
 
 /* Força o pergaminho a ocupar toda a largura disponível */
-.editorial-main-wrapper > div {
+.editorial-main-wrapper>div {
   max-width: 100% !important;
   width: 100% !important;
 }
 
 /* Card central mais largo quando não há coluna esquerda */
 .editorial-grid-no-left .editorial-main-wrapper {
-  max-width: 100%;        /* ocupa toda a coluna disponível */
+  max-width: 100%;
+  /* ocupa toda a coluna disponível */
 }
 
 /* ================================================
@@ -122,7 +128,7 @@
   justify-content: center;
 }
 
-.editorial-centro > * {
+.editorial-centro>* {
   max-width: 680px;
   width: 100%;
 }
@@ -137,7 +143,8 @@
   }
 
   .editorial-grid-no-left {
-    grid-template-columns: 1fr; /* empilha conteúdo e índice */
+    grid-template-columns: 1fr;
+    /* empilha conteúdo e índice */
     gap: 1.5rem;
   }
 
@@ -158,5 +165,11 @@
   .editorial-sidebar-right {
     position: static;
     max-height: none;
+    /* Remove border/bg on mobile to integrate seamlessly as requested ('fora do carrossel' feel) */
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-top: 2rem;
+    /* Add separation from main content */
   }
 }

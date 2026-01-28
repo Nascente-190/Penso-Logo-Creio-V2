@@ -8,6 +8,7 @@ export default function EditorialSwapTriple({
   lateral2,
   livro,
   capitulo,
+  onVoltar,
 }) {
   // Estado do card selecionado
   const [selecionado, setSelecionado] = useState(null);
@@ -53,9 +54,8 @@ export default function EditorialSwapTriple({
       <aside className="md:w-1/4 flex flex-col gap-6">
         {/* CARD 1 */}
         <button
-          className={`editorial-card ${
-            selecionado === "principal" ? "card-ativo" : ""
-          }`}
+          className={`editorial-card ${selecionado === "principal" ? "card-ativo" : ""
+            }`}
           onClick={() => setSelecionado("principal")}
         >
           <h3 className="editorial-card-title">{principal.titulo}</h3>
@@ -63,9 +63,8 @@ export default function EditorialSwapTriple({
 
         {/* CARD 2 */}
         <button
-          className={`editorial-card ${
-            selecionado === "lateral1" ? "card-ativo" : ""
-          }`}
+          className={`editorial-card ${selecionado === "lateral1" ? "card-ativo" : ""
+            }`}
           onClick={() => setSelecionado("lateral1")}
         >
           <h3 className="editorial-card-title">{lateral1.titulo}</h3>
@@ -73,9 +72,8 @@ export default function EditorialSwapTriple({
 
         {/* CARD 3 */}
         <button
-          className={`editorial-card ${
-            selecionado === "lateral2" ? "card-ativo" : ""
-          }`}
+          className={`editorial-card ${selecionado === "lateral2" ? "card-ativo" : ""
+            }`}
           onClick={() => setSelecionado("lateral2")}
         >
           <h3 className="editorial-card-title">{lateral2.titulo}</h3>
@@ -106,6 +104,7 @@ export default function EditorialSwapTriple({
             titulo={tituloSelecionado}
             livro={livro}
             capitulo={capitulo}
+            onVoltar={onVoltar}
           />
         )}
       </main>

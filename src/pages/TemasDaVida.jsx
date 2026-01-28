@@ -3,7 +3,8 @@ import React, { useEffect, useMemo, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 
 import CarrosselTags from "@components/CarrosselTags.jsx";
-import AccordionLivros from "@components/AccordionLivros.jsx";
+// import AccordionLivros from "@components/AccordionLivros.jsx"; // Obsoleto para esta página
+import ListaResultadosTemas from "@components/ListaResultadosTemas.jsx";
 import { loadBibleByTag } from "@utils/loadBibleByTag.js";
 import { extrairLivroDoPath, testamentoDoLivro } from "@utils/mapearLivros.js";
 
@@ -76,14 +77,16 @@ export default function TemasDaVida() {
   };
 
   const handleSelectPost = (post) => {
-    navigate(`/artigo/${post.slug}`, { state: { from: 'temas-da-vida' } });
+    // Usa caminho absoluto para evitar erro de 404 no botão Voltar
+    const pathVoltar = tag ? `/temas-da-vida/${tag}` : '/temas-da-vida';
+    navigate(`/artigo/${post.slug}`, { state: { from: pathVoltar } });
   };
 
-  // Agrupar posts por livro
-  const livrosAgrupados = useMemo(() => {
+  // Agrupar posts por livro (Ainda usado para ordenação, mas vamos "achatar" para a lista)
+  const listaProcessada = useMemo(() => {
     const lista = Array.isArray(posts[tipoSelecionado]) ? posts[tipoSelecionado] : [];
-    
-    // Filtrar por testamento
+
+    // 1. Filtrar por testamento
     const listaFiltrada = lista.filter(post => {
       if (testamentoSelecionado === "todos") return true;
       const livroSlug = (post.livro || "").toLowerCase();
@@ -91,29 +94,19 @@ export default function TemasDaVida() {
       return testamento === testamentoSelecionado;
     });
 
-    // Agrupar por livro
-    const grupos = {};
-    for (const post of listaFiltrada) {
-      const livro = (post.livro || "").toLowerCase();
-      if (!grupos[livro]) {
-        grupos[livro] = [];
-      }
-      grupos[livro].push(post);
-    }
+    // 2. Ordenação Primária: Livro (Alfabetico) -> Capítulo (Numérico)
+    // Se quiser misturar tudo, basta remover o sort de livros. 
+    // Aqui mantemos agrupado visualmente pela ordem alfabética dos livros.
+    return listaFiltrada.sort((a, b) => {
+      const livroA = (a.livro || "").toLowerCase();
+      const livroB = (b.livro || "").toLowerCase();
 
-    // Ordenar capítulos dentro de cada livro
-    for (const livro in grupos) {
-      grupos[livro].sort((a, b) => {
-        return parseInt(a.capitulo || 0) - parseInt(b.capitulo || 0);
-      });
-    }
+      // Compara livros
+      if (livroA !== livroB) return livroA.localeCompare(livroB);
 
-    // Converter para array e ordenar livros alfabeticamente
-    const resultado = Object.entries(grupos)
-      .map(([livro, posts]) => ({ livro, posts }))
-      .sort((a, b) => a.livro.localeCompare(b.livro));
-
-    return resultado;
+      // Se livros iguais, compara capítulos
+      return parseInt(a.capitulo || 0) - parseInt(b.capitulo || 0);
+    });
   }, [posts, tipoSelecionado, testamentoSelecionado]);
 
   // Verificar se tem conteúdo no tipo atual (antes do filtro de testamento)
@@ -257,30 +250,17 @@ export default function TemasDaVida() {
             </div>
           )}
 
-          {/* NÍVEL 2: FILTRO DE TESTAMENTO + ACCORDION */}
+          {/* NÍVEL 2: FILTRO DE TESTAMENTO + NOVA LISTA */}
           {!loading && temConteudo && (
             <>
-              <h2
-                style={{
-                  fontFamily: "'Playfair Display', serif",
-                  fontSize: "1.5rem",
-                  color: "#D4AF37",
-                  marginBottom: "1.5rem",
-                  textAlign: "center",
-                }}
-              >
-                {tipoSelecionado === "devocional"
-                  ? "Escolha o capítulo para ler o devocional"
-                  : "Escolha o capítulo para ler a oração"}
-              </h2>
-
-              {/* FILTRO DE TESTAMENTO */}
+              {/* FILTRO DE TESTAMENTO (Design Mantido) */}
               <div
                 style={{
                   display: "flex",
                   justifyContent: "center",
                   gap: "1rem",
-                  marginBottom: "2rem",
+                  marginBottom: "3rem",
+                  marginTop: "1.5rem"
                 }}
               >
                 <button
@@ -342,7 +322,7 @@ export default function TemasDaVida() {
               </div>
 
               {/* VAZIO APÓS FILTRO DE TESTAMENTO */}
-              {livrosAgrupados.length === 0 && (
+              {listaProcessada.length === 0 && (
                 <div
                   style={{
                     textAlign: "center",
@@ -356,12 +336,11 @@ export default function TemasDaVida() {
                 </div>
               )}
 
-              {/* ACCORDION DE LIVROS */}
-              {livrosAgrupados.length > 0 && (
-                <AccordionLivros
-                  livrosAgrupados={livrosAgrupados}
+              {/* NOVA LISTA PREMIUM DE RESULTADOS */}
+              {listaProcessada.length > 0 && (
+                <ListaResultadosTemas
+                  posts={listaProcessada}
                   onSelectPost={handleSelectPost}
-                  slugAtivo={null}
                 />
               )}
             </>

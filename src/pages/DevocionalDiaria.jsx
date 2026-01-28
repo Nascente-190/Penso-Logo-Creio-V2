@@ -26,6 +26,7 @@ export default function DevocionalDiaria() {
         tipo="devocional"
         livro={livro}
         capitulo={capitulo}
+        onVoltar={limparSelecao}
       />
     ),
   };
@@ -40,6 +41,7 @@ export default function DevocionalDiaria() {
         tipo="oracao"
         livro={livro}
         capitulo={capitulo}
+        onVoltar={limparSelecao}
       />
     ),
   };
@@ -52,9 +54,9 @@ export default function DevocionalDiaria() {
     >
       {/* 🛡️ INTERFACE: Uso do EditorialSwap para clareza visual */}
       <div className="mt-4">
-        <EditorialSwap 
-          principal={devocionalPrincipal} 
-          alternativo={oracaoAlternativa} 
+        <EditorialSwap
+          principal={devocionalPrincipal}
+          alternativo={oracaoAlternativa}
         />
       </div>
 

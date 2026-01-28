@@ -1,0 +1,233 @@
+/* src/styles/temas-da-vida.css */
+
+/* ==========================================================================
+   ESCOPO DE ISOLAMENTO: .temas-da-vida-wrapper
+   Protege contra o CSS global agressivo do site
+   ========================================================================== */
+
+/* Reset forçado para os elementos internos */
+.temas-da-vida-wrapper * {
+    box-sizing: border-box;
+}
+
+.temas-da-vida-wrapper {
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+/* ==========================================================================
+   GRID DE RESULTADOS (PREMIUM LIST)
+   ========================================================================== */
+.temas-results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+/* ==========================================================================
+   CARD PREMIUM (Glassmorphism)
+   ========================================================================== */
+.tema-card-premium {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    /* Glass Effect Dark */
+    background: rgba(13, 17, 23, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 12px;
+    padding: 1.5rem;
+
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    overflow: hidden;
+
+    /* Garante altura mínima para elegância */
+    min-height: 160px;
+}
+
+/* Efeito de brilho interno ao passar o mouse */
+.tema-card-premium::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(800px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+            rgba(212, 175, 55, 0.06),
+            transparent 40%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+}
+
+/* HOVER STATES */
+.tema-card-premium:hover {
+    transform: translateY(-5px) scale(1.02);
+    background: rgba(13, 17, 23, 0.85);
+    border-color: rgba(212, 175, 55, 0.5);
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5),
+        0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.tema-card-premium:hover::before {
+    opacity: 1;
+}
+
+/* CONTEÚDO DO CARD */
+.tema-card-header {
+    margin-bottom: 1rem;
+}
+
+/* Badge de Tipo (Devocional/Oração) */
+.tema-card-badge {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #a0aec0;
+    margin-bottom: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.25rem 0.6rem;
+    border-radius: 99px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+.tema-card-title {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.25rem !important;
+    /* Força override */
+    font-weight: 700;
+    color: #D4AF37 !important;
+    /* Dourado */
+    line-height: 1.3;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Footer do Card (Info do Livro + Seta) */
+.tema-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1rem;
+    margin-top: auto;
+}
+
+.tema-card-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.tema-book-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.tema-chapter-info {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.8rem;
+    color: #718096;
+    font-style: italic;
+}
+
+/* Seta animada */
+.tema-arrow-icon {
+    color: #D4AF37;
+    font-size: 1.2rem;
+    opacity: 0.6;
+    transform: translateX(0);
+    transition: all 0.3s ease;
+}
+
+.tema-card-premium:hover .tema-arrow-icon {
+    opacity: 1;
+    transform: translateX(5px);
+}
+
+/* ==========================================================================
+   ANIMAÇÕES DE ENTRADA (STAGGERED FADE IN)
+   ========================================================================== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+    /* Inicia invisivel */
+}
+
+/* ==========================================================================
+   BOTÃO LOAD MORE (Respiração Premium)
+   ========================================================================== */
+.temas-load-more-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.btn-load-more-premium {
+    background: transparent;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: #D4AF37;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-load-more-premium:hover {
+    background: rgba(212, 175, 55, 0.1);
+    border-color: #D4AF37;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+    transform: translateY(-2px);
+}
+
+.btn-load-more-premium:active {
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media (max-width: 640px) {
+    .temas-results-grid {
+        grid-template-columns: 1fr;
+        /* Coluna única no mobile */
+        gap: 1rem;
+    }
+
+    .tema-card-premium {
+        min-height: auto;
+        /* Altura flexível */
+    }
+
+    .tema-card-title {
+        font-size: 1.15rem !important;
+    }
+}

@@ -409,7 +409,7 @@ export default function CalendarioNovo() {
 
                           {/* EXTRAS - SIDEBAR */}
                           <div className="cal-extras-column">
-                            <h3 style={{ fontFamily: 'Playfair Display', color: 'var(--cal-accent)', marginBottom: '10px', paddingBottom: '5px', borderBottom: '1px solid var(--cal-border)', textAlign: 'left', paddingLeft: '5px' }}>Apoio</h3>
+                            <h3 className="cal-extras-header">LEITURA COMPLEMENTAR</h3>
                             {extras.length === 0 && (
                               <div style={{ padding: '20px', textAlign: 'center', color: 'var(--cal-text-sec)', fontStyle: 'italic', border: '1px dashed var(--cal-border)', borderRadius: '12px' }}>
                                 Sola Scriptura.
@@ -419,7 +419,7 @@ export default function CalendarioNovo() {
                               <div key={k} className="cal-content-card" onClick={() => navigate(`/artigo/${ex.slug}`, { state: { from: '/calendario' } })}>
                                 <div className="cal-content-tag">{ex.tipo.replace(/-/g, ' ')}</div>
                                 <div className="cal-content-title">{ex.titulo || "Postagem sem título"}</div>
-                                <div style={{ fontSize: '0.8rem', color: 'var(--cal-text-sec)', marginTop: '5px' }}>
+                                <div className="cal-read-btn">
                                   Ler agora &rarr;
                                 </div>
                               </div>

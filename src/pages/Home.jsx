@@ -14,7 +14,7 @@ export default function Home() {
     // Fato: Valida conteúdo real ignorando cabeçalhos vazios
     function temMarkdownReal(html) {
       if (!html) return false;
-      return html.replace(/<[^>]*>/g, "").trim().length > 50; 
+      return html.replace(/<[^>]*>/g, "").trim().length > 50;
     }
 
     // Fato: Gera uma semente determinística que muda apenas às 01:00 AM
@@ -22,9 +22,9 @@ export default function Home() {
       const agora = new Date();
       const pivot = new Date(agora);
       if (agora.getHours() < 1) pivot.setDate(pivot.getDate() - 1); // 🛡️ Fato: Regra das 01:00 AM
-      
+
       const seed = pivot.getFullYear() * 10000 + (pivot.getMonth() + 1) * 100 + pivot.getDate();
-      
+
       // Hash simples para indexar o array de forma fixa por 24h
       let x = Math.sin(seed) * 10000;
       return Math.floor((x - Math.floor(x)) * totalCapitulos);
@@ -33,8 +33,17 @@ export default function Home() {
     async function load() {
       try {
         setEstado("carregando");
-        const response = await fetch("/data/biblia-posts.json");
-        const todosPosts = await response.json();
+
+        let todosPosts = [];
+        try {
+          const response = await fetch("/data/biblia-posts.json");
+          if (!response.ok) throw new Error("Falha na rede");
+          todosPosts = await response.json();
+        } catch (fetchErr) {
+          console.warn("Home: Falha ao carregar JSON local.", fetchErr);
+          // Poderíamos ter um fallback aqui se necessário
+          throw fetchErr;
+        }
 
         // 1. Agrupar por Livro + Capítulo
         const grupos = todosPosts.reduce((acc, post) => {
@@ -56,23 +65,26 @@ export default function Home() {
           // 3. Seleção Diária (Índice fixo por data)
           const indice = obterSementeDiaria(unidadesValidas.length);
           const capituloSorteado = unidadesValidas[indice];
-          
+
           // 4. Mapeamento de Imagens Fixas e Título Padronizado
           const formatados = capituloSorteado.map(p => ({
             ...p,
-            imagem: 
+            imagem:
               p.tipo === "devocional" ? "/assets/devocional-home.webp" :
-              p.tipo === "mensagem-pastoral" ? "/assets/mensagem-pastoral-home.webp" :
-              "/assets/oracao-home.webp",
+                p.tipo === "mensagem-pastoral" ? "/assets/mensagem-pastoral-home.webp" :
+                  "/assets/oracao-home.webp",
             categoria: p.tipo.replace(/-/g, " ").toUpperCase(),
             titulo: `${p.livro.charAt(0).toUpperCase() + p.livro.slice(1)} ${String(p.capitulo).padStart(2, '0')}`,
             conteudoHtml: p.html || p.conteudoHtml || ""
           }));
-          
+
           setPostsHome(formatados);
           setEstado("ok");
         } else if (montado) { setEstado("vazio"); }
-      } catch (err) { setEstado("vazio"); }
+      } catch (err) {
+        console.error("Home: Erro Fatal", err);
+        if (montado) setEstado("vazio");
+      }
     }
     load();
     return () => { montado = false; };

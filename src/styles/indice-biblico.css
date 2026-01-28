@@ -6,114 +6,181 @@
   margin-top: 1rem;
   margin-bottom: 1.5rem;
 
-  max-width: 980px;   /* largura máxima da faixa */
-  margin-left: auto;  /* centraliza horizontalmente */
+  max-width: 980px;
+  /* largura máxima da faixa */
+  margin-left: auto;
+  /* centraliza horizontalmente */
   margin-right: auto;
 
-  background: #051F20; /* fundo sólido da paleta */
+  background: #051F20;
+  /* fundo sólido da paleta */
   border-radius: 14px;
   border: 1px solid rgba(212, 175, 55, 0.35);
 }
 
+/* Layout em 2 colunas para separar AT e NT lado a lado */
+.indice-duas-colunas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
 /* bloco por testamento em linha */
-.testamento-bloco-inline + .testamento-bloco-inline {
-  margin-top: 1.25rem;
-  border-top: 1px solid rgba(212, 175, 55, 0.15);
-  padding-top: 1rem;
+.testamento-bloco-inline {
+  /* Remove margens e bordas antigas */
+  margin-top: 0;
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Separação visual apenas se empilhado (mobile) */
+@media (max-width: 1024px) {
+  .indice-duas-colunas-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
 }
 
 .testamento-titulo-inline {
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   color: #d4af37;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  padding-bottom: 0.5rem;
 }
 
 /* linha de grupos (Pentateuco, Históricos etc.) */
 .grupos-linha {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  flex-direction: column;
+  /* Empilha grupos verticalmente */
+  gap: 1.5rem;
+  /* Mais espaço entre categorias */
 }
 
 /* cada grupo em linha */
 .grupo-inline {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem 0.7rem;
+  flex-direction: column;
+  /* Rótulo em cima, livros embaixo */
+  align-items: flex-start;
+  gap: 0.5rem;
+  width: 100%;
 }
 
 /* rótulo do grupo */
 .grupo-label {
-  font-size: 0.9rem;
-  color: #f0e6c0;
-  font-weight: 500;
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  /* Mais discreto */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-left: 0.2rem;
 }
 
 /* livros em pills horizontais */
 .livros-linha {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem;
+  gap: 0.5rem;
+  width: 100%;
 }
 
 .livro-pill {
-  background: #163832;           /* verde médio da paleta */
-  border: 1px solid #235347;     /* borda um tom acima */
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  /* Quadrado arredondado */
   cursor: pointer;
-  color: #DAF1DE;                /* texto bem claro */
+  color: #e0e0e0;
   font-size: 0.85rem;
-  font-family: serif;
-  transition:
-    background 0.2s ease,
-    transform 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.2s ease;
+  position: relative;
 }
 
 .livro-pill:hover {
-  background: #235347;
-  border-color: #8EB69B;         /* destaque suave */
-  transform: translateY(-1px);
+  background: rgba(212, 175, 55, 0.15);
+  border-color: #D4AF37;
+  transform: translateY(-2px);
 }
 
 .livro-pill.ativo {
-  background: #8EB69B;           /* verde claro em destaque */
-  border-color: #DAF1DE;
-  color: #051F20;                /* texto escuro para contraste */
+  background: #D4AF37;
+  border-color: #D4AF37;
+  color: #111;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+/* Seta apontando para baixo quando ativo */
+.livro-pill.ativo::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #D4AF37;
 }
 
 /* capítulos em faixa logo abaixo do grupo ativo */
 .capitulos-linha {
   width: 100%;
+  flex-basis: 100%;
+  /* Força quebra de linha no flex-wrap */
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem;
-  margin-top: 0.35rem;
-  margin-left: 2.2rem; /* alinhado após o rótulo do grupo */
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  margin-bottom: 0.8rem;
+  animation: slideDown 0.3s ease-out;
+  cursor: default;
+  /* Evita cursor pointer no container */
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .capitulo-pill {
-  background: #0B2B26;
-  border: 1px solid #235347;
-  padding: 0.25rem 0.55rem;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  color: #DAF1DE;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  font-size: 0.8rem;
+  color: #e0e0e0;
   cursor: pointer;
-  transition:
-    background 0.2s ease,
-    transform 0.2s ease,
-    border-color 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 .capitulo-pill:hover {
-  background: #235347;
-  border-color: #8EB69B;
-  transform: translateY(-1px);
+  background: #D4AF37;
+  color: #111;
+  border-color: #D4AF37;
+  transform: scale(1.1);
 }
 
 /* responsivo: empilha melhor em telas pequenas */

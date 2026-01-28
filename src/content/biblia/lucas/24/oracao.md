@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Lucas 24   Das Cinzas do Sepulcro ao Fogo do Caminho  Senhor, nós, que tantas vezes caminhamos com os olhos vendados pela desilusão, como aqueles dois a caminho de Emaús,..."
-tags: ["duvida"]
+tags: ["duvida", "depressao"]
 ---
 
 # ORAÇÃO

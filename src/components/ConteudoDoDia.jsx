@@ -21,6 +21,7 @@ export default function ConteudoDoDia({
   livro,
   capitulo,
   render,
+  onVoltar,
 }) {
   const [post, setPost] = useState(null);
   const [estado, setEstado] = useState("idle"); // idle | carregando | ok | vazio | erro
@@ -105,12 +106,12 @@ export default function ConteudoDoDia({
 
   if (!post || estado === "vazio") {
     return (
-      <div className="min-h-[200px] flex flex-col items-center justify-center border border-[#D4AF37]/30 rounded-xl px-6 py-8 text-center text-[#EDEDED]/80">
+      <div className="min-h-[200px] flex flex-col items-center justify-center border border-[#D4AF37]/20 rounded-xl px-6 py-8 text-center text-[#EDEDED]/80 bg-black/20 backdrop-blur-sm">
         <h3 className="font-['Playfair_Display'] text-xl mb-2 text-[#D4AF37]">
-          Conteúdo ainda não disponível
+          Conteúdo Indisponível
         </h3>
-        <p className="text-sm opacity-80">
-          Este conteúdo ainda não foi preenchido para o capítulo selecionado.
+        <p className="text-sm opacity-80 max-w-sm">
+          Este conteúdo não pôde ser carregado. Pode ser uma falha de conexão ou o material ainda não foi publicado.
         </p>
       </div>
     );
@@ -135,6 +136,7 @@ export default function ConteudoDoDia({
       capitulo={post.capitulo}
       imagemHero={post.imageUrl || post.imagem || null}
       conteudoHtml={post.html}
+      onVoltar={onVoltar}
     />
   );
 }

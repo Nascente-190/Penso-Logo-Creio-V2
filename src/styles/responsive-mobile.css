@@ -417,29 +417,25 @@
   .artigo-biblico-container,
   .post-body-wrapper {
     width: 98% !important;
-    /* Quase tela cheia */
     max-width: 100% !important;
-
-    /* Padding calibrado para dar ar sem desperdiçar espaço lateral */
-    padding: 3rem 1.5rem 6rem !important;
+    
+    /* Reduced padding for mobile */
+    padding: 2rem 1rem 4rem !important;
 
     margin: 0 auto !important;
     box-sizing: border-box !important;
 
-    /* Visual Premium */
-    background-image: url('/assets/template-read-card-home.webp') !important;
-    background-size: cover !important;
-    background-position: center top !important;
-    /* Foco no topo do papel */
-    border: 1px solid rgba(212, 175, 55, 0.25) !important;
-    border-radius: 12px !important;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8) !important;
+    /* OPTIMIZED FOR EDGE MOBILE / LOW-END DEVICES */
+    background-image: none !important;
+    background-color: #FDFBF7 !important; /* Solid smooth color */
+    box-shadow: none !important; /* No expensive shadow rendering */
+    border: 1px solid #e5e5e5 !important;
+    border-radius: 8px !important;
 
-    /* Segurança de Texto */
+    /* Text Safety */
     overflow-wrap: break-word !important;
     word-wrap: break-word !important;
-    min-height: 80vh !important;
-    /* Garante imponência mesmo com pouco texto */
+    min-height: 60vh !important;
   }
 
   /* 3. CONTROLES (BOTÕES) NO TOPO E BEM POSICIONADOS */

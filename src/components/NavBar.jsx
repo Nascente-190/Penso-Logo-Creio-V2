@@ -36,9 +36,15 @@ function getActiveRoot(pathname, locationState) {
   // 📖 Lógica para o novo módulo independente
   if (pathname === "/texto-biblico") return "/texto-biblico";
 
+  // 🛡️ Prevenção Explicita para Homilia e Estudos (Garante que nunca apague)
+  if (pathname.includes("/caminho-das-escrituras")) return "/caminho-das-escrituras";
+  if (pathname.includes("/escadaria-do-conhecimento")) return "/escadaria-do-conhecimento";
+
   if (pathname.startsWith("/artigo/")) {
     if (locationState?.from === 'temas-da-vida') return "/temas-da-vida";
     if (locationState?.from === 'calendario') return "/calendario";
+    // 🛡️ Se perdeu o state mas a URL diz muito sobre a origem, poderíamos tentar inferir aqui, 
+    // mas o default "/" é safer.
     return "/";
   }
 

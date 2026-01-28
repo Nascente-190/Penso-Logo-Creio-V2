@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 16   O Administrador da Graça: Entre o Mamom e o Reino   Introdução  Há uma espécie de desconforto sutil que nos acomete quando as parábolas do Senhor Jes..."
-tags: ["amor", "batalha", "futuro", "luto"]
+tags: ["amor", "batalha", "futuro", "luto", "dividas"]
 ---
 
 # MENSAGEM PASTORAL
