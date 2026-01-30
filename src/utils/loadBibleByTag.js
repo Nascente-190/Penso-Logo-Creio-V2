@@ -1,12 +1,27 @@
 // src/utils/loadBibleByTag.js
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
-import tagIndex from "@data/tag-index.json";
 
 // Glob LAZY (não carrega nada até ser chamado)
 const lazyModules = import.meta.glob("/src/content/biblia/**/*.md", {
   query: "?raw",
   import: "default",
 });
+
+// Cache para o índice não ser baixado múltiplas vezes
+let tagIndexCache = null;
+
+async function getTagIndex() {
+  if (tagIndexCache) return tagIndexCache;
+  try {
+    const response = await fetch('/data/tag-index.json');
+    if (!response.ok) throw new Error("Falha ao carregar índice");
+    tagIndexCache = await response.json();
+    return tagIndexCache;
+  } catch (err) {
+    console.error("Erro ao carregar tag-index.json:", err);
+    return {};
+  }
+}
 
 export async function loadBibleByTag(tag) {
   console.log("🔍 loadBibleByTag chamado com tag:", tag);
@@ -18,6 +33,7 @@ export async function loadBibleByTag(tag) {
 
   try {
     const normalizedTag = tag.toLowerCase().trim();
+    const tagIndex = await getTagIndex();
 
     // LOOKUP O(1) no índice (agora com path + slug)
     const indexedItems = tagIndex[normalizedTag];
@@ -60,13 +76,13 @@ export async function loadBibleByTag(tag) {
         if (processedSlugs.has(slug)) continue;
         processedSlugs.add(slug);
 
-        console.log(`📄 Processado: ${relativePath}`);
+        // console.log(`📄 Processado: ${relativePath}`);
 
         const tipo = (data?.tipo || "").toLowerCase();
 
         // ACEITAR APENAS devocional e oracao
         if (tipo !== "devocional" && tipo !== "oracao") {
-          console.log(`   ⏭️ Pulado (tipo: ${tipo})`);
+          // console.log(`   ⏭️ Pulado (tipo: ${tipo})`);
           continue;
         }
 
@@ -75,6 +91,7 @@ export async function loadBibleByTag(tag) {
         // 🌍 LÓGICA BILÍNGUE (Novo)
         // Tenta carregar título em inglês para a listagem
         let titulo_en = null;
+        let texto_en = null;
         try {
           const pathEN = fullPath.replace('.md', '-en.md');
           const loaderEN = lazyModules[pathEN];
@@ -83,7 +100,7 @@ export async function loadBibleByTag(tag) {
             const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
             if (dataEN.titulo) titulo_en = dataEN.titulo;
             // Captura o conteúdo em inglês também para o excerpt
-            if (contentEN) var texto_en = contentEN;
+            if (contentEN) texto_en = contentEN;
           }
         } catch (ignore) {
           // Falha silenciosa se não tiver tradução
@@ -109,19 +126,19 @@ export async function loadBibleByTag(tag) {
 
         if (tipo === "devocional") {
           resultados.devocional.push(post);
-          console.log("   ✅ Adicionado a devocional");
+          // console.log("   ✅ Adicionado a devocional");
         } else if (tipo === "oracao") {
           resultados.oracao.push(post);
-          console.log("   ✅ Adicionado a oracao");
+          // console.log("   ✅ Adicionado a oracao");
         }
       } catch (err) {
         console.warn(`⚠️ Erro ao processar ${relativePath}:`, err);
       }
     }
 
-    console.log("📊 Resultados finais:");
-    console.log("   - Devocionais:", resultados.devocional.length);
-    console.log("   - Orações:", resultados.oracao.length);
+    // console.log("📊 Resultados finais:");
+    // console.log("   - Devocionais:", resultados.devocional.length);
+    // console.log("   - Orações:", resultados.oracao.length);
 
     const ordenar = (arr) =>
       arr.sort((a, b) => {

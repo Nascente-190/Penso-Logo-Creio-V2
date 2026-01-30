@@ -28,6 +28,9 @@ O sistema de construção do site (`build-biblia-cache.mjs`) foi reescrito.
 *   Agora ele pré-processa não apenas o conteúdo em português, mas também busca, converte e armazena o **conteúdo em inglês (HTML)** diretamente no cache JSON.
 *   Isso garante que o frontend não precise fazer requisições extras para mostrar conteúdo traduzido.
 
+### 4. 📚 Escala de Conteúdo
+*   **Volume:** O projeto agora gerencia mais de **16.800 arquivos de conteúdo** (Bíblia, Devocionais, Estudos) com suporte a tradução e indexação otimizada.
+
 ## 📂 Estrutura de Segurança
 
 Para garantir a integridade do projeto após 2 anos de desenvolvimento, esta versão foi "congelada" em backups de segurança imutáveis.

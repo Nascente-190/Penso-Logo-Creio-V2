@@ -78,7 +78,6 @@ export default defineConfig({
           "react-vendor": ["react", "react-dom", "react-router-dom"],
           "firebase-core": ["firebase/app", "firebase/firestore", "firebase/auth", "firebase/storage"],
           "markdown-bundle": ["markdown-it"],
-          "biblia-data": ["./src/data/versiculos-nvi.js"],
           "tag-index": ["./src/data/tag-index.json"]
         }
       }

@@ -212,7 +212,7 @@ export default function Post() {
       'provérbios': 'Proverbs', 'proverbios': 'Proverbs',
       'eclesiastes': 'Ecclesiastes',
       'cantares': 'Song of Solomon',
-      'isaías': 'Isaiah', 'isaias': 'Isaiah', 'isaias': 'Isaiah',
+      'isaías': 'Isaiah', 'isaias': 'Isaiah',
       'jeremias': 'Jeremiah', 'lamentações': 'Lamentations', 'lamentacoes': 'Lamentations',
       'ezequiel': 'Ezekiel', 'daniel': 'Daniel',
       'oseias': 'Hosea', 'joel': 'Joel', 'amós': 'Amos', 'amos': 'Amos',

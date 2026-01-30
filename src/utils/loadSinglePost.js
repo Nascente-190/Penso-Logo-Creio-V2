@@ -3,7 +3,6 @@
 // Versão v20.0 — Snapshot Integral
 
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
-import tagIndex from "@data/tag-index.json";
 
 /**
  * 🚀 CARREGAMENTO BÍBLICO (V20.0)
@@ -14,13 +13,30 @@ const globBiblia = import.meta.glob("../content/biblia/**/*.md", {
   import: "default",
 });
 
-// Criar índice inverso: slug → path (Eficiência O(1))
-const slugToPath = {};
-for (const [tag, items] of Object.entries(tagIndex)) {
-  for (const item of items) {
-    if (item.slug) {
-      slugToPath[item.slug] = `../content/biblia/${item.path}`;
+// Cache para o mapa reverso (Slug -> Path)
+let slugMapZh = null;
+
+async function getSlugToPathMap() {
+  if (slugMapZh) return slugMapZh;
+
+  try {
+    const response = await fetch('/data/tag-index.json');
+    if (!response.ok) throw new Error('Falha ao baixar tag-index');
+    const tagIndex = await response.json();
+
+    const map = {};
+    for (const [tag, items] of Object.entries(tagIndex)) {
+      for (const item of items) {
+        if (item.slug) {
+          map[item.slug] = `../content/biblia/${item.path}`;
+        }
+      }
     }
+    slugMapZh = map;
+    return map;
+  } catch (e) {
+    console.error("Erro ao gerar mapa de slugs:", e);
+    return {};
   }
 }
 
@@ -48,6 +64,8 @@ function resolverImagemParaPost(data) {
 export async function loadSinglePost(slug) {
   try {
     // 1️⃣ LOOKUP DIRETO (O(1) - Instantâneo!)
+    // Carrega o mapa dinamicamente
+    const slugToPath = await getSlugToPathMap();
     let pathDireto = slugToPath[slug];
 
     // 🛡️ NORMALIZAÇÃO: Se o índice apontar para arquivo EN, força PT

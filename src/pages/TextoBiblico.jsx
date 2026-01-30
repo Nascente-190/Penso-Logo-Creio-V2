@@ -523,8 +523,7 @@ export default function TextoBiblico() {
           <h1 style={{
             fontFamily: "'Playfair Display', serif",
             fontSize: '3.8rem',
-            fontFamily: "'Playfair Display', serif",
-            fontSize: '3.8rem',
+
             color: '#004d40', // Verde Profundo Sólido para Contraste Máximo
             marginBottom: '25px',
             fontWeight: '900',
