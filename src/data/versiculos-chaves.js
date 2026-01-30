@@ -212,6 +212,7 @@ export const versiculosChave = [
     {
         id: "mateus-6-33",
         texto: "Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas lhes serão acrescentadas.",
+        texto_en: "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
         referencia: "Mateus 6:33",
         tags: ["prioridade", "provisao", "ansiedade"]
     },

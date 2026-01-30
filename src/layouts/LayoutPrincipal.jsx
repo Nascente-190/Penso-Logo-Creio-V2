@@ -4,6 +4,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import ScrollToTop from "../components/ScrollToTop";
+import FloatingLanguageToggle from "../components/FloatingLanguageToggle";
 
 export default function LayoutPrincipal() {
   const backgroundTemplate =
@@ -15,6 +16,8 @@ export default function LayoutPrincipal() {
   return (
     <div className="min-h-screen flex flex-col text-white relative bg-[#010b0a] overflow-x-hidden">
       <ScrollToTop />
+      {/* 🌍 GLOBAL LANGUAGE TOGGLE (Floating Right) */}
+      <FloatingLanguageToggle />
 
       <header
         className="relative w-full z-40 flex flex-col items-center justify-center pt-8 pb-6"

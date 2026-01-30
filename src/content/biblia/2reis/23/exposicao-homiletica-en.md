@@ -1,0 +1,56 @@
+---
+slug: "2reis-23-pregacao-tecnica"
+titulo: "The Fire of Reformation and the Ashes of the Heart"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "2reis"
+capitulo: "23"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  2Reis 23   O Fogo da Reforma e as Cinzas do Coração   Texto-base: 2 Reis 23:1-37  Eixo Teológico: A verdadeira reforma é um ato de demolição radical do ídolo..."
+tags: ["amor"]
+---
+
+# EXPOSITORY PREACHING
+# 2 Kings 23
+
+## ***The Fire of Reformation and the Ashes of the Heart***
+
+## Text: 2 Kings 23:1-37
+## Theological Axis: True reformation is an act of radical demolition of the internal idol, catalyzed by the rediscovered Word, but its final consummation depends on a heart that burns, not merely on hands that obey.
+
+## Introduction
+
+There is a sepulchral silence that precedes the great earthquakes of history. Jerusalem, at the dawn of Josiah's reign, breathed that silence, muffled by centuries of institutionalized apostasy. The temple, that building which should have been the epicenter of the pulse of God's heart with His people, had become an archive of forgetfulness, its walls concealing not glory, but a book. The nation walked, sleepwalking, over a volcano of deferred wrath, worshiping at altars that were, in truth, tombstones of its own soul. **John Oswalt**, in *The Bible Among the Myths* (2009), observes that Israelite idolatry was not mere religious syncretism, but an ontological capitulation, an exchange of Being for non-being. It is in this scenario of catalytic spiritual death that a scroll is found; its words are not new, but they sound like thunder in a long-stagnant sky. The discovery of the Law is not an archaeological find; it is the awakening of a conscience asleep under the rubble of corrupt tradition. From that moment, Josiah's reign transforms into one of the most vivid and tragic portraits of the power and limits of religious reformation. We are not given to follow the initial stirring in the young king's heart, but we are invited to witness, in chapter 23, the volcanic eruption of his conviction – a national convulsion that sweeps the land from south to north, leaving behind a trail of shattered altars and an even deeper silence to be filled.
+
+## Proposition
+
+Before us, brothers, unfolds a divine drama in three majestic and solemn acts: we will first see **The Word that Unearths and Convokes: The Covenant Renewed on the Threshold of Judgment**; next, we will contemplate **The Fire that Sweeps the Land: The Systematic Demolition of Spurious Worship**; and finally, with contrite heart, we will meditate on **The Heart that Burns and the Judgment that Remains: The Limits of External Reformation**.
+
+## I. The Word that Unearths and Convokes: The Covenant Renewed on the Threshold of Judgment
+
+The chapter opens not with a royal decree, but with a convocation based on an authority superior to the throne. Josiah gathers "all the elders of Judah and Jerusalem" (v.1), and goes up to the temple. The setting is laden with theocratic significance: the king places himself as a servant, not a lord, of the rediscovered Word. The reading of the "covenant" (v.2) – most likely the Deuteronomic core that centralizes worship and demands integral love for Yahweh – is not a mere liturgical recitation. It is a judicial act. The nation is placed before the tribunal of the Law, and the words once hidden now accuse it. **Walter Brueggemann**, in *1 & 2 Kings* (2000), emphasizes that this moment is a "traumatic re-encounter" with the voice of God, a voice that interrupts the narrative of autonomy that Judah had been writing for itself. Josiah then "made a covenant before the Lord" (v.3). The Hebrew verb (*‘amad*) carries the idea of taking a stand, of establishing oneself. He positions himself in covenant, a solemn act of national realignment.
+
+Here lies the first eternal principle of any genuine revival: it is born from a submissive and collective return to the Word of God as the final and normative authority. Reformation does not begin with programs, but with listening. It does not originate in the planning palace, but in the pulpit of faithful proclamation. **Martyn Lloyd-Jones**, in *Preaching and Preachers* (1971), would proclaim that it is precisely when the Word is exposed in its integrity and authority that the Spirit acts to convict and transform. Josiah does not offer a new interpretation, a contemporary vision; he reads the ancient book. And the people's response, "all the people stood to the covenant" (v.3), shows the performative power of the Word proclaimed in faith. However, we must observe, with **Graeme Goldsworthy** in *According to Plan* (1991), that the covenant at Sinai (and its reaffirmation here) always operated within the structure of the prior redemptive grace of the Exodus. Obedience is a response, not a foundation. Josiah acts moved by fear of the covenant curses (22:13), but also, we may hope, by a glimpse of the mercy that precedes it.
+
+## II. The Fire that Sweeps the Land: The Systematic Demolition of Spurious Worship
+
+What follows is one of the most meticulous and exhaustive narratives of religious cleansing in all of Scripture. Josiah undertakes a campaign of total demolition, a *de-creation* of the idolatrous world that Israel had built. The narrative is not generic; it is geographical, specific, almost surgical. He begins at the center: the temple. The vessels made for Baal, for Asherah, and "for all the host of heaven" (v.4) were removed. The mention of this "host" is crucial. **John Calvin**, in his *Commentaries on the Book of the Prophet Isaiah* (1559), saw in astral worship the most arrogant of idolatries, for it exchanges the Creator for the creature in its most majestic and distant aspect. Josiah does not merely remove; he burns, reduces to dust, shatters. The valley of Topheth, in Hinnom, site of the horrors of child sacrifice to Molech, is desecrated, made unclean (v.10). He tears down the "high places" that Solomon, of all kings, had built for the gods of his wives (v.13). Each act is an undoing, a historical correction.
+
+The extent of the reformation is impressive. It reaches Bethel, the rival sanctuary of the North founded by Jeroboam I (v.15-20). Josiah desecrates that altar, fulfilling prophecies made centuries before (1 Kings 13:2). **Iain Provan**, in *1 and 2 Kings* (1995), sees in this action a powerful symbolism: Josiah acts as a new Joshua, conquering the land again, not from the Canaanites, but from the idolatry that had taken root in it. He centralizes the Passover in Jerusalem (v.21-23), restoring the celebration that pointed to foundational redemption. The description, "No such Passover had been kept since the days of the judges," speaks to us of a return to the origins, to a faithfulness not seen for generations. Josiah's reformation was externally impeccable, systematic, comprehensive, and courageous. **Gordon Wenham**, in *Exploring the Old Testament: The Pentateuch* (2003), would note that it meticulously fulfilled the Deuteronomic commandments of total destruction of high places and centralization of worship. It was a work of textual obedience, monumental in its scope.
+
+## III. The Heart that Burns and the Judgment that Remains: The Limits of External Reformation
+
+And yet, the chapter – and Josiah's reign – ends on a note of profound melancholy and inevitability. The narrator, after listing the king's formidable actions, records the divine verdict: "Still the Lord did not turn from the fierceness of His great wrath, with which His anger was aroused against Judah, because of all the provocations with which Manasseh had provoked Him" (v.26). This verse is a theological blow. All the energy, all the faithfulness, all the obedience of Josiah cannot revoke the sentence pronounced against the nation for its accumulated sins, especially those of Manasseh. The divine wrath, once kindled by persistent and violent apostasy, cannot be quenched by a reformation, however comprehensive, that does not reach the core of the problem: the human heart.
+
+Here we touch on the tragic paradox and the most poignant lesson of this chapter. Josiah was a reformer of hands and institutions, but the reformation of the heart is a work that escapes royal power. **Jeremiah Burroughs**, the Puritan, in *The Evil of Evils* (1654), would say that idolatry is a disease of the heart before it is an error of the hands. Manasseh had planted seeds of abomination so deep in the soil of the national soul that its harvest of judgment was inevitable. Josiah's obedience was real and praiseworthy – "Now before him there was no king like him, who turned to the Lord with all his heart... nor after him did any arise like him" (v.25) – but it was, ultimately, personal and not corporate. He delayed the judgment, but did not avert it. His premature and senseless death at Megiddo (v.29-30), at the hands of Pharaoh Neco, serves as a somber symbol: the wheel of divine judgment, once set in motion by collective impiety, cannot be stopped by the piety of one man, however great he may be. **Herman Bavinck**, in *Reformed Dogmatics* (1906), would remind us that common grace can restrain evil and produce order, but only saving grace, wrought by the Holy Spirit in regeneration, can transform the heart. Josiah's reformation was a last and grand flash of faithfulness in the twilight of Judah, a demonstration of how things should be, but also a painful proof that good laws and purified worship are powerless to regenerate a people with a heart of stone.
+
+## Conclusion
+
+Thus, brothers, before us lie the still-warm ashes of Josiah's altars. What have we learned? We have learned, first, to venerate the Word of God as the only foundation for any reformation that aspires to be more than a mere rearrangement of religious furniture. Without it, we are blind men sweeping a dark room. We have learned, second, to value courageous and specific obedience that spares no cherished idols, even those with historical pedigree. Reformation must be as comprehensive as the sin was.
+
+But, oh, we have learned above all the most humbling and necessary lesson: that behind every idol of wood and stone that Josiah burned, dwelled a more resilient idol, carved in the very substance of the human soul. The most extensive reformation is superficial if not accompanied by the deepest revival – that which only the Spirit of God can operate, touching the heart with heavenly fire. The story of Josiah is, therefore, a gospel in negative. It shows us the absolute necessity of a New Covenant, not written on stone scrolls or kept in temples, but inscribed by the finger of God on hearts of flesh (Jer 31:33). It points, beyond itself, to a King greater than Josiah, a Reformer who not only cleanses the temple but offers His own body as the definitive temple, whose perfect and obedient heart satisfied the divine wrath that Josiah could not appease. Our hope, our true reformation, rests not in our ability to demolish altars, but in receiving from Him a new heart, capable of loving God with all understanding, strength, and soul. May the fire of His Spirit consume in us what the fire of men can never reach.
+
+## **Amen.**

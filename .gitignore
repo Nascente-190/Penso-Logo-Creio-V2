@@ -72,3 +72,4 @@ npm-cache/
 #            O ESSENCIAL DO PROJETO (src/, public/ etc.) ESTÁ LIVRE           #
 #                   PARA SER VERSIONADO NORMALMENTE SEM RISCO                #
 ###############################################################################
+public/data/biblia-posts.json

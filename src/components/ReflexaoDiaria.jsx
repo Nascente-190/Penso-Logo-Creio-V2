@@ -1,16 +1,23 @@
 import React from 'react';
+import { useLanguage } from "../hooks/useLanguage.js";
 
 // Dados das reflexões
 const data = [
   {
     title: "VERSÍCULO DO DIA",
+    title_en: "VERSE OF THE DAY",
     quote: "Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.",
-    reference: "— Mateus 22:37"
+    quote_en: "Love the Lord your God with all your heart and with all your soul and with all your mind.",
+    reference: "— Mateus 22:37",
+    reference_en: "— Matthew 22:37"
   },
   {
     title: "PENSAMENTO DO DIA",
+    title_en: "THOUGHT OF THE DAY",
     quote: "Se eu te adorar por medo do inferno, queima-me no inferno. Se eu te adorar pelo paraíso, exclua-me do paraíso. Mas se eu te adorar pelo que Tu és, não escondas de mim a Tua face!",
-    reference: "— Rábia (mulher iraquiana - 800 d.C. Epígrafe no seu túmulo)"
+    quote_en: "If I worship You from fear of hell, burn me in hell. If I worship You from hope of Paradise, exclude me from Paradise. But if I worship You for Your own sake, do not withhold from me Your eternal Beauty!",
+    reference: "— Rábia (mulher iraquiana - 800 d.C. Epígrafe no seu túmulo)",
+    reference_en: "— Rabia (Iraqi woman - 800 AD)"
   }
 ];
 
@@ -50,6 +57,9 @@ const ReflexaoCard = ({ title, quote, reference, delay }) => {
 };
 
 export default function ReflexaoDiaria() {
+  const { language } = useLanguage();
+  const isEn = language === 'en';
+
   return (
     <div className="w-full px-4">
       <style>{`
@@ -192,16 +202,16 @@ export default function ReflexaoDiaria() {
         <div className="reflexao-grid">
 
           <ReflexaoCard
-            title={data[0].title}
-            quote={data[0].quote}
-            reference={data[0].reference}
+            title={isEn ? data[0].title_en : data[0].title}
+            quote={isEn ? data[0].quote_en : data[0].quote}
+            reference={isEn ? data[0].reference_en : data[0].reference}
             delay={0.1}
           />
 
           <ReflexaoCard
-            title={data[1].title}
-            quote={data[1].quote}
-            reference={data[1].reference}
+            title={isEn ? data[1].title_en : data[1].title}
+            quote={isEn ? data[1].quote_en : data[1].quote}
+            reference={isEn ? data[1].reference_en : data[1].reference}
             delay={0.2}
           />
         </div>

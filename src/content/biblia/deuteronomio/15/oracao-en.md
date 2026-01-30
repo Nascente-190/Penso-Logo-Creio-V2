@@ -1,0 +1,27 @@
+---
+slug: "deuteronomio-15-oracao"
+titulo: "O God of the Sabbatical Year, Rend Our Heavens"
+tipo: "oracao"
+origem: "biblia"
+livro: "deuteronomio"
+capitulo: "15"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "5 min read"
+imageUrl: ""
+tema_principal: "ORAÇÃO  Deuteronômio 15   Ó Deus do Ano Sabático, Rasga os Nossos Céus  Senhor, Deus de Abraão, de Isaque e de Jacó, nós, teus filhos endurecidos pelo acúmulo, viemos diante de Ti..."
+tags: ["amor", "duvida", "medo"]
+---
+
+# PRAYER
+# Deuteronomy 15
+
+## ***O God of the Sabbatical Year, Rend Our Heavens***
+
+Lord, God of Abraham, Isaac, and Jacob, we, your children hardened by accumulation, come before You with hands empty of generosity and hearts full of ourselves. Hear us, O Judge of the earth, from this holy chapter that confronts us like a mirror before the soul. You commanded a year of remission, a year of releasing bonds, a year in which the heart would not be closed to the needy brother, because the earth is Yours and we are but pilgrims in it. But, O Truth, how many debts we, your church, have accumulated against heaven! Debts of unpaid love, of withheld mercy, of hands closed to the poor who are within our gates. Our accounts are meticulous, our contracts are rigid, and our heart… ah, Lord, our heart is far from the sabbatical year of grace. Rend, therefore, our heavens, O God of Jubilee! Descend like fire upon our selfish calculation and make us weep not for losses, but for the hardness that dwells within us. Convert us, O Holy Spirit, from the heart of a creditor to the heart of a forgiven debtor, who forgives.
+
+You said, with a clarity that cuts our soul: *"However, there need be no poor people among you"* (Deuteronomy 15:4). This promise, O God of the Covenant, echoes as a judgment upon our community. For we look around and see poverty. We see brothers crushed by yokes we ourselves helped to forge. We see needs that our eyes have learned to ignore. The problem, Lord, we confess, is not in the scarcity of your resources, but in the paralysis of our faith. We read: *"for the LORD your God will bless you richly"* (v. 4), and yet we live as if the blessing were a treasure to be hoarded, and not a river to be shared. **Walter Brueggemann**, in *Deuteronomy* (2001), reminds us that this legislation was not a mere social contract, but a *liturgical act*, an exercise of trust in the God who provides. We have failed in the liturgy, Lord. We have turned faith into a system of self-preservation. Pour out upon us a spirit of repentance as deep as your command is radical. Make us see the poor, the needy, the indebted, not as a problem to be managed, but as a brother to be embraced in your Name. May this chapter become, in us, a cry for revival—a revival that begins with open hands and a broken heart.
+
+And there is, in this sacred text, a word that pursues us with devastating tenderness: *"Do not be hardhearted or tightfisted"* (v. 7). O God, how often we harden our hearts! We cover it with the armor of practicality, the excuse of the "bad debtor," the fear that if we give, we will lack. But You warn us with divine insight: *"Be careful not to harbor this wicked thought"* (v. 9). The wicked thought, Lord, is the one that doubts You at the very moment of obedience. It is the seed of unbelief that sprouts the instant mercy is required. We cry out for miracles, for signs, for fire from heaven, while ignoring the primary miracle You desire to work: a heart of flesh in place of our heart of stone. A heart that gives *"generously"* and *"without a grudging heart"* (v. 10). Do this in us, O God! Work the miracle of involuntary generosity, of irresistible compassion. May our churches no longer be known for their budgets and buildings, but for their open hands and their treasuries emptied for love. May the world look at us and see, perplexed, a people who do not fear tomorrow because they know the Owner of today.
+
+Finally, Lord, our eyes fill with tears as we read about the Hebrew slave who, in the seventh year, must be set free *"and send him away empty-handed"* (v. 13). But immediately after, You command: *"Supply him liberally from your flock, your threshing floor and your winepress"* (v. 14). It is the logic of your kingdom, O God! Freedom is not cast into the nakedness of the world; it is clothed with the abundance of the liberator. And then comes the supreme reason, the one that melts us completely: *"Remember that you were slaves in Egypt and the LORD your God redeemed you"* (v. 15). Here is the core of everything, O Redeemer. **Christopher J. H. Wright**, in *Deuteronomy* (1996), states that the memory of redemption from Egypt is the ethical engine of the entire law. We, however, have forgotten. We have forgotten the captivity of our sin. We have forgotten the price paid on the cross of Calvary. We have forgotten that we were bought, not with gold or silver, but with the precious blood of the Lamb. How, then, can we withhold freedom, deny provision, close our hand? Revive us, Lord! Revive us with the burning memory of our own redemption. May every act of giving, every debt forgiven, every hand extended, be a hymn of gratitude for the eternal sabbatical year that Christ granted us on the cross. Make us a people of open heart, because your heart, O Father, was torn for us. In the name of Him who, being rich, became poor for our sake, Jesus Christ, we pray. Amen.

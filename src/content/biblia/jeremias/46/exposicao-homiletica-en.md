@@ -1,0 +1,71 @@
+---
+slug: "jeremias-46-pregacao-tecnica"
+titulo: "The Thunder from the North and the Silence of the Throne: Divine Sovereignty Amidst the Clamor of Nations"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "jeremias"
+capitulo: "46"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Jeremias 46   O Trovão do Norte e o Silêncio do Trono: A Soberania Divina em Meio ao Fragor das Nações   Texto-base: Jeremias, Capítulo 46   Eixo Teológico: O..."
+tags: ["amor", "batalha", "medo", "sonho"]
+---
+
+# EXPOSITORY PREACHING
+# Jeremiah 46
+
+## ***The Thunder from the North and the Silence of the Throne: Divine Sovereignty Amidst the Clamor of Nations***
+
+## Text: Jeremiah, Chapter 46
+
+## Theological Axis: The Lord of Hosts, who governs history with a scepter of justice and a rod of judgment, reveals Himself both in the crushing of proud empires and in the humble preservation of His remnant, demonstrating that the only lasting security is under the shadow of His immutable throne.
+
+## Introduction
+
+Let us imagine, for a moment, the banks of the Euphrates River in the year 605 BC. The air, heavy and humid, carries not only the smell of water and earth but the metallic scent of fear and ambition. On one side, the gleaming phalanxes of Pharaoh Necho's Egypt, a pharaoh dreaming of rescuing the ancient splendor of his ancestors, extending his domains to the fertile crescent. On the other, advancing like a storm of bronze and iron, the legions of Babylon under the command of Prince Nebuchadnezzar, a young rising star in the political sky, eager to forge an empire in his own image. At Carchemish, these two colossi would clash, and the roar of their swords would echo throughout the ancient world, redefining borders and destinies. While kings plan, generals strategize, and soldiers tremble, a man in Jerusalem, clad in rough cloth and bearing the weight of an inescapable divine word, receives a vision of the true Commander-in-Chief of this battle and of all battles. Jeremiah, the prophet, sees beyond the fog of war. He sees the Throne. And from this Throne, not from Pharaoh's or Babylon's throne, emanates the decree that decides the outcome even before the first spear is thrown. This chapter, my beloved, is not a mere archaeological record; it is a theological window opened to the pulsating heart of reality: God reigns. And He does so with a sovereignty that humbles pride and comforts the broken.
+
+## Proposition
+
+Faced with the seemingly chaotic and violent panorama of human history, where nations rise and fall in an apparently meaningless cycle, the Word of God in Jeremiah 46 proclaims with ironclad clarity that the Lord is the sovereign Lord of Hosts, whose judgment is relentless against human arrogance, whose salvation is the certain refuge for His people, and whose immutable character is the final anchor of all things.
+
+## I. The Broken Scepter: The Sovereign Judgment of God upon the Arrogance of Nations (vv. 1-12)
+
+The first scene of this divine drama places us on the banks of the Euphrates, not as mere spectators, but as hearers of a heavenly verdict. The oracle against Pharaoh Necho's army is a poem of divine warfare, where Yahweh Himself presents Himself as the primordial warrior. **John Calvin**, in his *Commentaries on the Book of the Prophet Jeremiah* (1854), observes with precision that the prophet begins by dating the prophecy not to satisfy historical curiosity, but to authenticate divine foreknowledge: God announces the defeat before it happens, proving that history follows His script. The description of the Egyptian army is ironic and terrifying. They prepare shields, spears, put on armor; it sounds like meticulous preparation. "Why do I see them dismayed and turned back?" asks the prophet. The answer echoes like thunder: "They retreat, they flee together; they do not look back; terror is on every side! — declares the LORD" (v. 5). The flight is not due to failed strategy, but to *theological panic*, a terror implanted by God Himself.
+
+The language is vivid and cosmic. The Lord makes the mighty men stumble and fall. "Let not the swift flee, nor the mighty man escape," commands the Lord of Hosts (v. 6). Flight, normally a tactical option, is here vetoed by divine decree. The defeat is total, absolute, predetermined. **Brevard S. Childs**, in *Isaiah and the Assyrian Crisis* (1967), reminds us, while analyzing similar themes, that oracles against the nations serve to de-divinize political powers. Egypt, with its pharaoh seen as an incarnate deity, its Nile River worshipped as a source of life, and its army feared as invincible, is here reduced to a wounded, fleeing animal. The rhetorical question of verse 7 is devastating: "Who is this, rising like the Nile, like rivers whose waters surge?" The answer is not a hymn to Pharaoh, but a sentence: "Egypt rises like the Nile... He says, 'I will rise, I will cover the earth, I will destroy the city and its inhabitants'" (v. 8). It is the voice of imperial arrogance, the dream of total hegemony. But the Lord's voice overpowers it: "Go up, O horses; rage, O chariots! Let the warriors go out" (v. 9). The battle is, in truth, a sacrifice of wrath. The Lord offers a "sacrifice" in the "north country by the river Euphrates" (v. 10). The Egyptian army is the immolated victim.
+
+The application here is profound and personal. How many of us build our own "Egypts"? Fortresses of self-sufficiency, rivers of trust in our own ability, armies of meticulous plans that exclude God. This text confronts us: any life structure built upon the arrogance of "I will rise, I will cover, I will conquer" is under a sentence of fall. **Martyn Lloyd-Jones**, in *Faith on Trial* (1965), would say that the first act of the gospel is the demolition of all human pretense. There is no security in the Egyptian horse, the Babylonian chariot, or the modern portfolio. The scepter of self-determination will be broken. Judgment begins with the house of God, but is not limited to it; it strikes all forms of organized rebellion against His reign.
+
+## II. The Silenced Cry: The Illusion of Human Strength and the Uncontested Voice of Judgment (vv. 13-26)
+
+The second part of the chapter advances in time, likely to Nebuchadnezzar's invasion of Egypt itself, years later. Here, judgment is not only predicted in the open field but executed in the heart of the nation. The order is given: "Declare in Egypt, and proclaim in Migdol; proclaim in Memphis and Tahpanhes" (v. 14). The message is of imminent collapse. The question "Why are your mighty ones face down? They do not stand because the LORD thrust them down" (v. 15) echoes the truth of the first oracle, but now with concrete effect. The image is of massive stumbling and falling. The mighty one, symbol of national strength, is prostrated not by a stronger warrior, but by the invisible hand of the Lord.
+
+The language becomes almost satirical in describing Egypt's impotence. "He made many stumble; yes, they fell one upon another" (v. 16). It is self-inflicted chaos under divine judgment. And then comes the voice of Pharaoh himself, but what a name! "Pharaoh, king of Egypt, is but a *noise*; he has let the appointed time pass by" (v. 17). **J. A. Thompson**, in *The Book of Jeremiah* (1980), comments that the word translated as "noise" (*sha’on*) can mean tumult, uproar, empty clamor. The great Pharaoh, to whom ambassadors addressed themselves and before whom nations trembled, is reduced by the Word of God to a mere passing noise, a *fait divers* in God's sovereign history. He "has let the appointed time pass by." There is a *kairos*, a time appointed by God for judgment, and Pharaoh, in his arrogance, was unable to perceive it or stop it.
+
+The metaphor that follows is one of the most powerful in Scripture: "As I live, declares the King, whose name is the LORD of hosts, like Tabor among the mountains and like Carmel by the sea, so shall he come" (v. 18). The solemnity of the divine oath — "As I live" — contrasts with Pharaoh's insignificance. The conqueror (Nebuchadnezzar, God's instrument) is imminent and inevitable like the majestic presence of Mount Tabor in the plain or Carmel by the sea. Next, another metaphor: "Prepare yourselves baggage for exile, O inhabitants of Egypt!" (v. 19). Egypt, the hostess of empires, becomes herself a refugee. Memphis, the ancient capital, will become a desolation, "laid waste and without inhabitant" (v. 19). The image of the fleeing serpent (v. 22) is profoundly humiliating. Egypt, which used the uraeus (the cobra on the pharaoh's crown) as a symbol of power and divine protection, is compared to a serpent that hisses and flees before an army of woodcutters (the Babylonians) advancing with relentless axes.
+
+**Geerhardus Vos**, in *Biblical Theology* (1948), teaches us that God's judgment in history is always *penal*. It is not a cosmic accident, but just retribution for sin. Verse 25 is explicit: "I will punish Amon of Thebes, and Pharaoh and Egypt and her gods and her kings, even Pharaoh and those who trust in him." The target is idolatrous trust. Egypt and its pharaoh were a closed system of religious and political self-sufficiency. God attacks the heart of the system: its gods. The application for us is direct. What is our "Amon"? The center of our alternative trust? It could be science, technology, psychology, the state, the market, or even empty religiosity. Everything that receives the trust that belongs exclusively to God will, sooner or later, be visited by judgment. The cry of self-confidence will be silenced, and only the voice of the Judge of all the earth, who does justice, will remain.
+
+## III. The Shadow of the Throne: The Gracious Preservation of the Remnant Amidst Universal Judgment (vv. 27-28)
+
+And behold, after twenty-six verses of crushing judgment, thunder and fire against the greatest power of the age, the tone changes radically. It is as if after a symphony of terror, a single violin begins to play a soft, persistent melody. "But fear not, O Jacob my servant, nor be dismayed, O Israel, for behold, I will save you from far away, and your offspring from the land of their captivity. Jacob shall return and have quiet and ease, and none shall make him afraid" (v. 27). The transition is abrupt and glorious. The same God who crushes empires is the one who cradles His people. The same "Lord of Hosts" who leads the Babylonian hosts is the "my servant" addressed to Jacob.
+
+**Herman Bavinck**, in *The Wonderful Works of God* (1909), sees here the clear doctrine of the remnant. The judgment upon Judah (the exile) is not the end of the story. In the midst of the hurricane of worldwide judgment, God guards a seed, a nucleus of promise. Their security is not in their strength (they are exiled, defeated), but in their covenant relationship with the sovereign God. "Fear not" is the imperative that can only be given by the One who controls all fears. The promise is of return, rest (*shaqat*), and security (*betach*). It will not be a security based on rebuilt walls, but on the faithful word of God.
+
+Verse 28 deepens the paradox: "Fear not, O Jacob my servant, declares the LORD, for I am with you. I will make a full end of all the nations to which I have driven you, but of you I will not make a full end. I will discipline you in just measure, and I will by no means leave you unpunished." Here lies one of the deepest truths of biblical theology. The judgment upon God's people is *corrective*, not *destructive*. It is "in just measure" (*mishpat*), in contrast to the total judgment upon the nations, where He "will make a full end." **John Owen**, in *The Forgiveness of Sin* (1668), would meditate at length on this distinction. For the wicked, judgment is pure wrath. For the believer, even under severe discipline, it is filtered by covenant mercy, has a pedagogical purpose, and does not break the "I am with you" relationship. Egypt is destroyed for its arrogance. Judah is disciplined for its unfaithfulness, but preserved because of God's faithfulness.
+
+This is the anchor of the soul in a collapsing world. Our security is not in being better than Egypt (we are not), but in belonging to the God who rules Egypt and all nations. He is our refuge, not our immunity to suffering. He promises His presence *in* exile, *in* discipline, *in* the midst of the clamor of nations. While earthly thrones shake and fall, the Throne of the God of Jacob remains forever, and its shadow is the only truly safe place.
+
+## Conclusion
+
+Brothers, what Jeremiah 46 delivers to us is not a simple lesson in ancient history. It is a treatise on ultimate reality. Two kingdoms are in perpetual conflict: the kingdom of *I will rise*, represented by Egypt and every unregenerate heart, and the Kingdom of *I AM*, the Lord of Hosts. The first will be crushed, no matter how shiny its armor. The second remains, no matter how fragile its remnant may seem.
+
+Today you may identify with the Egyptian soldiers, trusting in your shields and spears, building your life on the shifting sand of self-sufficiency. This word is a solemn warning: the thunder of judgment has already sounded. The appointed time is passing. Abandon your fortresses. Surrender.
+
+Or you may identify with the frightened Jacob, in exile, feeling the weight of God's discipline, terrified by the roaring of nations. This word is a balm: "Fear not, my servant... for I am with you." Your security is not in the absence of war, but in the presence of the King. The same God who governs the whirlwind of history governs the details of your life with a redemptive and loving purpose.
+
+At Calvary, these two streams — sovereign judgment and preserving grace — collided definitively. On the cross, God's righteous judgment against human arrogance was executed upon the substitute Lamb. And in the resurrection, the promise of the remnant's preservation and restoration was guaranteed for all who are in Him. Therefore, today, you need not fear the final judgment nor the present chaos. In Christ, you are under the shadow of the Throne. The Lord of Hosts is your refuge. Jacob, your name. And your security, eternal.
+
+## **Amen.**

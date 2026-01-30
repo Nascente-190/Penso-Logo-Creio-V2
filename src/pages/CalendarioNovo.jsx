@@ -6,6 +6,7 @@ import "../components/Calendario.css";
 import planoAnualBase from "../data/plans/plano_anual.json";
 import { bibliaService } from "../utils/bibliaService";
 import { loadTodosBiblia } from "../utils/loadTodosBiblia";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 // --- HELPERS (Same as before) ---
 const gerarCronogramaDinamico = (duracaoMeses) => {
@@ -61,11 +62,78 @@ const normalizarTexto = (str) => {
   return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 };
 
+const extractEnglishTitle = (html) => {
+  if (!html) return null;
+  // Tenta extrair o primeiro H2 ou H3 que geralmente contém o título real no inglês
+  const match = html.match(/<h[23]>(?:<strong>)?(?:<em>)?(.*?)(?:<\/em>)?(?:<\/strong>)?<\/h[23]>/i);
+  if (match && match[1]) {
+    return match[1].replace(/<\/?[^>]+(>|$)/g, "").trim(); // Remove tags extras
+  }
+  return null;
+};
+
 const PALETA_CORES_BG = ['#ffffff', '#fdfbf7', '#fff8e1', '#f3e5f5', '#e8f5e9', '#e3f2fd', '#ffebee', '#2c2c2c', '#1e1e1e', '#fff0f5', '#e0f7fa', '#f1f8e9', '#fff3e0', '#eceff1'];
 const PALETA_CORES_TEXT = ['#2c2c2c', '#555555', '#D4AF37', '#8e44ad', '#c0392b', '#27ae60', '#2980b9', '#ffffff', '#e0e0e0', '#000000', '#1a237e', '#b71c1c', '#004d40', '#4a148c'];
 
 export default function CalendarioNovo() {
+  const { language: idioma, toggleLanguage } = useLanguage();
   const navigate = useNavigate();
+
+  // 📝 DICIONÁRIO DE TRADUÇÃO
+  const t = {
+    pt: {
+      tabs: { reading: "Leitura", schedule: "Cronograma", notes: "Bloco de Anotações" },
+      day: "Dia",
+      title: "Sagradas Escrituras",
+      preferences: "Preferências",
+      choosePlan: "📖 Escolher Plano de Leitura",
+      lightMode: "☀️ Modo Claro",
+      darkMode: "🌙 Modo Escuro",
+      reset: "🗑️ Resetar Tudo",
+      customizePlan: "Personalizar Plano",
+      welcome: "Boas Vindas",
+      welcomeDesc: "Configure seu plano de leitura bíblica anual.",
+      start: "INICIAR JORNADA",
+      save: "SALVAR ALTERAÇÕES",
+      complementary: "LEITURA COMPLEMENTAR",
+      prevDay: "← Dia Anterior",
+      nextDay: "Próximo Dia →",
+      toggleLabel: "English",
+      copy: "✂️ Copiar",
+      verses: "Versículos",
+      verse: "Versículo",
+      readNow: "Ler agora",
+      untitled: "Postagem sem título",
+      sola: "Sola Scriptura."
+    },
+    en: {
+      tabs: { reading: "Reading", schedule: "Schedule", notes: "Notepad" },
+      day: "Day",
+      title: "Holy Scriptures",
+      preferences: "Preferences",
+      choosePlan: "📖 Choose Reading Plan",
+      lightMode: "☀️ Light Mode",
+      darkMode: "🌙 Dark Mode",
+      reset: "🗑️ Reset All",
+      customizePlan: "Customize Plan",
+      welcome: "Welcome",
+      welcomeDesc: "Configure your annual Bible reading plan.",
+      start: "START JOURNEY",
+      save: "SAVE CHANGES",
+      complementary: "COMPLEMENTARY READING",
+      prevDay: "← Previous Day",
+      nextDay: "Next Day →",
+      toggleLabel: "Português",
+      copy: "✂️ Copy",
+      verses: "Verses",
+      verse: "Verse",
+      readNow: "Read now",
+      untitled: "Untitled Post",
+      sola: "Sola Scriptura."
+    }
+  };
+
+  const text = t[idioma];
 
   // --- STATE ---
   const [planoAtivo, setPlanoAtivo] = useState(() => {
@@ -255,7 +323,7 @@ export default function CalendarioNovo() {
     const first = selectedVerses[0];
     const last = selectedVerses[selectedVerses.length - 1];
     const ref = `${first.livro} ${first.cap}:${first.versiculo}${last.versiculo !== first.versiculo ? '-' + last.versiculo : ''}`;
-    const finalString = `${groupText}\n\n(${ref}) — © Nova Versão Internacional`;
+    const finalString = `${groupText}\n\n(${ref}) — © Almeida Corrigida Fiel`;
     navigator.clipboard.writeText(finalString).then(() => {
       alert("✅ Cópia Realizada!\n\n" + finalString);
       setSelectedVerses([]);
@@ -314,6 +382,9 @@ export default function CalendarioNovo() {
 
   return (
     <div className="cal-container" data-theme={darkMode ? 'dark' : 'light'}>
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) - REMOVIDO POIS JÁ EXISTE NO LAYOUT */}
+
       <div className="cal-wrapper">
 
         {/* --- SETTINGS MENU --- */}
@@ -362,16 +433,18 @@ export default function CalendarioNovo() {
         ) : (
           <div>
             <div className="cal-tabs">
-              <button className={`cal-tab ${activeTab === 'hoje' ? 'active' : ''}`} onClick={() => setActiveTab('hoje')}>Leitura</button>
-              <button className={`cal-tab ${activeTab === 'cronograma' ? 'active' : ''}`} onClick={() => setActiveTab('cronograma')}>Cronograma</button>
-              <button className={`cal-tab ${activeTab === 'bloco_notas' ? 'active' : ''}`} onClick={() => setActiveTab('bloco_notas')}>Bloco de Anotações</button>
+              <button className={`cal-tab ${activeTab === 'hoje' ? 'active' : ''}`} onClick={() => setActiveTab('hoje')}>{text.tabs.reading}</button>
+              <button className={`cal-tab ${activeTab === 'cronograma' ? 'active' : ''}`} onClick={() => setActiveTab('cronograma')}>{text.tabs.schedule}</button>
+              <button className={`cal-tab ${activeTab === 'bloco_notas' ? 'active' : ''}`} onClick={() => setActiveTab('bloco_notas')}>{text.tabs.notes}</button>
             </div>
 
             {activeTab === 'hoje' && planoAtivo && (
               <div className="cal-animate-enter">
                 <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-                  <span style={{ background: 'var(--cal-accent)', color: '#111', padding: '6px 18px', borderRadius: '15px', fontSize: '0.85rem', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase' }}>Dia {planoAtivo.diaAtual}</span>
-                  <h2 className="cal-title" style={{ marginTop: '20px', fontSize: '2.5rem' }}>Sagradas Escrituras</h2>
+                  <span style={{ background: 'var(--cal-accent)', color: '#111', padding: '6px 18px', borderRadius: '15px', fontSize: '0.85rem', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase' }}>{text.day} {planoAtivo.diaAtual}</span>
+                  <h2 className="cal-title" style={{ marginTop: '20px', fontSize: '2.5rem' }}>{text.title}</h2>
+
+                  {/* Toggle de Idioma REMOVIDO (Substituído pelo Global) */}
                 </div>
 
                 {planoAtivo.cronograma.find(d => d.day === planoAtivo.diaAtual)?.chapters.map((cap, i) => {
@@ -395,12 +468,14 @@ export default function CalendarioNovo() {
                           <div className="cal-bible-column cal-card">
                             <div className="cal-biblical-text">
                               {getVersiculos(cap.book_name, cap.chapter).map((v, k) => {
+                                // Handle both string (legacy safety) and object formats
+                                const texto = typeof v === 'string' ? v : (idioma === 'pt' ? v.text : v.text_en || v.text);
                                 const vId = `${cap.book_name}-${cap.chapter}-${k}`;
                                 const isSelected = selectedVerses.some(s => s.id === vId);
 
                                 return (
-                                  <span key={k} className={`cal-verse ${isSelected ? 'selected' : ''}`} onClick={() => toggleVerseSelection(cap.book_name, cap.chapter, k, v)}>
-                                    <sup className="cal-verse-num">{k + 1}</sup>{v}
+                                  <span key={k} className={`cal-verse ${isSelected ? 'selected' : ''}`} onClick={() => toggleVerseSelection(cap.book_name, cap.chapter, k, texto)}>
+                                    <sup className="cal-verse-num">{k + 1}</sup>{texto}
                                   </span>
                                 );
                               })}
@@ -409,21 +484,48 @@ export default function CalendarioNovo() {
 
                           {/* EXTRAS - SIDEBAR */}
                           <div className="cal-extras-column">
-                            <h3 className="cal-extras-header">LEITURA COMPLEMENTAR</h3>
+                            <h3 className="cal-extras-header">{text.complementary}</h3>
                             {extras.length === 0 && (
                               <div style={{ padding: '20px', textAlign: 'center', color: 'var(--cal-text-sec)', fontStyle: 'italic', border: '1px dashed var(--cal-border)', borderRadius: '12px' }}>
-                                Sola Scriptura.
+                                {text.sola}
                               </div>
                             )}
-                            {extras.map((ex, k) => (
-                              <div key={k} className="cal-content-card" onClick={() => navigate(`/artigo/${ex.slug}`, { state: { from: '/calendario' } })}>
-                                <div className="cal-content-tag">{ex.tipo.replace(/-/g, ' ')}</div>
-                                <div className="cal-content-title">{ex.titulo || "Postagem sem título"}</div>
-                                <div className="cal-read-btn">
-                                  Ler agora &rarr;
+                            {extras.map((ex, k) => {
+                              // Tradução do Título
+                              let displayTitle = ex.titulo || text.untitled;
+                              if (idioma === 'en') {
+                                if (ex.titulo_en) {
+                                  displayTitle = ex.titulo_en;
+                                } else {
+                                  // Fallback: Tenta extrair do HTML se disponível (já que o JSON tem content EN mas titulo PT)
+                                  const enTitle = extractEnglishTitle(ex.html);
+                                  if (enTitle) displayTitle = enTitle;
+                                }
+                              }
+
+                              // Tradução do Tipo
+                              let displayTipo = ex.tipo.replace(/-/g, ' ');
+                              if (idioma === 'en') {
+                                const tipoMap = {
+                                  'devocional': 'Devotional',
+                                  'oracao': 'Prayer',
+                                  'mensagem pastoral': 'Pastoral Message',
+                                  'estudo tematico': 'Thematic Study',
+                                  'pregacao tecnica': 'Technical Preaching'
+                                };
+                                displayTipo = tipoMap[displayTipo] || displayTipo;
+                              }
+
+                              return (
+                                <div key={k} className="cal-content-card" onClick={() => navigate(`/artigo/${ex.slug}`, { state: { from: '/calendario' } })}>
+                                  <div className="cal-content-tag">{displayTipo}</div>
+                                  <div className="cal-content-title">{displayTitle}</div>
+                                  <div className="cal-read-btn">
+                                    {text.readNow} &rarr;
+                                  </div>
                                 </div>
-                              </div>
-                            ))}
+                              );
+                            })}
                           </div>
                         </div>
                       )}
@@ -432,13 +534,13 @@ export default function CalendarioNovo() {
                 })}
 
                 <div style={{ display: 'flex', gap: '15px', marginTop: '50px' }}>
-                  <button onClick={() => salvarProgresso({ diaAtual: Math.max(1, planoAtivo.diaAtual - 1) })} className="cal-tab" style={{ flex: 1 }}>Anterior</button>
+                  <button onClick={() => salvarProgresso({ diaAtual: Math.max(1, planoAtivo.diaAtual - 1) })} className="cal-tab active" style={{ flex: 1 }}>{text.prevDay}</button>
                   <button onClick={() => {
                     const novos = [...new Set([...planoAtivo.progresso, planoAtivo.diaAtual])];
                     salvarProgresso({ diaAtual: Math.min(planoAtivo.totalDias, planoAtivo.diaAtual + 1), progresso: novos });
                     setExpanded({});
                     window.scrollTo(0, 0);
-                  }} className="cal-tab active" style={{ flex: 1 }}>Próximo Dia &rarr;</button>
+                  }} className="cal-tab active" style={{ flex: 1 }}>{text.nextDay}</button>
                 </div>
               </div>
             )}

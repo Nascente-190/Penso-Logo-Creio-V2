@@ -1,0 +1,48 @@
+---
+slug: "romanos-3-pregacao-tecnica"
+titulo: "The Great Tribunal: Justice, Guilt, and the Scarlet Robe"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "romanos"
+capitulo: "3"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Romanos 3  O Grande Tribunal: Justiça, Culpa e a Túnica Escarlate  Texto-base: Romanos 3:1-31  Eixo Teológico: A Justificação do Ímpio pela Fé em Cristo, como..."
+tags: ["amor", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# Romans 3
+## ***The Great Tribunal: Justice, Guilt, and the Scarlet Robe***
+## Text: Romans 3:1-31
+## Theological Axis: The Justification of the Ungodly by Faith in Christ, as the only response to universal condemnation and the revelation of God's righteousness.
+
+## Introduction
+Let us imagine, for a moment, the most solemn of courtrooms. Not a courtroom of marble and wood, but a cosmic tribunal, whose judge is conscience itself illuminated by the moral law written on the heart and confirmed on the tablets of Sinai. On one side of the defendants' bench sits the pagan Gentile, whose life is a mosaic of idolatries and unrestrained passions. On the other sits the religious Jew, with his well-kept Torah scrolls and his chest adorned with phylacteries. Both await, tense, the verdict. The prosecutor, a seraph with flaming wings, presents the evidence: the history of humanity is a long testimony of rebellion. The defense tries to argue with personal merits, with Abrahamic ancestry, with fulfilled rites. But the Judge, whose eyes are flames of fire, consults the only acceptable standard: His own infinite holiness. It is to this courtroom, dear listeners, that the apostle Paul leads us in the third chapter of his magnum opus to the Romans. Here, the curtain opens on the most crucial drama of human existence: how can a just God declare a sinful man righteous? This is not a question for seminaries; it is the question between eternal life and eternal condemnation.
+
+## Proposition
+Today, we will contemplate how the Holy Spirit, through Paul, first seals the mouth of all humanity under universal guilt; then reveals the righteousness of God, not as a sentence, but as a gift clothed in blood; and finally, proclaims the only means by which the sinner can clothe himself in that righteousness and be justified before the divine tribunal.
+
+## I. The Enforced Silence: Universal Condemnation and the End of All Argument
+The apostle, with the skill of a celestial surgeon, applies the law to the human soul. He does not begin with Gentiles, but with his own people, the Jew, who clung to the possession of God's Word as a safe-conduct pass. "What advantage, then, has the Jew?" he asks rhetorically. The advantage was great, but it was not that of judicial immunity. To have the oracles of God was an immense privilege, a sacred custody, but not a shield against the verdict of those very oracles. **F. F. Bruce**, in his commentary *The Epistle of Paul to the Romans* (1963), observes that the unfaithfulness of some Jews does not nullify God's faithfulness to His covenant; rather, it contrasts it in a glaring way, making His righteousness shine forth all the more. The human objection — "if my falsehood highlights God's truth, why am I still judged as a sinner?" — is demolished with an argument of moral consequence: if the end justifies the means, then God could not judge the world. This perverse logic is rejected *in totum*.
+
+Then, Paul casts his final net. Citing a *catena* of passages from the Psalms and Isaiah, he compiles a divine indictment. "There is no one righteous, not even one… All have turned away… There is no one who does good." This is not poetic hyperbole; it is an ontological diagnosis. **John Stott**, in *The Message of Romans* (1994), emphasizes that these citations do not merely describe the degeneration of a particular society, but the condition *coram Deo* (before God) of the entire race of Adam. The law, given to the Jews, did not justify them; it only gave them full consciousness of sin. The Gentile, with the natural law, arrived at the same destination by another path. The result is a sepulchral silence in the great tribunal. The mouth of all humanity is shut. The guilt of the world is before God. There is no appeal, no character witness, no mitigating circumstances. The sentence is just: death. This is the first act: the revelation of wrath. But, oh, the glory of the gospel, it is not the last!
+
+## II. The Paradoxical Manifestation: The Righteousness of God as a Gift, not a Demand
+Behold, at the height of condemnation, a word cuts through the darkness like a ray of sun after a deluge: "But now." *Nuni de*. This is one of the most glorious adversative conjunctions in Scripture. "But now, the righteousness of God has been made manifest." What righteousness is this? It is no longer the retributive righteousness that demands punishment — that has already been established. It is a *donative* righteousness, a *justifying* righteousness. **Leon Morris**, in *The Apostolic Preaching of the Cross* (1955), dedicates precious pages to exploring this *dikaiosynē theou*. He argues that it is not primarily an attribute of God, but an activity of God, a status of righteousness that He Himself provides and imputes. This righteousness is "apart from the law," that is, independent of the perfect obedience the law demanded and which no one could give. It is a righteousness that comes "through faith in Jesus Christ, for all who believe."
+
+How is this possible? The apostle takes us to Golgotha. The righteousness of God has been manifested because God presented Christ Jesus as a "sacrifice of propitiation, by his blood." The word *hilastērion* is laden with sacrificial meaning. It takes us back to the lid of the ark of the covenant, the mercy seat, where blood was sprinkled on the Day of Atonement. **C. E. B. Cranfield**, in his monumental work *A Critical and Exegetical Commentary on the Epistle to the Romans* (1975), insists that here is the heart of the gospel: Christ is simultaneously the place and the means of propitiation. He is the mercy seat where justice and mercy kiss. His blood satisfied, once for all, the just demands of God's holiness against sin. In this way, God is "just and the justifier of the one who has faith in Jesus." He is *just* because the penalty was fully paid in Christ. He is *justifier* because, on the basis of that payment, He declares righteous the sinner who appropriates it by faith. The scarlet robe of Christ's righteousness is offered to the condemned defendant.
+
+## III. The Great Leveling: Faith as the Sole Instrument and Glory as the Sole End
+Before this revelation, every basis for human boasting collapses. "Where, then, is boasting?" asks Paul. "It is excluded." Excluded not by a regime of works, but "by the law of faith." Faith, in this sense, is the great leveler. It is an empty hand that receives, a broken heart that believes the promise. The religious Jew and the libertine Gentile come to the foot of the cross in exactly the same way: with empty hands, dependent solely on the grace manifested in the propitiatory blood. **James Buchanan**, in his classic work *The Doctrine of Justification* (1867), explains that faith is not a meritorious work; it is the instrument, the channel, by which we appropriate the righteousness of Christ. The righteousness is *external* to us; it is in Christ. Faith is what clothes it over our spiritual nakedness.
+
+Paul anticipates the objection: "Do we, then, nullify the law by this faith?" Not at all! On the contrary, we *uphold* it. The moral law is established because, first, it led us to Christ, showing us our need. And second, because justification by faith fulfills the true intent of the law: to produce a life of righteousness. Faith does not license antinomianism; it inaugurates a new obedience, motivated by love and gratitude, not by fear. The justified sinner does not say: "Let us sin so that grace may increase." He says, with **John Piper** in *Future Grace* (1995), that justification by faith is "the fire of obedience," for it frees us from the curse of the law to live, by the Spirit, in conformity with its righteous requirement. The end of all this? The glory of God. Justification is not an end in itself; it is the means by which God, in His infinite wisdom, resolved to glorify Himself, demonstrating both the severity of His justice and the riches of His grace.
+
+## Conclusion
+Let us return, then, to our imaginary courtroom. The prosecutor has presented his case. Guilt is established. The sentence is pronounced. But then, something divinely unexpected occurs. The Judge Himself descends from His lofty bench. He removes His robe of majesty and, before all, puts on the scarlet robe of the Perfect Defendant. He absorbs into Himself the penalty that we, the defendants, deserved. And then, returning to His place, He pronounces a new verdict: "Justified!" On what basis? On the basis of the blood of the Lamb. By what means? By the faith that clings to that sacrifice.
+
+My friend, my sister, is your mouth shut? Do you feel the weight of the divine indictment on your conscience? Do not try to argue. Do not try to negotiate. Look to the blood-stained mercy seat. Look to Christ. The righteousness that the law demanded of you, but which you could never produce, is available as a free gift. Extend the empty hand of faith. Receive the scarlet robe of His righteousness. And leave this place today not as a condemned man on parole, but as a justified child, an heir of eternal glory, to live a life that, finally, glorifies Him who is just and the justifier.
+
+## **Amen.**

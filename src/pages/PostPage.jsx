@@ -14,8 +14,11 @@ import PostWrapper from "../components/PostWrapper.jsx";
 import DevocionalTemplate from "../templates/DevocionalTemplate.jsx";
 import PregacaoTemplate from "../templates/PregacaoTemplate.jsx";
 
+import { useLanguage } from "../hooks/useLanguage.js";
+
 export default function PostPage() {
   const { slug } = useParams();
+  const { language: idioma } = useLanguage();
   const [post, setPost] = useState(null);
 
   useEffect(() => {
@@ -41,7 +44,7 @@ export default function PostPage() {
         const rawHtml = data.texto && typeof data.texto === "string"
           ? markdownToHtml(data.texto)
           : "";
-          
+
         const sanitizedHtml = DOMPurify.sanitize(rawHtml);
 
         setPost({
@@ -65,6 +68,9 @@ export default function PostPage() {
     );
   }
 
+  // Lógica de Título Bilíngue
+  const tituloExibicao = idioma === 'en' ? (post.titulo_en || post.titulo) : post.titulo;
+
   // Escolhe o template correto
   let Conteudo;
 
@@ -72,7 +78,7 @@ export default function PostPage() {
     case "devocional":
       Conteudo = (
         <DevocionalTemplate
-          titulo={post.titulo}
+          titulo={tituloExibicao}
           subtitulo={post.subtitulo}
           versiculo={post.versiculo}
           texto={post.fullContent} // Conteúdo já sanitizado acima
@@ -91,7 +97,7 @@ export default function PostPage() {
        */
       Conteudo = (
         <PregacaoTemplate
-          titulo={post.titulo}
+          titulo={tituloExibicao}
           referencia={post.referencia}
           introducao={DOMPurify.sanitize(post.introducao || "")}
           pontos={post.pontos}
@@ -110,7 +116,7 @@ export default function PostPage() {
               textShadow: "0 0 12px rgba(212,175,55,0.55)",
             }}
           >
-            {post.titulo}
+            {tituloExibicao}
           </h1>
 
           <article
@@ -125,7 +131,7 @@ export default function PostPage() {
   return (
     <PostWrapper
       tipo={post.tipo}
-      titulo={post.titulo}
+      titulo={tituloExibicao}
       subtitulo={post.subtitulo}
       versiculo={post.versiculo}
       referencia={post.referencia}

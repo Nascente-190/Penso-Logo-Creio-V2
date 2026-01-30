@@ -7,19 +7,39 @@ import EditorialLayout from "../layouts/EditorialLayout.jsx";
 import IndiceBiblico from "../components/IndiceBiblico.jsx";
 import useCapituloSelecionado from "../hooks/useCapituloSelecionado.js";
 import EditorialSwap from "../components/editorial/EditorialSwap.jsx";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 import "../styles/editorial-grid.css";
 import "../styles/indice-biblico.css";
 
 export default function DevocionalDiaria() {
+  const { language: idioma, toggleLanguage } = useLanguage();
   // 🛡️ REAPROVEITAMENTO: Mesma lógica de estado da Homilia
   const { livro, capitulo, selecionarCapitulo, limparSelecao } =
     useCapituloSelecionado();
 
+  // 📝 DICIONÁRIO DE TRADUÇÃO
+  const t = {
+    pt: {
+      title: "Devocional Diária",
+      devTitle: "Devocional",
+      devSummary: "Uma meditação diária no coração das Escrituras.",
+      prayTitle: "Oração do Dia",
+      praySummary: "Um momento de intercessão e comunhão."
+    },
+    en: {
+      title: "Daily Devotional",
+      devTitle: "Devotional",
+      devSummary: "A daily meditation in the heart of Scriptures.",
+      prayTitle: "Prayer of the Day",
+      praySummary: "A moment of intercession and communion."
+    }
+  }[idioma];
+
   // Definição do conteúdo principal (Devocional)
   const devocionalPrincipal = {
-    titulo: "Devocional",
-    resumo: "Uma meditação diária no coração das Escrituras.",
+    titulo: t.devTitle,
+    resumo: t.devSummary,
     imagem: null,
     component: (
       <ConteudoDoDia
@@ -33,8 +53,8 @@ export default function DevocionalDiaria() {
 
   // Definição do conteúdo alternativo (Oração)
   const oracaoAlternativa = {
-    titulo: "Oração do Dia",
-    resumo: "Um momento de intercessão e comunhão.",
+    titulo: t.prayTitle,
+    resumo: t.praySummary,
     imagem: null,
     component: (
       <ConteudoDoDia
@@ -48,10 +68,12 @@ export default function DevocionalDiaria() {
 
   return (
     <EditorialLayout
-      titulo="Devocional Diária"
+      titulo={t.title}
       // 🛡️ CRITÉRIO HOMILIA: Troca do calendário mensal pelo Índice Bíblico
       indice={<IndiceBiblico onSelecionarCapitulo={selecionarCapitulo} />}
     >
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO - AGORA NO NAVBAR */}
+      {/* 🛡️ INTERFACE: Uso do EditorialSwap para clareza visual */}
       {/* 🛡️ INTERFACE: Uso do EditorialSwap para clareza visual */}
       <div className="mt-4">
         <EditorialSwap

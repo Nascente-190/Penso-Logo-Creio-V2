@@ -10,7 +10,7 @@ import tagIndex from "@data/tag-index.json";
  * Removido globHome (diretório fantasma identificado no Relatório Forense).
  */
 const globBiblia = import.meta.glob("../content/biblia/**/*.md", {
-  query: "?raw", 
+  query: "?raw",
   import: "default",
 });
 
@@ -48,40 +48,60 @@ function resolverImagemParaPost(data) {
 export async function loadSinglePost(slug) {
   try {
     // 1️⃣ LOOKUP DIRETO (O(1) - Instantâneo!)
-    const pathDireto = slugToPath[slug];
-    
-    if (pathDireto) {
-      const loader = globBiblia[pathDireto];
-      if (loader) {
-        const raw = await loader();
-        const { data, content } = parseFrontmatter(raw);
-        const imageUrl = resolverImagemParaPost(data);
-        
-        return {
-          ...data,
-          imagem: imageUrl,
-          imageUrl,
-          content,
-          fullContent: markdownToHtml(content),
-          path: pathDireto,
-        };
+    let pathDireto = slugToPath[slug];
+
+    // 🛡️ NORMALIZAÇÃO: Se o índice apontar para arquivo EN, força PT
+    if (pathDireto && pathDireto.endsWith('-en.md')) {
+      pathDireto = pathDireto.replace('-en.md', '.md');
+    }
+
+    // Se não encontrou pelo índice, tenta busca completa (Fallback)
+    if (!pathDireto) {
+      for (const [path, loader] of Object.entries(globBiblia)) {
+        // Simples verificação se o path termina com o slug (menos robusto mas funcional como fallback)
+        if (path.includes(`/${slug}.md`)) {
+          pathDireto = path;
+          break;
+        }
       }
     }
 
-    // 2️⃣ FALLBACK: Busca completa (apenas se o índice estiver desatualizado)
-    for (const [path, loader] of Object.entries(globBiblia)) {
-      const raw = await loader();
-      const { data, content } = parseFrontmatter(raw);
-
-      if (data.slug === slug) {
+    if (pathDireto) {
+      const loader = globBiblia[pathDireto];
+      if (loader) {
+        // Carrega PT (Principal)
+        const raw = await loader();
+        const { data, content } = parseFrontmatter(raw);
         const imageUrl = resolverImagemParaPost(data);
+
+        // 🌍 LÓGICA BILÍNGUE (Novo)
+        // Tenta carregar arquivo irmão com sufixo -en.md
+        let texto_en = null;
+        let titulo_en = null;
+
+        const pathEN = pathDireto.replace('.md', '-en.md');
+        const loaderEN = globBiblia[pathEN];
+
+        if (loaderEN) {
+          try {
+            const rawEN = await loaderEN();
+            const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+            if (contentEN) texto_en = contentEN;
+            if (dataEN.titulo) titulo_en = dataEN.titulo;
+          } catch (e) {
+            console.warn(`⚠️ Tradução encontrada mas falhou ao carregar: ${pathEN}`, e);
+          }
+        }
+
         return {
           ...data,
           imagem: imageUrl,
           imageUrl,
-          content,
-          fullContent: markdownToHtml(content),
-          path,
+          content, // Raw PT content
+          fullContent: markdownToHtml(content), // HTML PT
+          texto_en, // Raw EN content (Post.jsx fará o markdownToHtml se necessário)
+          titulo_en,
+          path: pathDireto,
         };
       }
     }

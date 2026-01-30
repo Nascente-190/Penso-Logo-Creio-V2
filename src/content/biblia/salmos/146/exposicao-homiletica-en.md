@@ -1,0 +1,54 @@
+---
+slug: "salmos-146-pregacao-tecnica"
+titulo: "The Pilgrim's Hymn: Why Does the Soul Find Rest Only in the Eternal One?"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "salmos"
+capitulo: "146"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Salmos 146   O Hino do Peregrino: Por Que a Alma Encontra Repouso Apenas no Eterno?   Texto-base: Salmos 146  Eixo Teológico: A bem-aventurança da alma que, d..."
+tags: ["amor"]
+---
+
+# EXPOSITORY PREACHING
+# Psalms 146
+
+## ***The Pilgrim's Hymn: Why Does the Soul Find Rest Only in the Eternal One?***
+
+## Base Text: Psalms 146
+## Theological Axis: The blessedness of the soul that, disillusioned with the transience of human power, anchors its integral and perennial hope in the Creator, Redeemer, and Governing God, whose faithful character is manifested in a cosmic ministry of justice and mercy.
+
+## Introduction
+
+Let us imagine, for a moment, the scene in the temple courtyard at the end of one of the great pilgrimage feasts. The dust from the roads still lingers on the garments, the songs of Zion still echo in the ears, but the heart already foresees the return to the common plain of existence, to Galilee of the Gentiles, to the commerce of Capernaum, to the vineyards of Judea. It is on the threshold between the holy mount and the profane valley that the psalmist, like a doorkeeper of the soul, raises his voice in a final *Halelu-Yah* — "Praise the LORD." But this is not a generic praise; it is a praise born from a profound existential decision, a manifesto of cosmic loyalty. **John Calvin**, in his *Commentary on the Book of Psalms* (1557), observes that this psalm, which inaugurates the final quintet of the Psalter, functions as a "doctrinal portal," a summary in the form of worship of where true human happiness is found and where it is fatally lost. The pilgrim, upon returning home, carries with him not only the memory of a ritual but the conviction of a covenant: his soul has made a choice. And this choice is between the breath that fades and the Breath-Giver who remains; between princes, whose designs perish with them, and the Prince of Eternity, whose purposes sustain the universe. It is upon this fundamental choice, sung in Psalm 146, that we reflect today.
+
+## Proposition
+
+Psalm 146 proclaims, with the lyrical force of a creed and the precision of a systematic treatise, that human blessedness — the *’ashrê* of verse 1 — is the exclusive fruit of a hope placed not in the perishable instances of earthly power, but in the immutable character and redemptive activity of the God of Jacob, revealed as the sustaining Creator, the just Liberator, and the eternal King.
+
+## I. The Solemn Warning: The Failure of Hope Placed in Man Who Is a Breath
+
+The psalm begins with a personal and communal invitation to perpetual praise — "I will praise the LORD while I live." However, this resolution does not float in a void; it is immediately contrasted with a severe prohibition: "Do not put your trust in princes, nor in a son of man, in whom there is no salvation." The psalmist is not naive; he knows the seduction of constituted power, the fascination with the strong man, the charismatic leader, the opulent benefactor. **Derek Kidner**, in his precious volume *Psalms 73–150* (1975), warns us that the issue here is not mere political distrust, but a theological anthropology. The term "son of man" (*ben-’adam*) deliberately evokes the fragility of the creature, made from dust. The reason presented is inexorable and of ironclad logic: "His spirit departs, he returns to his earth; on that very day his plans perish."
+
+Here lies the first pillar of the argument. The "spirit" (*ruach*) is the same breath of life that God breathed into Adam's nostrils. It is a loan, not a possession. **Herman Bavinck**, in the monumental *Reformed Dogmatics* (1906), explains that the creature's ontological dependence is absolute; once the divine breath ceases, autonomous existence ceases. What happens, then, to all the *’etsah* — the plans, the counsels, the policies, the ideologies, the projects of human salvation? They perish. They dissolve like a spider's web. The palace of the great king, on the day of his funeral, becomes a museum of aborted intentions. The psalmist, possibly writing in a post-exilic context where hope in a prince from the house of David was ardent, does not deny the institution but radically relativizes the trust placed in it. **Augustus H. Strong**, in *Systematic Theology* (1907), sees here a comprehensive principle: every theology of glory, which seeks salvation in human ability, brilliance, or power, is doomed to collapse because its foundation is a breath that fades. The soul that trusts in them is like one who, in the words of **Spurgeon** in *The Treasury of David* (1885), "builds his house upon smoke and writes his will in water." The pilgrim's first lesson is sacred disillusionment: blessed is the one who has unlearned to trust in the arm of flesh.
+
+## II. The Joyful Proclamation: Hope in the Creator God and Keeper of the Covenant
+
+"Blessed is he who has the God of Jacob for his help, whose hope is in the LORD his God." The contrast could not be more dramatic. It is not merely about exchanging one object of trust for another, more reliable one. It is about changing kingdoms, spheres, foundations. Blessedness is now described as belonging to the one whose hope (*sebrô*) is fixed on Yahweh. And why? The psalm erupts in a cascade of Hebrew participles that describe not a static God, but a God in perpetual motion of gracious action. He is "the Maker of heaven and earth, the sea, and all that is in them." The first reason to trust is cosmic: our God is the Artisan of all that exists. **Geerhardus Vos**, in *Biblical Theology* (1948), emphasizes that, in Old Testament thought, the God of creation is necessarily the God of providence. The One who called all things into existence is the same One who sustains them by the word of His power (Heb 1:3). Trust in Him does not rest in His usefulness for our projects, but in His faithfulness to His own work.
+
+But the psalm does not stop at the God of nature; it plunges into the God of grace: "who keeps truth forever." The term "keeps" (*shomer*) is vibrant; it speaks of active vigilance, protective care. He keeps the *’emet*, the truth-faithfulness. He is the God who made a covenant with Abraham, Isaac, and Jacob — the "God of Jacob" — and does not recant. **O. Palmer Robertson**, in *The Christ of the Covenants* (1980), sees in this expression the anchor of the believer's hope: our security is not in our ability to keep the covenant, but in His ability to keep it for us. And from this covenantal faithfulness spring specific actions, directed at those disadvantaged in the world's wheel of fortune. He is "the One who executes justice for the oppressed, who gives food to the hungry." God's activity is not contemplative but interventionist. **Nicholas Wolterstorff**, in *Until Justice and Peace Embrace* (1983), argues that this psalm describes a God who takes sides, who has an *intrinsic preferential option* inherent to His holy character. The LORD is not a distant benefactor; He is the liberator of prisoners, the illuminator of the blind (physically and spiritually), the lifter of the bowed down, the lover of the righteous. Each participle is a blow against fatalism and an invitation to active hope. The blessed soul hopes in a God who acts, and acts according to His loving justice.
+
+## III. The Eternal Government: The Unshakable Kingdom of the God Who Reigns over History and Death
+
+The climax of the psalm, however, reserves its deepest consolation and its broadest perspective. While the plans of princes perish, "the LORD shall reign forever." The verb "reign" (*malak*) is in a tense expressing continuous and permanent action. His throne is not shaken by coups d'état, dynastic successions, or revolutions. His kingdom is the only truly eternal one. And this reign is not a mere metaphysical sovereignty over atoms and galaxies; it is a historical and personal reign: "Your God, O Zion, to all generations." He is the King of a people, the God of the holy city, involved with the human saga in time. **Herman Ridderbos**, in *The Coming of the Kingdom* (1962), sees in this proclamation the germ of full messianic hope: the reign of Yahweh, celebrated in the psalms, points to the One who would say, "The kingdom of God is among you."
+
+And what is the final frontier that this eternal King conquers? Death itself and the evil that accompanies it. "The LORD watches over the sojourner." The word *ger* — sojourner, stranger, temporary resident — defines the condition of God's people in the world. He guards us on our journey. But He goes further: "He upholds the fatherless and the widow." The ultimate figures of social vulnerability in the ancient Near East. And then, the final and devastating declaration: "but the way of the wicked He turns upside down." God's reign is not a universal sympathy without morality; it is a government of retributive justice. The same hand that lifts the bowed down is the one that overthrows the self-sufficient oppressor. **J. I. Packer**, in *Knowing God* (1973), reflects that the psalm ends on this note because complete justice — which the oppressed soul longs for — requires both the salvation of the needy and the defeat of the evildoer. The blessedness of the one who hopes in the LORD includes the certainty that evil will not have the last word, that the crooked ways of those who trust in their own power will, finally, be overturned. The eternal reign of God is, therefore, the ultimate guarantee that the hope of the righteous is not a chimera, but the most solid reality in the universe.
+
+## Conclusion
+
+Brothers, the pilgrim of Psalm 146 leaves us a song that is a map of the soul. He teaches us that happiness is not found in social climbing, in the accumulation of resources, in alliance with the powers that be — for all of this is a breath that fades. Blessedness, the *’ashrê* that is both declaration and desire, is a gift for those who, emptied of trust in themselves and in their princes, cast the anchor of their hope in the faithful character of the Creator God, in His active ministry of justice and mercy, and in His eternal and invincible reign. Their soul, then, can sing *Halelu-Yah* not only in the courts of Zion but in the dusty streets of common life, because it has learned the most important lesson: help comes only from the LORD, the Maker of heaven and earth. May our souls, today, make this perennial choice. May we transfer our trust, once and for all, from the vacillating throne of man to the eternal throne of the God of Jacob. And thus, we shall be truly blessed.
+
+## **Amen.**

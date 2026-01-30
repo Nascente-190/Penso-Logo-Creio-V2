@@ -1,0 +1,62 @@
+---
+slug: "3joao-1-pregacao-tecnica"
+titulo: "The Hospitality of the Soul: Truth, Love, and the Battle for Fellowship"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "3joao"
+capitulo: "1"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  3 João 1   A Hospitalidade da Alma: Verdade, Amor e a Batalha pela Comunhão   Texto-base: 3 João 1:1-15  Eixo Teológico: A autenticidade da fé cristã é atesta..."
+tags: ["amor", "batalha", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# 3 John 1
+
+## ***The Hospitality of the Soul: Truth, Love, and the Battle for Fellowship***
+
+## Base Text: 3 John 1:1-15
+## Theological Axis: The authenticity of the Christian faith is attested and sustained by the sacrificial practice of hospitality, which flows from doctrinal truth and expresses itself in brotherly love, confronting the opposition of diabolical selfishness.
+
+## Introduction
+
+Within the divine economy of human relations, there exists an uncanonized sacrament, yet etched in fire upon the daily life of the early church: hospitality. Not the hospitality of gilded halls and ceremonial banquets, but that of modest thresholds, the extra bed, the bread shared with the weary traveler bearing news of the common faith. The third epistle of John, this brief and intimate pastoral note, transports us to the dusty corridors of first-century Asia Minor, where the expansion of the Gospel depended viscerally on the network of believers who opened their doors and their storehouses. **F. F. Bruce**, in *The Epistles of John* (1970), situates us precisely: “We are presented with a rare glimpse into the internal life of the apostolic church, where doctrine, practice, and personal conflict intertwine in a raw and revealing manner.” It is in this microcosm of faithfulness and conflict that John, the elder, the last survivor of those who leaned their head on the Lord’s breast, traces with a firm hand the contours of an incarnate spirituality. Before us, three portraits: Gaius, the hospitable, whose soul prospers; Diotrephes, the autocrat, whose love for preeminence suffocates love for the brethren; and Demetrius, the man of good report. In them, we see reflected the perennial battle of the church: will our fellowship be built upon truth that loves, or upon power that dominates?
+
+## Proposition
+
+From the triple testimony of Gaius, Diotrephes, and Demetrius, I will argue that genuine Christian piety, grounded in the Truth, manifests itself inevitably in an active and hospitable love (I), confronts with doctrinal clarity the internal opposition of selfishness and ambition for power (II), and finds its confirmation and joy in the faithful testimony that edifies the communion of saints (III).
+
+## I. The Prosperity of the Soul that Walks in Truth and Practices it in Love
+
+The epistle opens with a salutation that is, in itself, a treatise on pastoral theology. “Beloved, I pray that in all respects you may prosper and be in good health, just as your soul prospers” (v.2). John does not begin with rebukes or demands, but with a blessing that reveals the hierarchy of Kingdom values: the prosperity of the soul is the source and measure of all well-being. **John Stott**, in *The Letters of John* (1988), comments with insight: “John’s greeting subverts worldly wisdom. He prays for Gaius’s physical health and material prosperity, but only in proportion to and upon the foundation of the spiritual health he already observes in him.” This prospering soul is not the fruit of isolated mysticism, but of a walk. “I was very glad when brethren came and testified to your truth, that is, how you are walking in truth” (v.3). Truth here is not a mere propositional system, but the living reality of Christ, the incarnate Word. To walk in it is to have one’s entire existence – thoughts, affections, will – aligned and conformed to that reality.
+
+And what is the incontestable evidence of this walk? Active, sacrificial hospitality toward itinerant workers. “I have no greater joy than this, to hear of my children walking in the truth” (v.4). The pastor’s joy is to see doctrine transformed into practical devotion. And the practice highlighted is the one Gaius exemplifies: “You are acting faithfully in whatever you accomplish for the brethren, and especially when they are strangers” (v.5). **D. A. Carson**, in *Love in Hard Places* (2002), observes that the phrase “especially when they are strangers” dismantles any tribal hospitality. These “strangers” were brethren in the faith, but personally unknown to Gaius. His motivation was not natural affection, but faithfulness to the common truth that united them. They had testified of Gaius’s love “in the presence of the church” (v.6), making his home a visible altar of Christ’s love.
+
+John then elevates the act of hosting to an act of cosmic cooperation in the advancement of the Gospel: “and they have testified to your love before the church. You will do well to send them on their way in a manner worthy of God” (v.6). The word “send” (*propempō*) carries the weight of material support for the journey. **George Eldon Ladd**, in *A Theology of the New Testament* (1974), reminds us that “these itinerant missionaries, dependent on hospitality, were the vital arteries that maintained the unity and orthodoxy of the scattered churches.” By supplying them, Gaius became a partner (*koinōnos*) “for the truth” (v.8). His table, his guest room, his bag of provisions were instruments of grace, extensions of apostolic ministry. The prosperity of his soul overflowed in practical generosity, demonstrating that truth, when genuinely embraced, is never sterile; it cries out for incarnation, for tangible expression in acts of love that cost.
+
+## II. The Tumor of Self-Love: The Spirit of Diotrephes and the Denial of Fellowship
+
+Like a sudden thunderclap on a serene day, the letter introduces the shadowy figure of Diotrephes. The contrast could not be more shocking. If Gaius represents the prospering soul that expands in love, Diotrephes embodies the sick soul that contracts into self-reference. “I wrote something to the church; but Diotrephes, who loves to be first among them, does not accept what we say” (v.9). The problem is not a minor doctrinal difference, but a passion for power: “loves to be first” (*philoprōteuōn*). **J. I. Packer**, in *Concise Theology* (1993), identifies here the root of all ecclesiastical corruption: “the desire to dominate, to be first, which is a diabolical imitation of Christ’s sovereignty.” Diotrephes does not reject a specific doctrine; he rejects the apostolic authority of John himself (“does not accept what we say”) and, by extension, the network of fellowship it sustains.
+
+His opposition is not passive, but active and virulent. “For this reason, if I come, I will call attention to his deeds which he does, unjustly accusing us with wicked words; and not satisfied with this, he himself does not receive the brethren, either, and he forbids those who desire to do so and puts them out of the church” (v.10). Diotrephes’s sin is threefold: slander (“wicked words”), lack of hospitality, and, most gravely, the active sabotage of others’ hospitality. He not only closes his own door; he uses his influence to lock the doors of others, creating a climate of fear and exclusion. **Augustus H. Strong**, in *Systematic Theology* (1907), sees in this behavior the essence of the antichrist: “The spirit of antichrist is self-assertion in opposition to divine revelation. Diotrephes, by placing his own preeminence above apostolic authority and the communion of saints, manifests this spirit in ecclesiastical miniature.”
+
+John does not propose a therapeutic dialogue with this attitude. His response is one of doctrinal firmness and imminent discipline: “if I come, I will call attention to his deeds.” Truth must confront error, not for vengeance, but for the health of the body. Hospitality, or the lack thereof, reveals the *ecclesiola* of the heart. Diotrephes’s home, closed to the brethren, was the cathedral of his ego. His church, purged of those who dared to disagree, was his personal kingdom. Here, the exhortation of **Martyn Lloyd-Jones**, in *Spiritual Depression* (1965), echoes with force: “The greatest danger to the soul is not the gross sin of the world, but the subtle sin of self-love that installs itself in the sanctuary of ministry and leadership.” Diotrephes warns us that the gravest heresy may not be intellectual, but affective: to love preeminence more than one loves the brethren.
+
+## III. The Good Testimony: The Model of Demetrius and the Joy of Confirmed Fellowship
+
+Faced with the negative model, John does not leave the church without a positive reference. “Beloved, do not imitate what is evil, but what is good. The one who does good is of God; the one who does evil has not seen God” (v.11). The exhortation is crystalline: imitation (*mimeomai*) is the pedagogy of discipleship. And the model to be imitated is Demetrius. “Demetrius has received a good testimony from everyone, and from the truth itself; and we add our testimony, and you know that our testimony is true” (v.12). The presentation of Demetrius is enveloped in a threefold witness, echoing the requirement of the law: the testimony of “everyone” (the community), the testimony of “the truth itself” (the conformity of his life with the Gospel), and the apostolic testimony of John (“we”). **Brooke Foss Westcott**, in *The Epistles of St. John* (1883), notes the solemnity of this formula: “Demetrius is approved by the unanimous voice of the church, by the objective coherence of his conduct with the doctrine of Christ, and by the judgment of the apostle. His life is an epitome of visible truth.”
+
+Demetrius is not celebrated for extraordinary feats, but for a “good testimony.” His life is transparent, trustworthy, integrated. He is the living antidote to the poison of Diotrephes. While one seeks preeminence, the other seeks faithfulness. While one spreads division, the other attracts the agreement of testimony. In him, we see the synthesis of what Gaius practices and what John preaches: a life so aligned with the Truth that it itself becomes an eloquent argument, a palpable confirmation of the reality of the Gospel. **Timothy Keller**, in *The Meaning of Marriage* (2011), though in a different context, captures the principle: “The beauty of a faithful life is the most powerful apologetic in a cynical world. It does not shout, but attracts.”
+
+The letter concludes with the promise of a visit and the exchange of greetings of peace, painting anew the picture of the fellowship that Diotrephes tries to destroy, but which truth and love preserve. “The friends greet you. Greet the friends by name” (v.15). The mention by name is the final touch of pastoral affection. It is not an indistinct mass, but people with names, faces, stories. Christian fellowship, sustained by the hospitality of truth, is always personal, always specific. It is in this network of names and open homes that the Gospel advances.
+
+## Conclusion
+
+Brethren, this small letter is a mirror placed before our souls and our communities. It asks, with timeless urgency: Does our soul prosper? And if it prospers, where does its wealth flow? Does it flow, like a river of life, toward open doors, shared tables, generous support for those who labor for the Gospel? Or has our spiritual prosperity become a private good, capital to be hoarded, while, like Diotrephes, we zealously guard our preeminence, our control, our little kingdom?
+
+The hospitality that John exalts is not a mere optional spiritual gift; it is the pulse beating in the body of Christ. It is the litmus test that the Truth we confess with our lips has indeed possessed our hearts. For the truth about God, who is love, when truly received, inevitably transforms us into channels of that same love. May the Lord grant us the grace to walk in truth like Gaius, to reject the spirit of Diotrephes with the courage of John, and to seek the good testimony of Demetrius. May our homes be stations of grace on the pilgrims’ way, and may our greatest joy be to hear that our children are walking in the truth, loving not in word, nor with tongue, but in deed and truth. For, in the end, we will be judged not by the brilliance of our solitary orthodoxy, but by the warmth of our practiced fellowship.
+
+## **Amen.**

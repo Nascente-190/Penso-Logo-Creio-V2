@@ -1,0 +1,60 @@
+---
+slug: "1reis-15-pregacao-tecnica"
+titulo: "The Trembling Throne and the Immovable Covenant: The Grace that Holds Slipping Kings"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "1reis"
+capitulo: "15"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  1Reis 15   O Trono Trêmulo e o Pacto Imóvel: A Graça que Segura Reis que Escorregam   Texto-base: 1 Reis 15  Eixo Teológico: A fidelidade imutável de Deus à S..."
+tags: ["amor", "batalha"]
+---
+
+# EXPOSITORY PREACHING
+# 1 Kings 15
+
+## ***The Trembling Throne and the Immovable Covenant: The Grace that Holds Slipping Kings***
+
+## Text: 1 Kings 15
+## Theological Axis: The immutable faithfulness of God to His Davidic covenant is the sole foundation that sustains a kingdom in moral ruin, demonstrating that the sovereignty of grace, and not human virtue, is the axis of redemptive history.
+
+## Introduction
+
+In the annals of nations, there is a silence more eloquent than any triumphant speech. It is the silence that hangs over palaces where power, once resplendent, withers in mediocre successions and familial betrayals. The fifteenth chapter of the First Book of Kings is one such silent and devastating record. In it, we do not hear the clamor of epic battles, but the muffled sound of crowns creaking on unworthy heads, the whisper of conspiracies in the corridors of power, and the muted groan of a kingdom—Israel—fragmenting not only geographically, but in its very soul. Among the shards of this broken vessel, in the southern kingdom, a golden thread, tenuous and almost invisible, insists on shining: the promise made to David. **John Bright**, in *A History of Israel* (1972), observes that this period is the chronicle of a "slow political agony," where institutional decay seems irreversible. It is precisely in this scenario of widespread human failure that the theology of the sacred author raises its lens to focus not on the instability of thrones, but on the immutability of the Covenant. We enter, therefore, not a gallery of heroes, but a hospital ward of kings sick with idolatry; and there, surprisingly, we witness the divine physician honoring His word, even when the patients spit on the medicine.
+
+## Proposition
+
+Faced with the parade of unfaithful kings in Israel and Judah, I affirm that this chapter teaches us, through three luminous vertices, that redemptive history advances sustained by the sovereign grace of God which: I) **Illuminates an abyssal contrast between the broken covenant and the guarded covenant**, II) **Grants gifts of reformation even to vessels cracked by inconsistency**, and III) **Establishes an unshakable kingdom upon the ruins of all earthly kingdoms**.
+
+## I. The Abyssal Contrast: The Shadow of Jeroboam and the Light of the Covenant with David
+
+The chapter opens with Abijam, king of Judah, and his reign is described with the same dark formula that hangs over the north: "he walked in all the sins of his father." The reference to Rehoboam is direct, but the shadow that truly dominates the theological panorama is that of Jeroboam, son of Nebat. The text establishes a deliberate and terrible parallel. While in the north, Nadab, son of Jeroboam, is assassinated by Baasha, fulfilling the prophetic word of ruin upon that house (1 Kings 14:10-11), in the south, despite the iniquity of Abijam, "for David's sake the LORD his God gave him a lamp in Jerusalem." This "lamp" (*ner*) is one of the most powerful images in Scripture for dynastic continuity and messianic hope. **Walter Brueggemann**, in *1 & 2 Kings* (2000), comments that the lamp is not a reward for Abijam's virtue, but "an act of pure narrative grace," a sign that God still cares about the history He promised to lead.
+
+Here lies the first great teaching: history is not a mere field of moral forces where good is always rewarded and evil punished. If it were so, the house of David would have been extinguished with Rehoboam. The narrative operates on two layers. On the horizontal layer, we see the natural consequence of sin: fratricidal wars between Judah and Israel, perverse alliances, and political instability. **Martin Noth**, in *The Deuteronomistic History* (1981), sees in this structure the rigid application of the Deuteronomic principle of retribution. However, on the vertical, divine layer, a superior principle operates: that of divine faithfulness to a unilateral promise. The house of Jeroboam is eradicated "as one burns up dung" (1 Kings 14:10), because its existence derived from political convenience and an invented idolatrous cult. The house of David, even staggering, remains, because its origin lies in Yahweh's sovereign oath. **Oswald T. Allis**, in *The Unity of Isaiah* (1950), although focusing on another book, captures the essence of this principle: "The Davidic covenant is unconditional in its origin and guarantee; its blessings, however, are conditional upon the monarch's obedience." The lamp does not guarantee full warmth or brightness—Abijam was a cold and obscure king—, but it guarantees that the flame will not go out. It is grace that preserves, not that approves.
+
+## II. The Gift of Incomplete Reformation: Asa and the Partiality of Obedience
+
+With Asa, son of Abijam, it seems the covenant finally finds a more worthy vessel. His praise is notable: "he did what was right in the eyes of the LORD, as David his father had done." Concrete actions follow: he expels the cult prostitutes (*qadesh*) from the land, removes the idols made by his fathers, and even deposes his own grandmother, Maacah, from the position of queen mother because of an abominable Asherah pole. He is, in the words of the text, a reformer. **Iain W. Provan**, in *1 and 2 Kings* (1995), describes him as a king who "acts with decisive courage against the religious corruption that had infiltrated to the very heart of the Judean court." Here, sovereign grace manifests not only in preservation, but in granting gifts of revival and courage for reformation.
+
+However, the narrative, with its brutal honesty, does not canonize Asa. It records a "nevertheless" of deep significance: "But the high places were not taken away." These *bamot*, high places of syncretic worship, remained. And, later, when confronted by the threat of Baasha, king of Israel, Asa, instead of crying out to the God who had blessed him with victory over the Ethiopians (a chronicle recorded in 2 Chronicles 14), resorts to the temple treasury to bribe Ben-hadad, king of Syria. The prophet Hanani will confront him: "Because you relied on the king of Syria, and did not rely on the LORD your God… You have done foolishly in this" (2 Chr 16:7-9). This is the second vertex of our lesson: the grace that grants reformation does not nullify human nature, still marked by unbelief and worldly wisdom. Asa's obedience was real, but partial; his faith, genuine, but intermittent. **John Calvin**, in his *Commentaries on the Book of Kings*, reflects that this teaches us about progressive sanctification and the mixture that will always exist in the militant church: "God tolerates imperfections in His people, and yet blesses them, so that we may know that the foundation is not the purity of our hands, but the constancy of His mercy."
+
+Asa's life is a monument to common grace and special grace operating together. He received gifts of leadership, political courage, and even years of peace—blessings of common grace. He also received the capacity to love God's law and to initiate a reformation—a work of special grace. His final failure, however, shows that even vessels reformed by grace carry the cracks of the old nature. The kingdom of God advances with soldiers who limp, with builders who sometimes use wood, hay, and stubble. God's faithfulness is not anchored in the completeness of our reformation, but in His resolution to reform us to the end.
+
+## III. The Unshakable Kingdom: The Instability of Israel and the Anchor in Zion
+
+While Judah, under Asa, experiences a breath of faithfulness (albeit imperfect), the northern kingdom, Israel, descends a spiral of unrestrained violence and wickedness. Nadab is assassinated by Baasha. Baasha, in turn, "did what was evil in the sight of the LORD, walking in the way of Jeroboam." The word of the Lord then comes against Baasha through the prophet Jehu, and it is an exact repetition of the sentence upon Jeroboam: his house will be swept away. The instability is total; violence, the method of succession. **Mordechai Cogan**, in *1 Kings* (2001), notes that the "sin-punishment" pattern becomes a mechanical and predictable cycle in the north, a "macabre dance around the golden calf." There is no covenant to sustain them, no promise to guard them. They are the image of a kingdom built upon human will, *Realpolitik*, and religious idolatry. It is a throne trembling upon a volcano.
+
+The final and deepest contrast, however, is not between Asa and Baasha, but between Jerusalem and Samaria, between Zion and all other mountains. In Judah, despite the sins, there is a temple (though with its treasures looted by Asa), an altar, a Levitical priesthood—vestiges of true worship. In Israel, there are Bethel and Dan, sanctuaries of convenience. This chapter, therefore, points us to the ultimate truth: God is building a kingdom that cannot be shaken (Heb 12:28). The kingdoms of Jeroboam, Nadab, and Baasha are like sandcastles on the beach of history, swept away by the tide of judgment. The throne of David, even occupied by weak men, is the earthly shadow of a heavenly throne. **Geerhardus Vos**, in *Biblical Theology* (1948), explains that the Davidic covenant was "the organic vehicle for the revelation of the messianic kingdom." Every unfaithful king in Judah was a reminder of the need for a faithful King; every partial reformation, a longing for a total renewal.
+
+The conclusion of the chapter, with the beginning of perpetual conflicts between Asa and Baasha, could leave us with a taste of hopelessness. But the message of the text is exactly the opposite. It is precisely when all human kingdoms demonstrate their essential bankruptcy that the promise of the kingdom of God shines with greater strength. Sovereign grace is the anchor in the hurricane of history. It does not prevent the storms—Asa had his wars—, but it guarantees that the ship of the covenant will not sink. It will arrive at the safe harbor, not because its sailors are skillful, but because its Navigator is infallible.
+
+## Conclusion
+
+Brothers, what sustains your life when you look at your own heart and see more of Abijam than of Asa? When your reforms are partial and your "high places" are not removed? When the world around you—your personal Israel—seems to crumble in cycles of wickedness and consequence? The fifteenth chapter of 1 Kings shouts, from the midst of the chaos of the 9th century B.C., the sweetest truth for the 21st century: there is a Covenant. There is an Oath. There is an Alliance sealed with blood better than that of bulls and goats.
+
+It is not your covenant of faithfulness that sustains your salvation; it is the Covenant of the Father with the Son, of which the Davidic covenant was a prophetic echo. Christ, the true Son of David, is the King who walked perfectly upright, whose reformation was total, who purged not only the prostitutes from the temple, but the sin of the world. In Him, the lamp of David became the Sun of Righteousness. On His throne, there is no trembling. To you today, who feel like a king of a kingdom in tatters, the gospel declares: you have been grafted into this unshakable kingdom. Not by your merits, but by the sovereign grace that chose to illuminate your life with the light that comes from the heavenly Jerusalem. Rest in this. Build upon this. And, even limping, obey from this place of immutable security. For He who began a good work in you—as He began, in grace, with the trembling house of David—will bring it to completion at the day of Christ Jesus.
+
+## **Amen.**

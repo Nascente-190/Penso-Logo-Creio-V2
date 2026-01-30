@@ -1,6 +1,20 @@
 import React from "react";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 export default function Footer() {
+  const { language: idioma } = useLanguage();
+
+  const text = {
+    pt: {
+      copyright: "© 2025 Capelania Nascente. Todos os direitos reservados.",
+      dev: "Desenvolvido com fé e razão — Penso Logo Creio"
+    },
+    en: {
+      copyright: "© 2025 Capelania Nascente. All rights reserved.",
+      dev: "Developed with faith and reason — I Think, Therefore I Believe"
+    }
+  }[idioma];
+
   const brasao = "/assets/ass-brasao-cpl-nascente.webp";
   const backgroundTemplate =
     "/assets/Template Verde espelhado Listas brancas verticais 300 DPI.webp";
@@ -34,7 +48,7 @@ export default function Footer() {
               textShadow: "0 0 6px #D4AF37",
             }}
           >
-            © 2025 Capelania Nascente. Todos os direitos reservados.
+            {text.copyright}
           </p>
           <p
             className="text-xs italic"
@@ -42,7 +56,7 @@ export default function Footer() {
               color: "#bebebe",
             }}
           >
-            Desenvolvido com fé e razão — Penso Logo Creio
+            {text.dev}
           </p>
         </div>
 

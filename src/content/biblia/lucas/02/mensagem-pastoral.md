@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 2  O Silêncio que Anuncia o Estrondo   Introdução  Há um silêncio que precede o grande acontecimento. Não o silêncio do vazio, mas o silêncio da plenitude..."
-tags: ["esperanca", "fe", "insonia"]
+tags: ["esperanca", "fe"]
 ---
 
 # MENSAGEM PASTORAL

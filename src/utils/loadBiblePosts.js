@@ -73,11 +73,32 @@ export async function loadBiblePosts(livro, capitulo) {
   });
 
   // carrega apenas os arquivos que batem com livro/capítulo pedidos
+  // 🛡️ FILTRO: Ignora arquivos de tradução (-en.md) na iteração primária
   for (const [path, loader] of entradas) {
+    if (path.endsWith("-en.md")) continue;
+
     const raw = await loader();
     const { data, content } = parseFrontmatter(raw);
 
     const filename = path.split("/").pop().replace(".md", "");
+
+    // 🌍 CARREGAMENTO DE TRADUÇÃO (Enrichment)
+    let titulo_en = null;
+    let texto_en = null; // Raw context for EN
+
+    const pathEN = path.replace('.md', '-en.md');
+    const loaderEN = globBiblia[pathEN];
+
+    if (loaderEN) {
+      try {
+        const rawEN = await loaderEN();
+        const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+        if (dataEN.titulo) titulo_en = dataEN.titulo;
+        if (contentEN) texto_en = contentEN;
+      } catch (e) {
+        console.warn(`Erro ao carregar tradução em loadBiblePosts: ${pathEN}`, e);
+      }
+    }
 
     let tipoBruto = (data.tipo || filename).toLowerCase().trim();
 
@@ -124,6 +145,8 @@ export async function loadBiblePosts(livro, capitulo) {
       tipo,
       slug: data.slug || `${livroNormalizado}-${capituloStr}-${tipo}`,
       html: markdownToHtml(content),
+      texto_en, // 🌍 Conteúdo EN Raw
+      titulo_en, // 🌍 Título EN
       raw: content,
       path,
     });

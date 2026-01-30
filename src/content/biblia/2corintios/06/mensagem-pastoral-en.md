@@ -1,0 +1,39 @@
+---
+slug: "2corintios-6-mensagem-pastoral"
+titulo: "The Acceptable Time and the Day of Salvation"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "2corintios"
+capitulo: "6"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  2Corintios 6   O Tempo Aceitável e o Dia da Salvação   Introdução  Há um momento na vida de um homem que trabalha a terra em que ele sabe, com uma certeza que v..."
+tags: ["amor"]
+---
+
+# PASTORAL MESSAGE
+# 2 Corinthians 6
+
+## ***The Acceptable Time and the Day of Salvation***
+
+## Introduction
+
+There is a moment in the life of a man who works the land when he knows, with a certainty that comes from the bones and not just the calendar, that the season has arrived. The sky has a particular blue, the wind blows from a specific quarter, and the earth exhales a moist and promising fragrance. It is the farmer's *kairos*, the opportune time, the narrow and precious window between preparation and loss. Outside of this acceptable time, all effort is seed to the wind, a hoe striking dry stone. My heart, upon reading these words of the apostle, is seized by a solemn urgency, not by the hysterical haste of the world, but by the calm and grave haste of heaven. For the apostle speaks to us, with a voice roughened by scars and illuminated by glory, of a *kairos* infinitely more crucial: "Behold, now is the favorable time; behold, now is the day of salvation." He does not discuss theory; he delivers to us, with marked hands, the testimony of a life lived within this day, like a man walking under a rain of grace while the world around him withers from thirst.
+
+## Development
+
+Paul, in this dense and autobiographical chapter, paints the portrait of genuine ministry not with the colors of triumph, but with the raw pigments of cruciform reality. He invites us not to put a stumbling block in anyone's way, so that the ministry itself may not be discredited. And how does he avoid this stumbling block? Not by accommodation, by diluting the message, or by seeking palatable acceptance. Paradoxically, it is by the raw and vulnerable exposure of what the world considers weakness, but which in God is the channel of divine power. **John Calvin**, in his *Commentaries on the Pauline Epistles* (1548), observes with surgical precision that "the apostle here does not seek glory for himself, but desires to remove every obstacle that might hinder the Corinthians from receiving the grace of God. His patience amid tribulations is the seal of authenticity of his calling." The list that follows is an inventory of glory in disgrace, a manifesto of strength in weakness: in great endurance, in afflictions, in hardships, in calamities; in beatings, in imprisonments, in riots, in labors, in sleepless nights, in hunger. This is the grammar of true apostleship. It is not the resume of a winner according to the standards of Corinth or our era; it is the record of a sufferer according to the heart of God.
+
+And at the center of this catalog of apparent defeats shines the jewel of pure motivation: "in purity, in knowledge, in patience, in kindness, in the Holy Spirit, in genuine love." Here lies the miracle. External pressure did not produce bitterness or cynicism; rather, it refined character until it extracted its most crystalline virtues. **J. C. Ryle**, in his classic *Holiness* (1879), insists that "true holiness is not an escape from suffering, but a transformation in the midst of it. It is the genuine love that perseveres when injustice knocks at the door, it is the kindness that remains intact when evil seems to prevail." Paul does not boast *despite* the tribulations, but, in some mysterious way, *in* them and *through* them he displays the marks of Jesus. His life became an epitome of the gospel he preached: life that springs from death, strength made perfect in weakness.
+
+Then, he issues the visceral appeal, the cry of a father to beloved children: "We have spoken freely to you, Corinthians; our heart is wide open. You are not restricted by us, but you are restricted in your own affections. In return (I speak as to children) widen your hearts also." It is a cry for reciprocity of affection, for an openness of heart that corresponds to the one he had already made. He does not demand blind submission, but a loving and free response. **D. A. Carson**, in *The Difficult Doctrine of the Love of God* (2000), reflects that "this exhortation of Paul reveals that authentic pastoral relationship, modeled on the divine covenant, is always an invitation, never an imposition. God widens His heart in Christ; the pastor, as an ambassador, widens his; and he hopes, not by right, but by love, that the heart of God's people will also expand."
+
+And it is at this point of maximum openness, of a widened heart, that the most solemn warning arises and the very reason for all the previous exhortation: "Do not be unequally yoked with unbelievers." This is not a trivial social rule or pharisaical isolation. It is a matter of spiritual metaphysics, of covenant and identity. A yoke is an instrument that unites two creatures for a common purpose, for a single direction. How can light have fellowship with darkness? What accord has Christ with Belial? Or what portion does a believer share with an unbeliever? The questions are rhetorical and the answer is an eloquent silence. The danger is not merely moral influence, but the dilution of identity, the confusion of loyalties, the compromise of the holy and set-apart nature of the covenant people. **Herman Bavinck**, in his *Reformed Dogmatics* (1906), grounds this separation not in contempt, but in ontological distinction: "The church is the temple of the living God. Its holiness is not an optional attribute, but its essence derived from the One who dwells in it. To separate from evil is not misanthropy; it is faithfulness to the holy presence of God."
+
+And so we reach the climax, the imperative that gives meaning to all the resistance, all the purity, all the exhortation: "Therefore go out from their midst, and be separate from them, says the Lord, and touch no unclean thing; then I will welcome you, and I will be a father to you, and you shall be sons and daughters to me, says the Lord Almighty." The separation is not an end in itself. Its ultimate purpose is not distance, but encounter. It is not to be left alone, but to be received. The command is to go out in order to be embraced; it is to leave one yoke to enter another, the easy yoke and light burden of Christ. The reward of obedience is the most intimate of relationships: divine fatherhood. God does not want us as distant servants, but as beloved sons and daughters, in restored communion.
+
+## Conclusion
+
+Therefore, beloved church, the pastoral appeal echoing from this chapter is twofold and urgent. First, recognize the *kairos*, the acceptable time that sounds on the clock of grace. This day of salvation is not an abstract concept; it is the today of the Holy Spirit, inviting you to full reconciliation with God and a life of practical holiness. Do not neglect it. Second, live the glorious contradiction of the gospel: be enlarged in love, open to receive the word and one another, but be inflexibly separate in your fundamental commitment. Widen your heart for the brethren and for the needy world, but do not allow your yoke, your deepest partnership of life and purpose, to be bound with unbelief. This is the holy tension of the Christian life: an open heart, a preserved identity. For it was for this freedom that Christ set us free. May we, like Paul, serve as ministers of God, in great endurance, in afflictions, in hardships, in calamities… but also in purity, in knowledge, in patience, in kindness, in the Holy Spirit, in genuine love. Thus, our testimony will be blameless, and our heavenly Father will receive us into His eternal arms.

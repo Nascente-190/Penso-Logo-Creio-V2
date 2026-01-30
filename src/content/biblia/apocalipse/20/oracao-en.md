@@ -1,0 +1,27 @@
+---
+slug: "apocalipse-20-oracao"
+titulo: "O End of All Things, Give Us Your Beginning"
+tipo: "oracao"
+origem: "biblia"
+livro: "apocalipse"
+capitulo: "20"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "5 min read"
+imageUrl: ""
+tema_principal: "ORAÇÃO  Apocalipse 20   Ó Fim de Todas as Coisas, Dá-nos o Teu Princípio  Senhor, nós nos prostramos diante do mistério do teu tempo, diante da visão que rasga o véu e nos mostra..."
+tags: ["amor", "batalha", "medo"]
+---
+
+# PRAYER
+# Revelation 20
+
+## ***O End of All Things, Give Us Your Beginning***
+
+Lord, we bow before the mystery of Your time, before the vision that tears the veil and shows us the end of all stories. We see, with the eyes of faith that John lent us, the angel descending from heaven, holding the key to the Abyss and a great chain in his hand. He seizes the dragon, that ancient serpent, who is the Devil and Satan, and binds him for a thousand years, casting him into the Abyss, shutting it and sealing it over him, so that he should deceive the nations no more, until the thousand years were ended. O God, before this image of coming triumph, our hearts are filled with a paradoxical cry: while we await the consummation, we live in the tension of the now. While we dream of the day when the lie will be chained, we breathe air intoxicated by its vapors. While we long for the rest of the saints who will reign with You, we drag ourselves through the fatigue of a battle that seems endless. Lord, between the victory already decreed in Your eternal counsel and the present reality of our struggles, there is a chasm that can only be crossed by a miracle. And it is for this miracle that we cry out. Give us, O Christ, a revival that is a foretaste of Your kingdom, a flash of the thousand years of peace amidst the chaos of the centuries.
+
+We see the souls of those who had been beheaded for the testimony of Jesus and for the word of God. They live and reign with You for a thousand years. This is the first resurrection. O Shepherd of Souls, what vision is this that mingles martyrdom and majesty, suffering and sovereignty! These are the faithful witnesses, those who did not love their lives even unto death. And what of us, Lord? We, who stumble before a glance of disdain, who fall silent for fear of trivial embarrassment, who bargain the integrity of our testimony for a little passing comfort? Their blood cries out from the altar, and our lukewarm compromise cries out for mercy. Between the crown of the martyrs and our complacency, there is a chasm of faithfulness. Fill this chasm with Your Holy Spirit. Bring upon us a revival of holy courage, a passion for Your truth that is stronger than our instinct for self-preservation. May the first resurrection, the resurrection of the soul to life in You, manifest itself in us with such power, that death to the world, to sin, and to self becomes so vivid a reality, that it makes us fearless. Make us, in this generation, souls that live and reign with You now, in the midst of tribulation, anticipating the final triumph.
+
+And then, Lord, the vision projects beyond the thousand years. Satan is released from his prison and goes out to deceive the nations which are at the four corners of the earth, Gog and Magog, to gather them for battle. The siege of the beloved city, and the fire that descends from heaven and devours them. The final judgment is set before the great white throne. The books are opened. Another book, the Book of Life. The dead, great and small, are judged according to what was written in the books, according to their works. Death and Hades are thrown into the lake of fire. This is the second death. O Judge of all the earth, what a solemn and terrible scene! It allows us no illusions. It dispels all the smoke of relativism and places every life under the relentless light of Your holiness. Between the grace that reaches us today and the judgment that awaits the impenitent, there is a chasm that only the cross of Christ can bridge. And it is for this awareness that we cry out. Give us, O Spirit of God, a revival of evangelistic urgency. May the vision of the white throne shake us from our slumber and send us forth, with tears and compassion, to those walking toward this destiny. May the Book of Life not be for us a mere symbol, but the deepest motivation of our lips and our steps. Make us instruments of Your miracle of conversion, so that names may be inscribed, so that souls may be snatched from the fire.
+
+Lord, we surrender. We surrender our spiritual laziness, our fear, our accommodation with the darkness of this age. We cry out for the miracle of Your kingdom advanced in our days. May the chain that will bind the Evil One forever, bind his power in our lives now. May the first resurrection that gave life to the martyrs, give us life today for a living sacrifice. May the vision of the final judgment grant us a holy sobriety and an untiring zeal. Revive Your work, O God, in the midst of the years. Between the revelation of the end and the experience of the now, pour out Your Spirit. Make us weep for a revival that is not merely emotion, but a radical return to Your Word; that is not merely a phenomenon, but a revival of Your authority in every heart; that is not for our glory, but for the glory of the Lamb who was slain and who lives forever and ever. We plead, not by any merit, but by the blood of the New Covenant and in the name of Him who holds the keys of Death and Hades, Jesus Christ, our Lord. Amen.

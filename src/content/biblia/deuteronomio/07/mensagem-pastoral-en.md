@@ -1,0 +1,33 @@
+---
+slug: "deuteronomio-7-mensagem-pastoral"
+titulo: "The Love That Chooses and Sanctifies"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "deuteronomio"
+capitulo: "7"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Deuteronômio 7   O Amor Que Escolhe e Santifica   Introdução  Há, na memória afetiva de muitos, a imagem de um avô sentado à mesa da cozinha, sob a luz fraca de..."
+tags: ["amor", "batalha"]
+---
+
+# PASTORAL MESSAGE
+# Deuteronomy 7
+
+## ***The Love That Chooses and Sanctifies***
+
+## Introduction
+
+In the affectionate memory of many, there is the image of a grandfather sitting at the kitchen table, under the dim light of a lamp, narrating to the children, with a grave and measured voice, the story of the family. He speaks of a great-grandfather who crossed the ocean with a suitcase of hopes, of a great-aunt who sustained everyone with her calloused hands and unshakable faith. These narratives are not mere collections of dates and names; they are threads woven into the loom of identity. They answer, in the depths of the soul, the fundamental question: "Where do we come from?" and, more crucially, "Who are we?". It is with this paternal tone, laden with solemnity and affection, that Moses addresses the people at the threshold of the Promised Land. He is not a distant legislator proclaiming statutes, but an elderly shepherd, whose heart overflows, delivering to the new generation the definitive narrative of their origin and destiny. Deuteronomy 7 is not, therefore, a war manual or a treatise on ethnic separation. It is, above all, the revelation of the paternal heart of God, who defines the identity of His people based on a love that precedes, chooses, and sanctifies.
+
+## Development
+
+The chapter opens with a declaration that echoes as the foundation of the entire national existence: "The LORD your God will bring you into the land you are to possess." The action is divine, unilateral, gracious. The people do not conquer; they are led. They do not deserve; they are graced. **John Calvin**, in his *Commentaries on the Four Last Books of Moses* (1563), observes with precision that "here, before any exhortation to obedience, the gratuity of divine election is established." The land is not a prize for effort, but the inheritance of a promise made to fathers in whom there was no merit at all. It is upon this foundation of undeserved grace that the entire relational structure is built. The command for the total destruction of the Canaanite nations, so disconcerting to modern sensibilities, must be read in light of this primordial theological truth. It is not an ethnic genocide driven by hatred, but a *herem*, an anathema, an act of divine judgment and spiritual preservation. **Christopher J.H. Wright**, in *Deuteronomy* (1996), argues that "the *herem* was an instrument of judgment against a moral and religious corruption that had reached a point of no return (Genesis 15:16), and a radical means of protecting Israel's identity and pure worship from idolatrous contamination." The central issue was not racial, but religious. The danger was not the people themselves, but "their gods," which would become a "snare" for Israel. The exclusive love of God demands an exclusive devotion of the heart. The separation was, paradoxically, an act of preserving love.
+
+And here we reach the heart of the chapter, the verse that shines like a jewel in the center of a crown of commandments: "The LORD set his affection on you and chose you… because the LORD loved you." The election is not arbitrary, cold, or mechanical. It is a setting of affection. The Hebrew term *hashaq* carries the nuance of a deep attachment, a delight. **Augustus H. Strong**, in his *Systematic Theology* (1907), reflects that "divine election is the eternal expression of an infinite and personal love." Israel was not chosen because it was great or numerous – it was precisely the opposite – but because God, in His sovereign freedom, decided to love them. This love, however, is not permissive. It is a love that sanctifies. "You are a people holy to the LORD your God." Holiness (*qadosh*) means separation *for* God. It is a conferred identity that must become a lived reality. It is because they are loved and holy that they are called to an obedience that is not burdensome, but flows from gratitude. The promises that follow – blessing, fertility, health, victory – are not a *quid pro quo* contract, but the natural fruit of a healthy relationship with the Source of all life. Obedience is the channel through which the already promised blessing flows. **Sinclair B. Ferguson**, in *The Whole Christ* (2016), wisely warns against a legalistic reading: "The law in the covenant context is not a means of earning God's favor, but the gracious way of living in the favor already received. It is the pattern of life for a redeemed people."
+
+## Conclusion
+
+Dear brother, sister, the echo of this message traverses the centuries and finds its definitive "Amen" in Christ Jesus. In Deuteronomy 7, we see a portrait, albeit in shadows, of the full reality we have in Christ. We, the Church, are the "chosen people" of the New Testament (1 Peter 2:9). The election does not rest upon us, but upon the eternal love of the Father manifested in the Son. The spiritual *herem* was executed on the cross, where Christ, as our representative, destroyed the power of sin, death, and the "gods" of this world that bound us. Our battle is no longer against flesh and blood peoples, but against the spiritual forces of evil (Ephesians 6:12). The command for separation remains: "Come out from them and be separate" (2 Corinthians 6:17). Not out of a pharisaical sense of superiority, but out of an imperative of love. It is the love that chose us that calls us not to be conformed to this world, to destroy the idols of our heart – the love of money, empty pleasure, power, human approval. Holiness is not an option for the religious specialist; it is the identity of everyone who has been touched by the elective love of God. Today, you may feel small, fragile, and unprepared for the battles you face. Remember: you are not in the promised land because of your strength or righteousness. You are there because the LORD set his affection on you, loved you, and chose you in Christ. The obedience He asks for is the response of a grateful heart that, knowing itself to be deeply loved, desires, above all, to keep itself only for the One who kept it. Walk in that love. Live in that holiness. The blessing is already yours.

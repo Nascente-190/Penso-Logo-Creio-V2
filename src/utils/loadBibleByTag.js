@@ -18,10 +18,10 @@ export async function loadBibleByTag(tag) {
 
   try {
     const normalizedTag = tag.toLowerCase().trim();
-    
+
     // LOOKUP O(1) no índice (agora com path + slug)
     const indexedItems = tagIndex[normalizedTag];
-    
+
     if (!indexedItems || indexedItems.length === 0) {
       console.log(`📭 Nenhum arquivo encontrado para tag "${tag}"`);
       return { devocional: [], oracao: [] };
@@ -31,15 +31,23 @@ export async function loadBibleByTag(tag) {
 
     const resultados = { devocional: [], oracao: [] };
 
+    // Set para evitar duplicatas (caso o índice tenha PT e EN)
+    const processedSlugs = new Set();
+
     // CARREGA APENAS OS ARQUIVOS DA TAG (lazy)
     for (const item of indexedItems) {
-      const relativePath = item.path;
+      // 🛡️ NORMALIZAÇÃO: Garante que estamos pegando o caminho PT
+      let relativePath = item.path;
+      if (relativePath.endsWith('-en.md')) {
+        relativePath = relativePath.replace('-en.md', '.md');
+      }
+
       const fullPath = `/src/content/biblia/${relativePath}`;
-      
       const loader = lazyModules[fullPath];
-      
+
       if (!loader) {
-        console.warn(`⚠️ Loader não encontrado: ${fullPath}`);
+        // Se falhar (talvez o índice aponte para arquivo inexistente?), tenta usar o original
+        // console.warn(`⚠️ Loader não encontrado para normalizado: ${fullPath}`);
         continue;
       }
 
@@ -47,10 +55,15 @@ export async function loadBibleByTag(tag) {
         const rawMd = await loader();
         const { data, content } = parseFrontmatter(rawMd);
 
+        // Deduplicação via Slug
+        const slug = data.slug || item.slug || relativePath.split("/").pop().replace(".md", "");
+        if (processedSlugs.has(slug)) continue;
+        processedSlugs.add(slug);
+
         console.log(`📄 Processado: ${relativePath}`);
 
         const tipo = (data?.tipo || "").toLowerCase();
-        
+
         // ACEITAR APENAS devocional e oracao
         if (tipo !== "devocional" && tipo !== "oracao") {
           console.log(`   ⏭️ Pulado (tipo: ${tipo})`);
@@ -59,9 +72,28 @@ export async function loadBibleByTag(tag) {
 
         const html = markdownToHtml(content);
 
+        // 🌍 LÓGICA BILÍNGUE (Novo)
+        // Tenta carregar título em inglês para a listagem
+        let titulo_en = null;
+        try {
+          const pathEN = fullPath.replace('.md', '-en.md');
+          const loaderEN = lazyModules[pathEN];
+          if (loaderEN) {
+            const rawEN = await loaderEN();
+            const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+            if (dataEN.titulo) titulo_en = dataEN.titulo;
+            // Captura o conteúdo em inglês também para o excerpt
+            if (contentEN) var texto_en = contentEN;
+          }
+        } catch (ignore) {
+          // Falha silenciosa se não tiver tradução
+        }
+
         const post = {
-          slug: data.slug || item.slug || relativePath.split("/").pop().replace(".md", ""),
+          slug,
           titulo: data.titulo || "Sem título",
+          titulo_en: titulo_en, // Novo campo
+          texto_en: texto_en || null, // Novo campo: Conteúdo em inglês (Markdown bruto)
           tipo,
           origem: data.origem || "biblia",
           livro: data.livro || "",

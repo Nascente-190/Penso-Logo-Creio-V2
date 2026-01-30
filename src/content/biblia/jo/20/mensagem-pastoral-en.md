@@ -1,0 +1,37 @@
+---
+slug: "jo-20-mensagem-pastoral"
+titulo: "The Sound of Emptiness and the Sound of the Name"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "jo"
+capitulo: "20"
+data: "2026-01-23"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  João 20   O Tom Vazio e o Som do Nome   Introdução  Há um silêncio que pesa mais do que qualquer grito; é o silêncio que se instala após a partida, o eco de um..."
+tags: ["amor", "duvida", "luto", "medo", "sonho"]
+---
+
+# PASTORAL MESSAGE
+# John 20
+
+## ***The Sound of Emptiness and the Sound of the Name***
+
+### Introduction
+
+There is a silence that weighs more than any scream; it is the silence that settles after a departure, the echo of a goodbye that resonates in an empty room. Mary Magdalene walked under the weight of that silence, in the dawn that still smelled of death and funeral spices. Her purpose was ritualistic, a final act of love in a script already written by tragedy: to anoint a body. She was not seeking a living Savior; she was seeking a corpse to care for. This is the natural condition of the heart after the collapse of all hopes: we reduce faith to a protocol of mourning, and our relationship with God to a mere ceremony of memory maintenance. We go to church, open the Bible, say our prayers, not because we expect a living and transformative encounter, but because it is what one does when mourning a dream that has died. The empty tomb, that first objective sign of the resurrection, brought her not relief, but an even deeper crisis: "They have taken away my Lord, and I do not know where they have laid him." Sometimes, the clearest evidence of God's action completely disorients us, because it tears apart the limited script of our expectation. Our theology, however orthodox it may be, can become a well-decorated tomb where we expect to find a static Christ, an object of our doctrine, and not the dynamic Lord of our history.
+
+### Development
+
+The evangelist John, with his surgical and contemplative pen, does not spare us the discomfort of disorientation. He shows us Peter and "the disciple whom Jesus loved" running to the tomb, seeing the linen cloths, believing, but not understanding. **John Stott**, in *The Cross of Christ* (1989), observes with pastoral insight that "faith is often born on the ground of perplexity, not clarity. They saw and believed, but they had not yet connected the threads of Scripture to the event they were witnessing." The resurrection does not impose itself as an abstract dogma; it erupts into history as a disconcerting fact that demands a total reconfiguration of mind and heart. Mary, bound by tears, does not even recognize Jesus when He presents Himself. She sees a gardener. How often, in our anguish, do we reduce the comforting presence of the living Christ to a common figure, a coincidence, a simple natural event? Our pain has the power to create a spiritual myopia that prevents us from seeing the Lord who is before us.
+
+Then comes the pivotal moment, not of a spectacular theophany, but of a simple and personal utterance: "Mary." He calls her by name. The theology of the resurrection finds its deepest translation in the pastoral act of the name. **D. A. Carson**, in *The Gospel According to John* (1991), comments that "in the utterance of her name, there is the undoing of all disorientation. She did not recognize Him by appearance, but by voice. It is the Good Shepherd who calls his own sheep by name, and they hear his voice." Paschal faith is not primarily the intellectual acceptance of a historical event, however crucial that may be. It is the recognition, in the innermost being, that the One who conquered death knows me, calls me, and transforms my weeping into proclamation. "Rabboni!" she exclaims. Death had stolen the Master; the resurrection returns Him, but not as a simple return. He is now the One "who has ascended to the Father," the One who inaugurates a new type of relationship.
+
+This same dynamic repeats itself, with different nuances, in the locked room of fear, where the disciples are gathered. Jesus does not rebuke them for cowardice; He offers them the double gift of peace and purpose: "Peace be with you! As the Father has sent me, even so I am sending you." The resurrection is not an end in itself; it is the missionary impulse of the God who sends. **Lesslie Newbigin**, in *The Light Has Come* (1982), insists that "the paschal community is, by definition, a sent community. The same peace that calms the panicked heart is the one that pushes it outward, in the name of the One who has overcome the world." And in this sending, there is a solemn and tremendous grant: the breath of the Holy Spirit, linked to the ministry of the keys of the Kingdom, the authority to declare forgiveness. The church is not a club of crucifixion survivors; it is the living embassy of the risen King, bearer of His peace and minister of His reconciliation.
+
+Yet, John reserves a special narrative for Thomas, the skeptic, the one who was absent from the first appearance. His demand is that of our age: to see in order to believe, to touch in order to validate. And Jesus, in His condescending grace, meets the demand, but transcends it. "Put your finger here, and see my hands; and put out your hand, and place it in my side. Do not disbelieve, but believe." **J. I. Packer**, in *Knowing God* (1973), reflects that "the faith Jesus accepts from Thomas is not the faith that demands proof, but the faith that surrenders to the evidence offered by grace. His doubts were taken seriously, but they were not the end point; they were the path to a higher confession." And Thomas utters the highest Christology of the Gospel: "My Lord and my God!" The resurrection reveals the full identity of Jesus: He is the Lord, God Himself with us, marked by the wounds of our redemption. Jesus then pronounces the beatitude that traverses the centuries and reaches us: "Have you believed because you have seen me? Blessed are those who have not seen and yet have believed." Here we are, you and I, included in the happiness of faith. Our faith, though it does not touch physical wounds, touches the living reality of the Christ witnessed by the apostolic community and by the Spirit who dwells in us.
+
+### Conclusion
+
+Brother, sister, what is the empty tomb that frightens you today? What hope has collapsed, leaving only emptiness and the question "where have they taken Him?" Have you been going to the things of God only to perform the ritual of mourning, without expecting a living encounter? Hear the pastoral message of this chapter: The risen Christ is not a doctrine to be memorized, but a Person who calls you by name, in the midst of your confusion and your tears. He passes through the locked doors of your fear, your guilt, your doubt, and greets you with "Peace be with you." And this peace is not an idle feeling; it is the credential for a sent life. You are, today, a bearer of Christ's peace and a herald of His forgiveness. You do not need to see the wounds in His hands to believe. Believe in the word of those who saw, believe in the inner testimony of the Spirit, and join your voice to that of Thomas: "My Lord and my God!" Life from the empty tomb is a life called by name, pacified by the breath, and sent with a message. May you leave this place no longer carrying spices for a dead man, but proclaiming, with the joy of Mary: "I have seen the Lord!"

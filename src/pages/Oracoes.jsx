@@ -3,9 +3,12 @@ import { useNavigate } from "react-router-dom";
 import oracaoPaginaImg from "../assets/oracao-pagina.webp";
 import { versiculosChave } from "../data/versiculos-chaves.js";
 import oracoesIndex from "../data/oracao-index.json";
+import { useLanguage } from "../hooks/useLanguage.js";
+import { loadSinglePost } from "../utils/loadSinglePost.js";
 
 export default function Oracoes() {
   const navigate = useNavigate();
+  const { language: idioma, toggleLanguage } = useLanguage();
   const [oracoes, setOracoes] = useState([]);
   const [oracao, setOracao] = useState(null);
   const [versiculo, setVersiculo] = useState(null);
@@ -19,27 +22,42 @@ export default function Oracoes() {
     setCarregando(false);
   }, []);
 
-  const sortearOracao = (listaOracoes = oracoes) => {
+  // import { loadSinglePost } from "../utils/loadSinglePost.js"; // REMOVIDO DAQUI
+
+  const sortearOracao = async (listaOracoes = oracoes) => {
     if (listaOracoes.length === 0) return;
 
     setCarregando(true);
 
-    setTimeout(() => {
-      const oracaoAleatoria = listaOracoes[Math.floor(Math.random() * listaOracoes.length)];
+    // Seleção síncrona inicial para UI rápida
+    const indexAleatorio = Math.floor(Math.random() * listaOracoes.length);
+    const oracaoBasica = listaOracoes[indexAleatorio];
+
+    try {
+      // 🚀 CARREGAMENTO ASSÍNCRONO DE DADOS COMPLETOS (PT/EN)
+      // Isso garante acesso ao 'titulo_en' e outros metadados ricos
+      const oracaoCompleta = await loadSinglePost(oracaoBasica.slug);
+
+      // Fallback para o objeto básico se o load falhar
+      const oracaoFinal = oracaoCompleta || oracaoBasica;
 
       // Buscar versículo compatível com tags da oração
       const versiculosCompativeis = versiculosChave.filter(v =>
-        v.tags.some(tag => oracaoAleatoria.tags.includes(tag))
+        v.tags.some(tag => oracaoFinal.tags.includes(tag))
       );
 
       const versiculoAleatorio = versiculosCompativeis.length > 0
         ? versiculosCompativeis[Math.floor(Math.random() * versiculosCompativeis.length)]
         : versiculosChave[Math.floor(Math.random() * versiculosChave.length)];
 
-      setOracao(oracaoAleatoria);
+      setOracao(oracaoFinal);
       setVersiculo(versiculoAleatorio);
+    } catch (error) {
+      console.error("Erro ao carregar oração completa:", error);
+      setOracao(oracaoBasica);
+    } finally {
       setCarregando(false);
-    }, 300);
+    }
   };
 
   const abrirOracao = () => {
@@ -56,6 +74,64 @@ export default function Oracoes() {
     card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
   };
 
+  // 📝 DICIONÁRIO DE TRADUÇÃO
+  const t = {
+    pt: {
+      title: "Oração",
+      loading: "Carregando oração...",
+      empty: "Nenhuma oração disponível ainda.",
+      pray: "🙏 ORAR",
+      generate: "✨ GERAR NOVA ORAÇÃO",
+      of: "de"
+    },
+    en: {
+      title: "Prayer",
+      loading: "Loading prayer...",
+      empty: "No prayers available yet.",
+      pray: "🙏 PRAY",
+      generate: "✨ GENERATE NEW PRAYER",
+      of: "of"
+    }
+  }[idioma];
+
+  const translateBookName = (book) => {
+    if (!book || idioma === 'pt') return book;
+    const map = {
+      '1corintios': '1 Corinthians', '2corintios': '2 Corinthians', // Special cases from index slug
+      'genesis': 'Genesis', 'exodo': 'Exodus',
+      // ... Add common mapping if slugs differ, but assuming basic normalization
+    };
+    // Fallback standard map if needed, but Oracao index uses condensed slugs like '1corintios' sometimes?
+    // Let's check the JSON output: "livro": "1corintios"
+    // So we need to map "1corintios" -> "1 Coríntios" (PT) and "1 Corinthians" (EN).
+
+    // Better strategy: Normalize title case first or map known keys
+    const lower = book.toLowerCase();
+    if (lower === '1corintios') return idioma === 'pt' ? '1 Coríntios' : '1 Corinthians';
+    if (lower === '2corintios') return idioma === 'pt' ? '2 Coríntios' : '2 Corinthians';
+    if (lower === 'genesis') return idioma === 'pt' ? 'Gênesis' : 'Genesis';
+    // ...
+
+    return book.charAt(0).toUpperCase() + book.slice(1);
+  };
+
+  // NOTE: Reuse the map from Home/TextoBiblico if possible, but keys might differ.
+  // Ideally we should have a shared utility. For now, I will use a simple capitalization fallback + override.
+  const formatBook = (book) => {
+    const b = book.toLowerCase();
+    if (idioma === 'en') {
+      if (b === '1corintios') return '1 Corinthians';
+      if (b === '2corintios') return '2 Corinthians';
+      if (b === 'genesis') return 'Genesis';
+      // ... fallback
+    } else {
+      if (b === '1corintios') return '1 Coríntios';
+      if (b === '2corintios') return '2 Coríntios';
+      if (b === 'genesis') return 'Gênesis';
+    }
+    return book.charAt(0).toUpperCase() + book.slice(1);
+  };
+
   return (
     <div style={{
       maxWidth: "1400px",
@@ -64,6 +140,8 @@ export default function Oracoes() {
       color: "#e8e8e8",
       fontFamily: "Georgia, serif"
     }}>
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO - AGORA NO NAVBAR */}
       {/* CSS PARA ANIMAÇÕES */}
       <style>{`
         @keyframes breathe {
@@ -214,7 +292,7 @@ export default function Oracoes() {
         color: "#D4AF37",
         animation: "fadeInUp 0.6s ease-out"
       }}>
-        Oração
+        {t.title}
       </h1>
 
       {/* VERSÍCULO */}
@@ -237,7 +315,7 @@ export default function Oracoes() {
               lineHeight: 1.7,
               marginBottom: "1rem"
             }}>
-              "{versiculo.texto}"
+              "{idioma === 'en' && versiculo.texto_en ? versiculo.texto_en : versiculo.texto}"
             </p>
             <p style={{
               fontSize: "0.95rem",
@@ -272,7 +350,7 @@ export default function Oracoes() {
           <div className="oracao-card-content">
             <img
               src={oracaoPaginaImg}
-              alt="Oração"
+              alt={t.title}
               style={{
                 width: "100%",
                 height: "auto",
@@ -292,9 +370,9 @@ export default function Oracoes() {
         >
           <div className="oracao-card-content">
             {carregando ? (
-              <p style={{ color: "#f4e6b3", textAlign: "center" }}>Carregando oração...</p>
+              <p style={{ color: "#f4e6b3", textAlign: "center" }}>{t.loading}</p>
             ) : oracoes.length === 0 ? (
-              <p style={{ color: "#f4e6b3", textAlign: "center" }}>Nenhuma oração disponível ainda.</p>
+              <p style={{ color: "#f4e6b3", textAlign: "center" }}>{t.empty}</p>
             ) : oracao ? (
               <>
                 <h2
@@ -306,7 +384,7 @@ export default function Oracoes() {
                     textAlign: "center"
                   }}
                 >
-                  {oracao.titulo}
+                  {idioma === 'en' ? (oracao.titulo_en || oracao.titulo) : oracao.titulo}
                 </h2>
 
                 <div style={{
@@ -318,7 +396,7 @@ export default function Oracoes() {
                   fontStyle: "italic",
                   opacity: 0.9
                 }}>
-                  {oracao.livro.charAt(0).toUpperCase() + oracao.livro.slice(1)} {oracao.capitulo}
+                  {formatBook(oracao.livro)} {oracao.capitulo}
                 </div>
 
                 <div style={{
@@ -331,7 +409,7 @@ export default function Oracoes() {
                     className="oracao-btn"
                     onClick={abrirOracao}
                   >
-                    🙏 ORAR
+                    {t.pray}
                   </button>
 
                   <button
@@ -343,7 +421,7 @@ export default function Oracoes() {
                       cursor: carregando ? "not-allowed" : "pointer"
                     }}
                   >
-                    ✨ GERAR NOVA ORAÇÃO
+                    {t.generate}
                   </button>
                 </div>
               </>

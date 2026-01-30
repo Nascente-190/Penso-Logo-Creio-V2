@@ -7,6 +7,7 @@ import CarrosselTags from "@components/CarrosselTags.jsx";
 import ListaResultadosTemas from "@components/ListaResultadosTemas.jsx";
 import { loadBibleByTag } from "@utils/loadBibleByTag.js";
 import { extrairLivroDoPath, testamentoDoLivro } from "@utils/mapearLivros.js";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 import "@components/editorial/editorial-swap.css";
 
@@ -42,6 +43,43 @@ export default function TemasDaVida() {
   const [loading, setLoading] = useState(false);
   const [tipoSelecionado, setTipoSelecionado] = useState("devocional");
   const [testamentoSelecionado, setTestamentoSelecionado] = useState("todos"); // "todos", "AT", "NT"
+
+  // 🌍 STATE GLOBAL DE IDIOMA
+  const { language: idioma, toggleLanguage } = useLanguage();
+
+  // 📝 DICIONÁRIO DE TRADUÇÃO
+
+  // 📝 DICIONÁRIO DE TRADUÇÃO
+  const t = {
+    pt: {
+      selectTag: "Selecione uma tag acima para começar",
+      contentTitle: "Conteúdos bíblicos sobre este tema",
+      devotional: "Devocional",
+      prayer: "Oração",
+      loading: "Carregando conteúdos...",
+      emptyType: (tipo) => `Ainda não há ${tipo}s marcados com esta tag.`,
+      all: "Todos",
+      oldTestament: "Antigo Testamento",
+      newTestament: "Novo Testamento",
+      emptyFilter: (tipo, testamento) => `Ainda não há ${tipo}s marcados com esta tag no ${testamento === "AT" ? "Antigo" : "Novo"} Testamento.`,
+      toggleLabel: "English"
+    },
+    en: {
+      selectTag: "Select a tag above to start",
+      contentTitle: "Biblical content on this topic",
+      devotional: "Devotional",
+      prayer: "Prayer",
+      loading: "Loading content...",
+      emptyType: (tipo) => `There are no ${tipo === 'devocional' ? 'devotionals' : 'prayers'} tagged with this tag yet.`,
+      all: "All",
+      oldTestament: "Old Testament",
+      newTestament: "New Testament",
+      emptyFilter: (tipo, testamento) => `There are no ${tipo === 'devocional' ? 'devotionals' : 'prayers'} tagged with this tag in the ${testamento === "AT" ? "Old" : "New"} Testament.`,
+      toggleLabel: "Português"
+    }
+  };
+
+  const text = t[idioma];
 
   useEffect(() => {
     if (!tag) return;
@@ -119,8 +157,38 @@ export default function TemasDaVida() {
         minHeight: "100vh",
         backgroundColor: "#010b0a",
         paddingBottom: "4rem",
+        position: "relative" // Necessário para o botão fixed/absolute funcionar bem no contexto
       }}
     >
+      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
+      <button
+        onClick={toggleLanguage}
+        style={{
+          position: 'fixed',
+          top: '20px',
+          right: '20px',
+          zIndex: 9999,
+          background: 'rgba(255, 255, 255, 0.1)',
+          backdropFilter: 'blur(10px)',
+          border: '1px solid rgba(255, 255, 255, 0.2)',
+          borderRadius: '50px',
+          padding: '8px 16px',
+          color: '#D4AF37',
+          cursor: 'pointer',
+          display: 'flex',
+          alignItems: 'center',
+          gap: '8px',
+          fontFamily: "'Playfair Display', serif",
+          fontWeight: 'bold',
+          boxShadow: '0 4px 12px rgba(0,0,0,0.3)',
+          transition: 'all 0.3s ease'
+        }}
+        title="Switch Language"
+      >
+        <span style={{ fontSize: '1.2rem' }}>{idioma === 'pt' ? '🇺🇸' : '🇧🇷'}</span>
+        <span>{text.toggleLabel}</span>
+      </button>
+
       {/* CARROSSEL */}
       <CarrosselTags tags={TAGS} onSelectTag={handleSelectTag} />
 
@@ -138,7 +206,7 @@ export default function TemasDaVida() {
             fontFamily: "'Playfair Display', serif",
           }}
         >
-          Selecione uma tag acima para começar
+          {text.selectTag}
         </div>
       )}
 
@@ -158,9 +226,11 @@ export default function TemasDaVida() {
               color: "#D4AF37",
               textAlign: "center",
               marginBottom: "1rem",
+              textTransform: 'capitalize'
             }}
           >
-            {tag.charAt(0).toUpperCase() + tag.slice(1)}
+            {/* Tag name translation is harder via logic, keeping as is or capitalizing */}
+            {tag.charAt(0).toUpperCase() + tag.slice(1).replace(/-/g, ' ')}
           </h1>
           <p
             style={{
@@ -170,7 +240,7 @@ export default function TemasDaVida() {
               marginBottom: "3rem",
             }}
           >
-            Conteúdos bíblicos sobre este tema
+            {text.contentTitle}
           </p>
 
           {/* NÍVEL 1: DEVOCIONAL | ORAÇÃO */}
@@ -199,7 +269,7 @@ export default function TemasDaVida() {
                 transition: "all 0.3s ease",
               }}
             >
-              Devocional
+              {text.devotional}
             </button>
 
             <button
@@ -219,7 +289,7 @@ export default function TemasDaVida() {
                 transition: "all 0.3s ease",
               }}
             >
-              Oração
+              {text.prayer}
             </button>
           </div>
 
@@ -232,7 +302,7 @@ export default function TemasDaVida() {
                 padding: "3rem",
               }}
             >
-              Carregando conteúdos...
+              {text.loading}
             </div>
           )}
 
@@ -246,7 +316,7 @@ export default function TemasDaVida() {
                 fontSize: "1.1rem",
               }}
             >
-              Ainda não há {tipoSelecionado}s marcados com esta tag.
+              {text.emptyType(tipoSelecionado)}
             </div>
           )}
 
@@ -279,7 +349,7 @@ export default function TemasDaVida() {
                     transition: "all 0.3s ease",
                   }}
                 >
-                  Todos
+                  {text.all}
                 </button>
 
                 <button
@@ -298,7 +368,7 @@ export default function TemasDaVida() {
                     transition: "all 0.3s ease",
                   }}
                 >
-                  Antigo Testamento
+                  {text.oldTestament}
                 </button>
 
                 <button
@@ -317,7 +387,7 @@ export default function TemasDaVida() {
                     transition: "all 0.3s ease",
                   }}
                 >
-                  Novo Testamento
+                  {text.newTestament}
                 </button>
               </div>
 
@@ -331,8 +401,7 @@ export default function TemasDaVida() {
                     fontSize: "1rem",
                   }}
                 >
-                  Ainda não há {tipoSelecionado}s marcados com esta tag no{" "}
-                  {testamentoSelecionado === "AT" ? "Antigo" : "Novo"} Testamento.
+                  {text.emptyFilter(tipoSelecionado, testamentoSelecionado)}
                 </div>
               )}
 

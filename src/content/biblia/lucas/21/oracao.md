@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Lucas 21  Ó Fogo do Céu, Consome-nos!  Senhor, Deus dos Exércitos, nós, teus filhos, nos prostramos diante de Ti, não como espectadores de um tempo que se esvai, mas como..."
-tags: ["amor", "medo", "insonia"]
+tags: ["amor", "medo"]
 ---
 
 # ORAÇÃO

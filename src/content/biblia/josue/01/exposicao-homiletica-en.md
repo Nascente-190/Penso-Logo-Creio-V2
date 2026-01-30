@@ -1,0 +1,54 @@
+---
+slug: "josue-1-pregacao-tecnica"
+titulo: "The Call to the Threshold: Faith, Law, and the Promised Land"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "josue"
+capitulo: "1"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Josué 1   O Chamado ao Limiar: Fé, Lei e a Terra da Promessa   Texto-base: Josué 1:1-18  Eixo Teológico: A posse da herança divina exige uma fé corajosa, fund..."
+tags: ["luto", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# Joshua 1
+
+## ***The Call to the Threshold: Faith, Law, and the Promised Land***
+
+## Text: Joshua 1:1-18
+## Theological Axis: Possessing the divine inheritance requires a courageous faith, grounded in the Word and the immutable presence of God.
+
+## Introduction
+
+There is a decisive moment in the life of every pilgrim, an invisible line drawn in the sand of time that separates promise from possession, the desert from the city, the lament for loss from the song of conquest. This moment is the threshold. Moses, the friend of God, the one with whom the Lord spoke face to face, had rested from his labors. His body lay in a valley in the land of Moab, in an unknown grave, but his mission remained unfinished in human eyes. On the other side of the Jordan, shrouded in the mists of distance and expectation, was Canaan—the land flowing with milk and honey, the tangible symbol of the Abrahamic covenant, the promised rest after centuries of slavery and decades of wandering. It is in this setting of monumental transition, between mourning for a great leader and trembling before a great challenge, that the voice of God resounds, not from the smoking summit of Sinai, but directly to the soul of a man: Joshua, son of Nun. The narrative that unfolds is not merely the chronicle of a leadership succession or a manual of military strategy. It is, rather, an X-ray of the believer's soul at the moment God places him before his giants and his impregnable walls. **John Calvin**, in his *Commentaries on the Book of Joshua* (1583), observes with precision that this chapter serves less to exalt Joshua and more to reveal the character of God as the true *Dux et Imperator*—the Leader and Commander—of His people, transferring trust from the dead servant to the living Lord.
+
+## Proposition
+
+Before the threshold of promise, the sacred text teaches us that the courage to possess God's inheritance springs from three divine and inseparable sources: from the **Promised Presence** that dispels fear, from the **Meditated Word** that guides steps, and from **Obedient Faith** that mobilizes the community.
+
+## I. The Courage of Presence: "As I was with Moses, so I will be with you"
+
+The first divine command to Joshua is a negative imperative: "Have I not commanded you?". God's rhetorical question carries within it the weight of sovereignty. The mission does not emanate from Joshua's ambition, nor from the void left by Moses, but from the express order of the Lord of Hosts. Fear, therefore, is not merely an inconvenient emotion; it is a distrust in the divine origin of the call. And it is precisely against this fear that God erects the first pillar of courage: the promise of His continuous and immutable presence. "I will not leave you nor forsake you." The language is a deliberate echo of the patriarchal covenants, a golden thread linking Joshua's experience to that of Isaac and Jacob. **Martyn Lloyd‑Jones**, in *Spiritual Depression: Its Causes and Cure* (1965), argues that spiritual depression often arises from a sense of abandonment, the idea that God has withdrawn. The antidote, he proclaims, is precisely to cling to the categorical promises of His presence, as Joshua did.
+
+But note the specificity of the promise: "As I was with Moses, so I will be with you." It is not a generic presence, but a historical and demonstrable presence. Joshua had witnessed what that presence had accomplished: the parted sea, the daily manna, the water from the rock, the glory in the tabernacle. **Brevard S. Childs**, in his *Introduction to the Old Testament as Scripture* (1979), sees in this formula a theological key for prophetic succession. The presence of God is not a personal, non-transferable charisma of Moses; it is an attribute of God Himself, which He grants to whom He calls. Courage, therefore, is not an inflated self-confidence, but a derived confidence. It is the courage of the vessel that knows it carries an infinitely greater treasure. The geography of the promise is then outlined—"from the wilderness and this Lebanon as far as the great river, the river Euphrates"—but its foundation is not topographical, it is relational. The land is given, but the gift presupposes a Giver who walks with the receiver. Without this consciousness of the Shekinah, of the accompanying glory, every attempt at possession degenerates into mere tribal expansionism or a human enterprise doomed to discouragement. The presence of God transforms a military campaign into a sacramental march.
+
+## II. The Courage of the Word: "This Book of the Law shall not depart from your mouth"
+
+If the first pillar is the promised presence, the second is the instrument given to navigate in that presence: the Law. The imperative here is one of radical and continuous intimacy with the written Word. "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night." God does not give Joshua a new set of tablets, but points him to the corpus already revealed to Moses. **Herman Bavinck**, in his *Reformed Dogmatics* (1906), emphasizes that God's special revelation is progressive, but organic; the new is always rooted in the old, and the leader's authority derives from his submission to the already established Word. The meditation described here (*hagah* in Hebrew) is not a distracted reading or an occasional consultation. It implies a constant murmuring, a rumination, an internalization so profound that the Word becomes the very substance of thought and the criterion of speech—"shall not depart from your mouth."
+
+The purpose of this immersion is twofold: practical guidance ("that you may observe to do according to all that is written in it") and spiritual prosperity ("then you will make your way prosperous, and then you will have good success"). **John Piper**, in *Future Grace* (1995), would warn against a mercantilist reading of this "success." It is not about a prosperity gospel, but the promise that obedience to the Word aligns man with the ultimate reality of God's government, bringing the "prosperity" of communion and the fulfillment of the divine purpose. The Law functions as the compass and map for the unknown land. Without it, Joshua could be courageous but would be lost; he could be strong but would miss the mark. The courage born of the Word is an intelligent courage, an informed boldness. It answers the tacit question in the heart of every leader at the threshold: "How?". God's answer is: "As it is written." **Geerhardus Vos**, the father of Reformed biblical theology, in *Biblical Theology* (1948), demonstrates how Joshua 1 operates the transition from direct Mosaic mediation to a leadership grounded in the written Torah, establishing a paradigm for all subsequent pious life: the presence of God is experienced through faithfulness to His revealed Word.
+
+## III. The Courage of Obedient Faith: "Prepare provisions for yourselves"
+
+The third movement of this divine concerto is the mobilization of the community of faith. Courage, although personally instilled in Joshua by God, is not meant to remain a solitary virtue. It must echo through the camp and galvanize the people. Joshua transmits the orders to the officers of the people, and the response of the tribes of Reuben, Gad, and the half-tribe of Manasseh is a model of obedient and communal faith. They declare: "All that you command us we will do, and wherever you send us we will go... Only be strong and of good courage!" There is a beautiful reciprocity here. The leader's courage inspires the people's obedience, and the people's loyalty reinforces the leader's courage. **Timothy Keller**, in *Every Good Endeavor* (2012), would explore how collaboration in a transcendent mission unites a diverse group, transforming arduous tasks into acts of collective worship.
+
+The final order is one of holy urgency: "Prepare provisions for yourselves." The faith that meditates must, inevitably, march. The promise that is believed demands a step that is taken. The land will not be conquered by passive meditation, but by active and risky obedience. **Augustus H. Strong**, in his *Systematic Theology* (1907), defined biblical faith as "the trust which reposes upon a person," and this trust, when genuine, always manifests itself in corresponding action. The crossing of the Jordan, yet to come, would be the baptism of this faith in action. The courage of obedient faith recognizes that the obstacles—the overflowing Jordan, the fortified cities, the giants of Anak—are real, but considers them in light of a greater reality: the faithfulness of the God who promised. This section of the chapter reminds us that the covenant of grace is never individualistic in its final expression. The inheritance is possessed by a people who, united under the Word and propelled by God's presence, advance with a courage that is, ultimately, an act of corporate worship.
+
+## Conclusion
+
+Thus, beloved, we find ourselves, each in our own way, before our own Jordan. It may be the threshold of a crisis, a calling, a grief that demands a restart, or simply the common challenge of living faithfully in a hostile world. The temptation is the same as Joshua's: fear, paralysis, a fixed gaze on the giant who is gone or the river that seems impassable. But the voice echoing through the centuries is the same: "Be strong and of good courage!" And this courage is not self-hypnosis. It is built upon the rock of God's Presence—"I am with you." It is shaped by the tool of God's Word—"Meditate on it day and night." And it is expressed in the march of Obedient Faith—"Prepare provisions for yourselves." **Charles Spurgeon**, in his sermon "The King's Highway Opened and Guarded" (1872), would thunder: "Brother, your weakness is no obstacle, for the strength of God is made perfect in weakness. Your Jordan will open not by the strength of your arm, but by the authority of the ark of the covenant—Christ, your Lord—going before you." The land of promise, whatever it may be in its application for your life today, awaits. Do not stand still on the bank of perhaps. Arise. Adjust the sandals of the preparation of the gospel. Fill your heart with the promises. And cross over, in the certainty that He who began a good work in you, and who was faithful to Joshua, is faithful to complete it.
+
+## **Amen.**

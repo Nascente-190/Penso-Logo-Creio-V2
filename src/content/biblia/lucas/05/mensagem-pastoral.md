@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 5  A Rede Rasgada e o Coração Remendado   Introdução  Há, no silêncio da madrugada, uma espécie de desespero que só os pescadores conhecem. É o desespero..."
-tags: ["esperanca", "fe", "doenca-morte"]
+tags: ["esperanca", "fe"]
 ---
 
 # MENSAGEM PASTORAL

@@ -1,0 +1,37 @@
+---
+slug: "mateus-13-mensagem-pastoral"
+titulo: "The Mystery of the Kingdom Among Us"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "mateus"
+capitulo: "13"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Mateus 13   O Mistério do Reino Entre Nós   Introdução  Há uma inquietação que nasce no coração do crente mais sincero, uma pergunta que ecoa em silêncio nos co..."
+tags: ["amor", "ansiedade"]
+---
+
+# PASTORAL MESSAGE
+# Matthew 13
+
+## ***The Mystery of the Kingdom Among Us***
+
+## Introduction
+
+There is a restlessness born in the heart of the most sincere believer, a question that echoes silently in the corridors of the soul during hours of watchfulness: where, after all, is the Kingdom of God? We look at the world with its horrors and contradictions, at the church with its weaknesses and divisions, at our own breast with its conflicts and relapses, and we are tempted to ask, with a sigh of discouragement, if the good seed was truly sown. We live in the age of spectacle, of immediate results, of metrics that quantify everything, and the divine method seems deliberately obscure, frustratingly slow, scandalously humble. It is to this modern anguish, which does not differ in essence from the disciples' perplexity in the boat, that the thirteenth chapter of Matthew addresses its pastoral and perennial word. Here, the Master of masters, sitting in the bow of a simple boat, before a crowd stretching along the shore, does not offer a political manifesto or a five-point strategic plan. He opens His lips and tells stories. Stories of a sower, of weeds, of a mustard seed, of leaven. And in these apparently simple narratives, in these parables of the kingdom, lies not only a theology but a balm for the weary spirit, a correction of perspective for vision blurred by immediacy.
+
+## Development
+
+The starting point, and the beating heart of the entire parabolic discourse, is the recognition that the Kingdom of Heaven operates under the economy of *mystery*. Not an esoteric mystery for initiates, but an open secret, a divine reality that reveals itself to humble faith and hides from self-sufficient presumption. **J. C. Ryle**, in his *Expository Thoughts on the Gospels* (1856), with his characteristic pastoral clarity, insists that the parables were both lamps for those who wanted to see and veils for those who chose to remain blind. They separated curious listeners from genuine disciples. The farmer in the first parable scatters his seed with a generosity that seems, to the calculating eyes of the world, a waste. It falls by the wayside, on rocky soil, among thorns. Most of the effort seems doomed to failure. And here lies the first pastoral consolation for those who labor in the ministry of the Word, for those who pray for a wayward child, for those who sow kindness in arid ground: the ultimate success of the Kingdom is not determined by the apparent efficiency at the moment of sowing, but by the intrinsic nature of the *seed*, which is "the word of the kingdom" (Matthew 13:19). Our vocation is to be faithful in scattering; the responsibility for growth is God's, and the criterion for judgment is eschatological, not accounting-based.
+
+This principle finds its most poignant and pastoral expression in the parable of the weeds. It is here that the believer's anxiety finds its clearest mirror. The enemy acts at night, with stealthy malice, and the result is a field where wheat and weeds grow intertwined, their roots so mingled that any attempt at immediate uprooting would cause more harm than good. How often, beloved brother, have you looked at the community of faith, or even at the confusion within your own heart, and cried out for immediate purifying judgment? Impatience for purity can often be a disguised form of unbelief in God's sovereignty and patience. **John Calvin**, in his *Commentary on a Harmony of the Evangelists* (1555), observes with acuity that Christ, in this parable, "rebukes the rash haste" of those who, "moved by an imprudent zeal, cannot bear to live together with the wicked." The order of the field's owner is a patience that borders on scandal: "Let both grow together until the harvest" (Matthew 13:30). This is not a tolerance for evil, but a monumental trust in the final judgment, which belongs exclusively to the Son of Man and His angels. The pastoral message is liberating: you are not responsible for eradicating every weed from the field. Your task is to grow as solid, healthy wheat in the midst of confusion, trusting that He who knows the heart of every man will, in due time, make the perfect and definitive separation.
+
+And if the method of the Kingdom is mysterious and patient, its final destiny is one of disproportionate and certain glory. The small parables of the mustard seed and the leaven speak to our feeling of insignificance. The Kingdom begins as the smallest of seeds, as a handful of leaven hidden in three measures of flour. It seems irrelevant, contemptible, incapable of making a difference. **Martyn Lloyd-Jones**, in *Studies in the Sermon on the Mount* (1959), reflecting on this dynamic, reminds us that this is the constant pattern of God's work in history: it begins small, obscure, unpretentious. A manger in Bethlehem, twelve simple men, a handful of witnesses. The temptation is to despise small beginnings, obscure labors, silent prayers, private conversations, faithfulness in the daily routine without applause. But the promise contained in the image of the large tree that shelters the birds of the air and the fully leavened dough is a promise of inevitable transformation. The leaven works silently, from within, until the whole batch is affected. Not by might nor by power, but by the Spirit. The message for the discouraged heart is this: do not measure the effectiveness of the Kingdom by present visibility. The seed is under the soil, the leaven is in the dough. The work is secret, but it is real and powerful.
+
+## Conclusion
+
+Therefore, beloved church, what the Lord teaches us, from the boat of His word, is a new way of seeing history, the church, and our own journey. He invites us to exchange anxiety for trust, impatience for perseverance, discouragement for sure hope. His Word, sown in our hearts, is a living and incorruptible seed. The weeds around us and within us are not a sign of the Gospel's failure, but a reminder of the reality of spiritual warfare and God's eschatological patience. And the small beginnings, the seemingly insignificant gestures of faith and love, are the means chosen by the sovereign of the universe to build a kingdom that will fill the earth as the waters cover the sea.
+
+Our vocation, in this interval between sowing and harvest, is not that of impatient judges, but of faithful servants. Faithful in receiving the Word with a good and honest heart. Faithful in growing despite the stones and thorns. Faithful in shining as the righteous in the kingdom of their Father, like stars in the firmament, even when surrounded by a perverse and corrupt generation. The harvest will come. The separation will be made. The tree will cover the earth. The dough will be fully leavened. Until then, ears that hear, eyes that see, hearts that understand the mystery of the Kingdom are the most blessed of treasures. Let us rest, therefore, in the wisdom of the Sower and the faithfulness of the Owner of the harvest. The end of the story is already written, and it is glorious.

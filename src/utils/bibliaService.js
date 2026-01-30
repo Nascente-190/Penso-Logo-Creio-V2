@@ -5,7 +5,7 @@ export const bibliaService = {
   // Busca o arquivo JSON na pasta pública
   async carregar() {
     try {
-      const response = await fetch('/data/biblia-nvi.json');
+      const response = await fetch('/data/biblia-safe.json');
       if (!response.ok) throw new Error('Falha ao acessar biblia-nvi.json');
       return await response.json();
     } catch (error) {

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 24   O Fogo no Caminho e a Refeição no Fim da Jornada   Introdução  Há uma espécie de cansaço que não se alivia com o sono, uma fadiga da alma que se inst..."
-tags: ["sonho", "depressao"]
+tags: ["sonho"]
 ---
 
 # MENSAGEM PASTORAL

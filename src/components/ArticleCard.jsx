@@ -2,17 +2,52 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import DOMPurify from "dompurify";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 export const ArticleCard = ({ post, delay = 0.1 }) => {
+  const { language: idioma } = useLanguage();
+
   if (!post || typeof post !== "object") return null;
 
-  const titulo = post.titulo || "(sem título)";
-  const categoria = post.categoria || "";
+  // Lógica de Tradução de Conteúdo
+  let titulo = post.titulo || "(sem título)";
+  let categoria = post.categoria || "";
+  let conteudoHtml = post.conteudoHtml || post.html || "";
+
+  if (idioma === 'en') {
+    if (post.titulo_en) titulo = post.titulo_en;
+    if (post.categoria_en) categoria = post.categoria_en;
+    if (post.conteudo_en) conteudoHtml = post.conteudo_en; // Suporte a resumo traduzido se existir
+
+    // Tradução básica de categoria se não houver campo específico
+    // Tradução básica de categoria se não houver campo específico
+    // Tradução básica de categoria se não houver campo específico
+    const catMap = {
+      'devocional': 'Devotional',
+      'oração': 'Prayer',
+      'oracao': 'Prayer',
+      'estudo': 'Study',
+      'mensagem': 'Message',
+      'mensagem pastoral': 'Pastoral Message',
+      'mensagem-pastoral': 'Pastoral Message',  // Hífen comum
+      'pregacao tecnica': 'Technical Preaching',
+      'pregação técnica': 'Technical Preaching',
+      'estudo tematico': 'Thematic Study',
+      'estudo temático': 'Thematic Study'
+    };
+    const lowerCat = categoria.toLowerCase().trim().replace(/-/g, ' '); // Normaliza hífens para espaços
+    if (!post.categoria_en && catMap[lowerCat]) categoria = catMap[lowerCat];
+  }
+
   const slug = post.slug || "";
   const data = post.data || "";
-  const readTime = post.readTime || "";
+  let readTime = post.readTime || "";
+
+  // Traduzir "min de leitura" - Robustez para variações de case
+  if (idioma === 'en' && typeof readTime === 'string') {
+    readTime = readTime.replace(/min de leitura/i, 'min read');
+  }
   const imagem = post.imagem || post.imageUrl || null;
-  const conteudoHtml = post.conteudoHtml || post.html || "";
 
   /**
    * 🛡️ FATO: Processamento de Excerpt Rico
@@ -162,7 +197,7 @@ export const ArticleCard = ({ post, delay = 0.1 }) => {
               className="article-button"
               style={{ textDecoration: "none" }}
             >
-              Ler Mais
+              {idioma === 'pt' ? 'Ler Mais' : 'Read More'}
             </Link>
             <span style={{ fontSize: "0.8rem", color: "#D4AF37", fontWeight: "600" }}>{readTime}</span>
           </div>

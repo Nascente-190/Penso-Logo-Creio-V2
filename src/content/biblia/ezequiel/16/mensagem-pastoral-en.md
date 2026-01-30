@@ -1,0 +1,39 @@
+---
+slug: "ezequiel-16-mensagem-pastoral"
+titulo: "The Forgotten Wife and the Unshakable Love"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "ezequiel"
+capitulo: "16"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Ezequiel 16   A Esposa Esquecida e o Amor Inabalável   Introdução  Há, em certos baús de família, cartas que não se queimam. São cartas antigas, de caligrafia j..."
+tags: ["amor", "futuro"]
+---
+
+# PASTORAL MESSAGE
+# Ezekiel 16
+
+## ***The Forgotten Wife and the Unshakable Love***
+
+## Introduction
+
+In certain family chests, there are letters that are not burned. They are old letters, with faded handwriting, that tell a story of love that preceded all others. They speak of an encounter, a rescue, a solemn commitment. And then, they speak of a silence, a distancing, a betrayal that seems to tear the very paper. Keeping them hurts. Throwing them away is impossible, for they are the living proof of a promise. Dear brother, beloved sister, the Word we have before us today is one such letter. It is a divine letter, written with the ink of pain and prophetic love, addressed to a wife who forgot her own story. Ezekiel, the exiled priest, is compelled by God to open this sacred file and to read aloud, with a trembling voice, the most intimate and most devastating chapter of the covenant. He does not present us with a systematic theology of sin; he stages a marital drama, where Yahweh is the betrayed husband and Jerusalem, the unfaithful wife. Prepare your heart. This will not be a moral lesson, but a mirror. And at the bottom of this mirror, we will not first see an ancient city, but ourselves.
+
+## Development
+
+The prophet begins with the origin, with the humiliation of the roots. Jerusalem is not presented as the princess of nations, but as a child abandoned to its own fate, with its umbilical cord still uncut, cast into an open field, in its own blood. No eye of pity turned to her. It was the day of her birth, and it was the day of her abandonment. **John Calvin**, in his *Commentaries on the Prophet Ezekiel* (1565), with the surgical precision that characterizes him, observes that this beginning aims to "tear out all pride" from the people, reminding them that their existence and dignity are pure gifts, not innate merits. The city, like the human soul, had no beauty, no value, no future apart from gracious intervention. And then, the Lord passes by. The Hebrew verb here is powerful: He *passed by* her. It was not blind fate, but a deliberate gaze. He saw that little creature writhing in its blood and spoke the word that founds the entire history of redemption: "Live!". This is the genesis not of a nation, but of a relationship. He washes her, clothes her, adorns her, nourishes her. The abandoned girl grows and becomes exceedingly beautiful, and the fame of her beauty, which was a reflection of the glory of her Benefactor, spreads among the nations. The pinnacle of this unilateral act of grace is the marital covenant: "I made a covenant with you, declares the Lord GOD, and you became mine." Everything she has, everything she is, is the fruit of this first, unsolicited, undeserved love.
+
+The tragedy, narrated with a rawness that cuts to the soul, lies not in weakness, but in the perversion of memory. Jerusalem, now splendid with the Husband's gifts, forgets the source of her beauty. **Timothy Keller**, in *The Prodigal Prophet* (2018), touches the nerve of this passage by noting that the deepest sin is not naked rebellion, but the use of God's gifts—whether beauty, wealth, intelligence—to seek love and validation from other lovers. She trusts in her own beauty and prostitutes herself. Every jewel received—the gold, the silver, the fine garments—is transformed into an idol, an instrument of spiritual adultery. The text is relentless in its descent: she not only gives herself, but pays her lovers, inverting the logic of care. Yahweh's gratuitous love is exchanged for a mercenary transaction with the nations and their gods. The wife becomes worse than a common prostitute, for she at least receives payment; Jerusalem pays to be loved, desperate in her spiritual amnesia. The wealth of grace is squandered in the pursuit of a love that had been hers from the beginning.
+
+The language that follows is among the strongest in all of Scripture. The announced judgment is not that of an angry tyrant, but of a husband whose wound is so deep it can only be expressed in the language of public shame. He will deliver her into the hands of those she chose as lovers, and they will strip her, leave her naked, stone her, and cut her to pieces with their swords. It is the poetic justice of the broken covenant. The horror of the scene lies not in the violence, but in the revelation: she will be reduced again to her original condition, naked and abandoned in the field. The cycle seems to close in despair. Yet, even here, at the height of the denunciation, a thread of theological hope shines. The purpose of judgment is not extermination, but recognition. "That you may know that I am the LORD." The fire of divine jealousy (v. 42) is not the opposite of love, but its most intense expression. An indifferent god feels no jealousy. An idol does not care. The true God, because He loves with covenant love, burns with zeal for the wife who destroys herself.
+
+And then, almost like a sigh after the cry, comes the memory of eternal love. "I will remember my covenant with you... and I will establish an everlasting covenant with you" (vv. 60, 62). This is the stroke of grace at the heart of the narrative. **J. I. Packer**, in *Knowing God* (1973), reminds us that God's faithfulness to His covenant is the ultimate foundation of the believer's hope, especially when one recognizes one's own unfaithfulness. Judgment is not the final word. The final word is "I will remember." God binds Himself. The covenant that Jerusalem broke, Yahweh will keep, not because of her, but because of His Name. The wife will be restored, not to rekindle her own glory, but so that she "may be ashamed" and "never open your mouth again" because of your shame, when He forgives you for all that you have done. The final silence is not one of condemnation, but of humble awe before a love that endures betrayal and yet persists, that remembers the covenant when the other party can only remember the sin.
+
+## Conclusion
+
+Brother, sister, this message is not an archaeological report. It is a spiritual diagnosis that reaches us intimately. How often, bathed in grace, adorned with the gifts of the Spirit, do we confuse the beauty received with our own merit? How often, forgetful of the blood that washed us from condemnation, do we use our freedom, our talents, our very lives to run after lovers that flatter us—success, approval, power, pleasure—and pay with the currency of the soul for an affection that was already given to us freely? The story of Jerusalem is our story of amnesia. Spiritual adultery does not begin with a declared repudiation of God, but with a subtle forgetting that everything we have and are comes from Him, and is for Him. The pastoral message of Ezekiel 16 is an urgent call to memory. Return to the chest. Reread the love letter. Remember the field, the blood, the voice that said "Live!". Remember that you were found, washed, clothed, and betrothed. The judgment that the prophetic word announces is the severe medicine to cure our self-induced blindness. And the promise that echoes at the end—the everlasting covenant, remembered—is the only safe harbor for a heart that, upon seeing itself in this mirror, can only fall silent in shame and, miraculously, in hope. For our Husband is faithful, even when we are not. He remembers, even when we forget. And His holy jealousy is the most terrible and most beautiful proof that His love is unshakable.
+
+## **Amen.**

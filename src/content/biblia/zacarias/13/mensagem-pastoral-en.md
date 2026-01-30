@@ -1,0 +1,34 @@
+---
+slug: "zacarias-13-mensagem-pastoral"
+titulo: "The Open Fountain for Impurity"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "zacarias"
+capitulo: "13"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Zacarias 13  A Fonte Aberta para a Impureza   Introdução  Há uma imagem que persegue a alma moderna, uma sombra que se projeta sobre os dias mais claros: a manc..."
+tags: ["amor", "futuro", "medo"]
+---
+
+# PASTORAL MESSAGE
+# Zechariah 13
+## ***The Open Fountain for Impurity***
+
+## Introduction
+
+There is an image that haunts the modern soul, a shadow cast over the brightest days: the indelible stain. I recall a man who, after years of honest work, saw his name cast into the public furnace of social media due to a misunderstanding, a baseless accusation. Subsequent retractions, documents proving his innocence, did not matter. The stain, once imprinted on the digital fabric of reputation, seemed permanent. He confessed to me, his voice choked with a weariness that went beyond the physical: "Pastor, it's as if I carry an ink that won't come out, no matter how many times I try to wash. I am no longer who I was; I am that mistake." This despair in the face of acquired impurity, of guilt that clings to identity, is not a new phenomenon. It is humanity's oldest groan, echoing from the Garden, when our first parents, perceiving their nakedness, tried in vain to sew fig leaves to cover not their bodies, but their strayed conscience. It is to this profound anguish, to this thirst for a purity our own hands cannot manufacture, that the thirteenth chapter of Zechariah directs its prophetic gaze, not through the lens of moralism, but with the promise of a Fountain.
+
+## Development
+
+The prophet, in vision, transports us to a future day, radically transformed. The first divine action announced is an internal, divine purge, within God's own house. "On that day there shall be a fountain opened for the house of David and the inhabitants of Jerusalem, to cleanse them from sin and uncleanness." The language is visceral, hydraulic. It does not speak of a static receptacle, a basin for superficial washing. It speaks of a **fountain**, something that gushes from the earth, that flows continuously, possessing within itself the dynamic of life and renewal. **John Calvin**, in his *Commentaries on the Twelve Minor Prophets* (1559), observes with surgical precision that this image transcends all ceremonial ordinances of the Old Covenant. The water for Levitical purification was scarce, required repeatedly, and dealt only with external, ritual impurities. Here, the Fountain is *opened* – a definitive act of grace – and its target is *sin* and *uncleanness* themselves, the root and fruit of our fallen condition. The purification offered is not cosmetic; it is ontological. It reaches what we *are*, not merely what we have done.
+
+And this purifying action generates a startling cultural and religious consequence: the extinction of idolatry. The idols will not merely be removed, but *cut off from the land*, and their false prophets, figures who once deceived the people, will be brought to a shameful silence, even by their own parents. Verse six presents a scene of pathetic confession: if anyone still prophesies falsely, his parents, those who should love him most, will pierce him. And when questioned about the wounds on his body – marks likely from pagan cultic self-mutilation – he will say: "I was wounded in the house of my friends." There is a deep prophetic irony here. **Alec Motyer**, in *The Message of Zechariah* (2012), sees in this phrase a dark and inverted echo of the Suffering Servant of Isaiah 53, who was pierced for *our* transgressions. The false prophet, wounded as punishment for his deceit, tries to mask his guilt with a banal domestic excuse. The text exposes the end of deceit: when the Fountain of true purification gushes forth, the cheap and lying substitutes not only lose their power but become evident in their shame.
+
+The climax of the passage, however, lies in the final verses, which abruptly shift focus to a pastoral figure: "Awake, O sword, against my shepherd, against the man who stands next to me!" declares the LORD of hosts. "Strike the shepherd, and the sheep will be scattered." The language is one of divine shock, a solemn command for an act of judicial violence. Who is this Shepherd? The immediate context of Zechariah and the book's network of messianic references point to a unique figure. This is not just any leader, but *the man who stands next to me*, a term denoting intimacy, equality, a relationship of deep covenant within the Godhead itself. The blow that strikes him is the blow of God Himself against Himself, in the person of the Son. **Herman Bavinck**, in *Reformed Dogmatics* (1906), articulates with solemnity: "The cross was not a historical accident, but the fulfillment of an eternal decree of the Trinitarian counsel of peace. The sword that awakens is divine justice, and the Shepherd who is struck is the beloved Son, delivered up for us." The scattering of the sheep that follows is a vivid image of the chaos, desolation, and fear caused by the death of the true Shepherd. But it is precisely at this point that the prophecy reveals its heart. The wounding of the Shepherd is not the end of the story; it is the means by which the Fountain is opened. The purification promised at the chapter's beginning has a price: the blood of the Companion, the faithful Shepherd.
+
+## Conclusion
+
+Brother, sister, who carries the shadow of a stain you cannot remove, who feels the weight of ancient or recent impurities, listen to the sound of this Fountain. Your life does not need to be defined by the wounds you inflicted or that were inflicted upon you, by the mistakes that have clung to your name or your soul. The gospel contained in this obscure prophecy is that God has provided, at infinite cost to Himself, a means of purification that does not dry up, does not run out, does not lose its efficacy. The Fountain was opened on the cross, when the sword awoke against the Shepherd. The water that gushes from it is the very blood of Christ, the divine Companion wounded in our place. You no longer need to invent excuses like the false prophet, nor try to wash yourself with the shallow waters of self-help, religious performance, or forced forgetfulness. Come to this Fountain. The promise is that, in it, sin and impurity are dealt with once and for all. The stained identity is washed, and you are restored to the status of a sheep, no longer scattered, but gathered by the Shepherd who, being wounded, conquered death to give us life, and life abundantly. This is the paternal tone of your Heavenly Father: the justice that demanded the wounding, and the grace that offers the purification, emanate from the same loving heart. Rest in that.

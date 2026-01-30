@@ -1,0 +1,37 @@
+---
+slug: "galatas-3-devocional"
+titulo: "The Heir and the Guardian"
+tipo: "devocional"
+origem: "biblia"
+livro: "galatas"
+capitulo: "3"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "DEVOCIONAL  Gálatas 3  O Herdeiro e o Guardião   Introdução Era uma manhã de inverno cinzenta quando o velho tabelião me entregou o envelope amarelado. Dentro dele, o testamento d..."
+tags: ["amor", "ansiedade", "futuro"]
+---
+
+# DEVOCIONAL
+# Galatians 3
+## ***The Heir and the Guardian***
+
+### Introduction
+It was a gray winter morning when the old notary handed me the yellowed envelope. Inside was my grandfather's will, a man I had barely known. The words were dry, legal, impersonal. They listed assets, lands, a sum of money that left me stunned. But what struck me most was a final clause, handwritten in a trembling script: "To my grandson, I bequeath not only these possessions but the right to use my name. He is, from this day forward, my heir. Not by merit, but by love." For years, I had lived as an orphan, feeling like a stranger to my own family history. Now, suddenly, a paper with a seal and signature declared me a son, an heir, an integral part of a lineage. The promise was written. The inheritance, secured. Yet, in the months that followed, an old and torturous habit took hold of me. Every morning before leaving, I would open the drawer, take out the will, and reread it. Not to rejoice, but to make sure it was real. I began to create rules: I could only use the money if I kept the house impeccable, as he liked; I would only be worthy of the name if I secured a prestigious job. Unknowingly, I transformed the gracious promise into a performance contract. The inheritance, which was a gift, became a wage I had to earn each day. The freedom of the son gave way to the anxiety of the servant.
+
+### Development
+It is at this crossroads of the soul, where received grace degenerates into anxiety over merit, that Paul's letter to the Galatians resonates with the force of thunder. The apostle addresses Christians who, like me with my will, had begun in the freedom of the Gospel but were step by step returning to the slavery of a religion of rules. They had heard the promise, received the Spirit by faith, but were now being convinced that they needed to complete God's work with the rites and observances of the Mosaic law. Paul, with a mixture of pastoral pain and holy fury, asks them: "Having begun by the Spirit, are you now being perfected by the flesh?" (Gal 3:3). The metaphor he uses next is devastatingly clear. The law, he argues, is not the will, but the *pedagogue*, the severe guardian who watched over the minor heir until the date set by the father.
+
+**John Stott**, in *The Message of Galatians* (1968), explains precisely: "The pedagogue in Greco-Roman society was not the teacher, but a trusted slave, often strict, whose function was to protect the child from dangers and lead them to school. His relationship with the heir was one of custody, not kinship; of discipline, not inheritance." The law fulfilled this glorious and necessary role: it showed us God's holy standard and, in doing so, cornered us, revealing our radical inability to fulfill it. It was the mirror that showed the dirt, not the water that washes. It led us, like watched children, to the school door where the true Master, Christ, awaited us. But once we have come to Christ by faith, the guardian is dismissed. To insist on remaining under his tutelage after receiving sonship is a tragic absurdity. It is like the adult heir who, possessing the keys to the mansion, prefers to keep sleeping in the servant's quarters, under a schedule of rules and permissions.
+
+Here lies the core of the Gospel that Paul defends tooth and nail: justification—being declared righteous before God—comes *by faith in Christ*, and not *by the works of the law*. He goes back to the very history of Abraham, showing that the blessing of righteousness was credited to him even before the institution of the Mosaic law, simply because "Abraham believed God, and it was credited to him as righteousness" (Gal 3:6, cf. Gen 15:6). The promise made to Abraham—that in him all nations would be blessed—was a covenant of grace, based on faith. The law, coming centuries later, does not annul or replace that promise. It fences it in, protects it, and ultimately points to its fulfillment in Christ. **Timothy Keller**, in *Galatians For You* (2013), highlights the beauty of this transition: "In Christ, the curse that the law pronounced on all who fail to keep it perfectly was absorbed. He became a curse for us (Gal 3:13). Why? So that the blessing promised to Abraham—justification by faith—might come to the Gentiles, and so that, by faith, we might receive the promised Spirit."
+
+And what is the practical, existential result of this truth? Paul is categorical: "You are all sons of God through faith in Christ Jesus" (Gal 3:26). Not watched servants, but sons. Not under the tutelage of an external regulation, but under the internal guidance of the Spirit. **J. I. Packer**, in *Knowing God* (1973), reflects on the magnitude of this adoption: "What is a Christian? He is one who God has brought into a relation of sonship to Himself. This is the great reality. Adoption is the highest privilege that the Gospel offers." The inheritance is not a future wage, but a present reality: the Holy Spirit Himself in our hearts, crying "Abba, Father" (Gal 4:6). The Christian life, therefore, is not an anguished effort to earn a place in the family, but a confident walk in the freedom of those who already have their name written in the irrevocable will of grace.
+
+### Conclusion
+I return to that drawer and the yellowed will. True freedom only came when, one day, exhausted from the anxiety of merit, I folded the document and stored it not in the drawer, but in the safe. I no longer needed to read it every day to reassure myself. Its truth did not depend on my performance, but on the word and character of the one who wrote it. The inheritance was mine. The name was mine. My task was not to prove I was worthy, but to live up to the name I already bore. So it is with the Gospel. To stop trying to add performance clauses to the will of grace. To cease living as a servant under the guardian, when one is a son in the palace. The promise is firm. The inheritance, in Christ, is guaranteed. To live by faith is to rest in this, and to let this truth revolutionize every step, from an act of kindness to facing failure. You are no longer under surveillance. You are under grace. You are an heir.
+
+### Prayer
+Father, I confess that so often I live as an orphan, under the shadow of the guardian who has already fulfilled his role. I reread the rules, count my merits, and stifle the freedom of Your Spirit. Forgive me. Today, I look again to the cross, where Christ became a curse so that I might become an heir. Help me to believe, simply and profoundly, that the righteousness that clothes me is not my own, but His. May the cry of the Spirit in my heart—"Abba, Father"—be louder than the whisper of condemnation. Teach me to live not as an anxious servant, but as a beloved son, walking in the freedom and glorious responsibility of bearing Your name. May my life be a response of gratitude, not an attempt at payment. In the name of Jesus, the Heir who shares with us the entire inheritance. Amen.
+## Amen

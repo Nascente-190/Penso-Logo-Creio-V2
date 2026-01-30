@@ -1,0 +1,41 @@
+---
+slug: "jeremias-35-mensagem-pastoral"
+titulo: "The Refused Cup: A Lesson in Faithfulness in Times of Apostasy"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "jeremias"
+capitulo: "35"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Jeremias 35   A Taça Recusada: Uma Lição de Fidelidade em Tempos de Apostasia   Introdução  Há, nas dobras da história, momentos em que a luz mais pura não bril..."
+tags: ["amor", "ansiedade"]
+---
+
+# PASTORAL MESSAGE
+# Jeremiah 35
+
+## ***The Refused Cup: A Lesson in Faithfulness in Times of Apostasy***
+
+## Introduction
+
+There are, in the folds of history, moments when the purest light does not shine in the great chandeliers of palaces or from the lecterns of the wise, but rather in the humble lamp of a simple house, where a silent and obstinate decision defies the deafening noise of an entire age. Jerusalem, in the days of the prophet Jeremiah, was a cauldron of political anxiety and spiritual decay. King Zedekiah, a puppet of the Babylonian power, reigned over a people whose heart had turned away, in a systematic and willful manner, from the ancient ways of the Lord. The temple still stood, sacrifices still smoldered, but the soul of the nation was in tatters, torn apart by idolatry and chronic disobedience. It is in this dark setting, where the prophetic word was like a voice crying in the wilderness of indifference, that the Eternal, in His sovereign pedagogy, leads the prophet to a likely modest neighborhood of the city, to the house of a man named Jaazaniah, leader of the Rechabites. What follows is not a complex theological discourse addressed to princes, but an object lesson, a living parable, where the faithfulness of a marginal group becomes the cruelest and clearest mirror of the infidelity of the covenant people.
+
+## Development
+
+The Lord commands Jeremiah to bring the Rechabites into the house of the Lord, into one of the chambers, and offer them wine in cups. The gesture is, in itself, a test and a prophetic enactment. The Rechabites, however, refuse with firm courtesy and impeccable reasoning. Their refusal is not based on a momentary whim, nor on a dietary preference, but on an ancestral commandment. **Jonadab the son of Rechab, our father**, they said, **commanded us, saying, ‘You shall drink no wine, neither you nor your sons forever. You shall build no house, sow no seed, plant no vineyard, nor have any; but all your days you shall dwell in tents, that you may live many days in the land where you sojourn’**. Here lies the core of the lesson. The obedience of the Rechabites was historical, communal, and radical. It was not a mere cultural tradition, but a received *ethos*, an identity forged in submission to the voice of the founding father. For generations, across reigns, wars, and social changes, they preserved this distinctive lifestyle, this family pact that kept them as pilgrims, detached from the sedentary securities of Canaan.
+
+**John Calvin**, in his *Commentaries on the Book of the Prophet Jeremiah* (Volume 4, 1563), observes with surgical precision the contrast God was establishing: “Behold here a remarkable demonstration; for the Lord does not bring forth the Rechabites for Jeremiah to praise them for their own sake, but so that, through their example, He might condemn the disobedience of the people. It is as if He said: ‘Behold these foreigners, who have shown such great reverence to their dead father; yet my children despise me, who am their eternal Father, and live forever.’” The faithfulness of the Rechabites to a human, finite, and temporal commandment was constant. The faithfulness of Judah to the divine, eternal, and living commandment was inconstant, fragile, subject to the winds of convenience. They honored the memory of Jonadab more than Judah honored the presence of Jehovah.
+
+The prophet then turns to the people of Judah with a question that echoes like a hammer blow: **“Will you not receive instruction and obey my words?” says the Lord. “The command that Jonadab the son of Rechab gave to his sons, to drink no wine, has been kept, and they drink none to this day, for they have obeyed their father’s command. I have spoken to you persistently, but you have not listened to me.”** The logic is overwhelming in its simplicity and in its condemnation. If the authority of a man, deceased for centuries, can forge a transgenerational discipline, how much more the authority of the living God, who speaks persistently through His prophets! The disobedience of Judah, therefore, was not a lapse, an understandable weakness; it was a deliberate choice, a cultivated rebellion. They had exchanged the glory of the unchanging God for the instability of their own desires.
+
+**Matthew Henry**, in his *Exposition of the Old and New Testaments* (1706), deepens the pastoral application of this scene, highlighting the nature of the word that was despised: “They have not obeyed my words, which were spoken to them *persistently*; not once only, but repeatedly; not by one prophet only, but by many; not obscurely, but clearly; not coldly, but passionately; not only with arguments, but with exhortations, promises, and threats.” The divine word was insistent, multifaceted, laden with grace and warning. To reject it was, therefore, an act of heart-hardening that found no excuse. While the Rechabites, for their obedience, would receive the promise that **‘Jonadab the son of Rechab shall never lack a man to stand before me,’** Judah, for its stubborn disobedience, was bringing upon itself all the calamity God had pronounced. The blessing of faithful continuity was for the obedient foreigners; the curse of rupture and exile was for the unfaithful covenant people.
+
+**J. A. Motyer**, in *The Message of Jeremiah* (1993), offers a crucial reflection on the heart of the matter: the obedience of the Rechabites was “an obedience to the *past*,” while what God demanded of Judah was an obedience to the *present* – to His living and current word. The great sin of Judah was contemporary deafness. They could venerate human traditions (as indeed they did in their syncretic worship), but they closed their ears to the prophetic voice that confronted them *here and now* with the holiness and will of God. The lesson is perennial: reverence for the legacy of the fathers in faith is not enough; submissive listening to the voice of the Father who speaks today through His Son and His written Word is necessary.
+
+## Conclusion
+
+Brothers, the message of Jeremiah 35 crosses the centuries and finds us in our own Jerusalem, in our own era of noise and subtle apostasy. God's question echoes in our ears: “Will you receive instruction?”. We look at the Rechabites and see a mirror that shows us, not what we are, but what we ought to be: a distinctive community, marked by a radical, transgenerational, and costly obedience to the received Word. Our faithfulness is not to a human commandment about not drinking wine or living in tents, but to the divine commandment to be holy, to love one another, to be light in the world, to separate ourselves from the impurity of the present age. While the world offers its cups – the cup of materialism, hedonism, relativism, fierce individualism – we are called to refuse, not with arrogance, but with the firm courtesy of those who have a higher commitment: “We cannot drink, for our heavenly Father has commanded us…”
+
+The obedience of the Rechabites kept them as nomads, uninstalled from the corrupt system of Judah. Our obedience to Christ must keep us as pilgrims and sojourners in this world, citizens of a kingdom that is not of this world, detached from its illusory securities and faithful to the orders of our King. May the story of the refused cup remind us, in a poignant way, that in the end of days, the greatest blessing will not be for the adapted and conformed, but for the faithful and obedient, to whom the Lord will say: “*He shall never lack a man to stand before me*.” Faithfulness in an unfaithful world is our reasonable worship, our loving response to the Father who has spoken to us, persistently, in His beloved Son. May we have ears to hear and courage to refuse the wrong cups, so that we may, one day, drink the new wine in the kingdom of our Father.

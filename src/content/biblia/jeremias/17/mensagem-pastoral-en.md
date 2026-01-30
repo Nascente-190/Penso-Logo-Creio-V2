@@ -1,0 +1,41 @@
+---
+slug: "jeremias-17-mensagem-pastoral"
+titulo: "The Heart, the Source, and the Dryness"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "jeremias"
+capitulo: "17"
+data: "2026-01-23"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Jeremias 17   O Coração, a Fonte e a Secura   Introdução  Há uma imagem que me persegue há anos, irmãos, e que creio ser comum a muitos de nós que vivemos neste..."
+tags: ["amor", "ansiedade", "medo"]
+---
+
+# PASTORAL MESSAGE
+# Jeremiah 17
+
+## ***The Heart, the Source, and the Dryness***
+
+## Introduction
+
+An image has haunted me for years, brothers and sisters, and I believe it is common to many of us living in this time of digital superficiality and chronic anxiety. It is the image of a man – it could be me or you – who, after an exhausting day of toil and worries, sits by the edge of a well. He lowers the bucket, with the familiar hope of finding coolness, relief, the living water that sustains. The mechanism creaks, the rope unwinds, and the bucket hits the bottom with a dull, dry thud. He pulls. The bucket comes up empty. There is no mud, no moisture, only the dust of a source that has run dry. The thirst, however, remains, sharp and desperate. It is the rawest metaphor of the modern soul, and it is precisely to this spiritual diagnosis that the prophet Jeremiah, with the precision of a divine surgeon, leads us in the seventeenth chapter of his laments and warnings.
+
+Jeremiah speaks from a place of deep national and personal crisis. Judah is on the brink of collapse, not only political, but moral and spiritual. The people, in their folly, have exchanged the Fountain of living waters for broken cisterns, as he had already announced in the second chapter. Now, in the seventeenth chapter, the prophet advances the diagnosis, going beyond social symptoms and reaching the central organ of human life: the heart. **John Calvin**, in his *Commentaries on Jeremiah* (1563), observes with his usual insight that the prophet here "exposes the root of all evils," showing that external apostasy is merely the visible fruit of an internal disease, incurable by any human remedy. It is an urgent pastoral message, for it deals with what we are in our innermost being, with the direction of our trust and the quality of our spiritual sap.
+
+## Development
+
+The chapter opens with a statement of extreme gravity: "The sin of Judah is written with a pen of iron, with a point of diamond; it is engraved on the tablet of their heart, and on the horns of their altars." The image is of a permanent, indelible inscription. This is not a passing mistake, a slip that time erases. It is a habit of the soul, a pattern of rebellion so deeply ingrained that it has become part of its identity. **Martyn Lloyd-Jones**, in his sermon *The Heart of Man*, preached at Westminster Chapel, warns that the greatest danger for the sinner is not committing a sin, but dwelling in it, until it becomes a fixed writing on the very core of their being. Judah had done this. And us? What secret writings do we keep on the tablets of our heart? Are they inscriptions of bitterness, self-sufficiency, covetousness, fear? The pastoral message here is solemn: our inner life is not a blank page. It is being written, at every moment, either by the Spirit of God or by the styluses of the world, the flesh, and the evil one.
+
+And then, Jeremiah presents us with the most fundamental contrast of the spiritual life, an X-ray of two human conditions. On one side, "Cursed is the man who trusts in man and makes flesh his strength, whose heart turns away from the Lord." The description that follows is that of the man by the dry well. He "is like a shrub in the desert; he shall not see any good come. He shall dwell in the parched places of the wilderness, in an uninhabited salt land." Observe the progression of dryness: from a stunted shrub in the desert to a salt land, uninhabitable. Trust in the human arm – be it in our own intelligence, our resources, the stability of our jobs, the solidity of our relationships – is, ultimately, a trust placed in the desert. It does not produce sap; it only consumes what remains. The soul that lives thus does not "see when good comes," because its vision is dulled by the mirage of self-sufficiency. Everything becomes arid, even blessings, because the heart has lost the capacity to receive them as grace.
+
+On the other side, the vision is of a vitality that defies the world's logic: "Blessed is the man who trusts in the Lord, whose trust is the Lord. He is like a tree planted by water." It is not a tree that accidentally sprouted by the river. It was *planted*, with intentionality, by the hand of the Divine Gardener, in the exact place of provision. **Timothy Keller**, in *The Lord's Prayer* (2014), develops this idea, showing that the blessed life is not the fruit of chance or autonomous effort, but of a deliberate positioning of dependence. This tree "sends out its roots by the stream." Its life is an active search, a deepening into the source. The result is not mere survival, but resilient prosperity: "It does not fear when heat comes, for its leaves remain green, and is not anxious in the year of drought, for it does not cease to bear fruit." The pastoral message here is one of deep encouragement. Faith in God does not exempt us from the "heat" – the pressures, the crises, the "years of drought." The difference lies in the source. While the shrub in the desert withers with the first strong sun, the tree by the waters has an inexhaustible reserve in its roots. Its foliage remains green, and, miracle of miracles, it bears fruit *precisely* in the season of drought. Its spiritual productivity is counterintuitive, a living testimony that the source is another.
+
+The prophet, however, knows this diagnosis is hard. He knows our heart is deceitful and "desperately corrupt," as he himself exclaims: "who can understand it?". The question is rhetorical and desperate. No self-examination, no therapy, no philosophy can fully map the deceptive paths of our own interior. We need an external and divine diagnosis. And we need, above all, a remedy that goes beyond the surface. That is why Jeremiah's message, though severe, points to a need that will only be fully satisfied in Christ. The New Testament will show us that the promise of a "new heart" and a "new spirit" (Ezekiel 36:26) finds its "Amen" in Jesus. He is the living water (John 4:14) and, through His Spirit, is the one who writes the law of God not on tablets of stone, but on the fleshly tablets of our hearts (2 Corinthians 3:3). **Charles Spurgeon**, in his sermon *The Well of Bethlehem*, proclaimed: "Christ is the well of Bethlehem to every thirsty David… and what is better, He is within us, a well of water springing up into everlasting life." The tree planted by the waters is, ultimately, an image of the one who is united to Christ, the inexhaustible Source.
+
+## Conclusion
+
+My pastoral message for you today, brother, sister, is an invitation to an examination of sources. In what or in whom have you been extending the roots of your soul this week? Where does the river of your deepest trust flow? When anxiety strikes, what is your immediate refuge: the mental recurrence to the problem or the conscious cry to the Father? When the heat of trial comes, does your foliage quickly wilt, revealing a short root in the dry soil of self-confidence, or does it remain green, indicating a secret and deep source?
+
+Jeremiah confronts us with the most basic choice: shrub in the desert or tree by the river. The difference is not in the presence or absence of the heat of suffering. Both experience it. The difference is in access to water. You may be, even today, sitting by the edge of your dry well, pulling up the empty bucket of professional fulfillment, relationships, entertainments, empty religion. Hear the prophet's pastoral call: arise. Leave the cracked well. Leave the desert of self-sufficiency. Come be transplanted, by grace, to the banks of the river of living waters which is God Himself, revealed in Christ Jesus. Dryness does not have to be your final destiny. There is a Source that never fails, and planting life by it is the beginning of a blessing that bears fruit even in the years of drought.

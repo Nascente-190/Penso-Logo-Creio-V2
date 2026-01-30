@@ -1,0 +1,65 @@
+---
+slug: "salmos-29-pregacao-tecnica"
+titulo: "The Voice that Thunders over the Many Waters"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "salmos"
+capitulo: "29"
+data: "2026-01-23"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Salmos 29   A Voz que Esplende sobre as Águas Muitas   Texto-base: Salmos 29 (Almeida Atualizada)   Eixo Teológico: A Voz Soberana do Senhor, manifesta na cri..."
+tags: ["amor", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# Psalm 29
+
+## ***The Voice that Thunders over the Many Waters***
+
+## Text: Psalm 29 (Almeida Atualizada)
+
+## Theological Axis: The Sovereign Voice of the Lord, manifested in creation and proclaimed in worship, is the only force capable of carving glory out of chaos and granting peace to His people.
+
+## Introduction
+
+There are sounds that shape the world. The intimate whisper that gives rise to a life, the inaugural cry of a child at birth, the solemn word that declares an indissoluble bond. But above all human murmurs, clamors, and discourses, rises a fundamental Voice, an original Utterance from which all reality derives its substance and for which every ear was, ultimately, fashioned to hear. Psalm 29 places us before this cosmic and theophanic phenomenon: the Voice of Yahweh. This is not a philosophical treatise on the *logos*, but a visceral liturgical hymn, a song that the sons of God—those celestial beings, that divine assembly—are summoned to sing. The psalmist, with the skill of a heavenly goldsmith, delivers to us a polished jewel for worship, a canticle that transforms the perception of the world. While the Canaanites trembled before Baal, the storm god who rode the clouds, Israel learned to discern, in the roar of thunder and the trembling of cedars, not the capricious fury of an idol, but the majestic and ordering Voice of the one true God. This psalm is, therefore, an exercise in auditory re-education for the soul, a call to ascribe the glory and strength due to the Name that is above every name.
+
+## Proposition
+
+Through the exposition of this masterful psalm, we will demonstrate that the Voice of the Lord, audible in creation and confessed in worship, is the sovereign force that: I) Dismantles idolatry and reveals the true King of the storm; II) Carves beauty and imposes order even in the wildest scenarios of chaos; and III) Grants lasting and strengthening peace exclusively to His covenant people.
+
+## I. The Voice that Dismantles Thrones: The Revelation of the True King of the Storm
+
+The psalm erupts with an imperative directed not at men, but at the *bene elohim*, the "sons of God" or "heavenly beings." "Ascribe to the Lord, O heavenly beings, ascribe to the Lord glory and strength." This prelude is a scene of a heavenly court. **John Calvin**, in his *Commentary on the Book of Psalms* (1557), shrewdly observes that the psalmist, by first addressing the inhabitants of the upper world, "teaches us that men will not render to God the honor due to Him, unless they are preceded by the angels." It is a call for the spiritual intelligences themselves to recognize Yahweh's supremacy. The following verse is the reason for this ascription: "Ascribe to the Lord the glory due his name; worship the Lord in the splendor of holiness." The "glory due his name" speaks of the revealed essence, the manifested character. To worship "in the splendor of his holiness" is to recognize the qualitative abyss that separates the Creator from every creature, a splendor that both attracts and imposes reverence.
+
+And then, the scene shifts. The Voice of the Lord begins to resound over "the many waters" (v. 3). This is an image laden with cosmogonic significance. In the imagination of the Ancient Near East, the chaotic and primordial waters represented the forces of non-being, disorder, and evil against which the creator deity fought. **Bernhard Anderson**, in *Creation Versus Chaos* (1987), demonstrates how the creation myth is, in essence, the account of the deity establishing order over aquatic chaos. By declaring that the Voice of the Lord is "over the waters," the psalmist proclaims that Yahweh is not a regional god, but the universal Sovereign over all the chaotic potential of existence. Even more striking is the identification that follows: "The voice of the Lord is powerful; the voice of the Lord is majestic." The Hebrew term for "majestic" (*hadar*) often describes the ornamental splendor of a king. The Voice is the royal insignia of God.
+
+Here lies the first blow struck against idolatry. While the surrounding peoples attributed thunder and lightning to Baal, the psalm performs a cosmic reassignment. **Theodor H. Gaster**, in his study *Thespis: Ritual, Myth and Drama in the Ancient Near East* (1950), details how hymns to Baal celebrate him as "the Rider of the Clouds." Psalm 29, possibly using an adapted Canaanite poetic structure, hijacks this language and baptizes it in the name of Yahweh. Every rumble that the Canaanites heard with servile terror, Israel was to hear as a chord in the symphony of their God's glory. The Voice is not the noise of an angry god, but the majestic proclamation of the King. **Augustus H. Strong**, in his *Systematic Theology* (1907), correctly states that "natural phenomena are the garment of God." The storm, therefore, is not the domain of an idol, but the mantle in which the true God wraps Himself to declare His power. The first lesson is this: life begins to make sense when we stop hearing the world as a set of random forces or capricious deities, and learn to discern, in all its phenomena, the sovereign Voice of the one God who deserves glory.
+
+## II. The Voice that Sculpts the Cosmos: The Ordering Beauty of Subdued Chaos
+
+From verse 5 onward, the psalm's poetry acquires tectonic force. The Voice of the Lord is not merely described; its action is narrated with verbs of violent and creative impact. "The voice of the Lord breaks the cedars; the Lord shatters the cedars of Lebanon." The cedars of Lebanon were the ultimate symbol of permanence, strength, and natural beauty in the ancient world. They were the wood of palaces and temples. The Voice of the Lord, however, does not spare them. **Franz Delitzsch**, in his classic *Biblical Commentary on the Psalms* (1867), comments that this breaking "is not an act of vandalistic destruction, but the act of a Lord who demonstrates His power over what is strongest and most magnificent in nature." It is the demonstration that all derived beauty is fragile before the original source of all splendor.
+
+The sequence of images is overwhelming: it makes mountains leap (Lebanon and Sirion, or Hermon) like calves; it makes the desert shake; it makes the deer give birth and strips the forests bare. This is a description of a hurricane or an epic-scale seismic storm. However, observe the sublime paradox. The same Voice that "strips the forests bare" (v. 9) is the one that, in the final verse, "will bless his people with peace." How to reconcile cosmic violence with the promise of peace? The key lies in perceiving that this action is not chaotic, but ordering. **John H. Walton**, in *The Lost World of Genesis One* (2009), reminds us that in Hebrew thought, creation is not primarily about the manufacture of matter, but about the imposition of functional order on an unordered cosmos. The Voice of the Lord in Psalm 29 is the instrument of that ordering. It breaks, shatters, and makes tremble not by caprice, but to establish the limits of the created, to demonstrate who is in charge. Even the desert of Kadesh—an arid and inhospitable place—trembles before Him. Nothing, not even the apparent void, escapes His ordering dominion.
+
+**C. S. Lewis**, in *Reflections on the Psalms* (1958), captures this essence by saying that in this psalm "we learn that God is not static, but dynamic; He is not silence, but Voice; He is not simply a pictorial beauty, but a beauty that, so to speak, *does* things, sculpts landscapes, fells trees." The beauty of God is not that of a Hellenic statue, motionless and serene. It is the terrible and fascinating beauty of a divine sculptor who uses thunder itself as a chisel, carving the world with blows of unspeakable power. The second lesson, therefore, is that the peace we long for cannot be found in fleeing from chaos or denying God's power. True peace is born from the recognition that even the most frightening tremors of our lives—the losses that break us, the changes that strip us bare—are, ultimately, under the governance of that same Voice that orders the universe. It does not promise a garden without a storm, but assures that no storm is outside the control of the Supreme Gardener.
+
+## III. The Voice that Enthrones His People: The Strengthening Peace of the Eternal Covenant
+
+The climax of the psalm is a sudden and glorious transition from the macrocosm to the microcosm, from the universal to the particular. After describing the Voice in its creative fury over nature, the psalmist concludes: "The Lord sits enthroned over the flood; the Lord sits enthroned as king forever." The reference to the "flood" (*mabbul*) is profoundly significant. It is not merely any flood, but evokes the universal Flood of Genesis, the apex of divine judgment upon the moral chaos of humanity. **Gordon J. Wenham**, in *Word Biblical Commentary: Psalms 1-50* (2014), emphasizes that this phrase proclaims Yahweh as the King who not only governs natural storms, but who triumphed over the greatest cataclysm in history, transforming it into a monument of His covenant (Genesis 9:11). He reigns *over* and *beyond* any catastrophe.
+
+And then, the final application, sweet and powerful: "The Lord gives strength to his people; the Lord blesses his people with peace." (*Shalom*). This is the destination point of all the noisy theophany. The God whose Voice shatters ancient cedars is the same who gives *strength* (*oz*) to His people. The God who makes mountains tremble is the one who grants *shalom*—not the mere absence of conflict, but integral well-being, fullness, the harmony of all things in right relationship. The peace He gives is not fragile, because it is sustained by the same strength that governs the flood. **Herman Bavinck**, in his *Reformed Dogmatics* (1906), articulates with precision: "The omnipotence of God is not an abstract force, but the power of His sovereign love, which He exercises on behalf of His people." The strength displayed in creation is channeled, by grace and covenant, for the edification of the church.
+
+The psalm, which began in the heavens with the heavenly beings, ends on earth, in the midst of God's people. The worship that was demanded at the beginning ("ascribe to the Lord") now reveals itself as the only possible posture before such a King. And more: it reveals itself as the portal to receive His blessing. **D. Martyn Lloyd-Jones**, in *Faith on Trial* (1965), based on the Psalms, argues that true peace is not found in ignorance of problems, but in the contemplation of God's greatness. "When you are troubled," he says, "do not look at your problems, look at God. See Him in Psalm 29." The third and final lesson is that the ultimate purpose of the revelation of divine power is not to terrify us, but to strengthen us. The Voice that crushes cedars whispers, to the ears of faith, the promise of an indestructible strength and an unshakable peace. It invites us to sit, not on the throne—which is exclusively His—but in the shadow of His throne, where the storm of judgment has already passed, and only the benevolent echo of His covenant Word remains: "Peace."
+
+## Conclusion
+
+Brothers and sisters, what is the sound that is shaping your existence? Is it the anxious whispers of uncertainty, the threatening rumble of debts, the crash of bad news, the deafening silence of loneliness? Psalm 29 invites us to a transformed hearing. It teaches us to stop, in the midst of the storm, and ask: "Whose Voice is this?"
+
+It is the Voice that Dismantles Thrones, revealing that no force, no ideology, no fear, no "god" of this age has the final word. Only Yahweh. It is the Voice that Sculpts the Cosmos, demonstrating that even the most destructive and incomprehensible events of our lives are in the hands of a sovereign Artist who carves beauty out of chaos. And, gloriously, it is the Voice that Enthrones His People, promising that the same strength that governs the universe is available to sustain us, and that the final peace—the *shalom* of the new creation—is already granted to us as a pledge.
+
+Therefore, today, let us join the heavenly assembly. Let us ascribe to the Lord the glory and strength. Let us worship in the splendor of His holiness. And, in doing so, let us discover that the God of the storm is also the God of shelter. May His powerful Voice, which made and remakes the heavens and the earth, be in you the source of an unbreakable strength and a peace that surpasses all understanding. Listen. He is speaking.
+
+## **Amen.**

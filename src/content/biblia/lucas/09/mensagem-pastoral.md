@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "MENSAGEM PASTORAL  Lucas 9   O Custo do Seguimento e a Glória da Cruz   Introdução  Há, na economia da alma humana, uma contabilidade peculiar, um balanço que tentamos fazer entre..."
-tags: ["amor", "dividas", "separacao"]
+tags: ["amor"]
 ---
 
 # MENSAGEM PASTORAL

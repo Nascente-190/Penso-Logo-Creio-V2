@@ -1,0 +1,35 @@
+---
+slug: "2cronicas-23-mensagem-pastoral"
+titulo: "The Throne That Is Not Built in Secret"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "2cronicas"
+capitulo: "23"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  2Crônicas 23   O Trono que Não se Edifica em Segredo   Introdução  Há, na alma humana, uma inclinação perversa e persistente para a conspiração. Preferimos os c..."
+tags: ["amor", "ansiedade", "medo"]
+---
+
+# PASTORAL MESSAGE
+# 2 Chronicles 23
+
+## ***The Throne That Is Not Built in Secret***
+
+## Introduction
+
+There exists in the human soul a perverse and persistent inclination towards conspiracy. We prefer dark corridors to illuminated courtyards, whispers in ears to proclamations from the rooftops. We build our little kingdoms in the half-light, believing that power is won and maintained by cunning and secrecy. And so, we grow accustomed to living under the shadow of Athaliah, that usurping queen who, for six long years, reigned over Judah with an iron fist, after having massacred the royal lineage itself. Six years of an illegitimate government, erected upon the blood of the innocent and sustained by fear. History, however, does not conclude in a tyrant's palace. It reserves a glorious chapter, written not on the tablets of a plot, but in the open book of God's covenant. The chapter before us, dear reader, is not the chronicle of a political revolution, but the revelation of a theocratic restoration. It is the narrative of how the throne of David, hidden like an ember beneath the ashes of apostasy, was rekindled in the light of day, before the people and, above all, before God.
+
+## Development
+
+The scene unfolding before us is one of calculated and public solemnity. The high priest Jehoiada does not act as a nocturnal conspirator, but as the minister of the Sanctuary, summoning to himself the captains, the Levites, and the heads of the families of Israel. **John Calvin**, in his *Commentaries on the Book of the Prophet Jeremiah and the Lamentations*, observes with surgical precision that "there is no legitimate government except that which is recognized by the word of God." What Jehoiada organizes is not a coup d'état, but a coronation ceremony. Everything is done "according to the word of the Lord" (2 Chr 23:3). The child Joash, the last scion of the house of David, hidden in the temple for six years, is not presented as a puppet in a clandestine operation. He is placed at the royal pillar, crowned, anointed, and acclaimed to the sound of trumpets and the shouts of "Long live the king!" Legitimacy does not come from a well-kept secret, but from faithfulness to the Davidic covenant, publicly reaffirmed. The throne of Judah was not just any chair; it was the visible symbol of God's messianic promise to David (2 Sam 7:16). To restore it in secret would be a theological absurdity. **Charles H. Spurgeon**, in his sermon *The King's Highway*, thunders with his characteristic eloquence: "The truth of God is not a weed that grows best in the shade; it is a tree of life that must be planted in the sight of all, so that its branches may give shelter and its fruit, sustenance."
+
+Observe, however, that the publicity of the coronation is also its protection. Jehoiada establishes squadrons, positions guards, creates security cordons. Not for lack of faith, but because obedience to the divine order requires practical wisdom. Faithfulness is not synonymous with imprudence. When the usurper Athaliah hears the commotion of the people and runs to the temple, she does not find a conspiracy, but a congregation. She sees the king "standing by his pillar at the entrance, and the captains and the trumpeters beside the king, and all the people of the land rejoicing and blowing trumpets" (2 Chr 23:13). Her exclamation – "Treason! Treason!" – is the last desperate attempt of one who, accustomed to reigning through treason, cannot recognize legitimacy. She is led out of the sacred precinct and put to death. Note the location: "at the entrance of the Horse Gate of the king's house." It is symbolic. The death of usurpation and idolatry (for Athaliah was the daughter of Ahab and Jezebel) does not defile the sanctuary. Justice is executed, but the holiness of the place where the covenant was renewed is preserved.
+
+The climax of the chapter, however, is not the death of the tyrant, but the covenant that follows. "Then Jehoiada made a covenant between himself, all the people, and the king, that they should be the Lord's people" (2 Chr 23:16). This is the core of the message. The restoration of the throne is merely the means to a much greater end: the restoration of worship. The king on the throne is important because it allows the Lord to be acknowledged in the temple. Immediately, the people go to the temple of Baal and tear it down. The foreign altars are smashed. The idolatrous priests are removed. And then, under the leadership of the high priest and the boy-king, the Levitical worship is reinstated "as it is written in the Law of Moses" (2 Chr 23:18). **Timothy Keller**, in *The Prodigal God*, reminds us that "true worship always displaces idols." The correct order is established: first the throne of the covenant, then the destruction of rival altars, and finally, worship of the true God. The joy that fills the city is not only for the fall of an oppressor, but because "the house of God was restored" (2 Chr 23:19, paraphrase). **J. C. Ryle**, in his classic *Holiness*, argues with vigor: "There is no lasting peace for a nation, nor for a soul, until Christ occupies the throne and every rival is expelled from the temple of the heart."
+
+## Conclusion
+
+What, then, is the pastoral word that echoes from the corridors of the temple in Jerusalem to the corridors of our soul today? It is a word about legitimacy and publicity. How many of us try to hide the true King in inner chambers, while allowing Athaliahs of fear, vice, anxiety, or bitterness to govern the visible rooms of our life? We reign with a false peace, the fruit of usurpation, while the legitimate Heir lives confined to a dark room of our private devotion. The call of 2 Chronicles 23 is a call to public coronation. It is to bring Christ, the true Son of David, not only to the secret chambers of isolated prayer, but to the royal porch of our professional life, our relationships, our finances, our public and private life. It is to make a solemn covenant, this very day, before the witnesses of grace, that He, and He alone, will be King. And this public coronation will inevitably require the destruction of the altars of Baal we have erected. It will require expelling the priests of our pride and self-love. But the joy that will follow – the joy of restored worship, a clean conscience, a life aligned with the Word – that joy will make the shouts of "Long live the King!" in Jerusalem seem like a whisper. The throne that is not built in secret is the only one that endures forever.

@@ -1,0 +1,49 @@
+---
+slug: "salmos-93-pregacao-tecnica"
+titulo: "The Unshakable Throne and the Roaring Sea"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "salmos"
+capitulo: "93"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Salmos 93   O Trono Inabalável e o Mar que Ruge   Texto-base: Salmos 93   Eixo Teológico: A Soberania Eterna e Consoladora de Yahweh sobre um Mundo em Caos...."
+tags: ["amor", "ansiedade", "batalha", "luto", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# Psalms 93
+
+## ***The Unshakable Throne and the Roaring Sea***
+
+## Text: Psalms 93
+
+## Theological Axis: The Eternal and Comforting Sovereignty of Yahweh over a World in Chaos.
+
+## Introduction
+
+There is a restlessness that seems to be the background noise of the modern soul, a constant, low roar, like the sea crashing against the rocks. It is the rumor of news cascading into catastrophe, the instability of markets, the fragility of institutions, the erosion of moral certainties, the very ephemerality of life. We live, as the philosopher well diagnosed, in the age of the liquid, where everything flows, nothing holds its shape. It is in this scenario of apparent universal fluidity that Psalm 93 rises like a granite massif, a timeless declaration that does not deny the roar, but places it before a Throne. It is not a hymn of denial of reality, but of its ultimate interpretation. **Herman Bavinck**, in his magnum opus *Reformed Dogmatics* (1906), observes that the doctrine of God's sovereignty is not a philosophical abstraction, but the only solid foundation for practical piety and real comfort. It is from this foundation that the psalm springs. It invites us to exchange the perspective of the boat adrift at sea for the perspective of the eternal Rock from which the same sea is observed. Today, we will contemplate the majesty clothed in power, the stability that precedes time, and the sound of the roar that, instead of a threat, becomes a chorus of worship.
+
+## Proposition
+
+Psalm 93 proclaims, with lyrical solemnity and theological force, that the eternal, immutable, and all-powerful reign of Yahweh is the fundamental reality that gives meaning, order, and hope to a world marked by chaos and transience.
+
+## I. The Clothed Majesty: The King Who Reveals Himself in Power (v. 1)
+
+"The LORD reigns; he is robed in majesty; the LORD is robed; he has put on strength as his belt." The psalm does not begin with an argument, but with a shout, an acclamation: *Yahweh malak!* – "The LORD reigns!". This is not a verb describing a punctual action, but a declaration of permanent state, a coronation cry echoing in eternity. The image that follows is one of divine solemnity. **John Calvin**, in his *Commentary on the Book of Psalms* (1557), emphasizes that this "clothing" does not mean God acquires something He lacked, but is a visible manifestation, comprehensible to the senses, of His intrinsic glory. Majesty and power are His royal garments. The repetition – "robed in majesty; the LORD is robed" – is not poetic redundancy, but liturgical emphasis, a rhythm mimicking the ceremony of a king preparing to publicly assume his government. **Derek Kidner**, in *Psalms 73–150* (1975), suggests this double clothing speaks of the total adequacy and fullness of His dominion: nothing in His reign is deficient or improvised. He is the very essence of royalty. And what is the immediate effect of this regal appearance? "The world is established; it shall never be moved." The stability of creation is not an intrinsic property of matter, but a derived consequence, a gracious gift from the ordering presence of the King. Physics, the laws of nature, the regularity of the cosmos are, in the psalmist's view, the continuous expression of God's firm government. Potential chaos is contained by the word and power of the One clothed in majesty. Our contemporary anxiety often arises from the perception that the world can "be moved" at any moment. The psalm responds: it only remains firm because it is under the feet of a King clothed in power. Our security is not in the solidity of the ground, but in the firmness of the One who sustains it.
+
+## II. The Stability of Eternity: The Throne Established Before Time (v. 2)
+
+"Your throne is established from of old; you are from everlasting." If the first verse establishes the nature of the reign (powerful and stabilizing), the second plunges into its temporal dimension – or rather, its timeless dimension. The "of old" referred to here is not a remote past, but a *before* all past. **Geerhardus Vos**, the father of biblical theology, in *Biblical Theology* (1948), reminds us that God's eternity is not an infinite extension of time, but a qualitatively different mode of being, in which He precedes and transcends all temporal succession. His throne is "established from" this beginning that has no beginning. This is a devastating truth for all human pretension. Empires build thrones of marble and gold, which the dust of centuries covers. Philosophies and ideologies rise like cathedrals of thought, only to be reformulated or demolished by the next generation. Our own life is a breath. But the Throne, the seat of the governing authority of the universe, has no history of ascension. It simply *is*. **Augustus H. Strong**, in *Systematic Theology* (1907), argues that this eternity is the basis of divine immutability. He does not change because He is outside the stream of time, which is the condition for change. For us, who are slaves to the clock, victims of decay, and witnesses to the ephemerality of everything, this truth is the deepest of consolations. Our crises are temporary. Our pains have an expiration date. Our uncertainties are confined to the flow of time. But the government under which we live is eternal. The King who reigns today is the same as always and will be forever. Our faith is not deposited in a novelty, but in the oldest and most permanent reality that exists.
+
+## III. The Subdued Roar: The Waters That Only Raise Their Voice (v. 3-4)
+
+"The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their roaring. Mightier than the thunders of many waters, mightier than the waves of the sea, the LORD on high is mighty!" Here, the psalm introduces the image of chaos. "Waters" in the imagination of the Ancient Near East – and particularly in Scripture – are the primordial symbol of chaos, anarchy, the destructive forces opposing God's creative order (cf. Genesis 1:2; Psalm 74:13; Job 38:8-11). The psalmist personifies the rivers and the sea: they "lift up" their noise, their roaring. It is the rebellion of chaos, the roar of disorder, the clamor of overwhelming circumstances. It can be the threat of enemy nations (as often in the Psalms), the pressure of personal anguish, or, in our experience, the flood of bad news, the wave of anxiety, the deluge of grief. The text does not minimize this roar. It describes it with poetic force: it is a repeated, insistent, threatening rising up. However, the climax is not in the power of the waters, but in the comparison that reduces them. "Mightier... is the LORD on high." **Hans-Joachim Kraus**, in *Psalms 60–150* (1989), notes that this "on high" deliberately contrasts with the "depths" of the waters. God is not on the same level of the battle; He reigns supremely elevated, transcendent. His power is not of the kind that contains the sea with effort, but of the kind that, with a word, establishes its limits (Proverbs 8:29). The roar, however loud, cannot dethrone Him. Incredibly, in the biblical canon, this same roar of the waters will be reappropriated. In Psalm 29, the voice of the LORD is over the waters. In Mark 4:39, Jesus rebukes the sea and there is a "great calm." The roar of chaos, before the eternal Throne, is transformed. It does not cease to exist, but ceases to be an absolute threat to become, at most, a contrast that evidences God's sovereign power. It may even, as **C. S. Lewis** suggests in *Reflections on the Psalms* (1958), become part of a broader chorus: the sound of the rebellious world that, unknowingly, proclaims the majesty of the One who keeps it in check. Our "seas" that roar – fear, loss, instability – are real, but they are not sovereign. They are permitted to raise their voice only to the limit established by the One who is mighty on high.
+
+## Conclusion
+
+Brothers and sisters, what Psalm 93 offers us is not cheap optimism, a denial of suffering, or an invitation to alienation. It offers us a cosmic reorientation of the soul. It takes us from the edge of the sea, where we are splashed by every wave of anxiety, and places us on the Rock of eternity, from where we can see the same landscape with new eyes. The world is not a ship adrift in an ownerless ocean. It is a creation established, sustained, and governed by a King. This King is not a newcomer, trying to control a situation that overwhelms Him. His throne is older than the mountains. And the roar of chaos that so frightens us? It is, in fact, proof of His continuing power, for if the sea still roars it is because it has not yet been silenced forever, and the fact that it does not swallow us is daily testimony to the hand that contains it. Therefore, in the face of the news, remember the Throne. In the hour of personal pain, cling to the eternity of the King. When the roar of the waters threatens your peace, lift your eyes to the One who is mighty on high. Our vocation, in light of this revelation, is the same as the psalmist's: to exchange panic for proclamation. "The LORD reigns!". May this be the cry that structures our soul, the foundation of our hope, and the source of our rest, in the midst of a world that, without Him, would be irremediably adrift.
+
+## **Amen.**

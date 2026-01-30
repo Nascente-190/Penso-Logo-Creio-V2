@@ -28,11 +28,11 @@ function parseFrontmatter(raw) {
 function markdownToHtmlNode(md) {
   let html = md;
   html = html.replace(/^### (.*)$/gm, "<h3>$1</h3>")
-             .replace(/^## (.*)$/gm, "<h2>$1</h2>")
-             .replace(/^# (.*)$/gm, "<h1>$1</h1>")
-             .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-             .replace(/\*(.+?)\*/g, "<em>$1</em>")
-             .replace(/(?:\r?\n){2,}/g, "</p><p>");
+    .replace(/^## (.*)$/gm, "<h2>$1</h2>")
+    .replace(/^# (.*)$/gm, "<h1>$1</h1>")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/(?:\r?\n){2,}/g, "</p><p>");
   return "<p>" + html + "</p>";
 }
 
@@ -46,9 +46,29 @@ function traverse(currentDir) {
     if (entry.isDirectory()) {
       traverse(fullPath);
     } else if (entry.name.endsWith('.md')) {
+      // 🛡️ IGNORAR ARQUIVOS DE TRADUÇÃO NO LOOP PRINCIPAL
+      if (entry.name.endsWith('-en.md')) continue;
+
       const stats = fs.statSync(fullPath); // 🛡️ CAPTURA A DATA REAL DO DISCO
       const raw = fs.readFileSync(fullPath, 'utf-8');
       const { data, content } = parseFrontmatter(raw);
+
+      // 🌍 PROCURAR TRADUÇÃO (Enrichment)
+      let titulo_en = null;
+      let conteudo_en = null; // Optional: raw content or html for EN
+      const pathEN = fullPath.replace('.md', '-en.md');
+
+      if (fs.existsSync(pathEN)) {
+        try {
+          const rawEN = fs.readFileSync(pathEN, 'utf-8');
+          const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+          if (dataEN.titulo) titulo_en = dataEN.titulo;
+          // Capture English content converted to HTML 
+          conteudo_en = markdownToHtmlNode(contentEN);
+        } catch (e) {
+          console.warn(`Translation load error: ${pathEN}`, e);
+        }
+      }
 
       const pathParts = fullPath.split(path.sep);
       const bibliaIdx = pathParts.indexOf("biblia");
@@ -60,6 +80,8 @@ function traverse(currentDir) {
         lastModified: stats.mtime.toISOString(), // 🛡️ CHAVE PARA O SINCRONISMO
         slug: data.slug || `${livro}-${capitulo}-${(data.tipo || "devocional").toLowerCase()}`,
         titulo: data.titulo || "",
+        titulo_en: titulo_en, // 🌍 Added Translation
+        texto_en: conteudo_en, // 🌍 Added Translation Content (HTML)
         html: markdownToHtmlNode(content),
         livro,
         capitulo,

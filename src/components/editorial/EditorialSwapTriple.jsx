@@ -1,6 +1,7 @@
 // src/components/editorial/EditorialSwapTriple.jsx
 import React, { useState } from "react";
 import ConteudoDoDia from "../ConteudoDoDia.jsx";
+import { useLanguage } from "../../hooks/useLanguage.js";
 
 export default function EditorialSwapTriple({
   principal,
@@ -10,6 +11,7 @@ export default function EditorialSwapTriple({
   capitulo,
   onVoltar,
 }) {
+  const { language: idioma } = useLanguage();
   // Estado do card selecionado
   const [selecionado, setSelecionado] = useState(null);
 
@@ -87,12 +89,14 @@ export default function EditorialSwapTriple({
           <div className="text-center opacity-70 py-20 font-serif">
             <h2 className="text-3xl text-[#D4AF37] mb-4">
               {livro && capitulo
-                ? `${livro.toUpperCase()} — Capítulo ${capitulo}`
-                : "Selecione um estudo ao lado"}
+                ? `${livro.toUpperCase()} — ${idioma === 'en' ? 'Chapter' : 'Capítulo'} ${capitulo}`
+                : (idioma === 'en' ? "Select a study on the side" : "Selecione um estudo ao lado")}
             </h2>
 
             <p className="text-lg text-gray-300">
-              Clique em um dos estudos para abrir o conteúdo correspondente.
+              {idioma === 'en'
+                ? "Click on one of the studies to open the corresponding content."
+                : "Clique em um dos estudos para abrir o conteúdo correspondente."}
             </p>
           </div>
         )}

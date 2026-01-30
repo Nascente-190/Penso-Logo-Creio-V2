@@ -1,6 +1,7 @@
 // src/components/NavBar.jsx
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 /* ==========================================================================
    BACKUP DE SEGURANÇA (ESTADO ORIGINAL 04-01-2026) - REMOVER APÓS TESTE
@@ -18,17 +19,21 @@ import { Link, useLocation } from "react-router-dom";
    ==========================================================================
 */
 
-const links = [
-  { to: "/", label: "Início" },
-  { to: "/caminho-das-escrituras", label: "Homilia" },
-  { to: "/escadaria-do-conhecimento", label: "Estudos" },
-  { to: "/devocional-diaria", label: "Devocional Diária" },
-  { to: "/temas-da-vida", label: "Temas da Vida" },
-  { to: "/texto-biblico", label: "Bíblia" }, // 📖 Novo item inserido com cautela
-  { to: "/oracoes", label: "Oração" },
-  { to: "/contato", label: "Contato" },
-  { to: "/calendario", label: "📖 Leitura Diária" },
-];
+// Mapeamento de rotas e labels por idioma
+const getLinks = (language) => {
+  const isEn = language === 'en';
+  return [
+    { to: "/", label: isEn ? "Home" : "Início" },
+    { to: "/caminho-das-escrituras", label: isEn ? "Homily" : "Homilia" },
+    { to: "/escadaria-do-conhecimento", label: isEn ? "Studies" : "Estudos" },
+    { to: "/devocional-diaria", label: isEn ? "Daily Devotional" : "Devocional Diária" },
+    { to: "/temas-da-vida", label: isEn ? "Life Themes" : "Temas da Vida" },
+    { to: "/texto-biblico", label: isEn ? "Bible" : "Bíblia" },
+    { to: "/oracoes", label: isEn ? "Prayer" : "Oração" },
+    { to: "/contato", label: isEn ? "Contact" : "Contato" },
+    { to: "/calendario", label: isEn ? "📖 Daily Reading" : "📖 Leitura Diária" },
+  ];
+};
 
 function getActiveRoot(pathname, locationState) {
   if (!pathname || pathname === "/") return "/";
@@ -60,9 +65,11 @@ function getActiveRoot(pathname, locationState) {
 }
 
 export default function NavBar() {
+  const { language } = useLanguage();
   const location = useLocation();
   const path = location.pathname || "/";
   const activeRoot = getActiveRoot(path, location.state);
+  const links = getLinks(language);
 
   return (
     <ul

@@ -1,0 +1,49 @@
+---
+slug: "obadias-1-pregacao-tecnica"
+titulo: "The Fall of the Cliff and the Triumph of the Mount: Judgment on Edom and the Kingdom of the Lord"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "obadias"
+capitulo: "1"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Obadias 1   A Queda do Penhasco e o Triunfo do Monte: O Juízo sobre Edom e o Reino do Senhor   Texto-base: Livro de Obadias   Eixo Teológico: A soberania de D..."
+tags: ["amor"]
+---
+
+# EXPOSITORY PREACHING
+# Obadiah 1
+
+## ***The Fall of the Cliff and the Triumph of the Mount: Judgment on Edom and the Kingdom of the Lord***
+
+## Base Text: The Book of Obadiah
+
+## Theological Axis: The sovereignty of God in history manifests itself both in the relentless judgment upon self-sufficient pride and in the infallible restoration of His covenant people, pointing to the messianic kingdom.
+
+## Introduction
+
+There is a geography of the soul, as real and rugged as the mountains of Seir. On one side rises the impregnable cliff of self-reliance, carved by the cold hand of pride, where man builds his nest among the stars and deems himself eternal. On the other, stretches the dark valley of betrayed brotherhood, where indifference towards a bloodied brother has dug an abyss deeper than any ravine. It was in this moral landscape, between rocks and betrayals, that the nation of Edom, descendant of Esau, brother of Jacob, built its false security. **John Calvin**, in his *Commentary on the Minor Prophets* (1559), observes that Edom's sin was not mere political hostility, but an ontological violation of the fraternal covenant, a crime against blood and memory. The prophet Obadiah, whose name means "servant of the Lord," raises a solitary and fierce voice against this fortress of arrogance. His message is a theological earthquake: no cliff, however high, escapes the leveling gaze of the God who judges the nations. Today, we will traverse this oracle, brief as lightning and dense as granite, to understand how the judgment on Edom unveils the eternal principles of divine government and casts a shadow that stretches to Calvary and beyond.
+
+## Proposition
+
+Through the condemnation of Edom, the Lord reveals to us that self-sufficient pride will be dismantled by divine wisdom, that indifference towards God's people will attract certain retribution, and that, ultimately, the kingdom will belong not to those who scale mountains by strength, but to the Lord who establishes His eternal dominion in Zion.
+
+## I. The Pierced Cliff: The Illusion of Self-Sufficiency and its Inevitable Disintegration
+
+"The pride of your heart has deceived you," cries the prophet (v. 3). Edom dwelt in the clefts of the rocks, in elevations that seemed to touch the sky; its natural fortress fostered a psychology of invulnerability. "Who will bring me down to the ground?" they asked, rhetorically and arrogantly. This is the primordial metaphor of fallen man: the construction of existential bulwarks – intellect, wealth, power, social position – to replace the refuge that is God alone. **Martyn Lloyd-Jones**, in *Studies in the Sermon on the Mount* (1959), argues that the essence of sin is always this autonomous independence, this desire to be like God, to determine one's own good and evil from a private fortress. Obadiah, however, announces that this cliff is pierced. Divine wisdom, symbolized by the "wise men" of Edom who will be destroyed (v. 8), and human understanding, represented by the "men of understanding" who will be annihilated, are nothing against the counsel of the Most High. **Charles H. H. Wright**, in *The Book of Obadiah* (1896), emphasizes that the repetition of "in that day" (vv. 8, 11, 14) establishes a *dies irae*, a day of the Lord, which is the great equalizer of all human pretensions. Edom's allies, the "men of your covenant" (v. 7), will betray them; those who eat with you "will set a trap under you." Self-sufficiency reveals itself as a network of fragile dependencies and fickle interests. The fall does not come from without, but from the implosion of the very logic of pride. It will not be foreign armies, but the invisible hand of Providence that, like thieves or grape-gatherers (v. 5), will leave only the gleanings, the tiny residue of evaporated greatness. The lesson is theologically brutal: what man builds against God, God uses for his own ruin. The cliff, far from being a refuge, transforms into a tomb of stone.
+
+## II. The Abyss of Indifference: Fraternal Betrayal and the Inexorable Law of Harvest
+
+The prophet then descends from geopolitics to the most visceral ethics: the sin of omission before a brother in agony. "On the day that strangers carried off his wealth and foreigners entered his gates... you too were like one of them" (v. 11). The scene is one of historical rawness: Jerusalem sacked, likely by Babylonians or Philistines, and Edom, the brother-nation, not only watches impassively "from the sidelines," but rejoices, speaks arrogantly, enters the city to plunder, and even "cuts down" the fugitives, handing them over to the enemy (vv. 12-14). **Joyce G. Baldwin**, in *Haggai, Zechariah, Malachi* (1972), sees here the maximum violation of the law of Sinai, which prescribed love for one's neighbor, and of natural law, which demands blood solidarity. Edom became an active spectator of evil, and in biblical theology, what is done to the least of Jacob's brothers is done to God Himself. This section functions as a mirror for all humanity. **Timothy Keller**, in *Generous Justice* (2010), often explores how indifference towards the suffering of another, especially the poor and vulnerable, is a grave form of injustice in God's eyes. Obadiah proclaims a cosmic and moral law: "As you have done, it shall be done to you; your deeds shall return on your own head" (v. 15b). It is the *lex talionis* principle elevated to a national and eschatological scale. The harvest is of the same kind as the seed: sowing violence and disdain, reaping annihilation. The abyss that Edom dug for Judah becomes, by divine poetic justice, its own grave. The message echoes through the centuries: there is no neutrality in the conflict between good and evil. To stand on the sidelines, rejoicing in another's misfortune, is to align oneself with the executioners.
+
+## III. The Mount of the Lord: From Particular Judgment to the Universal Restoration of the Kingdom
+
+Yet, Obadiah does not end in the valley of judgment. The horizon broadens dramatically. The "day of the Lord" that is "near upon all the nations" (v. 15a) is not only a day of vengeance against Edom, but a principle of universal judgment. History is not cyclical, but teleological; it points toward a climax. And this climax is the establishment of the kingdom. "But on Mount Zion there shall be deliverance, and it shall be holy; and the house of Jacob shall possess their own possessions" (v. 17). The mount of the rocks of Edom (Seir) is contrasted with Mount Zion. One is a symbol of human strength, condemned; the other, a symbol of God's electing grace, preserved. The house of Jacob shall be a fire, and the house of Esau, stubble (v. 18). This image of final judgment gives way to an expansive vision of the messianic kingdom: "And saviors shall go up to Mount Zion to rule the mountains of Esau, and the kingdom shall be the Lord's" (v. 21). **Geerhardus Vos**, in *Biblical Theology* (1948), identifies here a *novum*, an eschatological leap: the "saviors" (or "deliverers") who will judge the mountain of Esau likely allude not only to judges of the post-exilic period, but typify the agents of the messianic kingdom, culminating in the Great Deliverer, Christ. The kingdom, finally, will not belong to Edom, to Babylon, to any human empire, but "shall be the Lord's." **Herman Bavinck**, in *Reformed Dogmatics* (1906), sees in this conclusion the heart of prophecy: all of history is divine pedagogy to reveal that the *basileia*, the royal sovereignty, belongs exclusively to Yahweh, and He will share it with His redeemed people. Mount Zion, once humiliated, becomes the center of a dominion that encompasses "the possessions" of the Negev, of Ephraim, of Benjamin, even the lands of the Philistines and of Ephraim and Samaria (vv. 19-20). It is a picture of the restoration and expansion of God's people, a promise that finds its "yes" and "amen" in Christ, the true Jacob, who conquers the inheritance not by the strength of His arm, but by the obedience of the cross.
+
+## Conclusion
+
+Brothers, the message of Obadiah is a divine scalpel that dissected the soul of a nation and, by reflection, our own. It asks us: on which mountain have we built our house? On the deceptive cliff of self-sufficiency, where our resume, our bank account, our health make us whisper: "Who will bring me down to the ground?"? Beware. The wisdom that pierces the counsels of the wise will find the cracks in our fortress. It interrogates us: what has been our posture before the fallen brother, the persecuted church, the poor at our gate? Indifference is complicity, and the law of harvest is relentless. But, oh, sovereign grace! The prophet does not leave us without hope. He points us to another mountain. First, to Mount Zion, symbol of the church preserved by God. And, finally, to a mount outside the walls of Jerusalem, called Golgotha. It was there that the true Edom, our self-sufficient pride and our fratricidal indifference, was judged in the person of the Lamb. It was there that the cliff of God's justice was satisfied, and the abyss of our sin, filled. In Christ, the judgment that was ours was borne, and the kingdom that was His is offered. Today, the kingdom is the Lord's. And to Him, and to Him alone, belong the glory, the dominion, and the majesty, now and forever.
+
+## **Amen.**

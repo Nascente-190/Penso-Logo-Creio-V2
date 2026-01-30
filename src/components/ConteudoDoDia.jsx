@@ -15,6 +15,10 @@ import ArtigoBiblico from "./ArtigoBiblico.jsx";
  * - capitulo: number | string (número do capítulo)
  * - render: função opcional (post) => JSX
  */
+
+import { useLanguage } from "../hooks/useLanguage.js";
+import { markdownToHtml } from "../utils/markdownProcessor.js";
+
 export default function ConteudoDoDia({
   tipo,
   titulo,
@@ -23,6 +27,7 @@ export default function ConteudoDoDia({
   render,
   onVoltar,
 }) {
+  const { language: idioma } = useLanguage();
   const [post, setPost] = useState(null);
   const [estado, setEstado] = useState("idle"); // idle | carregando | ok | vazio | erro
 
@@ -89,29 +94,36 @@ export default function ConteudoDoDia({
 
   // estados de feedback
   if (estado === "carregando") {
+    const loadingText = idioma === 'pt' ? "Carregando conteúdo..." : "Loading content...";
     return (
       <div className="min-h-[200px] flex items-center justify-center text-sm text-[#D4AF37]/80">
-        Carregando conteúdo...
+        {loadingText}
       </div>
     );
   }
 
   if (estado === "erro") {
+    const errorText = idioma === 'pt' ? "Ocorreu um erro ao carregar este conteúdo." : "An error occurred while loading this content.";
     return (
       <div className="min-h-[200px] flex items-center justify-center text-sm text-red-400/80 border border-red-500/30 rounded-lg px-6 py-4">
-        Ocorreu um erro ao carregar este conteúdo.
+        {errorText}
       </div>
     );
   }
 
   if (!post || estado === "vazio") {
+    const emptyTitle = idioma === 'pt' ? "Conteúdo Indisponível" : "Content Unavailable";
+    const emptyMsg = idioma === 'pt'
+      ? "Este conteúdo não pôde ser carregado. Pode ser uma falha de conexão ou o material ainda não foi publicado."
+      : "This content could not be loaded. It may be a connection issue or the material has not been published yet.";
+
     return (
       <div className="min-h-[200px] flex flex-col items-center justify-center border border-[#D4AF37]/20 rounded-xl px-6 py-8 text-center text-[#EDEDED]/80 bg-black/20 backdrop-blur-sm">
         <h3 className="font-['Playfair_Display'] text-xl mb-2 text-[#D4AF37]">
-          Conteúdo Indisponível
+          {emptyTitle}
         </h3>
         <p className="text-sm opacity-80 max-w-sm">
-          Este conteúdo não pôde ser carregado. Pode ser uma falha de conexão ou o material ainda não foi publicado.
+          {emptyMsg}
         </p>
       </div>
     );
@@ -126,16 +138,30 @@ export default function ConteudoDoDia({
    * ✅ FATO: Fluxo de dados corrigido e atualizado v32.4. 
    * Agora passa explicitamente os metadados (data e readTime) extraídos do post local ou Firebase.
    */
+  // Lógica de Título Bilíngue para o card
+  let tituloFinal = titulo || post.titulo;
+
+  // Só aplica título do post traduzido se NÃO houver um título forçado via prop
+  if (!titulo && idioma === 'en' && post.titulo_en) {
+    tituloFinal = post.titulo_en;
+  }
+
+  // 🛡️ LÓGICA DE CONTEÚDO BILÍNGUE (Novo)
+  let conteudoFinal = post.html;
+  if (idioma === 'en' && post.texto_en) {
+    conteudoFinal = markdownToHtml(post.texto_en);
+  }
+
   return (
     <ArtigoBiblico
       tipo={post.tipo}
-      data={post.data}           // ✨ Injetado: Data original do frontmatter/db
-      readTime={post.readTime}   // ✨ Injetado: Tempo de leitura calculado
-      titulo={titulo || post.titulo}
+      data={post.data}
+      readTime={post.readTime}
+      titulo={tituloFinal}
       livro={post.livro}
       capitulo={post.capitulo}
       imagemHero={post.imageUrl || post.imagem || null}
-      conteudoHtml={post.html}
+      conteudoHtml={conteudoFinal || post.html}
       onVoltar={onVoltar}
     />
   );

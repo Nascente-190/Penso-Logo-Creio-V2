@@ -1,0 +1,37 @@
+---
+slug: "2samuel-17-mensagem-pastoral"
+titulo: "The Counsel of God and the Counsel of Men: When Human Wisdom Fails"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "2samuel"
+capitulo: "17"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  2Samuel 17   O Conselho de Deus e o Conselho dos Homens: Quando a Sabedoria Humana Fracassa   Introdução  Há momentos na vida em que nos vemos diante de uma enc..."
+tags: ["amor", "batalha", "medo"]
+---
+
+# PASTORAL MESSAGE
+# 2 Samuel 17
+
+## ***The Counsel of God and the Counsel of Men: When Human Wisdom Fails***
+
+### Introduction
+
+There are moments in life when we find ourselves at a decisive crossroads with irreversible consequences. The mind works feverishly, weighing pros and cons, consulting experts, mapping out scenarios. We trust in our cunning, in accumulated experience, in political or business acumen. It is the age of *counsel*, of consultancy, of risk analysis. And yet, how often does the most brilliant plan, the most well-crafted strategy, collapse like a house of cards at the breath of an unexpected wind? The seventeenth chapter of the second book of Samuel places us before one of these dramatic moments, where two counsels clash not only on the battlefield but in the court of divine providence. It is the story of Absalom, David, Ahithophel, and Hushai. It is our story, always tempted to exchange eternal guidance for momentary convenience.
+
+### Development
+
+The scene is tense, laden with the odor of betrayal and civil war. Absalom, the ambitious son, has usurped the throne in Jerusalem. David, the legitimate king and wounded father, flees to the wilderness, vulnerable and with few men. In the usurper's court, the sinister figure of Ahithophel, the counselor, rises. His wisdom was proverbial; the text even says that his counsel was "as if one had inquired at the oracle of God" (2 Samuel 16:23). What formidable praise and, at the same time, what a dangerous trap. Ahithophel personifies human wisdom at its peak, detached from the fear of God. His plan, presented to Absalom, is a model of cruel and calculating efficiency: attack King David immediately, while he is weary and discouraged, kill only the king, and thus pacify the entire nation. It was logical, swift, and, from a purely human perspective, infallible. **Charles Spurgeon**, in his sermon *"The Divine and Human Counsellors"*, observes with insight: "There is a wisdom that descends from above, and there is one that rises from the abyss. Ahithophel's was of the second kind; it was sharp as a blade, cold as steel, and deadly as poison." It was rationality in the service of rebellion.
+
+But providence, that mysterious and sovereign government of God over all details, had already placed an agent in the heart of the enemy's council: Hushai the Archite, loyal to David. Hushai's task was to thwart the counsel of Ahithophel. And how does he do it? Not with more brilliant arguments, initially, but with an appeal to Absalom's vanity and fear. He paints a terrifying picture: David and his mighty men are like a furious bear, and attacking them hastily would be reckless. He then proposes a grander, slower plan that massages the ego of the new king: gather all Israel, from Dan to Beersheba, and crush David with overwhelming and incontestable force. The text is crystal clear: "Absalom and all the men of Israel said, 'The counsel of Hushai the Archite is better than the counsel of Ahithopel'" (2 Samuel 17:14). Why? Not because it was morally superior, but because it spoke to the passion and insecurity of the rebellious heart. **Timothy Keller**, in *"The Wisdom of God"*, reflects that "often, what we consider 'the best counsel' is the one that best aligns with our deepest desires, and not with objective truth. Absalom was not seeking justice; he was seeking confirmation."
+
+And then comes the verse that is the theological pivot of the entire chapter, and perhaps of many of our anxieties: "For the LORD had ordained to defeat the good counsel of Ahithophel, so that the LORD might bring harm upon Absalom" (2 Samuel 17:14). Note the divine irony. What was "good" (in the sense of effective, astute, well-formulated) is frustrated by God Himself. The wisdom that was "as the word of God" is nullified by the effective Word of God in His providence. Here rests a solemn truth for us, who live obsessed with planning and positive *feedback*: God is not obligated to bless our plans, no matter how intelligent they may be, if they were born outside of His will and His redemptive purpose. We may have the best *marketing*, the best business strategy, the best pastoral project, but if it is an "Ahithophel's counsel" – born of pride, unbridled ambition, or independence from God – it carries within itself the seed of its own frustration. **John Calvin**, in his *Commentaries on Samuel*, writes: "We must, therefore, learn to submit all our counsels to God, and not to trust in our own prudence, but rather seek in Him the light that should guide our steps… Otherwise, we will inevitably be entangled in fatal errors."
+
+The outcome is known. Ahithophel, seeing his counsel rejected, perceives that Absalom's cause is lost. His worldly wisdom, which had no root in submission, led him to despair and suicide. It is the tragic end of one who places his intellect above his soul. Meanwhile, Hushai's more drawn-out plan gave David the precious time to cross the Jordan and reorganize. Providence acted through the apparent "defeat" of a swift counsel to ensure the preservation of the Lord's anointed. **Martyn Lloyd-Jones**, preaching on providence, warned: "The Christian is not a fatalist, but a man who makes plans with open hands, knowing that a divine breath can alter everything, and that this alteration, however painful it may seem, is working for his supreme good." David, in the psalm probably written in this context (Psalm 3), sleeps and awakes sustained by the Lord, not by the perfection of his military strategy. There is a rest that is born not from the absence of danger, but from the presence of a benevolent sovereignty.
+
+### Conclusion
+
+Brother, sister, what are you basing your most important decisions on today? On the counsel of Ahithophel – on that internal voice that whispers pragmatic, quick solutions, but that require you to circumvent principles, hurt people, or ignore the revealed will of God? Or have you been seeking, in submissive prayer and meditation on the Scriptures, the counsel of the Lord, which may seem slower, more costly, less glamorous, but is the only path of life? The wisdom that begins in the fear of the Lord (Proverbs 9:10) is the only one with an eternal foundation. Our best plans may be frustrated, and this is not necessarily a failure, but perhaps the grace of a Father who prevents us from consummating a folly. And our most modest plans, when aligned with Him, are sustained by an invisible hand that guides the hearts of kings like streams of water (Proverbs 21:1). In the conflict between the counsel of God and the counsel of men, bet everything on the former. Human wisdom, however gleaming, will one day prove insufficient. Divine wisdom, however much it is a stumbling block to some and folly to others, is the power of God for salvation and the sure guide for every step of our pilgrimage. Rest in this. The God who frustrated the counsel of Ahithophel to preserve David is the same One who orders all your – and my – paths.
