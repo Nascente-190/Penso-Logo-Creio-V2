@@ -1,58 +1,67 @@
-# v29.0: Penso Logo Creio - Migração Responsiva Completa
+# 🦅 Penso Logo Creio - v41.0.0 (Bilingual Stable)
 
-> **Estado Atual:** REFINAMENTO UI & BACKUP INDEPENDENTE
-> **Versão:** 30.0.0 (UI Premium / Contato / Índice Bíblico)
-> **Data:** 28/01/2026
+> **Estado Atual:** STABLE RELEASE (BILÍNGUE & ALTA PERFORMANCE)
+> **Versão:** 41.0.0
+> **Data:** 30/01/2026
+> **Tag:** `v41.0.0-bilingual-stable`
 
-Este repositório contém agora a versão oficial e modernizada do projeto **Penso Logo Creio**, resultante da fusão bem-sucedida entre o conteúdo legado e a nova estrutura de código responsivo.
+Esta versão marca um marco histórico no projeto **Penso Logo Creio**. O sistema agora é **totalmente bilíngue (Português/Inglês)** e conta com otimizações profundas de performance para garantir uma experiência instantânea ao usuário.
 
-## 🛡️ Arquitetura de Segurança e Recuperação
+## 🌟 Principais Novidades (v41)
 
-Para garantir a segurança absoluta do processo de migração, foram estabelecidos pontos de restauração imutáveis no GitHub. Use estas referências para navegar ou recuperar o projeto.
+### 1. 🇺🇸 Sistema Bilíngue Completo
+O site agora suporta **Inglês** nativamente em todas as suas seções.
+*   **Troca Instantânea:** Um botão flutuante global permite alternar o idioma em qualquer página sem recarregar o navegador.
+*   **Conteúdo Adaptável:**
+    *   **Home:** Títulos, categorias e resumos traduzidos na vitrine.
+    *   **Orações:** Versículos diários (ex: Mateus 6:33) e preces traduzidas.
+    *   **Estudos:** Mensagens de instrução e conteúdo editorial em inglês.
+    *   **Bíblia:** Navegação completa (Livros, Testamentos) e texto bíblico traduzido.
 
-### 1. 🛑 O "Botão Salvador" (Snapshot de Segurança)
-Este é o ponto exato da migração, contendo todo o código novo sem nenhuma alteração posterior. É o seu porto seguro.
-*   **Branch:** `SNAPSHOT-V29-MIGRACAO-RESPONSIVA-COMPLETA`
-*   **Tag:** `BOTAO-SALVADOR-V29-MIGRACAO`
-*   **Commit:** "feat: MIGRACAO COMPLETA RESPONSIVA - V29.0 (Botão Salvador)"
-*   **Objetivo:** Backup intocável. Não deve receber novos commits.
+### 2. ⚡ Performance: "Zero-Reload"
+Implementamos uma nova arquitetura de cache na página inicial (`Home.jsx`).
+*   **Como era:** Ao trocar o idioma, o site baixava todos os dados novamente (tela "Sincronizando...").
+*   **Como ficou:** O site baixa os dados **uma única vez**. A troca de idioma reprocessa o texto instantaneamente na memória do dispositivo. Resultado: transição imperceptível (< 100ms).
 
-### 3. 🎨 Branch de Refinamento UI (v30.0)
-Este backup contém as melhorias visuais solicitadas em 28/01/2026.
-*   **Branch:** `backup/v30-ui-refinements`
-*   **Tag:** `v30.0-REFIMANENTO-UI`
-*   **Alterações:**
-    *   Novo Índice Bíblico (2 colunas, sem acordeão, sempre visível).
-    *   Cores "Premium" e "Papel" para modos Dark/Light no Calendário.
-    *   Página de Contato simplificada (Apenas E-mail) com nova citação.
-    *   Ajustes de UX na navegação de capítulos.
+### 3. 🛠️ Build System Inteligente
+O sistema de construção do site (`build-biblia-cache.mjs`) foi reescrito.
+*   Agora ele pré-processa não apenas o conteúdo em português, mas também busca, converte e armazena o **conteúdo em inglês (HTML)** diretamente no cache JSON.
+*   Isso garante que o frontend não precise fazer requisições extras para mostrar conteúdo traduzido.
 
-## 📁 Detalhes da Migração (v29.0)
+## 📂 Estrutura de Segurança
 
-A versão 29.0 realizou um "transplante" completo de tecnologia mantendo a identidade do projeto:
+Para garantir a integridade do projeto após 2 anos de desenvolvimento, esta versão foi "congelada" em backups de segurança imutáveis.
 
-*   **Infraestrutura Mantida:**
-    *   Conexão GitHub (`nascente-pensologocreio/Penso-Logo-Creio.`)
-    *   Hospedagem Firebase (`pensologocreio-id-firebase`)
-    *   Banco de Dados Firestore (Devocionais/Bíblia/Estudos)
-*   **Novo Motor (Código):**
-    *   Interface totalmente responsiva (Mobile/Desktop)
-    *   React + Vite Moderno
-    *   Sistema de Calendário/Plano de Leitura integrado
-    *   +4800 arquivos de conteúdo migrados com sucesso
+### Pontos de Recuperação
+*   **Branch de Segurança:** `backup/release-v41`
+    *   Contém o código exato da versão 41.0.0. Use esta branch se precisar restaurar o sistema para este estado estável.
+*   **Tag:** `v41.0.0-bilingual-stable`
+    *   O "carimbo" oficial desta versão no histórico do Git.
 
-## 🚀 Como Trabalhar
-
-**Para continuar desenvolvendo (Padrão):**
-```bash
-git checkout SEGURANCA-v29-CONTINUACAO
-npm run dev
-```
-
-**Para acionar o "Botão Salvador" (Emergência):**
-```bash
-git checkout BOTAO-SALVADOR-V29-MIGRACAO
-```
+### Trabalho em Andamento
+Para desenvolvimento de novas funcionalidades (pós-v41), utilize a branch de iteração:
+*   **Branch:** `work/v42-iteration`
 
 ---
-*Documentação gerada automaticamente após protocolo de segurança bem-sucedido.*
+
+## 🚀 Como Rodar
+
+```bash
+# Instalar dependências
+npm install
+
+# Rodar em desenvolvimento
+npm run dev
+
+# Gerar build de produção
+npm run build
+```
+
+## 📝 Changelog Técnico
+- **feat(i18n):** Implementação completa do `useLanguage` hook com event listener customizado.
+- **refactor(Home):** Separação de `rawData` (cache) e `postsHome` (UI) para otimização React.
+- **fix(UI):** Remoção de botões duplicados de tradução em `CalendarioNovo` e `TextoBiblico`.
+- **chore(git):** Remoção de `public/data/biblia-posts.json` do versionamento para reduzir tamanho do repo.
+
+---
+*Penso Logo Creio — Teologia, Fé e Vida.*
