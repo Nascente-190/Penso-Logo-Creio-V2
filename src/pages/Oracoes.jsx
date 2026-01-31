@@ -38,8 +38,11 @@ export default function Oracoes() {
       // Isso garante acesso ao 'titulo_en' e outros metadados ricos
       const oracaoCompleta = await loadSinglePost(oracaoBasica.slug);
 
-      // Fallback para o objeto básico se o load falhar
-      const oracaoFinal = oracaoCompleta || oracaoBasica;
+      // Fallback para o objeto básico se o load falhar, mas MERGE se funcionar
+      // Isso preserva 'caminho' e 'slug' originais que só existem no index
+      const oracaoFinal = oracaoCompleta
+        ? { ...oracaoBasica, ...oracaoCompleta }
+        : oracaoBasica;
 
       // Buscar versículo compatível com tags da oração
       const versiculosCompativeis = versiculosChave.filter(v =>
@@ -323,7 +326,8 @@ export default function Oracoes() {
               fontWeight: "bold",
               letterSpacing: "0.05em"
             }}>
-              — {versiculo.referencia}
+              {/* Dynamic Verse Reference */}
+              — {idioma === 'en' && versiculo.referencia_en ? versiculo.referencia_en : versiculo.referencia}
             </p>
           </div>
         </div>

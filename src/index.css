@@ -1,12 +1,13 @@
 /* src/index.css - Tipografia premium e microinterações (revisado) */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+
   html,
   body,
   #root {
@@ -19,13 +20,15 @@
     background-color: #010b0a;
   }
 
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     font-family: 'Playfair Display', serif;
     letter-spacing: 0.02em;
   }
 
   /* BARRA DE ROLAGEM PREMIUM - HARMONIZADA COM PALETA TURQUESA/VERDE ÁGUA */
-  
+
   /* Para WebKit (Chrome, Safari, Edge) */
   ::-webkit-scrollbar {
     width: 10px;
@@ -39,40 +42,34 @@
   }
 
   ::-webkit-scrollbar-thumb {
-    background: linear-gradient(
-      135deg,
-      rgba(42, 157, 143, 0.6) 0%,
-      rgba(64, 201, 162, 0.6) 50%,
-      rgba(168, 230, 207, 0.6) 100%
-    );
+    background: linear-gradient(135deg,
+        rgba(42, 157, 143, 0.6) 0%,
+        rgba(64, 201, 162, 0.6) 50%,
+        rgba(168, 230, 207, 0.6) 100%);
     border-radius: 6px;
     border: 1px solid rgba(255, 255, 255, 0.3);
-    box-shadow: 
+    box-shadow:
       inset 0 1px 1px rgba(255, 255, 255, 0.4),
       0 2px 4px rgba(10, 41, 38, 0.2);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(
-      135deg,
-      rgba(42, 157, 143, 0.8) 0%,
-      rgba(64, 201, 162, 0.8) 50%,
-      rgba(168, 230, 207, 0.8) 100%
-    );
+    background: linear-gradient(135deg,
+        rgba(42, 157, 143, 0.8) 0%,
+        rgba(64, 201, 162, 0.8) 50%,
+        rgba(168, 230, 207, 0.8) 100%);
     transform: scale(1.05);
-    box-shadow: 
+    box-shadow:
       inset 0 1px 1px rgba(255, 255, 255, 0.5),
       0 4px 8px rgba(10, 41, 38, 0.3);
   }
 
   ::-webkit-scrollbar-thumb:active {
-    background: linear-gradient(
-      135deg,
-      rgba(42, 157, 143, 0.9) 0%,
-      rgba(64, 201, 162, 0.9) 50%,
-      rgba(168, 230, 207, 0.9) 100%
-    );
+    background: linear-gradient(135deg,
+        rgba(42, 157, 143, 0.9) 0%,
+        rgba(64, 201, 162, 0.9) 50%,
+        rgba(168, 230, 207, 0.9) 100%);
   }
 
   /* Para Firefox */
@@ -95,48 +92,46 @@
 
   .accordion-menu::-webkit-scrollbar-thumb,
   [class*="acordeon"]::-webkit-scrollbar-thumb {
-    background: linear-gradient(
-      to bottom,
-      rgba(42, 157, 143, 0.5),
-      rgba(64, 201, 162, 0.5)
-    );
+    background: linear-gradient(to bottom,
+        rgba(42, 157, 143, 0.5),
+        rgba(64, 201, 162, 0.5));
     border-radius: 4px;
   }
 }
 
-  h1 {
-    color: #D4AF37;
-    text-shadow: 0 0 12px rgba(212,175,55,0.45);
-  }
+h1 {
+  color: #D4AF37;
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.45);
+}
 
-  h2 {
-    color: #cfcfcf;
-  }
+h2 {
+  color: #cfcfcf;
+}
 
-  h3 {
-    color: #bcbcbc;
-  }
+h3 {
+  color: #bcbcbc;
+}
 
-  p {
-    line-height: 1.625;
-  }
+p {
+  line-height: 1.625;
+}
 
-  blockquote {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    border-left-width: 4px;
-    padding-left: 1rem;
-    color: #D4AF37;
-    text-shadow: 0 0 8px rgba(212,175,55,0.35);
-  }
+blockquote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  border-left-width: 4px;
+  padding-left: 1rem;
+  color: #D4AF37;
+  text-shadow: 0 0 8px rgba(212, 175, 55, 0.35);
+}
 
-  a {
-    @apply transition-colors;
-  }
+a {
+  @apply transition-colors;
+}
 
-  a:hover {
-    color: #D4AF37;
-    text-shadow: 0 0 8px rgba(212,175,55,0.45);
+a:hover {
+  color: #D4AF37;
+  text-shadow: 0 0 8px rgba(212, 175, 55, 0.45);
 }
 
 /* Nenhum @import de arquivos JS — seguro e limpo */

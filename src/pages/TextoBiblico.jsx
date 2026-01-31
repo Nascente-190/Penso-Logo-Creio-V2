@@ -19,9 +19,14 @@ const gruposBiblicos = {
 };
 
 // Componente Flipbook interno
-const FlipbookEffect = ({ children, isAnimating, direction }) => (
+const FlipbookEffect = ({ children, isAnimating, direction, type }) => (
   <div className="flipbook-container">
-    <div className={`flipbook-page ${isAnimating ? (direction === 'backward' ? 'page-flip-backward' : 'page-flip-forward') : ''}`}>
+    <div className={`flipbook-page ${isAnimating
+      ? (type === 'selection'
+        ? 'page-selection-anim'
+        : (direction === 'backward' ? 'page-flip-backward' : 'page-flip-forward'))
+      : ''
+      }`}>
       <div className="page page-front">
         <div className="page-content">
           {children}
@@ -42,6 +47,7 @@ export default function TextoBiblico() {
   const [gruposAbertos, setGruposAbertos] = useState({});
   const [isAnimating, setIsAnimating] = useState(false);
   const [animationDirection, setAnimationDirection] = useState('forward'); // 'forward' ou 'backward'
+  const [animationType, setAnimationType] = useState('flip'); // 'flip' ou 'selection'
   const menuRef = useRef(null);
   const flipbookContainerRef = useRef(null);
 
@@ -130,9 +136,10 @@ export default function TextoBiblico() {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  const handleTroca = (novoLivro, novoCap, direction = 'forward') => {
+  const handleTroca = (novoLivro, novoCap, direction = 'forward', type = 'flip') => {
     setMenuAberto(false);
     setAnimationDirection(direction);
+    setAnimationType(type);
     setIsAnimating(true);
 
     setTimeout(() => {
@@ -186,11 +193,11 @@ export default function TextoBiblico() {
     }
   };
 
-  // 💎 ESTILO 3D PREMIUM: Botão do menu e Dropdowns
+  // 💎 ESTILO 3D PREMIUM: Botão do menu e Dropdowns (GOLD VERSION)
   const estiloBotaoMenu = {
-    background: 'linear-gradient(145deg, #a8e6cf, #6ed3b8)',
-    color: '#0a2926',
-    border: '1px solid rgba(255, 255, 255, 0.4)',
+    background: 'linear-gradient(145deg, #1a1a1a, #2a2a2a)',
+    color: '#D4AF37',
+    border: '1px solid rgba(212, 175, 55, 0.4)',
     padding: '12px 28px',
     borderRadius: '50px',
     fontSize: '0.95rem',
@@ -200,7 +207,7 @@ export default function TextoBiblico() {
     textTransform: 'uppercase',
     cursor: 'pointer',
     outline: 'none',
-    boxShadow: `8px 8px 16px rgba(139, 197, 181, 0.3), -8px -8px 16px rgba(197, 255, 243, 0.3), inset 1px 1px 2px rgba(255, 255, 255, 0.8)`,
+    boxShadow: `8px 8px 16px rgba(0, 0, 0, 0.4), -8px -8px 16px rgba(40, 40, 40, 0.2), inset 1px 1px 2px rgba(255, 255, 255, 0.05)`,
     transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
     position: 'relative',
     minWidth: '200px',
@@ -214,11 +221,11 @@ export default function TextoBiblico() {
     position: 'absolute',
     top: 'calc(100% + 10px)',
     left: '0',
-    background: 'linear-gradient(145deg, rgba(168, 230, 207, 0.98), rgba(110, 211, 184, 0.98))',
+    background: 'rgba(20, 20, 20, 0.95)',
     backdropFilter: 'blur(25px) saturate(180%)',
     borderRadius: '2rem',
-    border: '1px solid rgba(255, 255, 255, 0.7)',
-    boxShadow: `0 40px 80px rgba(10, 41, 38, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.3)`,
+    border: '1px solid rgba(212, 175, 55, 0.3)',
+    boxShadow: `0 40px 80px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.5)`,
     zIndex: 1000,
     minWidth: '300px',
     maxWidth: '90vw',
@@ -233,15 +240,15 @@ export default function TextoBiblico() {
     marginBottom: '10px',
     borderRadius: '1.5rem',
     overflow: 'hidden',
-    background: 'rgba(255, 255, 255, 0.4)',
-    border: '1px solid rgba(255, 255, 255, 0.3)',
-    boxShadow: '0 4px 12px rgba(10, 41, 38, 0.1)'
+    background: 'rgba(255, 255, 255, 0.03)',
+    border: '1px solid rgba(212, 175, 55, 0.1)',
+    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.2)'
   };
 
   const estiloCabecalhoGrupo = {
     padding: '15px 20px',
-    background: 'linear-gradient(145deg, rgba(64, 201, 162, 0.8), rgba(42, 157, 143, 0.8))',
-    color: '#0a2926',
+    background: 'linear-gradient(145deg, rgba(212, 175, 55, 0.1), rgba(180, 140, 20, 0.1))',
+    color: '#D4AF37',
     fontFamily: "'Inter', sans-serif",
     fontWeight: '700',
     fontSize: '0.9rem',
@@ -265,9 +272,9 @@ export default function TextoBiblico() {
   };
 
   const estiloBotaoLivro = {
-    background: 'rgba(255, 255, 255, 0.9)',
-    color: '#0a2926',
-    border: '1px solid rgba(42, 157, 143, 0.2)',
+    background: 'rgba(30, 30, 30, 0.8)',
+    color: '#EDEDED',
+    border: '1px solid rgba(212, 175, 55, 0.1)',
     padding: '10px 15px',
     borderRadius: '50px',
     fontSize: '0.85rem',
@@ -275,7 +282,7 @@ export default function TextoBiblico() {
     fontWeight: '600',
     cursor: 'pointer',
     outline: 'none',
-    boxShadow: '0 2px 6px rgba(10, 41, 38, 0.1)',
+    boxShadow: '0 2px 6px rgba(0, 0, 0, 0.2)',
     transition: 'all 0.2s ease',
     flex: '1 0 calc(50% - 8px)',
     minWidth: '120px'
@@ -283,9 +290,9 @@ export default function TextoBiblico() {
 
   // 💎 ESTILO: Botão de Idioma
   const estiloBotaoIdioma = {
-    background: 'rgba(255, 255, 255, 0.2)',
-    border: '1px solid rgba(255, 255, 255, 0.4)',
-    color: '#0a2926',
+    background: 'rgba(212, 175, 55, 0.1)',
+    border: '1px solid rgba(212, 175, 55, 0.4)',
+    color: '#D4AF37',
     padding: '8px 16px',
     borderRadius: '50px',
     fontSize: '0.85rem',
@@ -319,8 +326,8 @@ export default function TextoBiblico() {
       <div
         ref={contentRef}
         style={{
-          lineHeight: '1.65',
-          fontSize: '1.125rem',
+          lineHeight: '1.9', // Mais espaçamento entre linhas
+          fontSize: '1.25rem', // Aumentado sutilmente
           fontFamily: "'Cormorant Garamond', serif",
           padding: '40px 0',
           position: 'relative'
@@ -331,11 +338,11 @@ export default function TextoBiblico() {
           fontFamily: "'Playfair Display', serif",
           textTransform: 'uppercase',
           letterSpacing: '4px',
-          color: '#2a9d8f',
+          color: '#D4AF37',
           fontSize: '2.2rem',
           marginBottom: '60px',
           fontWeight: '700',
-          textShadow: '0 2px 4px rgba(10, 41, 38, 0.15)',
+          textShadow: '0 2px 4px rgba(0, 0, 0, 0.3)',
           position: 'relative',
           paddingBottom: '25px'
         }}>
@@ -345,7 +352,7 @@ export default function TextoBiblico() {
             left: '30%',
             right: '30%',
             height: '2px',
-            background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
+            background: 'linear-gradient(90deg, transparent, #D4AF37, transparent)',
             borderRadius: '1px'
           }} />
           {translateBookName(selecao.livro)} <span style={{ color: 'inherit', fontWeight: '800' }}>{selecao.cap}</span>
@@ -355,7 +362,7 @@ export default function TextoBiblico() {
           ref={columnsRef}
           style={{
             columnCount: window.innerWidth > 1200 ? 2 : 1,
-            columnGap: '60px',
+            columnGap: '80px', // Mais espaço entre colunas
             columnFill: 'balance',
             position: 'relative'
           }}
@@ -369,15 +376,15 @@ export default function TextoBiblico() {
               <p
                 key={i}
                 style={{
-                  marginBottom: '1.25rem',
+                  marginBottom: '1.75rem', // Mais espaço entre versículos
                   textAlign: 'justify',
                   position: 'relative',
                   breakInside: 'avoid',
                   paddingLeft: i % 10 === 0 ? '22px' : '0',
                   paddingRight: '10px',
                   hyphens: 'auto',
-                  fontSize: '1.125rem',
-                  lineHeight: '1.65'
+                  fontSize: '1.25rem',
+                  lineHeight: '1.9'
                 }}
               >
                 {i % 10 === 0 && (
@@ -387,20 +394,20 @@ export default function TextoBiblico() {
                     top: '5px',
                     bottom: '5px',
                     width: '3px',
-                    background: 'linear-gradient(to bottom, transparent, #40c9a2, #2a9d8f, transparent)',
+                    background: 'linear-gradient(to bottom, transparent, #D4AF37, #B59326, transparent)',
                     borderRadius: '1.5px',
                     opacity: 0.7
                   }} />
                 )}
                 <span style={{
-                  color: '#2a9d8f',
+                  color: '#D4AF37',
                   fontWeight: '800',
                   fontSize: '0.85rem',
                   marginRight: '10px',
                   display: 'inline-block',
                   minWidth: '24px',
                   textAlign: 'center',
-                  background: 'rgba(42, 157, 143, 0.08)',
+                  background: 'rgba(212, 175, 55, 0.08)',
                   padding: '1px 5px',
                   borderRadius: '3px',
                   verticalAlign: 'top',
@@ -430,17 +437,17 @@ export default function TextoBiblico() {
               position: 'absolute',
               bottom: '20px',
               left: 'calc(25% - 75px)',
-              background: 'linear-gradient(145deg, rgba(64, 201, 162, 0.95), rgba(42, 157, 143, 0.95))',
+              background: 'linear-gradient(145deg, #1a1a1a, #2a2a2a)',
               backdropFilter: 'blur(10px)',
-              border: '1px solid rgba(255, 255, 255, 0.4)',
-              color: '#ffffff',
+              border: '1px solid rgba(212, 175, 55, 0.4)',
+              color: '#D4AF37',
               padding: '12px 24px',
               borderRadius: '50px',
               fontSize: '0.8rem',
               fontFamily: "'Inter', sans-serif",
               fontWeight: '700',
               cursor: 'pointer',
-              boxShadow: '0 4px 12px rgba(10, 41, 38, 0.25)',
+              boxShadow: '0 4px 12px rgba(0, 0, 0, 0.3)',
               transition: 'all 0.3s ease',
               zIndex: 10,
               display: 'flex',
@@ -452,7 +459,7 @@ export default function TextoBiblico() {
             }}
           >
             <span style={{ fontSize: '1rem' }}>↑</span>
-            <span>Segunda coluna</span>
+            <span>{text.secondCol}</span>
           </button>
         )}
       </div>
@@ -461,29 +468,17 @@ export default function TextoBiblico() {
 
   return (
     <div style={{
-      background: `
-        radial-gradient(
-          circle at 15% 25%,
-          rgba(168, 230, 207, 0.95) 0%,
-          rgba(110, 211, 184, 0.85) 25%,
-          rgba(64, 201, 162, 0.75) 50%,
-          rgba(42, 157, 143, 0.65) 100%
-        ),
-        linear-gradient(
-          135deg,
-          rgba(168, 230, 207, 0.3) 0%,
-          rgba(64, 201, 162, 0.2) 100%
-        )
+      background: '#010b0a', /* Fundo Dark Profundo */
+      backgroundImage: `
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+        linear-gradient(to bottom, #010b0a, #050505)
       `,
       minHeight: '100vh',
-      color: '#0a2926',
+      color: '#EDEDED',
       padding: '60px 20px',
       position: 'relative',
       overflow: 'hidden'
     }}>
-
-      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
-      {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) - REMOVIDO POIS JÁ EXISTE NO LAYOUT */}
 
       {/* Efeitos de fundo premium - multi-camadas */}
       <div style={{
@@ -495,12 +490,12 @@ export default function TextoBiblico() {
         background: `
           radial-gradient(
             circle at 80% 70%,
-            rgba(64, 201, 162, 0.15) 0%,
+            rgba(212, 175, 55, 0.05) 0%,
             transparent 50%
           ),
           radial-gradient(
             circle at 20% 30%,
-            rgba(168, 230, 207, 0.2) 0%,
+            rgba(212, 175, 55, 0.08) 0%,
             transparent 40%
           )
         `,
@@ -524,10 +519,10 @@ export default function TextoBiblico() {
             fontFamily: "'Playfair Display', serif",
             fontSize: '3.8rem',
 
-            color: '#004d40', // Verde Profundo Sólido para Contraste Máximo
+            color: '#F5E3A1', // Dourado Claro
             marginBottom: '25px',
             fontWeight: '900',
-            textShadow: '0 3px 6px rgba(10, 41, 38, 0.15)',
+            textShadow: '0 3px 6px rgba(0, 0, 0, 0.5)',
             letterSpacing: '-0.5px',
             position: 'relative',
             display: 'inline-block'
@@ -539,7 +534,7 @@ export default function TextoBiblico() {
               left: '10%',
               right: '10%',
               height: '3px',
-              background: 'linear-gradient(90deg, transparent, #2a9d8f, transparent)',
+              background: 'linear-gradient(90deg, transparent, #D4AF37, transparent)',
               borderRadius: '3px'
             }} />
           </h1>
@@ -559,8 +554,8 @@ export default function TextoBiblico() {
                 style={{
                   ...estiloBotaoMenu,
                   background: menuAberto
-                    ? 'linear-gradient(145deg, #4ed2b5, #35b39d)'
-                    : 'linear-gradient(145deg, #a8e6cf, #6ed3b8)',
+                    ? 'linear-gradient(145deg, #2a2a2a, #151515)'
+                    : 'linear-gradient(145deg, #1a1a1a, #2a2a2a)',
                 }}
               >
                 <span>{translateBookName(selecao.livro)}</span>
@@ -599,13 +594,14 @@ export default function TextoBiblico() {
                         {livrosGrupo.map(livro => (
                           <button
                             key={livro}
-                            onClick={() => handleTroca(livro, 1)}
+                            onClick={() => handleTroca(livro, 1, 'forward', 'selection')}
                             style={{
                               ...estiloBotaoLivro,
                               background: selecao.livro === livro
-                                ? 'linear-gradient(145deg, #40c9a2, #2a9d8f)'
-                                : 'rgba(255, 255, 255, 0.9)',
-                              color: selecao.livro === livro ? '#ffffff' : '#0a2926'
+                                ? 'linear-gradient(145deg, #D4AF37, #B59326)'
+                                : 'rgba(30, 30, 30, 0.6)',
+                              color: selecao.livro === livro ? '#000' : '#D4AF37',
+                              borderColor: selecao.livro === livro ? '#D4AF37' : 'rgba(212, 175, 55, 0.2)'
                             }}
                           >
                             {translateBookName(livro)}
@@ -620,10 +616,11 @@ export default function TextoBiblico() {
 
             {/* Select de capítulos */}
             <div style={{
-              background: 'linear-gradient(145deg, rgba(168, 230, 207, 0.9), rgba(110, 211, 184, 0.9))',
+              background: 'linear-gradient(145deg, rgba(30, 30, 30, 0.9), rgba(50, 50, 50, 0.9))',
               padding: '8px 25px',
               borderRadius: '50px',
-              boxShadow: '0 8px 24px rgba(10, 41, 38, 0.15)',
+              border: '1px solid rgba(212, 175, 55, 0.2)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.3)',
               display: 'flex',
               alignItems: 'center',
               gap: '15px'
@@ -631,7 +628,7 @@ export default function TextoBiblico() {
               <span style={{
                 fontFamily: "'Inter', sans-serif",
                 fontWeight: '700',
-                color: '#0a2926',
+                color: '#D4AF37',
                 fontSize: '0.9rem'
               }}>
                 {text.chapter}
@@ -639,11 +636,11 @@ export default function TextoBiblico() {
 
               <select
                 value={selecao.cap}
-                onChange={e => handleTroca(selecao.livro, Number(e.target.value))}
+                onChange={e => handleTroca(selecao.livro, Number(e.target.value), 'forward', 'selection')}
                 style={{
-                  background: '#5dbba0',
-                  color: '#0a2926',
-                  border: '1px solid rgba(42, 157, 143, 0.3)',
+                  background: '#1a1a1a',
+                  color: '#D4AF37',
+                  border: '1px solid rgba(212, 175, 55, 0.3)',
                   padding: '8px 20px',
                   borderRadius: '50px',
                   fontSize: '0.9rem',
@@ -659,8 +656,6 @@ export default function TextoBiblico() {
                 ))}
               </select>
             </div>
-
-            {/* Toggle de Idioma REMOVIDO (Substituído pelo Global) */}
           </div>
         </header>
 
@@ -673,9 +668,9 @@ export default function TextoBiblico() {
             top: '50%',
             left: 'calc(50% - 560px)',
             transform: 'translateY(-50%)',
-            background: 'linear-gradient(145deg, #40c9a2, #2a9d8f)',
-            border: '1px solid rgba(255, 255, 255, 0.2)',
-            color: '#0a2926',
+            background: 'linear-gradient(145deg, #1a1a1a, #2a2a2a)',
+            border: '1px solid rgba(212, 175, 55, 0.3)',
+            color: '#D4AF37',
             width: '65px',
             height: '65px',
             display: 'flex',
@@ -686,7 +681,7 @@ export default function TextoBiblico() {
             fontSize: '1.8rem',
             zIndex: 101,
             opacity: isAnimating ? 0.5 : 1,
-            boxShadow: `0 20px 40px rgba(10, 41, 38, 0.35), inset 0 -4px 8px rgba(0, 0, 0, 0.15), inset 0 4px 8px rgba(255, 255, 255, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1)`,
+            boxShadow: `0 20px 40px rgba(0, 0, 0, 0.6), inset 0 -4px 8px rgba(0, 0, 0, 0.5), inset 0 4px 8px rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(212, 175, 55, 0.1)`,
             transition: 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)'
           }}
         >
@@ -702,9 +697,9 @@ export default function TextoBiblico() {
             top: '50%',
             right: 'calc(50% - 520px)',
             transform: 'translateY(-50%)',
-            background: 'linear-gradient(145deg, #40c9a2, #2a9d8f)',
-            border: '1px solid rgba(255, 255, 255, 0.2)',
-            color: '#0a2926',
+            background: 'linear-gradient(145deg, #1a1a1a, #2a2a2a)',
+            border: '1px solid rgba(212, 175, 55, 0.3)',
+            color: '#D4AF37',
             width: '65px',
             height: '65px',
             display: 'flex',
@@ -715,7 +710,7 @@ export default function TextoBiblico() {
             fontSize: '1.8rem',
             zIndex: 101,
             opacity: isAnimating ? 0.5 : 1,
-            boxShadow: `0 20px 40px rgba(10, 41, 38, 0.35), inset 0 -4px 8px rgba(0, 0, 0, 0.15), inset 0 4px 8px rgba(255, 255, 255, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1)`,
+            boxShadow: `0 20px 40px rgba(0, 0, 0, 0.6), inset 0 -4px 8px rgba(0, 0, 0, 0.5), inset 0 4px 8px rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(212, 175, 55, 0.1)`,
             transition: 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)'
           }}
         >
@@ -724,7 +719,7 @@ export default function TextoBiblico() {
 
         {/* 📜 FLIPBOOK DE LEITURA PREMIUM */}
         <div ref={flipbookContainerRef}>
-          <FlipbookEffect isAnimating={isAnimating} direction={animationDirection}>
+          <FlipbookEffect isAnimating={isAnimating} direction={animationDirection} type={animationType}>
             <ConteudoCapitulo />
           </FlipbookEffect>
         </div>
@@ -732,15 +727,15 @@ export default function TextoBiblico() {
         <footer style={{
           marginTop: '80px',
           textAlign: 'center',
-          color: '#0a2926',
+          color: '#D4AF37',
           fontSize: '0.85rem',
           letterSpacing: '5px',
           textTransform: 'uppercase',
           fontWeight: '800',
           opacity: 0.5,
-          textShadow: '0 1px 2px rgba(255, 255, 255, 0.6)',
+          textShadow: '0 1px 2px rgba(0, 0, 0, 0.8)',
           padding: '25px 0',
-          borderTop: '1px solid rgba(10, 41, 38, 0.1)'
+          borderTop: '1px solid rgba(212, 175, 55, 0.1)'
         }}>
           <div style={{ marginBottom: '5px' }}>{text.footerVer}</div>
           <div style={{ fontSize: '0.75rem', letterSpacing: '3px', opacity: 0.4 }}>
@@ -751,28 +746,31 @@ export default function TextoBiblico() {
 
       <style>{`
         /* 📄 LAYOUT BASE DO PERGAMINHO - VISUAL PREMIUM DE PAPEL */
-        /* 📄 LAYOUT BASE DO PERGAMINHO */
+        /* 📄 LAYOUT BASE DO PERGAMINHO - DARK MODE PREMIUM */
         .page-content {
           max-width: 900px;
           margin: 0 auto;
-          background: rgba(255, 255, 255, 0.25); /* Mais opacidade para garantir contraste */
-          backdrop-filter: blur(15px);
+          /* Dark Glass / "Obsidian" Style */
+          background: rgba(10, 10, 10, 0.7); 
+          backdrop-filter: blur(20px);
+          box-shadow: 
+            0 20px 60px rgba(0,0,0,0.9), /* Sombra profunda */
+            0 50px 100px -20px rgba(200, 220, 50, 0.15), /* 🌟 Luz Cítrico-Dourada "saindo debaixo" */
+            inset 0 0 80px rgba(0,0,0,0.8),
+            0 0 0 1px rgba(212, 175, 55, 0.15); /* Borda dourada sutil */
           padding: 80px 100px;
-          border-radius: 4px;
-          box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+          border-radius: 8px;
           min-height: 80vh;
-
           position: relative;
-          color: #000000; /* Texto Preto Puro */
+          color: #9E9E9E; /* Global dim */
         }
 
         .page-content p {
-          color: #000000 !important;
-          font-weight: 500 !important; /* Mais peso para nitidez */
+          color: #E0E0E0 !important;
+          font-weight: 400 !important;
+          text-shadow: 0 1px 2px rgba(0,0,0,0.8);
         }
         
-
-
         .flipbook-container {
           perspective: 2000px;
           position: relative;
@@ -787,6 +785,35 @@ export default function TextoBiblico() {
           position: relative;
         }
 
+        /* 🆕 Animação de Seleção (Fade/Zoom) */
+        .page-selection-anim {
+          animation: selectionFade 1.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes selectionFade {
+          0% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+          30% { opacity: 0; transform: scale(0.98) translateY(10px); filter: blur(4px); }
+          70% { opacity: 0; transform: scale(0.98) translateY(10px); filter: blur(4px); }
+          100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+        }
+
+        .page-content p {
+          color: #9E9E9E !important; /* Cinza Médio (Drástica redução de brilho) */
+          font-weight: 400 !important; /* Peso normal para manter legibilidade com cor mais escura */
+          letter-spacing: 0.01em;
+          text-shadow: none;
+        }
+        
+        .bible-columns {
+           /* Claridade real: Fundo sutilmente mais claro/luminoso (não preto) */
+           background: rgba(255, 255, 255, 0.06); 
+           padding: 40px; 
+           border-radius: 12px;
+           box-shadow: inset 0 0 40px rgba(0,0,0,0.2); /* Sombra interna mais suave */
+           border: 1px solid rgba(255,255,255,0.08);
+           backdrop-filter: blur(5px); /* Desfoque local para suavizar fundo */
+        }
+
         @keyframes dropdownFadeIn {
           from { opacity: 0; transform: translateY(-10px) scale(0.95); }
           to { opacity: 1; transform: translateY(0) scale(1); }
@@ -795,9 +822,10 @@ export default function TextoBiblico() {
         @media (max-width: 1200px) {
           h1 { font-size: 3.2rem !important; }
           h2 { font-size: 2rem !important; margin-bottom: 50px !important; }
-          .page-content { padding: 60px 50px !important; }
-          button[style*="position: fixed"][style*="left"] { left: 20px !important; }
-          button[style*="position: fixed"][style*="right"] { right: 20px !important; }
+          .page-content { padding: 60px 40px !important; }
+          button[style*="position: fixed"][style*="left"] { left: 10px !important; width: 50px !important; height: 50px !important; font-size: 1.4rem !important; }
+          button[style*="position: fixed"][style*="right"] { right: 10px !important; width: 50px !important; height: 50px !important; font-size: 1.4rem !important; }
+
         }
 
         @media (max-width: 768px) {

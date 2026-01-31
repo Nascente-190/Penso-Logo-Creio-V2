@@ -35,6 +35,30 @@ const TAGS = [
   "vicio",
 ];
 
+// MAPA DE TRADUÇÃO DAS TAGS (Duplicado de CarrosselTags para independência)
+const TAG_TRANSLATIONS = {
+  amor: "Love",
+  ansiedade: "Anxiety",
+  batalha: "Battle",
+  depressao: "Depression",
+  desemprego: "Unemployment",
+  dividas: "Debts",
+  "doenca-morte": "Sickness & Death",
+  duvida: "Doubt",
+  esperanca: "Hope",
+  frustracao: "Frustration",
+  futuro: "Future",
+  insonia: "Insomnia",
+  luto: "Grief",
+  medo: "Fear",
+  mudanca: "Change",
+  perdao: "Forgiveness",
+  separacao: "Separation",
+  solidao: "Loneliness",
+  sonho: "Dream",
+  vicio: "Addiction"
+};
+
 export default function TemasDaVida() {
   const { tag } = useParams();
   const navigate = useNavigate();
@@ -229,8 +253,10 @@ export default function TemasDaVida() {
               textTransform: 'capitalize'
             }}
           >
-            {/* Tag name translation is harder via logic, keeping as is or capitalizing */}
-            {tag.charAt(0).toUpperCase() + tag.slice(1).replace(/-/g, ' ')}
+            {/* Tag name translation logic */}
+            {(idioma === 'en' && TAG_TRANSLATIONS[tag])
+              ? TAG_TRANSLATIONS[tag]
+              : tag.charAt(0).toUpperCase() + tag.slice(1).replace(/-/g, ' ')}
           </h1>
           <p
             style={{

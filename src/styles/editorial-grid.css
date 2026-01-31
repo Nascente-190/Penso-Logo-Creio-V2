@@ -55,10 +55,12 @@
    SIDEBAR DIREITA (Índice Bíblico)
    ================================================ */
 .editorial-sidebar-right {
-  position: sticky;
-  top: 2rem;
-  max-height: calc(100vh - 4rem);
-  overflow-y: auto;
+  position: relative;
+  /* Remove sticky to allow full expansion */
+  top: 0;
+  max-height: none;
+  /* Remove internal scroll constraints */
+  overflow-y: visible;
   padding: 1rem;
   background: rgba(0, 0, 0, 0.25);
   border: 1px solid rgba(212, 175, 55, 0.2);

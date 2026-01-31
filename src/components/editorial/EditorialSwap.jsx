@@ -1,8 +1,10 @@
 // src/components/editorial/EditorialSwap.jsx
 import React, { useState } from "react";
+import { useLanguage } from "../../hooks/useLanguage.js";
 import "./editorial-swap.css";
 
 export default function EditorialSwap(props) {
+  const { language } = useLanguage();
   const { principal, alternativo, devocional, oracao } = props;
 
   // PLACEHOLDER SE O ARQUIVO ESTIVER VAZIO
@@ -67,7 +69,9 @@ export default function EditorialSwap(props) {
           <p className="editorialCardResumo">{cardConteudo.resumo}</p>
         )}
 
-        <span className="editorialCardHint">(clique para alternar)</span>
+        <span className="editorialCardHint">
+          {language === 'en' ? "(click to toggle)" : "(clique para alternar)"}
+        </span>
       </div>
     </div>
   );

@@ -13,7 +13,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const BIBLIA_DIR = path.join(__dirname, '../src/content/biblia');
-const OUTPUT_FILE = path.join(__dirname, '../src/data/tag-index.json');
+const OUTPUT_FILE = path.join(__dirname, '../public/data/tag-index.json');
 
 // ============================================
 // PARSER DE FRONT-MATTER (replicado de markdownProcessor.js)
@@ -24,7 +24,7 @@ function parseFrontmatter(raw) {
   }
 
   const txt = raw.trimStart();
-  
+
   if (!txt.startsWith('---')) {
     return { data: {}, content: raw.trim() };
   }
@@ -92,14 +92,14 @@ function indexTags(dir) {
         traverse(fullPath);
       } else if (entry.name.endsWith('.md')) {
         filesProcessed++;
-        
+
         try {
           const content = fs.readFileSync(fullPath, 'utf8');
           const { data } = parseFrontmatter(content);
 
           if (data.tags && Array.isArray(data.tags) && data.tags.length > 0) {
             filesWithTags++;
-            
+
             // Caminho relativo para uso no frontend
             const relativePath = path.relative(
               path.join(__dirname, '../src/content/biblia'),
@@ -108,7 +108,7 @@ function indexTags(dir) {
 
             // Extrair slug do frontmatter
             const slug = data.slug || null;
-            
+
             if (!slug) {
               filesWithoutSlug++;
               console.warn(`⚠️  Arquivo sem slug: ${relativePath}`);
@@ -116,11 +116,11 @@ function indexTags(dir) {
 
             for (const tag of data.tags) {
               const normalizedTag = tag.toLowerCase().trim();
-              
+
               if (!tagIndex[normalizedTag]) {
                 tagIndex[normalizedTag] = [];
               }
-              
+
               // Armazenar objeto com path E slug
               tagIndex[normalizedTag].push({
                 path: relativePath,
@@ -149,7 +149,7 @@ function optimizeIndex(index) {
     // Remover duplicatas baseando-se no slug
     const uniqueItems = [];
     const seenSlugs = new Set();
-    
+
     for (const item of items) {
       if (item.slug && !seenSlugs.has(item.slug)) {
         seenSlugs.add(item.slug);
@@ -159,7 +159,7 @@ function optimizeIndex(index) {
         uniqueItems.push(item);
       }
     }
-    
+
     // Ordenar por path
     optimized[tag] = uniqueItems.sort((a, b) => a.path.localeCompare(b.path));
   }

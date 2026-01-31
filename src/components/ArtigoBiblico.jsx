@@ -1,10 +1,11 @@
 
-
-// Versão v28.2 — Fix: Cor padrão do texto + Botão sempre volta para Home                                     
+// Versão v28.3 — Fix: Tradução Integral (Livros, Tipos e Metadados)
 
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import DOMPurify from "dompurify";
+import { useLanguage } from "../hooks/useLanguage.js";
+import { translateBook } from "../utils/translateBook.js";
 
 /**                                                                                                              
  * 🛡️ FATO: Remove H1 duplicado do HTML processado (redundância do markdown)                                     
@@ -16,28 +17,61 @@ const removerH1Duplicado = (html) => {
 };
 
 export default function ArtigoBiblico({
-  tipo,        // Recebido para exibição no topo do pergaminho                                                   
+  tipo,        // Recebido para exibição no topo do pergaminho
   titulo,
-  livro,       // 📖 Fato: Livro (ex: Gênesis)                                                                   
-  capitulo,    // 📖 Fato: Capítulo (ex: 14)                                                                     
+  livro,       // 📖 Fato: Livro (ex: Gênesis)
+  capitulo,    // 📖 Fato: Capítulo (ex: 14)
   imagemHero,
   conteudoHtml,
-  data,        // ✨ Novo Fato: Data da publicação                                                               
-  readTime,    // ✨ Novo Fato: Tempo de leitura                                                                 
+  data,        // ✨ Novo Fato: Data da publicação
+  readTime,    // ✨ Novo Fato: Tempo de leitura
   onVoltar,    // ✨ Novo Fato: Função opcional para customizar o botão Voltar
 }) {
   const navigate = useNavigate();
+  const { language: idioma } = useLanguage();
 
-  /**                                                                                                            
-   * 🛡️ LÓGICA DE FORMATAÇÃO:                                                                                    
-   * Converte "mensagem-pastoral" para "Mensagem Pastoral"                                                       
+  /**
+   * 🛡️ LÓGICA DE FORMATAÇÃO E TRADUÇÃO:
+   * 1. Livro (via helper centralizado)
+   * 2. Tipo (Mapping manual)
+   * 3. Tempo de Leitura (Replace simples)
    */
-  const tipoFormatado = tipo
-    ? tipo
-      .split('-')
-      .map(palavra => palavra.charAt(0).toUpperCase() + palavra.slice(1))
-      .join(' ')
-    : null;
+
+  // 1. Tradução do Livro
+  const livroDisplay = translateBook(livro, idioma);
+  const enderecoBiblico = livroDisplay && capitulo ? `${livroDisplay} ${capitulo}` : "";
+
+  // 2. Mapa de Tipos
+  const tiposMap = {
+    'devocional': 'Daily Devotional',
+    'mensagem-pastoral': 'Pastoral Message',
+    'oracao': 'Prayer',
+    'estudo-tematico': 'Thematic Study',
+    'terminologias-chave': 'Key Terminologies',
+    'temas-controversos': 'Controversial Themes',
+    'pregacao-tecnica': 'Technical Preaching'
+  };
+
+  const formatarTipo = (t) => {
+    if (!t) return null;
+    if (idioma === 'en') {
+      const key = t.toLowerCase();
+      return tiposMap[key] || t.replace(/-/g, " ").toUpperCase();
+    }
+    // PT: Formatação padrão (Capitalize)
+    return t.split('-').map(p => p.charAt(0).toUpperCase() + p.slice(1)).join(' ');
+  };
+
+  const tipoFormatado = formatarTipo(tipo);
+
+  // Label do topo (uppercase)
+  const labelTipo = tipoFormatado ? tipoFormatado.toUpperCase() : "";
+
+  // 3. Tradução de Metadados (Data e Tempo)
+  let readTimeDisplay = readTime;
+  if (idioma === 'en' && readTime) {
+    readTimeDisplay = readTime.replace('min de leitura', 'min read').replace('min leitura', 'min read');
+  }
 
   /**                                                                                                            
    * 🛡️ PROCESSAMENTO + SANITIZAÇÃO:                                                                             
@@ -46,13 +80,6 @@ export default function ArtigoBiblico({
    */
   const htmlProcessado = removerH1Duplicado(conteudoHtml);
   const htmlSeguro = htmlProcessado ? DOMPurify.sanitize(htmlProcessado) : "";
-
-  // 📖 Fato: Formata o endereço bíblico (ex: Gênesis 14)                                                        
-  const nomeLivro = livro ? livro.charAt(0).toUpperCase() + livro.slice(1) : "";
-  const enderecoBiblico = nomeLivro && capitulo ? `${nomeLivro} ${capitulo}` : "";
-
-  // Formata o tipo de conteúdo (ex: "mensagem-pastoral" -> "MENSAGEM PASTORAL")                                 
-  const labelTipo = tipo ? tipo.replace(/-/g, " ").toUpperCase() : "";
 
   return (
     <>
@@ -126,10 +153,10 @@ export default function ArtigoBiblico({
           letterSpacing: "0.5px"
         }}>
           {tipoFormatado && <span>{tipoFormatado}</span>}
-          {tipoFormatado && (data || readTime) && <span> • </span>}
+          {tipoFormatado && (data || readTimeDisplay) && <span> • </span>}
           {data && <span>{data}</span>}
-          {data && readTime && <span> • </span>}
-          {readTime && <span>{readTime}</span>}
+          {data && readTimeDisplay && <span> • </span>}
+          {readTimeDisplay && <span>{readTimeDisplay}</span>}
         </div>
       </div>
 

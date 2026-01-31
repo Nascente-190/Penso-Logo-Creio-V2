@@ -63,15 +63,15 @@ export default function EscadariaDoConhecimento() {
         <EditorialSwapTriple
           principal={{
             tipo: "estudo-tematico",
-            titulo: "Estudo Temático Geral",
+            titulo: t.studyTitle,
           }}
           lateral1={{
             tipo: "terminologias-chave",
-            titulo: "Terminologias-Chave",
+            titulo: t.termsTitle,
           }}
           lateral2={{
             tipo: "temas-controversos",
-            titulo: "Temas Controversos",
+            titulo: t.controversyTitle,
           }}
           livro={livro}
           capitulo={capitulo}

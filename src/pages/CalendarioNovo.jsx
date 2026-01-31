@@ -170,12 +170,7 @@ export default function CalendarioNovo() {
   const [bibliaDados, setBibliaDados] = useState(null);
   const [postsExtras, setPostsExtras] = useState([]);
 
-  const [expanded, setExpanded] = useState(() => {
-    try {
-      const saved = localStorage.getItem("plano_expanded");
-      return saved ? JSON.parse(saved) : {};
-    } catch { return {}; }
-  });
+  const [expanded, setExpanded] = useState({});
 
   const [selectedVerses, setSelectedVerses] = useState([]);
   const editorRef = useRef(null);
@@ -195,9 +190,7 @@ export default function CalendarioNovo() {
     }
   }, [planoAtivo]);
 
-  useEffect(() => {
-    localStorage.setItem("plano_expanded", JSON.stringify(expanded));
-  }, [expanded]);
+
 
   useEffect(() => {
     if (editorRef.current) {

@@ -1,5 +1,6 @@
 // src/components/CarrosselTags.jsx
 import React, { useRef, useEffect, useState } from "react";
+import { useLanguage } from "../hooks/useLanguage.js";
 
 // USAR IMAGENS OTIMIZADAS (99% menores!)
 const TAG_IMAGES = {
@@ -25,7 +26,32 @@ const TAG_IMAGES = {
   vicio: "/assets/tags-optimized/tag-vicio.webp",
 };
 
+// MAPA DE TRADUÇÃO DAS TAGS
+const TAG_TRANSLATIONS = {
+  amor: "Love",
+  ansiedade: "Anxiety",
+  batalha: "Battle",
+  depressao: "Depression",
+  desemprego: "Unemployment",
+  dividas: "Debts",
+  "doenca-morte": "Sickness & Death",
+  duvida: "Doubt",
+  esperanca: "Hope",
+  frustracao: "Frustration",
+  futuro: "Future",
+  insonia: "Insomnia",
+  luto: "Grief",
+  medo: "Fear",
+  mudanca: "Change",
+  perdao: "Forgiveness",
+  separacao: "Separation",
+  solidao: "Loneliness",
+  sonho: "Dream",
+  vicio: "Addiction"
+};
+
 export default function CarrosselTags({ tags, onSelectTag }) {
+  const { language } = useLanguage();
   const faixa = useRef(null);
   const containerRef = useRef(null);
   const [displayTags, setDisplayTags] = useState([]);
@@ -33,6 +59,15 @@ export default function CarrosselTags({ tags, onSelectTag }) {
 
   const CARD_WIDTH = 160;
   const STEP = 2 * CARD_WIDTH;
+
+  // FUNÇÃO DE TRADUÇÃO
+  const getTagLabel = (tag) => {
+    if (language === 'en' && TAG_TRANSLATIONS[tag]) {
+      return TAG_TRANSLATIONS[tag];
+    }
+    // Fallback PT: Capitalize + Replace hyphen
+    return tag.charAt(0).toUpperCase() + tag.slice(1).replace(/-/g, ' ');
+  };
 
   // Preload apenas das primeiras 3 imagens visíveis
   useEffect(() => {
@@ -46,7 +81,7 @@ export default function CarrosselTags({ tags, onSelectTag }) {
           img.src = TAG_IMAGES[tag] || TAG_IMAGES["amor"];
         });
       });
-      
+
       await Promise.all(promises);
       setImagesLoaded(true);
     };
@@ -260,7 +295,7 @@ export default function CarrosselTags({ tags, onSelectTag }) {
 
                     <div className="p-4 text-center bg-gradient-to-t from-black/80 to-transparent">
                       <p className="text-yellow-300 font-serif text-sm font-bold tracking-wide">
-                        {tag.charAt(0).toUpperCase() + tag.slice(1)}
+                        {getTagLabel(tag)}
                       </p>
                     </div>
                   </div>

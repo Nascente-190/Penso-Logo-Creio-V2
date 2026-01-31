@@ -28,10 +28,10 @@ const getLinks = (language) => {
     { to: "/escadaria-do-conhecimento", label: isEn ? "Studies" : "Estudos" },
     { to: "/devocional-diaria", label: isEn ? "Daily Devotional" : "Devocional Diária" },
     { to: "/temas-da-vida", label: isEn ? "Life Themes" : "Temas da Vida" },
-    { to: "/texto-biblico", label: isEn ? "Bible" : "Bíblia" },
     { to: "/oracoes", label: isEn ? "Prayer" : "Oração" },
+    { to: "/texto-biblico", label: isEn ? "Bible" : "Bíblia" },
+    { to: "/calendario", label: isEn ? "📜 Annual Bible Reading Plan" : "📜 Plano de Leitura Bíblica Anual" },
     { to: "/contato", label: isEn ? "Contact" : "Contato" },
-    { to: "/calendario", label: isEn ? "📖 Daily Reading" : "📖 Leitura Diária" },
   ];
 };
 
@@ -88,8 +88,9 @@ export default function NavBar() {
           activeRoot === to ||
           (to !== "/" && path.startsWith(to));
 
+        const isContact = to === "/contato";
         return (
-          <li key={to} style={{ margin: 0, padding: 0 }}>
+          <li key={to} style={{ margin: 0, padding: 0, marginLeft: isContact ? '60px' : '0' }}>
             <Link
               to={to}
               className={`nav-link ${active ? "active" : ""} ${isCalendario ? "calendar-link" : ""
