@@ -8,12 +8,12 @@ export default function Footer() {
     pt: {
       copyright: "© 2025 Capelania Nascente. Todos os direitos reservados.",
       dev: "Desenvolvido com fé e razão — Penso Logo Creio",
-      terms: "Obra protegida por direitos autorais. É proibida a reprodução total ou parcial do conteúdo e da estrutura deste site sem autorização expressa. © 2026 Penso Logo Creio."
+      terms: "Obra protegida por direitos autorais (Lei 9.610/98). É proibida a reprodução total ou parcial do conteúdo e da estrutura deste site sem autorização expressa. © 2026 Penso Logo Creio."
     },
     en: {
       copyright: "© 2025 Capelania Nascente. All rights reserved.",
       dev: "Developed with faith and reason — I Think, Therefore I Believe",
-      terms: "Work protected by copyright. Total or partial reproduction of the content and structure of this site without express authorization is prohibited. © 2026 I Think, Therefore I Believe."
+      terms: "Work protected by copyright (Brazilian Law 9.610/98). Total or partial reproduction of the content and structure of this site without express authorization is prohibited. © 2026 I Think, Therefore I Believe."
     }
   }[idioma];
 
