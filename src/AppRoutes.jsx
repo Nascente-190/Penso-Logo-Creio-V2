@@ -4,7 +4,7 @@
 
 import { Routes, Route, Navigate } from "react-router-dom";
 import { Suspense, lazy } from "react";
-import { useAuth } from "./firebase/useAuth"; 
+import { useAuth } from "./firebase/useAuth";
 
 // 🛡️ Importação do novo componente de carregamento refinado
 import Loading from "./components/Loading";
@@ -21,14 +21,15 @@ const Post = lazy(() => import("./pages/Post.jsx"));
 const PostPage = lazy(() => import("./pages/PostPage.jsx"));
 const Oracoes = lazy(() => import("./pages/Oracoes.jsx"));
 const Biblioteca = lazy(() => import("./pages/Biblioteca.jsx"));
-const TextoBiblico = lazy(() => import("./pages/TextoBiblico.jsx")); 
+const TextoBiblico = lazy(() => import("./pages/TextoBiblico.jsx"));
 const CalendarioNovo = lazy(() => import("./pages/CalendarioNovo.jsx"));
-const Login = lazy(() => import("./pages/Login.jsx")); 
+const Login = lazy(() => import("./pages/Login.jsx"));
 const AdminPublish = lazy(() => import("./pages/AdminPublish.jsx"));
 const PaginaNaoEncontrada = lazy(() => import("./pages/PaginaNaoEncontrada.jsx"));
+const Privacidade = lazy(() => import("./pages/Privacidade.jsx"));
 
 export default function AppRoutes() {
-  const { isAdmin, loading: authLoading } = useAuth(); 
+  const { isAdmin, loading: authLoading } = useAuth();
 
   // 1. Substituição do Fallback durante a verificação do Firebase
   if (authLoading) return <Loading />;
@@ -48,26 +49,27 @@ export default function AppRoutes() {
           <Route path="artigo/:slug" element={<Post />} />
           <Route path="post/:slug" element={<PostPage />} />
           <Route path="oracoes" element={<Oracoes />} />
-          
+
           {/* 📖 ROTA INDEPENDENTE PARA O TEXTO BÍBLICO (JSON) */}
           <Route path="texto-biblico" element={<TextoBiblico />} />
-          
+
           {/* MANTIDO: Rotas de orações/bíblia baseadas em Markdown */}
           <Route path="biblia/:livro/:slug" element={<Post />} />
-          
+
           <Route path="biblioteca" element={<Biblioteca />} />
           <Route path="calendario" element={<CalendarioNovo />} />
-          
+          <Route path="privacidade" element={<Privacidade />} />
+
           {/* 🛡️ ROTA DE ACESSO (LOGIN) */}
           <Route path="login" element={<Login />} />
 
           {/* 🛡️ PROTEÇÃO DEFINITIVA DO ADMIN (V22.0) */}
-          <Route 
-            path="admin/publish" 
-            element={isAdmin ? <AdminPublish /> : <Navigate to="/login" replace />} 
+          <Route
+            path="admin/publish"
+            element={isAdmin ? <AdminPublish /> : <Navigate to="/login" replace />}
           />
         </Route>
-        
+
         <Route path="*" element={<PaginaNaoEncontrada mensagem="Página não encontrada." />} />
       </Routes>
     </Suspense>

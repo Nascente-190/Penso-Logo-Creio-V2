@@ -326,10 +326,10 @@ export default function TextoBiblico() {
       <div
         ref={contentRef}
         style={{
-          lineHeight: '1.9', // Mais espaçamento entre linhas
-          fontSize: '1.25rem', // Aumentado sutilmente
+          lineHeight: '1.6', // Compactado para leitura fluida
+          fontSize: '1.18rem', // Tamanho ideal para leitura densa
           fontFamily: "'Cormorant Garamond', serif",
-          padding: '40px 0',
+          padding: '30px 0',
           position: 'relative'
         }}
       >
@@ -337,32 +337,32 @@ export default function TextoBiblico() {
           textAlign: 'center',
           fontFamily: "'Playfair Display', serif",
           textTransform: 'uppercase',
-          letterSpacing: '4px',
-          color: '#D4AF37',
-          fontSize: '2.2rem',
-          marginBottom: '60px',
-          fontWeight: '700',
-          textShadow: '0 2px 4px rgba(0, 0, 0, 0.3)',
+          letterSpacing: '3px',
+          color: '#5c4033', // Marrom Café Vintage
+          fontSize: '2rem',
+          marginBottom: '40px',
+          fontWeight: '800',
+          textShadow: 'none',
           position: 'relative',
-          paddingBottom: '25px'
+          paddingBottom: '20px'
         }}>
           <span style={{
             position: 'absolute',
             bottom: 0,
-            left: '30%',
-            right: '30%',
-            height: '2px',
-            background: 'linear-gradient(90deg, transparent, #D4AF37, transparent)',
+            left: '35%',
+            right: '35%',
+            height: '1px',
+            background: 'linear-gradient(90deg, transparent, #8B4513, transparent)', // Linha Sépia
             borderRadius: '1px'
           }} />
-          {translateBookName(selecao.livro)} <span style={{ color: 'inherit', fontWeight: '800' }}>{selecao.cap}</span>
+          {translateBookName(selecao.livro)} <span style={{ color: 'inherit', fontWeight: '900' }}>{selecao.cap}</span>
         </h2>
 
         <div
           ref={columnsRef}
           style={{
             columnCount: window.innerWidth > 1200 ? 2 : 1,
-            columnGap: '80px', // Mais espaço entre colunas
+            columnGap: '60px', // Gap reduzido
             columnFill: 'balance',
             position: 'relative'
           }}
@@ -376,41 +376,42 @@ export default function TextoBiblico() {
               <p
                 key={i}
                 style={{
-                  marginBottom: '1.75rem', // Mais espaço entre versículos
+                  marginBottom: '0.85rem', // Versículos mais unidos
                   textAlign: 'justify',
                   position: 'relative',
                   breakInside: 'avoid',
                   paddingLeft: i % 10 === 0 ? '22px' : '0',
-                  paddingRight: '10px',
+                  paddingRight: '5px',
                   hyphens: 'auto',
-                  fontSize: '1.25rem',
-                  lineHeight: '1.9'
+                  fontSize: '1.18rem',
+                  lineHeight: '1.6',
+                  color: '#2F1B10' // Forçando cor café
                 }}
               >
                 {i % 10 === 0 && (
                   <div style={{
                     position: 'absolute',
                     left: 0,
-                    top: '5px',
-                    bottom: '5px',
-                    width: '3px',
-                    background: 'linear-gradient(to bottom, transparent, #D4AF37, #B59326, transparent)',
-                    borderRadius: '1.5px',
-                    opacity: 0.7
+                    top: '4px',
+                    bottom: '4px',
+                    width: '2px',
+                    background: 'linear-gradient(to bottom, transparent, #8B4513, #5c4033, transparent)',
+                    borderRadius: '1px',
+                    opacity: 0.6
                   }} />
                 )}
                 <span style={{
-                  color: '#D4AF37',
+                  color: '#8B4513', // Marrom Sépia (SaddleBrown)
                   fontWeight: '800',
-                  fontSize: '0.85rem',
-                  marginRight: '10px',
+                  fontSize: '0.8rem',
+                  marginRight: '8px',
                   display: 'inline-block',
-                  minWidth: '24px',
+                  minWidth: '20px',
                   textAlign: 'center',
-                  background: 'rgba(212, 175, 55, 0.08)',
-                  padding: '1px 5px',
+                  background: 'rgba(139, 69, 19, 0.08)',
+                  padding: '0px 4px',
                   borderRadius: '3px',
-                  verticalAlign: 'top',
+                  verticalAlign: 'baseline',
                   fontFeatureSettings: '"tnum"',
                   fontVariantNumeric: 'tabular-nums'
                 }}>
@@ -750,25 +751,24 @@ export default function TextoBiblico() {
         .page-content {
           max-width: 900px;
           margin: 0 auto;
-          /* Dark Glass / "Obsidian" Style */
-          background: rgba(10, 10, 10, 0.7); 
-          backdrop-filter: blur(20px);
+          /* 📜 AGED PARCHMENT MODE (Pastel Envelhecido & Nobre) */
+          background: #F0EAD6; /* Eggshell / Pergaminho Quente */
+          background-image: linear-gradient(to bottom, rgba(255,255,255,0.4), rgba(0,0,0,0.02)); /* Textura sutil */
           box-shadow: 
-            0 20px 60px rgba(0,0,0,0.9), /* Sombra profunda */
-            0 50px 100px -20px rgba(200, 220, 50, 0.15), /* 🌟 Luz Cítrico-Dourada "saindo debaixo" */
-            inset 0 0 80px rgba(0,0,0,0.8),
-            0 0 0 1px rgba(212, 175, 55, 0.15); /* Borda dourada sutil */
+            0 15px 50px rgba(0,0,0,0.7), 
+            0 0 0 1px rgba(160, 120, 40, 0.2), /* Borda Ouro Velho */
+            inset 0 0 120px rgba(139, 69, 19, 0.05); /* Envelhecimento nas bordas */
           padding: 80px 100px;
-          border-radius: 8px;
+          border-radius: 12px; /* Bordas Suavizadas */
           min-height: 80vh;
           position: relative;
-          color: #9E9E9E; /* Global dim */
+          color: #2F1B10; /* Tinta Café Profundo */
         }
 
         .page-content p {
-          color: #E0E0E0 !important;
-          font-weight: 400 !important;
-          text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+          color: #2F1B10 !important; /* Tinta Café */
+          font-weight: 500 !important;
+          text-shadow: none !important;
         }
         
         .flipbook-container {

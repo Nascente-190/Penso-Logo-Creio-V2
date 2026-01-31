@@ -8,12 +8,14 @@ export default function Footer() {
     pt: {
       copyright: "© 2025 Capelania Nascente. Todos os direitos reservados.",
       dev: "Desenvolvido com fé e razão — Penso Logo Creio",
-      terms: "Obra protegida por direitos autorais (Lei 9.610/98). É proibida a reprodução total ou parcial do conteúdo e da estrutura deste site sem autorização expressa. © 2026 Penso Logo Creio."
+      terms: "Obra protegida por direitos autorais (Lei 9.610/98). É proibida a reprodução total ou parcial do conteúdo e da estrutura deste site sem autorização expressa. © 2026 Penso Logo Creio.",
+      privacy: "Política de Privacidade"
     },
     en: {
       copyright: "© 2025 Capelania Nascente. All rights reserved.",
       dev: "Developed with faith and reason — I Think, Therefore I Believe",
-      terms: "Work protected by copyright (Brazilian Law 9.610/98). Total or partial reproduction of the content and structure of this site without express authorization is prohibited. © 2026 I Think, Therefore I Believe."
+      terms: "Work protected by copyright (Brazilian Law 9.610/98). Total or partial reproduction of the content and structure of this site without express authorization is prohibited. © 2026 I Think, Therefore I Believe.",
+      privacy: "Privacy Policy"
     }
   }[idioma];
 
@@ -41,10 +43,24 @@ export default function Footer() {
         }}
       ></div>
 
-      <div className="container mx-auto px-3 flex flex-col md:flex-row items-center justify-between text-center md:text-left gap-2 relative z-10">
-        <div>
+      <div className="container mx-auto px-6 flex flex-col items-center text-center gap-10 relative z-10 w-full py-8">
+
+        {/* 1. BRASÃO (Topo) */}
+        <div className="flex-shrink-0">
+          <img
+            src={brasao}
+            alt="Brasão Capelania Nascente"
+            className="h-20 transition-transform duration-700 ease-in-out group-hover:scale-105"
+            style={{
+              filter: "drop-shadow(0 0 15px rgba(212,175,55,0.4))",
+            }}
+          />
+        </div>
+
+        {/* 2. TEXTOS PRINCIPAIS (Copyright) */}
+        <div className="flex flex-col items-center space-y-2">
           <p
-            className="text-sm font-medium"
+            className="text-sm font-medium tracking-wide"
             style={{
               color: "#E8E8E8",
               textShadow: "0 0 6px #D4AF37",
@@ -53,35 +69,33 @@ export default function Footer() {
             {text.copyright}
           </p>
           <p
-            className="text-xs italic"
+            className="text-xs italic opacity-80"
             style={{
               color: "#bebebe",
             }}
           >
             {text.dev}
           </p>
-          {/* Termos de Uso */}
+        </div>
+
+        {/* 3. SETOR LEGAL (Separado dos títulos) */}
+        <div className="flex flex-col items-center space-y-4 pt-6 border-t border-[#D4AF37]/20 w-full max-w-lg mt-4">
           <p
-            className="text-[10px] mt-3 pt-3 opacity-70 border-t border-[#D4AF37]/10"
+            className="text-[11px] opacity-90 leading-relaxed font-light"
             style={{
-              color: "#aaa",
-              maxWidth: "450px"
+              color: "#cccccc", // Mais claro para leitura
             }}
           >
             {text.terms}
           </p>
+
+          <div className="py-2"> {/* Container extra para respiro */}
+            <a href="/privacidade" className="text-sm font-bold text-[#D4AF37] hover:text-white transition-colors border-b border-[#D4AF37]/40 pb-1 hover:border-[#D4AF37]">
+              {text.privacy}
+            </a>
+          </div>
         </div>
 
-        <div>
-          <img
-            src={brasao}
-            alt="Brasão Capelania Nascente"
-            className="h-12 md:h-14 transition-transform duration-700 ease-in-out group-hover:scale-110"
-            style={{
-              filter: "drop-shadow(0 0 12px rgba(212,175,55,0.6))",
-            }}
-          />
-        </div>
       </div>
 
       <style>{`
