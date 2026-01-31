@@ -31,63 +31,23 @@ export const ORDEM_FACETAS = [
 ];
 
 /* ---------------------------------------------------------
-   HELPER: Constrói índice estrutural a partir do tag-index
+   HELPER: Constrói índice estrutural a partir do structure-index
    O(n) uma única vez.
 --------------------------------------------------------- */
 async function getStructure() {
   if (structuralIndex) return structuralIndex;
 
   try {
-    const response = await fetch('/data/tag-index.json');
-    if (!response.ok) throw new Error('Falha ao baixar tag-index em loadBiblePosts');
-    const tagIndex = await response.json();
+    // V44.1 Fix: Use compiled structure index that includes ALL files (tagged & untagged)
+    const response = await fetch('/data/structure-index.json');
+    if (!response.ok) throw new Error('Falha ao baixar structure-index em loadBiblePosts');
 
-    const structure = {}; // { "genesis": { "1": [files...], "2": [] } }
-
-    const processItem = (item) => {
-      // Normalização de Path
-      // item.path ex: "antigo/genesis/01/devocional.md"
-      // ou "genesis/01/..." dependendo da estrutura real
-
-      const parts = item.path.split('/');
-      // Tenta inferir livro/capítulo pelo path
-      // Estrutura esperada: .../livro/capitulo/arquivo.md
-
-      let livro = "";
-      let capitulo = "";
-
-      // Heurística de trás para frente
-      if (parts.length >= 3) {
-        capitulo = parts[parts.length - 2]; // "01"
-        livro = parts[parts.length - 3];    // "genesis"
-      } else {
-        return; // Path estranho, ignora
-      }
-
-      if (!structure[livro]) structure[livro] = {};
-      if (!structure[livro][capitulo]) structure[livro][capitulo] = [];
-
-      structure[livro][capitulo].push(item);
-    };
-
-    // Itera todas as tags para montar o "mapa do tesouro"
-    // Set para evitar duplicatas de referência (mesmo arquivo em várias tags)
-    const processedPaths = new Set();
-
-    Object.values(tagIndex).forEach(items => {
-      items.forEach(item => {
-        if (!processedPaths.has(item.path)) {
-          processItem(item);
-          processedPaths.add(item.path);
-        }
-      });
-    });
-
-    structuralIndex = structure;
-    return structure;
+    // O JSON já vem no formato { livro: { capitulo: [files...] } }
+    structuralIndex = await response.json();
+    return structuralIndex;
 
   } catch (e) {
-    console.error("Erro fatal ao construir índice bíblico:", e);
+    console.error("Erro fatal ao carregar índice bíblico estrutural:", e);
     return {};
   }
 }

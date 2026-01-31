@@ -73,9 +73,13 @@ function parseFrontmatter(raw) {
   return { data, content: body };
 }
 
+// ... (código existente até indexTags)
+
 // ============================================
-// INDEXADOR RECURSIVO (AGORA INCLUI SLUGS)
+// INDEXADOR ESTRUTURAL (V44 - Include ALL files)
 // ============================================
+const structuralIndex = {};
+
 function indexTags(dir) {
   const tagIndex = {};
   let filesProcessed = 0;
@@ -97,31 +101,38 @@ function indexTags(dir) {
           const content = fs.readFileSync(fullPath, 'utf8');
           const { data } = parseFrontmatter(content);
 
+          // Caminho relativo frontend
+          const relativePath = path.relative(
+            path.join(__dirname, '../src/content/biblia'),
+            fullPath
+          ).replace(/\\/g, '/');
+
+          const slug = data.slug || null;
+          if (!slug) filesWithoutSlug++;
+
+          // 1. POPULAR ÍNDICE ESTRUTURAL (Todos os arquivos)
+          // Tenta inferir livro/capitulo do path
+          const parts = relativePath.split('/');
+          if (parts.length >= 3) {
+            const livro = parts[parts.length - 3].toLowerCase();
+            const capitulo = parts[parts.length - 2];
+
+            if (!structuralIndex[livro]) structuralIndex[livro] = {};
+            if (!structuralIndex[livro][capitulo]) structuralIndex[livro][capitulo] = [];
+
+            structuralIndex[livro][capitulo].push({
+              path: relativePath,
+              slug: slug // Pode ser null, mas ok
+            });
+          }
+
+          // 2. POPULAR ÍNDICE DE TAGS (Apenas com tags)
           if (data.tags && Array.isArray(data.tags) && data.tags.length > 0) {
             filesWithTags++;
 
-            // Caminho relativo para uso no frontend
-            const relativePath = path.relative(
-              path.join(__dirname, '../src/content/biblia'),
-              fullPath
-            ).replace(/\\/g, '/');
-
-            // Extrair slug do frontmatter
-            const slug = data.slug || null;
-
-            if (!slug) {
-              filesWithoutSlug++;
-              console.warn(`⚠️  Arquivo sem slug: ${relativePath}`);
-            }
-
             for (const tag of data.tags) {
               const normalizedTag = tag.toLowerCase().trim();
-
-              if (!tagIndex[normalizedTag]) {
-                tagIndex[normalizedTag] = [];
-              }
-
-              // Armazenar objeto com path E slug
+              if (!tagIndex[normalizedTag]) tagIndex[normalizedTag] = [];
               tagIndex[normalizedTag].push({
                 path: relativePath,
                 slug: slug
@@ -172,10 +183,8 @@ function optimizeIndex(index) {
     }, {});
 }
 
-// ============================================
 // EXECUÇÃO PRINCIPAL
-// ============================================
-console.log('🔍 Indexando tags da Bíblia...\n');
+console.log('🔍 Indexando tags e estrutura da Bíblia...\n');
 
 if (!fs.existsSync(BIBLIA_DIR)) {
   console.error(`❌ Diretório não encontrado: ${BIBLIA_DIR}`);
@@ -185,32 +194,23 @@ if (!fs.existsSync(BIBLIA_DIR)) {
 const { tagIndex, filesProcessed, filesWithTags, filesWithoutSlug } = indexTags(BIBLIA_DIR);
 const optimizedIndex = optimizeIndex(tagIndex);
 
-// Garantir que o diretório src/data existe
+// Garantir diretório
 const dataDir = path.dirname(OUTPUT_FILE);
 if (!fs.existsSync(dataDir)) {
   fs.mkdirSync(dataDir, { recursive: true });
 }
 
-// Salvar JSON
+// Salvar TAG INDEX (Busca por tema)
 fs.writeFileSync(OUTPUT_FILE, JSON.stringify(optimizedIndex, null, 2), 'utf8');
+
+// Salvar STRUCTURE INDEX (Leitura sequencial - INCLUI TUDO)
+const STRUCTURE_FILE = path.join(__dirname, '../public/data/structure-index.json');
+fs.writeFileSync(STRUCTURE_FILE, JSON.stringify(structuralIndex, null, 2), 'utf8');
 
 console.log('✅ Indexação concluída!\n');
 console.log(`📊 Estatísticas:`);
-console.log(`   • Arquivos processados: ${filesProcessed}`);
+console.log(`   • Arquivos processados (Total): ${filesProcessed}`);
 console.log(`   • Arquivos com tags: ${filesWithTags}`);
-console.log(`   • Arquivos sem slug: ${filesWithoutSlug}`);
-console.log(`   • Tags únicas: ${Object.keys(optimizedIndex).length}`);
-console.log(`\n📁 Índice salvo em: ${OUTPUT_FILE}`);
-
-// Preview das primeiras 5 tags
-if (Object.keys(optimizedIndex).length > 0) {
-  console.log(`\n🔖 Preview (5 primeiras tags):`);
-  Object.entries(optimizedIndex)
-    .slice(0, 5)
-    .forEach(([tag, items]) => {
-      console.log(`   • ${tag}: ${items.length} arquivo(s)`);
-    });
-} else {
-  console.log(`\n💡 Nenhuma tag encontrada ainda (arquivos estão vazios)`);
-  console.log(`   O índice será populado automaticamente quando você adicionar tags.`);
-}
+console.log(`   • Arquivos SEM tags (Recuperados no Structural Index): ${filesProcessed - filesWithTags}`);
+console.log(`\n📁 Tags salvas em: ${OUTPUT_FILE}`);
+console.log(`📁 Estrutura salva em: ${STRUCTURE_FILE}`);
