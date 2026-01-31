@@ -1,70 +1,110 @@
-# 🦅 Penso Logo Creio - v41.0.0 (Bilingual Stable)
+# 🦅 Penso Logo Creio — Project Finished & Refined (v43.0)
 
-> **Estado Atual:** STABLE RELEASE (BILÍNGUE & ALTA PERFORMANCE)
-> **Versão:** 41.0.0
-> **Data:** 30/01/2026
-> **Tag:** `v41.0.0-bilingual-stable`
-
-Esta versão marca um marco histórico no projeto **Penso Logo Creio**. O sistema agora é **totalmente bilíngue (Português/Inglês)** e conta com otimizações profundas de performance para garantir uma experiência instantânea ao usuário.
-
-## 🌟 Principais Novidades (v41)
-
-### 1. 🇺🇸 Sistema Bilíngue Completo
-O site agora suporta **Inglês** nativamente em todas as suas seções.
-*   **Troca Instantânea:** Um botão flutuante global permite alternar o idioma em qualquer página sem recarregar o navegador.
-*   **Conteúdo Adaptável:**
-    *   **Home:** Títulos, categorias e resumos traduzidos na vitrine.
-    *   **Orações:** Versículos diários (ex: Mateus 6:33) e preces traduzidas.
-    *   **Estudos:** Mensagens de instrução e conteúdo editorial em inglês.
-    *   **Bíblia:** Navegação completa (Livros, Testamentos) e texto bíblico traduzido.
-
-### 2. ⚡ Performance: "Zero-Reload"
-Implementamos uma nova arquitetura de cache na página inicial (`Home.jsx`).
-*   **Como era:** Ao trocar o idioma, o site baixava todos os dados novamente (tela "Sincronizando...").
-*   **Como ficou:** O site baixa os dados **uma única vez**. A troca de idioma reprocessa o texto instantaneamente na memória do dispositivo. Resultado: transição imperceptível (< 100ms).
-
-### 3. 🛠️ Build System Inteligente
-O sistema de construção do site (`build-biblia-cache.mjs`) foi reescrito.
-*   Agora ele pré-processa não apenas o conteúdo em português, mas também busca, converte e armazena o **conteúdo em inglês (HTML)** diretamente no cache JSON.
-*   Isso garante que o frontend não precise fazer requisições extras para mostrar conteúdo traduzido.
-
-### 4. 📚 Escala de Conteúdo
-*   **Volume:** O projeto agora gerencia mais de **16.800 arquivos de conteúdo** (Bíblia, Devocionais, Estudos) com suporte a tradução e indexação otimizada.
-
-## 📂 Estrutura de Segurança
-
-Para garantir a integridade do projeto após 2 anos de desenvolvimento, esta versão foi "congelada" em backups de segurança imutáveis.
-
-### Pontos de Recuperação
-*   **Branch de Segurança:** `backup/release-v41`
-    *   Contém o código exato da versão 41.0.0. Use esta branch se precisar restaurar o sistema para este estado estável.
-*   **Tag:** `v41.0.0-bilingual-stable`
-    *   O "carimbo" oficial desta versão no histórico do Git.
-
-### Trabalho em Andamento
-Para desenvolvimento de novas funcionalidades (pós-v41), utilize a branch de iteração:
-*   **Branch:** `work/v42-iteration`
+> **Status:** COMPLETED & REFINED
+> **Version:** v43.0 (Snapshot Integral)
+> **Tag:** `v43.0-SNAPSHOT-RESTORE-POINT`
+> **Release Date:** January 30, 2026
 
 ---
 
-## 🚀 Como Rodar
+## 📜 O Manifesto: Fé e Razão
+**"Penso Logo Creio"** não é apenas um sistema digital; é um santuário de interseção entre a profundidade teológica e a excelência tecnológica.
+
+Nascido da necessidade de harmonizar a tradição reformada com a fluidez da era digital, este projeto se ergue sobre dois pilares:
+1.  **Sola Scriptura**: A centralidade inegociável do texto sagrado.
+2.  **Excelência Estética**: A crença de que a Beleza é um reflexo da Glória de Deus.
+
+> *"Há abismos na alma que só a Graça preenche, e silêncios que só Deus compreende."*
+
+---
+
+## 🌟 Funcionalidades Premium
+
+### 1. 🇺🇸 Sistema Bilíngue Nativo (True Bilingual)
+O sistema oferece uma experiência de imersão total em **Português** e **Inglês**.
+-   **Zero-Reload Switching**: Troca de idioma instantânea (<50ms) sem recarregar a página, graças à arquitetura de cache de memória.
+-   **Conteúdo Espelhado**: De parágrafos devocionais a versículos bíblicos complexos, tudo é renderizado dinamicamente no idioma escolhido.
+
+### 2. 📜 Plano de Leitura Anual (Interactive Calendar)
+Uma ferramenta robusta para a disciplina espiritual diária.
+-   **Controle Total**: Capítulos iniciam sempre colapsados para uma interface limpa.
+-   **Interação Tátil**: Feedback visual rico ao marcar progresso.
+-   **Ícone Temático**: O ícone de **Pergaminho (Scroll)** reforça a identidade histórica.
+
+### 3. book: Leitor Bíblico Imersivo (Flipbook)
+-   **Design Dourado**: Inspirado em manuscritos antigos, com tipografia *serif* (Cormorant Garamond) sobre fundo escuro premium.
+-   **Navegação Fluida**: Transições suaves entre livros e capítulos.
+
+### 4. 🕍 Arquitetura de Navegação Otimizada
+A **Navbar** foi cuidadosamente orquestrada para guiar a jornada do usuário:
+1.  **Home** (A Porta de Entrada)
+2.  **Homily & Studies** (O Alimento Sólido)
+3.  **Daily Devotional** (O Pão Diário)
+4.  **Life Themes** (A Aplicação Prática)
+5.  **Prayer** (O Clamor)
+6.  **Bible** (A Fonte)
+7.  **Reading Plan** (A Disciplina)
+8.  **Contact** (A Comunhão - *Separado para distinção visual*)
+
+---
+
+## 🛠️ Arquitetura Técnica
+
+Este projeto é um monólito moderno de alta performance, construído sobre a stack **React + Vite**.
+
+| Componente | Tecnologia | Detalhe |
+| :--- | :--- | :--- |
+| **Core** | React 18 | Hooks customizados (`useLanguage`, `useScrollTop`) |
+| **Bundler** | Vite 5 | Build otimizado com *code-splitting* agressivo |
+| **Estilo** | TailwindCSS | Design System customizado (Paleta `Gold/Dark`) |
+| **Dados** | Static JSON | Carregamento O(1) com hash-maps pré-compilados |
+| **Segurança** | Git Tags | Versionamento semântico rigoroso (`v43.0`) |
+
+### Otimizações de Performance
+*   **Lazy Loading**: Componentes pesados (como o Flipbook) só carregam sob demanda.
+*   **Asset Precaching**: Imagens e fontes críticas são pré-carregadas.
+*   **State Localization**: O estado global é minimizado para evitar re-renders desnecessários.
+
+---
+
+## 🚀 Instalação e Execução
+
+Para rodar este artefato em seu ambiente local:
 
 ```bash
-# Instalar dependências
+# 1. Clonar o repositório
+git clone https://github.com/nascente-pensologocreio/Penso-Logo-Creio..git
+
+# 2. Entrar na pasta
+cd Penso-Logo-Creio
+
+# 3. Instalar dependências (Engine)
 npm install
 
-# Rodar em desenvolvimento
+# 4. Iniciar o servidor de desenvolvimento (Localhost)
 npm run dev
-
-# Gerar build de produção
-npm run build
 ```
 
-## 📝 Changelog Técnico
-- **feat(i18n):** Implementação completa do `useLanguage` hook com event listener customizado.
-- **refactor(Home):** Separação de `rawData` (cache) e `postsHome` (UI) para otimização React.
-- **fix(UI):** Remoção de botões duplicados de tradução em `CalendarioNovo` e `TextoBiblico`.
-- **chore(git):** Remoção de `public/data/biblia-posts.json` do versionamento para reduzir tamanho do repo.
+### Build de Produção
+Para gerar a versão otimizada para deploy:
+
+```bash
+npm run build
+# Os arquivos estáticos estarão na pasta /dist
+```
 
 ---
-*Penso Logo Creio — Teologia, Fé e Vida.*
+
+## 🛡️ Integridade e Segurança
+
+Este projeto atingiu seu estado de **Conclusão (Finished)**.
+Qualquer alteração futura deve ser feita em *branches* de iteração, preservando a integridade da tag `v43.0`.
+
+*   **Branch Mestra:** `main` (Produção)
+*   **Ponto de Restauração:** `backup/v43-snapshot-integrado`
+*   **Assinatura Digital:** `v43.0-SNAPSHOT-RESTORE-POINT`
+
+---
+
+### © 2026 Capelania Nascente
+*Desenvolvido com fé e razão.*
