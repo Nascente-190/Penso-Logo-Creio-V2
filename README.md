@@ -1,9 +1,9 @@
-# 🦅 Penso Logo Creio — Project Finished & Refined (v43.0)
+# 🦅 Penso Logo Creio — Project Finished & Refined (v44.0)
 
 > **Status:** COMPLETED & REFINED
-> **Version:** v43.0 (Snapshot Integral)
-> **Tag:** `v43.0-SNAPSHOT-RESTORE-POINT`
-> **Release Date:** January 30, 2026
+> **Version:** v44.0 (Snapshot Integral)
+> **Tag:** `v44.0-SNAPSHOT-RESTORE-POINT`
+> **Release Date:** January 31, 2026
 
 ---
 
@@ -92,6 +92,20 @@ Para gerar a versão otimizada para deploy:
 npm run build
 # Os arquivos estáticos estarão na pasta /dist
 ```
+
+---
+## 🚀 Atualizações Recentes (v44.0)
+
+### 1. 📧 Novo Sistema de Contato (Zoho Forms)
+Substituímos o formulário antigo por uma integração robusta via **Zoho Forms**:
+-   **Embed Seguro**: Utilização de `iframe` isolado para máxima segurança.
+-   **Design Integrado**: Remoção de bordas e fundos para fusão perfeita com o layout "Dark/Gold".
+-   **Notificações Reais**: Configuração de templates de e-mail dinâmicos (`${zf:SingleLine}`) garantindo que as mensagens cheguem completas.
+
+### 2. 🔍 SEO Profissional (Google Search Console)
+Implementação de validação de propriedade via **DNS (Registro.br)**:
+-   **Verificação de Domínio**: Cobertura total (`www`, `non-www`, `https`).
+-   **Monitoramento**: Site oficialmente indexado e pronto para relatórios de performance de busca.
 
 ---
 

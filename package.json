@@ -7,7 +7,7 @@
     "build-cache": "node scripts/build-biblia-cache.mjs",
     "predev": "node scripts/build-tag-index.mjs && node scripts/build-biblia-cache.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-tag-index.mjs && node scripts/build-oracao-index.mjs && node scripts/build-biblia-cache.mjs",
+    "prebuild": "node scripts/build-tag-index.mjs && node scripts/build-oracao-index.mjs && node scripts/build-biblia-cache.mjs && node scripts/generate-sitemap.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",

@@ -155,7 +155,7 @@
 
 .contato-formulario-wrapper {
     width: 100%;
-    max-width: 448px;
+    max-width: 800px; /* Aumentado drasticamente de 448px para 800px */
     animation: fade-in-up 0.8s ease-out; /* Requer keyframe em animations.css */
 }
 
