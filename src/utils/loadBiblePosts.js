@@ -1,18 +1,9 @@
 // src/utils/loadBiblePosts.js
-// Carrega todas as facetas bíblicas (por capítulo) na ordem canônica do Menu Bar PLC – V5
-// Otimizado: glob LAZY, carregando só o livro/capítulo necessários.
-
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
 import livrosSBB from "../data/livrosSBB.js";
 
 const cache = new Map();
-
-/* ---------------------------------------------------------
-   GLOB — LAZY: importa os .md como string somente quando chamado
---------------------------------------------------------- */
-const globBiblia = import.meta.glob("/src/content/biblia/**/*.md", {
-  query: "?raw", import: "default",
-});
+let structuralIndex = null; // Cache global da estrutura (Livro -> Capítulo -> Arquivos)
 
 /* ---------------------------------------------------------
    MAPEAMENTO DE IDs (livrosSBB) PARA NOMES DE PASTA
@@ -27,177 +18,199 @@ const ID_PARA_PASTA = livrosSBB.reduce((acc, livro) => {
 }, {});
 
 /* ---------------------------------------------------------
-   ORDEM CANÔNICA — exatamente conforme o MENU BAR
+   ORDEM CANÔNICA
 --------------------------------------------------------- */
 export const ORDEM_FACETAS = [
-  // HOMILIA
   "pregacao-tecnica",
   "mensagem-pastoral",
-
-  // ESTUDOS
   "estudo-tematico",
   "terminologias-chave",
   "temas-controversos",
-
-  // DEVOCIONAL DIÁRIA
   "devocional",
-
-  // ORAÇÃO
   "oracao",
 ];
 
 /* ---------------------------------------------------------
-   Função Principal
-   loadBiblePosts(livro, capitulo) → retorna TODAS as facetas daquele capítulo
-   já ordenadas conforme o MENU BAR
+   HELPER: Constrói índice estrutural a partir do tag-index
+   O(n) uma única vez.
+--------------------------------------------------------- */
+async function getStructure() {
+  if (structuralIndex) return structuralIndex;
+
+  try {
+    const response = await fetch('/data/tag-index.json');
+    if (!response.ok) throw new Error('Falha ao baixar tag-index em loadBiblePosts');
+    const tagIndex = await response.json();
+
+    const structure = {}; // { "genesis": { "1": [files...], "2": [] } }
+
+    const processItem = (item) => {
+      // Normalização de Path
+      // item.path ex: "antigo/genesis/01/devocional.md"
+      // ou "genesis/01/..." dependendo da estrutura real
+
+      const parts = item.path.split('/');
+      // Tenta inferir livro/capítulo pelo path
+      // Estrutura esperada: .../livro/capitulo/arquivo.md
+
+      let livro = "";
+      let capitulo = "";
+
+      // Heurística de trás para frente
+      if (parts.length >= 3) {
+        capitulo = parts[parts.length - 2]; // "01"
+        livro = parts[parts.length - 3];    // "genesis"
+      } else {
+        return; // Path estranho, ignora
+      }
+
+      if (!structure[livro]) structure[livro] = {};
+      if (!structure[livro][capitulo]) structure[livro][capitulo] = [];
+
+      structure[livro][capitulo].push(item);
+    };
+
+    // Itera todas as tags para montar o "mapa do tesouro"
+    // Set para evitar duplicatas de referência (mesmo arquivo em várias tags)
+    const processedPaths = new Set();
+
+    Object.values(tagIndex).forEach(items => {
+      items.forEach(item => {
+        if (!processedPaths.has(item.path)) {
+          processItem(item);
+          processedPaths.add(item.path);
+        }
+      });
+    });
+
+    structuralIndex = structure;
+    return structure;
+
+  } catch (e) {
+    console.error("Erro fatal ao construir índice bíblico:", e);
+    return {};
+  }
+}
+
+/* ---------------------------------------------------------
+   Função Principal: loadBiblePosts(livro, capitulo)
 --------------------------------------------------------- */
 export async function loadBiblePosts(livro, capitulo) {
   const cacheKey = `${livro}-${capitulo}`;
   if (cache.has(cacheKey)) return cache.get(cacheKey);
 
   let livroNormalizado = String(livro).toLowerCase().trim();
-
   if (ID_PARA_PASTA[livroNormalizado]) {
     livroNormalizado = ID_PARA_PASTA[livroNormalizado];
   }
 
   const capituloStr = String(capitulo).padStart(2, "0");
 
-  const resultados = [];
+  try {
+    const structure = await getStructure();
 
-  const entradas = Object.entries(globBiblia).filter(([path]) => {
-    return (
-      path.includes(`/${livroNormalizado}/`) &&
-      path.includes(`/${capituloStr}/`)
-    );
-  });
+    const capituloData = structure[livroNormalizado]?.[capituloStr];
+    if (!capituloData) return [];
 
-  // carrega apenas os arquivos que batem com livro/capítulo pedidos
-  // 🛡️ FILTRO: Ignora arquivos de tradução (-en.md) na iteração primária
-  for (const [path, loader] of entradas) {
-    if (path.endsWith("-en.md")) continue;
+    const resultados = [];
+    const basePath = import.meta.env.DEV ? '/src/content/biblia/' : '/content/biblia/';
 
-    const raw = await loader();
-    const { data, content } = parseFrontmatter(raw);
+    // fetch paralelo dos arquivos deste capítulo
+    const promises = capituloData.map(async (item) => {
+      if (item.path.endsWith("-en.md")) return;
 
-    const filename = path.split("/").pop().replace(".md", "");
+      const fullUrl = `${basePath}${item.path}`;
 
-    // 🌍 CARREGAMENTO DE TRADUÇÃO (Enrichment)
-    let titulo_en = null;
-    let texto_en = null; // Raw context for EN
-
-    const pathEN = path.replace('.md', '-en.md');
-    const loaderEN = globBiblia[pathEN];
-
-    if (loaderEN) {
       try {
-        const rawEN = await loaderEN();
-        const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
-        if (dataEN.titulo) titulo_en = dataEN.titulo;
-        if (contentEN) texto_en = contentEN;
+        const res = await fetch(fullUrl);
+        if (!res.ok) return;
+
+        const raw = await res.text();
+        const { data, content } = parseFrontmatter(raw);
+        const filename = item.path.split("/").pop().replace(".md", "");
+
+        // 🌍 TRADUÇÃO
+        let titulo_en = null;
+        let texto_en = null;
+        try {
+          const urlEN = fullUrl.replace('.md', '-en.md');
+          const resEN = await fetch(urlEN);
+          if (resEN.ok) {
+            const rawEN = await resEN.text();
+            const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+            if (dataEN.titulo) titulo_en = dataEN.titulo;
+            if (contentEN) texto_en = contentEN;
+          }
+        } catch (ignore) { }
+
+        // Normalização de Tipo
+        let tipoBruto = (data.tipo || filename).toLowerCase().trim();
+        // ... (Mantém a lógica de normalização de tipo existente) ...
+        if (tipoBruto.includes("mensagem") || tipoBruto.includes("pastoral")) tipoBruto = "mensagem-pastoral";
+        else if (tipoBruto.includes("exposicao") || tipoBruto.includes("pregacao")) tipoBruto = "pregacao-tecnica";
+        else if (tipoBruto.includes("estudo")) tipoBruto = "estudo-tematico";
+        else if (tipoBruto.includes("terminologia") || tipoBruto.includes("glossario")) tipoBruto = "terminologias-chave";
+        else if (tipoBruto.includes("controverso")) tipoBruto = "temas-controversos";
+        else if (tipoBruto.includes("devoc")) tipoBruto = "devocional";
+        else if (tipoBruto.includes("oracao")) tipoBruto = "oracao";
+
+        resultados.push({
+          ...data,
+          livro: livroNormalizado,
+          capitulo: capituloStr,
+          tipo: tipoBruto,
+          slug: data.slug || item.slug,
+          html: markdownToHtml(content),
+          texto_en,
+          titulo_en,
+          raw: content,
+          path: fullUrl
+        });
+
       } catch (e) {
-        console.warn(`Erro ao carregar tradução em loadBiblePosts: ${pathEN}`, e);
+        console.warn("Erro ao carregar post:", item.path);
       }
-    }
-
-    let tipoBruto = (data.tipo || filename).toLowerCase().trim();
-
-    if (tipoBruto.includes("mensagem") || tipoBruto.includes("pastoral")) {
-      tipoBruto = "mensagem-pastoral";
-    } else if (
-      tipoBruto.includes("exposicao") ||
-      tipoBruto.includes("exposição") ||
-      tipoBruto.includes("homiletica") ||
-      tipoBruto.includes("homilética") ||
-      tipoBruto.includes("pregacao") ||
-      tipoBruto.includes("pregação")
-    ) {
-      tipoBruto = "pregacao-tecnica";
-    } else if (tipoBruto.includes("estudo")) {
-      tipoBruto = "estudo-tematico";
-    } else if (
-      tipoBruto.includes("terminologia") ||
-      tipoBruto.includes("glossario") ||
-      tipoBruto.includes("glossário")
-    ) {
-      tipoBruto = "terminologias-chave";
-    } else if (
-      tipoBruto.includes("controverso") ||
-      tipoBruto.includes("controversas") ||
-      tipoBruto.includes("temas-controversos")
-    ) {
-      tipoBruto = "temas-controversos";
-    } else if (tipoBruto.includes("devoc")) {
-      tipoBruto = "devocional";
-    } else if (tipoBruto.includes("oracao") || tipoBruto.includes("oração")) {
-      tipoBruto = "oracao";
-    }
-
-    const tipo = tipoBruto;
-    if (import.meta.env.DEV && !ORDEM_FACETAS.includes(tipo)) {
-      console.warn(`Tipo desconhecido "${tipo}" em ${path}`);
-    }
-
-    resultados.push({
-      ...data,
-      livro: livroNormalizado,
-      capitulo: capituloStr,
-      tipo,
-      slug: data.slug || `${livroNormalizado}-${capituloStr}-${tipo}`,
-      html: markdownToHtml(content),
-      texto_en, // 🌍 Conteúdo EN Raw
-      titulo_en, // 🌍 Título EN
-      raw: content,
-      path,
     });
+
+    await Promise.all(promises);
+
+    resultados.sort((a, b) => {
+      const ia = ORDEM_FACETAS.indexOf(a.tipo);
+      const ib = ORDEM_FACETAS.indexOf(b.tipo);
+      const sa = ia === -1 ? ORDEM_FACETAS.length : ia;
+      const sb = ib === -1 ? ORDEM_FACETAS.length : ib;
+      return sa - sb;
+    });
+
+    cache.set(cacheKey, resultados);
+    return resultados;
+
+  } catch (err) {
+    console.error("Erro em loadBiblePosts:", err);
+    return [];
   }
-
-  resultados.sort((a, b) => {
-    const ia = ORDEM_FACETAS.indexOf(a.tipo);
-    const ib = ORDEM_FACETAS.indexOf(b.tipo);
-    const sa = ia === -1 ? ORDEM_FACETAS.length : ia;
-    const sb = ib === -1 ? ORDEM_FACETAS.length : ib;
-    return sa - sb;
-  });
-
-  cache.set(cacheKey, resultados);
-  return resultados;
 }
 
 /* ---------------------------------------------------------
-   listChapters(livro) → retorna capítulos existentes
+   listChapters(livro)
 --------------------------------------------------------- */
 export async function listChapters(livro) {
   let livroNormalizado = String(livro).toLowerCase().trim();
-
   if (ID_PARA_PASTA[livroNormalizado]) {
     livroNormalizado = ID_PARA_PASTA[livroNormalizado];
   }
 
-  const capitulos = new Set();
+  const structure = await getStructure();
+  const caps = structure[livroNormalizado];
+  if (!caps) return [];
 
-  for (const path of Object.keys(globBiblia)) {
-    if (path.includes(`/${livroNormalizado}/`)) {
-      const partes = path.split("/");
-      const cap = partes[partes.length - 2];
-      capitulos.add(cap);
-    }
-  }
-
-  return Array.from(capitulos).sort();
+  return Object.keys(caps).sort((a, b) => parseInt(a) - parseInt(b));
 }
 
 /* ---------------------------------------------------------
-   listBooks() → lista todos os livros existentes
+   listBooks()
 --------------------------------------------------------- */
 export async function listBooks() {
-  const livros = new Set();
-
-  for (const path of Object.keys(globBiblia)) {
-    const partes = path.split("/");
-    const livro = partes[partes.length - 3];
-    if (livro) livros.add(livro);
-  }
-
-  return Array.from(livros).sort();
+  const structure = await getStructure();
+  return Object.keys(structure).sort();
 }

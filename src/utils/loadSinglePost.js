@@ -5,13 +5,9 @@
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
 
 /**
- * 🚀 CARREGAMENTO BÍBLICO (V20.0)
- * Removido globHome (diretório fantasma identificado no Relatório Forense).
+ * 🚀 CARREGAMENTO BÍBLICO (V44.0 - Static Fetch)
+ * Glob removido para otimização de bundle.
  */
-const globBiblia = import.meta.glob("../content/biblia/**/*.md", {
-  query: "?raw",
-  import: "default",
-});
 
 // Cache para o mapa reverso (Slug -> Path)
 let slugMapZh = null;
@@ -28,7 +24,11 @@ async function getSlugToPathMap() {
     for (const [tag, items] of Object.entries(tagIndex)) {
       for (const item of items) {
         if (item.slug) {
-          map[item.slug] = `../content/biblia/${item.path}`;
+          // Normaliza path para uso com fetch
+          // Em Dev: /src/content/biblia/...
+          // Em Prod: /content/biblia/...
+          const basePath = import.meta.env.DEV ? '/src/content/biblia/' : '/content/biblia/';
+          map[item.slug] = `${basePath}${item.path}`;
         }
       }
     }
@@ -59,72 +59,69 @@ function resolverImagemParaPost(data) {
 }
 
 /**
- * Carrega post por slug com lookup direto 100% confiável (Bíblia)
+ * Carrega post por slug com lookup direto via FETCH (V44.0 - Optimized)
+ * Remove dependência de bundle gigante (16k arquivos)
  */
 export async function loadSinglePost(slug) {
   try {
-    // 1️⃣ LOOKUP DIRETO (O(1) - Instantâneo!)
-    // Carrega o mapa dinamicamente
+    // 1️⃣ LOOKUP DIRETO
     const slugToPath = await getSlugToPathMap();
-    let pathDireto = slugToPath[slug];
+    let urlDireta = slugToPath[slug];
+
+    if (!urlDireta) {
+      // Tentativa de fallback simplista para URL padrão se não estiver no índice
+      const basePath = import.meta.env.DEV ? '/src/content/biblia/' : '/content/biblia/';
+      // Tenta inferir path baseado no slug (arriscado mas útil)
+      // Ex: gen-1 -> genesis/gen-1.md ... difícil saber a pasta.
+      // Se falhar o lookup, retornamos null pois fetch cego é ineficiente aqui.
+      return null;
+    }
 
     // 🛡️ NORMALIZAÇÃO: Se o índice apontar para arquivo EN, força PT
-    if (pathDireto && pathDireto.endsWith('-en.md')) {
-      pathDireto = pathDireto.replace('-en.md', '.md');
+    if (urlDireta.endsWith('-en.md')) {
+      urlDireta = urlDireta.replace('-en.md', '.md');
     }
 
-    // Se não encontrou pelo índice, tenta busca completa (Fallback)
-    if (!pathDireto) {
-      for (const [path, loader] of Object.entries(globBiblia)) {
-        // Simples verificação se o path termina com o slug (menos robusto mas funcional como fallback)
-        if (path.includes(`/${slug}.md`)) {
-          pathDireto = path;
-          break;
-        }
+    // Carrega PT (Principal) via FETCH
+    const response = await fetch(urlDireta);
+    if (!response.ok) {
+      console.warn(`Post não encontrado no servidor: ${urlDireta}`);
+      return null;
+    }
+    const raw = await response.text();
+    const { data, content } = parseFrontmatter(raw);
+    const imageUrl = resolverImagemParaPost(data);
+
+    // 🌍 LÓGICA BILÍNGUE (Novo)
+    // Tenta carregar arquivo irmão com sufixo -en.md
+    let texto_en = null;
+    let titulo_en = null;
+
+    const urlEN = urlDireta.replace('.md', '-en.md');
+    try {
+      // Fetch silencioso para a versão EN
+      const responseEN = await fetch(urlEN);
+      if (responseEN.ok) {
+        const rawEN = await responseEN.text();
+        const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
+        if (contentEN) texto_en = contentEN;
+        if (dataEN.titulo) titulo_en = dataEN.titulo;
       }
+    } catch (e) {
+      // Ignora erro de fetch no EN (opcional)
     }
 
-    if (pathDireto) {
-      const loader = globBiblia[pathDireto];
-      if (loader) {
-        // Carrega PT (Principal)
-        const raw = await loader();
-        const { data, content } = parseFrontmatter(raw);
-        const imageUrl = resolverImagemParaPost(data);
+    return {
+      ...data,
+      imagem: imageUrl,
+      imageUrl,
+      content, // Raw PT content
+      fullContent: markdownToHtml(content), // HTML PT
+      texto_en, // Raw EN content (Post.jsx fará o markdownToHtml se necessário)
+      titulo_en,
+      path: urlDireta,
+    };
 
-        // 🌍 LÓGICA BILÍNGUE (Novo)
-        // Tenta carregar arquivo irmão com sufixo -en.md
-        let texto_en = null;
-        let titulo_en = null;
-
-        const pathEN = pathDireto.replace('.md', '-en.md');
-        const loaderEN = globBiblia[pathEN];
-
-        if (loaderEN) {
-          try {
-            const rawEN = await loaderEN();
-            const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
-            if (contentEN) texto_en = contentEN;
-            if (dataEN.titulo) titulo_en = dataEN.titulo;
-          } catch (e) {
-            console.warn(`⚠️ Tradução encontrada mas falhou ao carregar: ${pathEN}`, e);
-          }
-        }
-
-        return {
-          ...data,
-          imagem: imageUrl,
-          imageUrl,
-          content, // Raw PT content
-          fullContent: markdownToHtml(content), // HTML PT
-          texto_en, // Raw EN content (Post.jsx fará o markdownToHtml se necessário)
-          titulo_en,
-          path: pathDireto,
-        };
-      }
-    }
-
-    return null;
   } catch (err) {
     console.error("❌ ERRO em loadSinglePost():", err);
     return null;

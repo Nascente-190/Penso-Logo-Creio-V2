@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 import { fileURLToPath, URL } from "url";
-import { copyFileSync, mkdirSync, readdirSync } from "fs";
+import fs, { copyFileSync, mkdirSync, readdirSync } from "fs";
 
 export default defineConfig({
   plugins: [
@@ -19,26 +19,37 @@ export default defineConfig({
     {
       name: 'copy-data-files',
       writeBundle() {
+        // Helper recursivo para copiar diretórios
+        const copyRecursiveSync = (src, dest) => {
+          const stats = fs.statSync(src);
+          if (stats.isDirectory()) {
+            if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
+            fs.readdirSync(src).forEach(child => {
+              copyRecursiveSync(path.join(src, child), path.join(dest, child));
+            });
+          } else {
+            fs.copyFileSync(src, dest);
+          }
+        };
+
+        // 1. Tag Index
         mkdirSync('dist/data', { recursive: true });
         copyFileSync('src/data/tag-index.json', 'dist/data/tag-index.json');
         console.log('✅ tag-index.json copiado para dist/data/');
 
+        // 2. Imagens Otimizadas
         mkdirSync('dist/assets/tags-optimized', { recursive: true });
         const tagsDir = 'src/assets/tags-optimized';
-        const files = readdirSync(tagsDir);
+        if (fs.existsSync(tagsDir)) {
+          copyRecursiveSync(tagsDir, 'dist/assets/tags-optimized');
+          console.log('✅ Imagens otimizadas copiadas.');
+        }
 
-        let count = 0;
-        files.forEach(file => {
-          if (file.endsWith('.webp')) {
-            copyFileSync(
-              `${tagsDir}/${file}`,
-              `dist/assets/tags-optimized/${file}`
-            );
-            count++;
-          }
-        });
-
-        console.log(`✅ ${count} imagens otimizadas copiadas para dist/assets/tags-optimized/`);
+        // 3. Conteúdo Bíblico (Novo para v44)
+        // Copia raw markdown para fetch estático, evitando bundle gigante
+        console.log('📦 Iniciando cópia do conteúdo bíblico (pode levar alguns segundos)...');
+        copyRecursiveSync('src/content/biblia', 'dist/content/biblia');
+        console.log('✅ Conteúdo bíblico copiado para dist/content/biblia/');
       }
     }
   ],

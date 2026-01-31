@@ -1,12 +1,6 @@
 // src/utils/loadBibleByTag.js
 import { parseFrontmatter, markdownToHtml } from "./markdownProcessor.js";
 
-// Glob LAZY (não carrega nada até ser chamado)
-const lazyModules = import.meta.glob("/src/content/biblia/**/*.md", {
-  query: "?raw",
-  import: "default",
-});
-
 // Cache para o índice não ser baixado múltiplas vezes
 let tagIndexCache = null;
 
@@ -24,10 +18,9 @@ async function getTagIndex() {
 }
 
 export async function loadBibleByTag(tag) {
-  console.log("🔍 loadBibleByTag chamado com tag:", tag);
+  // console.log("🔍 loadBibleByTag chamado com tag:", tag);
 
   if (!tag) {
-    console.log("❌ Tag vazia");
     return { devocional: [], oracao: [] };
   }
 
@@ -35,82 +28,73 @@ export async function loadBibleByTag(tag) {
     const normalizedTag = tag.toLowerCase().trim();
     const tagIndex = await getTagIndex();
 
-    // LOOKUP O(1) no índice (agora com path + slug)
+    // LOOKUP O(1) no índice
     const indexedItems = tagIndex[normalizedTag];
 
     if (!indexedItems || indexedItems.length === 0) {
-      console.log(`📭 Nenhum arquivo encontrado para tag "${tag}"`);
+      // console.log(`📭 Nenhum arquivo encontrado para tag "${tag}"`);
       return { devocional: [], oracao: [] };
     }
 
-    console.log(`📁 Arquivos indexados para "${tag}":`, indexedItems.length);
-
     const resultados = { devocional: [], oracao: [] };
-
-    // Set para evitar duplicatas (caso o índice tenha PT e EN)
     const processedSlugs = new Set();
+    const basePath = import.meta.env.DEV ? '/src/content/biblia/' : '/content/biblia/';
 
-    // CARREGA APENAS OS ARQUIVOS DA TAG (lazy)
-    for (const item of indexedItems) {
+    // CARREGA ARQUIVOS VIA FETCH (V44.0 - Optimized)
+    // Paraleliza os fetches para performance
+    const promises = indexedItems.map(async (item) => {
       // 🛡️ NORMALIZAÇÃO: Garante que estamos pegando o caminho PT
       let relativePath = item.path;
       if (relativePath.endsWith('-en.md')) {
         relativePath = relativePath.replace('-en.md', '.md');
       }
 
-      const fullPath = `/src/content/biblia/${relativePath}`;
-      const loader = lazyModules[fullPath];
-
-      if (!loader) {
-        // Se falhar (talvez o índice aponte para arquivo inexistente?), tenta usar o original
-        // console.warn(`⚠️ Loader não encontrado para normalizado: ${fullPath}`);
-        continue;
-      }
+      const fullUrl = `${basePath}${relativePath}`;
 
       try {
-        const rawMd = await loader();
+        const response = await fetch(fullUrl);
+        if (!response.ok) return; // Se falhar fetch, ignora
+
+        const rawMd = await response.text();
         const { data, content } = parseFrontmatter(rawMd);
 
         // Deduplicação via Slug
         const slug = data.slug || item.slug || relativePath.split("/").pop().replace(".md", "");
-        if (processedSlugs.has(slug)) continue;
+        if (processedSlugs.has(slug)) return;
         processedSlugs.add(slug);
-
-        // console.log(`📄 Processado: ${relativePath}`);
 
         const tipo = (data?.tipo || "").toLowerCase();
 
         // ACEITAR APENAS devocional e oracao
-        if (tipo !== "devocional" && tipo !== "oracao") {
-          // console.log(`   ⏭️ Pulado (tipo: ${tipo})`);
-          continue;
-        }
+        if (tipo !== "devocional" && tipo !== "oracao") return;
 
         const html = markdownToHtml(content);
 
         // 🌍 LÓGICA BILÍNGUE (Novo)
-        // Tenta carregar título em inglês para a listagem
         let titulo_en = null;
         let texto_en = null;
+
+        // Tenta buscar versão em inglês - Opcional, pode ser lento se muitos itens.
+        // Como Temas da Vida lista muitos itens, talvez devêssemos ser lazy aqui ou otimizar.
+        // Para MANTER A PERFORMANCE DA LISTAGEM, vamos fazer fetch do EN somente se necessário?
+        // Ou fazemos fetch paralelo "fire and forget"?
+        // Vamos manter a lógica original: tenta pegar se existir.
         try {
-          const pathEN = fullPath.replace('.md', '-en.md');
-          const loaderEN = lazyModules[pathEN];
-          if (loaderEN) {
-            const rawEN = await loaderEN();
+          const urlEN = fullUrl.replace('.md', '-en.md');
+          const responseEN = await fetch(urlEN);
+          if (responseEN.ok) {
+            const rawEN = await responseEN.text();
             const { data: dataEN, content: contentEN } = parseFrontmatter(rawEN);
             if (dataEN.titulo) titulo_en = dataEN.titulo;
-            // Captura o conteúdo em inglês também para o excerpt
             if (contentEN) texto_en = contentEN;
           }
-        } catch (ignore) {
-          // Falha silenciosa se não tiver tradução
-        }
+        } catch (ignore) { /* Ignore */ }
 
         const post = {
           slug,
           titulo: data.titulo || "Sem título",
-          titulo_en: titulo_en, // Novo campo
-          texto_en: texto_en || null, // Novo campo: Conteúdo em inglês (Markdown bruto)
+          titulo_en: titulo_en,
+          texto_en: texto_en || null,
           tipo,
           origem: data.origem || "biblia",
           livro: data.livro || "",
@@ -121,24 +105,20 @@ export async function loadBibleByTag(tag) {
           imageUrl: data.imageUrl || "",
           tema_principal: data.tema_principal || "",
           tags: Array.isArray(data?.tags) ? data.tags : [],
-          html,
+          html, // MD processado PT
         };
 
         if (tipo === "devocional") {
           resultados.devocional.push(post);
-          // console.log("   ✅ Adicionado a devocional");
         } else if (tipo === "oracao") {
           resultados.oracao.push(post);
-          // console.log("   ✅ Adicionado a oracao");
         }
       } catch (err) {
         console.warn(`⚠️ Erro ao processar ${relativePath}:`, err);
       }
-    }
+    });
 
-    // console.log("📊 Resultados finais:");
-    // console.log("   - Devocionais:", resultados.devocional.length);
-    // console.log("   - Orações:", resultados.oracao.length);
+    await Promise.all(promises);
 
     const ordenar = (arr) =>
       arr.sort((a, b) => {
