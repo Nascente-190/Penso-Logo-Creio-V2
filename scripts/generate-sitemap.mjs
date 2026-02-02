@@ -22,8 +22,7 @@ const STATIC_ROUTES = [
     '/oracoes',
     '/biblioteca',
     '/calendario',
-    '/texto-biblico',
-    '/login'
+    '/texto-biblico'
 ];
 
 function generateSitemap() {

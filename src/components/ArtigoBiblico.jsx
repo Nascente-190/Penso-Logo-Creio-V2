@@ -6,6 +6,7 @@ import { useNavigate } from "react-router-dom";
 import DOMPurify from "dompurify";
 import { useLanguage } from "../hooks/useLanguage.js";
 import { translateBook } from "../utils/translateBook.js";
+import ShareBar from "./ShareBar.jsx";
 
 /**                                                                                                              
  * 🛡️ FATO: Remove H1 duplicado do HTML processado (redundância do markdown)                                     
@@ -178,48 +179,70 @@ export default function ArtigoBiblico({
         >
           <style>
             {`                                                                                                     
-              /* 🛡️ FIX v28.1: Cor padrão preta para TODO texto dentro do pergaminho */                            
-              /* Resolve bug de texto branco quando markdown não tem linha em branco após headings */              
+
+              /* 🛡️ FIX v32.5: Tipografia Padronizada e Limpa */
               .artigo-biblico-headings {
-                color: #0A0A0A !important;
-                width: 100% !important;
-                max-width: 100% !important;
-              }                                                                                                    
-                                                                                                                   
-              .artigo-biblico-headings h1 { display: none !important; }                                            
-                                                                                                                   
-              .artigo-biblico-headings h2,                                                                         
-              .artigo-biblico-headings h3 {                                                                        
-                color: #D4AF37 !important;                                                                         
-                font-family: 'Playfair Display', serif !important;                                                 
-                font-weight: 700 !important;                                                                       
-                font-style: italic !important;                                                                     
-                letter-spacing: 0.2px;                                                                             
-                margin-top: 1.8rem;                                                                                
-                margin-bottom: 0.8rem;                                                                             
-                border-bottom: 1px solid rgba(212, 175, 55, 0.15);                                                 
-                padding-bottom: 0.3rem;                                                                            
-              }                                                                                                    
-                                                                                                                   
-              .artigo-biblico-headings h2 { font-size: 1.6rem !important; }                                        
-              .artigo-biblico-headings h3 { font-size: 1.3rem !important; }                                        
-                                                                                                                   
-              .artigo-biblico-headings p {                                                                         
-                color: #0A0A0A !important;                                                                         
-                font-family: 'Inter', sans-serif;                                                                  
-                font-size: 1.00rem !important;                                                                     
-                line-height: 1.7;                                                                                  
-                text-align: justify !important;                                                                    
-                margin-bottom: 1.5rem !important;                                                                  
-              }                                                                                                    
-                                                                                                                   
-              .artigo-biblico-headings blockquote {                                                                
-                border-left: 4px solid #D4AF37;                                                                    
-                padding-left: 1.5rem;                                                                              
-                font-style: italic;                                                                                
-                color: #444;                                                                                       
-                margin: 2rem 0;                                                                                    
-              }                                                                                                    
+                color: #0A0A0A;
+                width: 100%;
+                max-width: 100%;
+              }
+
+              .artigo-biblico-headings h1 { display: none; }
+
+              .artigo-biblico-headings h2,
+              .artigo-biblico-headings h3 {
+                color: #D4AF37;
+                font-family: 'Playfair Display', serif;
+                font-weight: 700;
+                font-style: italic;
+                letter-spacing: 0.2px;
+                margin-top: 2rem;
+                margin-bottom: 1rem;
+                border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+                padding-bottom: 0.3rem;
+                line-height: 1.3;
+              }
+
+              .artigo-biblico-headings h2 { font-size: 1.6rem; }
+              .artigo-biblico-headings h3 { font-size: 1.3rem; }
+
+              .artigo-biblico-headings p {
+                color: #0A0A0A;
+                font-family: 'Inter', sans-serif;
+                font-size: 1.1rem; /* Aumentado para melhor leitura */
+                line-height: 1.8;
+                text-align: justify;
+                margin-bottom: 1.5rem;
+              }
+
+              .artigo-biblico-headings ul, 
+              .artigo-biblico-headings ol {
+                 margin-bottom: 1.5rem;
+                 padding-left: 1.5rem;
+                 font-family: 'Inter', sans-serif;
+                 color: #0A0A0A;
+              }
+              
+              .artigo-biblico-headings li {
+                 margin-bottom: 0.5rem;
+                 line-height: 1.7;
+              }
+
+              .artigo-biblico-headings strong {
+                font-weight: 700;
+                color: #000;
+              }
+
+              .artigo-biblico-headings blockquote {
+                border-left: 4px solid #D4AF37;
+                padding-left: 1.5rem;
+                font-style: italic;
+                color: #444;
+                margin: 2rem 0;
+                background: rgba(212,175,55,0.05);
+                padding: 1rem 1.5rem;
+                border-radius: 0 0.5rem 0.5rem 0;
+              }
             `}
           </style>
 
@@ -249,7 +272,13 @@ export default function ArtigoBiblico({
         </div>
 
         {/* ✨ NAVEGAÇÃO INTELIGENTE - VOLTA PARA A PÁGINA ANTERIOR */}
-        <div className="post-navigation-back" style={{ textAlign: "center", marginTop: "3rem", paddingBottom: "2rem" }}>
+        <div className="post-navigation-back" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px', marginTop: "3rem", paddingBottom: "2rem" }}>
+
+          <ShareBar
+            title={titulo}
+            url={window.location.href}
+          />
+
           <button
             onClick={() => {
               if (onVoltar) {
@@ -261,7 +290,7 @@ export default function ArtigoBiblico({
             }}
             className="btn-back-library"
           >
-            ← Voltar
+            ← Voltar para Biblioteca
           </button>
         </div>
       </article>

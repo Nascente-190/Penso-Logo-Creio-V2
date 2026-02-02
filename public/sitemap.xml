@@ -51,11 +51,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pensologocreio.com.br/login</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pensologocreio.com.br/biblia/1%20timoteo/1%20timoteo-5-devocional</loc>
     <lastmod>2026-01-30</lastmod>
     <changefreq>monthly</changefreq>

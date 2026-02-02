@@ -1,39 +1,42 @@
-# 🦅 Penso Logo Creio — Project Finished & Refined (v44.1)
+# 🦅 Penso Logo Creio — Project Finalized (v45.0)
 
-> **Status:** STABLE & COMPLIANT
-> **Version:** v44.1 (Privacy & Visual Upgrade)
-> **Tag:** `v44.1-PRIVACY-READER-UPGRADE`
-> **Release Date:** January 31, 2026
-
----
-
-## � Atualizações Recentes (v44.1)
-
-### 1. 🛡️ Compliance Legal & Privacidade
-*   **Nova Página de Privacidade:** Implementação da rota `/privacidade` com texto jurídico-pastoral adaptado à LGPD.
-*   **Rodapé (Footer) Redesenhado:** Novo layout elegante e "empilhado" com espaçamento vertical generoso, garantindo destaque ao Brasão e separação clara entre links legais e institucionais.
-
-### 2. 📜 Leitor Bíblico 2.0 ("Aged Parchment Mode")
-*   **Inversão de Tema:** Mudança visual radical em `TextoBiblico.jsx`. Saímos do "Dark Neon" para o estilo **"Papiro Antigo"**.
-    *   **Papel:** Fundo Creme/Bege Envelhecido (`#F0EAD6`) com textura sutil.
-    *   **Tinta:** Cor Café Profundo (`#2F1B10`) para máximo conforto de leitura (alto contraste sem ofuscar).
-    *   **Refinamento Tipográfico:** Textos mais compactos (`line-height: 1.6`), bordas do pergaminho suavizadas (12px) e detalhes em **Bronze Antigo**.
-
-### 3. 🌐 SEO & Integrações (v44.0)
-*   **Zoho Forms:** Formulário de contato integrado via iframe.
-*   **Google Search Console:** Verificação de domínio e Sitemap automático.
-*   **Analytics:** Tag Global instalada.
+> **Status:** GOLD & SECURE
+> **Version:** v45.0 (Social Integration & Visual Polish)
+> **Tag:** `v45.0-SECURE-BACKUP`
+> **Release Date:** February 02, 2026
 
 ---
 
-## 🛡️ Integridade e Segurança
+## 🚀 Últimas Atualizações (v45.0)
 
-Este projeto atingiu seu estado de **Conclusão (Finished)**.
-Qualquer alteração futura deve ser feita em *branches* de iteração, preservando a integridade da tag `v43.0`.
+### 1. � Integração Social (ShareBar v2.0)
+*   **ShareBar Unificado:** Implementação de um componente robusto de compartilhamento (`ShareBar.jsx`) com suporte nativo para:
+    *   **Instagram:** Botão inteligente que abre o App (Mobile) ou Site (Desktop).
+    *   **X (Twitter):** Compartilhamento direto com texto pré-definido.
+    *   **WhatsApp:** Link direto para envio de mensagens.
+*   **Alcance Universal:** O `ShareBar` foi integrado ao núcleo do leitor (`ArtigoBiblico.jsx`), garantindo presença em todas as páginas de conteúdo (Devocionais, Estudos, Mensagens, etc.).
 
-*   **Branch Mestra:** `main` (Produção)
-*   **Ponto de Restauração:** `backup/v43-snapshot-integrado`
-*   **Assinatura Digital:** `v43.0-SNAPSHOT-RESTORE-POINT`
+### 2. 🎨 Refinamento Visual & Branding
+*   **Footer Oficial:** O botão do Instagram no rodapé agora segue estritamente o manual da marca:
+    *   **Gradiente Oficial:** (Laranja/Rosa/Roxo).
+    *   **Ícone Preenchido (Filled):** Branco puro.
+    *   **Espaçamento "Breathing Room":** Margens drásticas (`py-12 my-8`) para total destaque e respiro visual.
+*   **Leitor Bíblico de Alto Contraste:** Atendendo a pedidos por legibilidade máxima, a fonte do `TextoBiblico.jsx` foi alterada para **Preto Puro (#000000)**, mantendo o fundo de pergaminho suave.
+
+### 3. 🛡️ Correções Técnicas
+*   **Padronização CSS:** Remoção de `!important` excessivos e unificação da tipografia `Inter` no leitor.
+*   **Fix de Rotas:** Correção nos caminhos de importação para garantir funcionamento em todas as sub-rotas.
+
+---
+
+## 🛡️ Protocolo de Segurança e Backup
+
+Este documento marca um **Ponto de Restauração Crítico**.
+A branch `backup/v45.0-secure-snapshot` é isolada e contém o estado "Congelado" e perfeito do projeto.
+
+*   **Branch Blindada:** `backup/v45.0-secure-snapshot`
+*   **Tag de Segurança:** `v45.0-SECURE-BACKUP`
+*   **Integridade:** Verificada e Testada Localmente.
 
 ---
 

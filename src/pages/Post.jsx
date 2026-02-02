@@ -9,6 +9,7 @@ import "../styles/post-page.css";
 
 import { markdownToHtml } from "../utils/markdownProcessor.js";
 import Loading from "../components/Loading";
+import ShareBar from "../components/ShareBar";
 
 // Loader-local LAZY para performance
 async function carregarLoaderLocal() {
@@ -265,6 +266,19 @@ export default function Post() {
         )}
 
         <div className="post-header-content">
+          {/* ✨ METADADOS (Movido para o topo conforme pedido: TIPO • TEMPO) */}
+          <div className="post-meta-data" style={{
+            color: '#D4AF37',
+            fontSize: '0.85rem',
+            fontWeight: '600',
+            textTransform: 'uppercase',
+            letterSpacing: '1px',
+            marginBottom: '10px'
+          }}>
+            {tipoFormatado && <>{tipoFormatado} • </>}
+            {idioma === 'en' ? post.readTime.replace(/min de leitura/i, 'min read') : post.readTime}
+          </div>
+
           {/* 📖 ENDEREÇO BÍBLICO (Dourado e Itálico conforme v32.0) */}
           {enderecoBiblico && (
             <h2 className="post-biblical-address">
@@ -272,12 +286,7 @@ export default function Post() {
             </h2>
           )}
           <h1 className="post-title-main">{tituloExibicao}</h1>
-
-          {/* ✨ METADADOS ATUALIZADOS: Tipo • Data • Tempo */}
-          <div className="post-meta-data">
-            {tipoFormatado && <>{tipoFormatado} • </>}
-            {post.data} • {idioma === 'en' ? post.readTime.replace(/min de leitura/i, 'min read') : post.readTime}
-          </div>
+          <p className="post-date-display" style={{ fontSize: '0.9rem', opacity: 0.8, marginTop: '5px' }}>{post.data}</p>
         </div>
       </section>
 
@@ -291,7 +300,13 @@ export default function Post() {
         </div>
 
         {/* ✨ NAVEGAÇÃO INTELIGENTE - VOLTA PARA A PÁGINA ANTERIOR */}
-        <div className="post-navigation-back">
+        <div className="post-navigation-back" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '15px' }}>
+
+          <ShareBar
+            title={post.titulo}
+            url={window.location.href} // Opcional, o componente pega automatico, mas bom garantir
+          />
+
           <button onClick={handleVoltar} className="btn-back-library">
             {text.back}
           </button>

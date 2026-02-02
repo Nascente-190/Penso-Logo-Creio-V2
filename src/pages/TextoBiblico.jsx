@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { bibliaService } from '../utils/bibliaService';
 import { useLanguage } from '../hooks/useLanguage';
+import ShareBar from '../components/ShareBar';
 
 // Grupos de livros bíblicos organizados por categoria
 const gruposBiblicos = {
@@ -385,7 +386,7 @@ export default function TextoBiblico() {
                   hyphens: 'auto',
                   fontSize: '1.18rem',
                   lineHeight: '1.6',
-                  color: '#2F1B10' // Forçando cor café
+                  color: '#000000' // Forçando cor Preta (Pedido User)
                 }}
               >
                 {i % 10 === 0 && (
@@ -463,6 +464,14 @@ export default function TextoBiblico() {
             <span>{text.secondCol}</span>
           </button>
         )}
+
+        <div style={{ textAlign: 'center', marginTop: '60px', paddingBottom: '20px' }}>
+          <ShareBar
+            title={`${translateBookName(selecao.livro)} ${selecao.cap} — Bíblia Sagrada`}
+            url={window.location.href}
+          />
+        </div>
+
       </div>
     );
   };

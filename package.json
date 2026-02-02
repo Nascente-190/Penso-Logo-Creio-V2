@@ -12,7 +12,7 @@
     "preview": "vite preview",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "format": "prettier --write \"src/**/*.{js,jsx,css}\"",
-    "clean": "rm -rf node_modules package-lock.json && npm install",
+    "clean": "rm -rf node_modules package-lock.json && npm install --legacy-peer-deps",
     "test": "vitest",
     "index-tags": "node scripts/build-tag-index.mjs"
   },
