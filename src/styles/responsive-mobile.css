@@ -700,7 +700,8 @@
 
   /* 3. RESTAURAÇÃO FORÇADA DOS BOTÕES DE NAVEGAÇÃO */
   /* Usamos 'body #root' para aumentar especificidade e vencer o style interno */
-  body #root button[style*="position: fixed"] {
+  /* EXCLUINDO: .nav-btn-prev, .nav-btn-next (TextoBiblico), FloatingLanguageToggle, scroll-top-btn */
+  body #root button[style*="position: fixed"]:not(.nav-btn-prev):not(.nav-btn-next):not([style*="right: 0"]):not([style*="top: 50%"]):not(.scroll-top-btn) {
     display: flex !important;
     top: auto !important;
     bottom: 20px !important;
@@ -713,16 +714,33 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
   }
 
-  /* Botão Anterior (Esquerda) */
-  body #root button[style*="position: fixed"][style*="left: calc"] {
+  /* Botão Anterior (Esquerda) - EXCLUINDO nav-btn-prev do TextoBiblico */
+  body #root button[style*="position: fixed"][style*="left: calc"]:not(.nav-btn-prev) {
     left: 20px !important;
     right: auto !important;
   }
 
-  /* Botão Próximo (Direita) */
-  body #root button[style*="position: fixed"][style*="right: calc"] {
+  /* Botão Próximo (Direita) - EXCLUINDO nav-btn-next do TextoBiblico */
+  body #root button[style*="position: fixed"][style*="right: calc"]:not(.nav-btn-next) {
     right: 20px !important;
     left: auto !important;
+  }
+
+  /* FIX: ESCONDE botões de navegação do TextoBiblico no mobile */
+  body #root button.nav-btn-prev,
+  body #root button.nav-btn-next {
+    display: none !important;
+  }
+
+  /* FIX: Mantém FloatingLanguageToggle no centro vertical direito */
+  body #root button[style*="top: 50%"][style*="right: 0"] {
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+    width: auto !important;
+    height: auto !important;
+    z-index: 9999 !important;
   }
 }
 

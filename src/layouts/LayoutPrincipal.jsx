@@ -12,12 +12,13 @@ export default function LayoutPrincipal() {
   const logo = "/assets/logo-site-fundo-transparene.webp";
   const location = useLocation();
   const isHome = location.pathname === "/";
+  const isAdmin = location.pathname.startsWith("/admin");
 
   return (
     <div className="min-h-screen flex flex-col text-white relative bg-[#010b0a] overflow-x-hidden">
       <ScrollToTop />
-      {/* 🌍 GLOBAL LANGUAGE TOGGLE (Floating Right) */}
-      <FloatingLanguageToggle />
+      {/* 🌍 GLOBAL LANGUAGE TOGGLE (Floating Right) - Oculto em páginas admin */}
+      {!isAdmin && <FloatingLanguageToggle />}
 
       <header
         className="relative w-full z-40 flex flex-col items-center justify-center pt-8 pb-6"
