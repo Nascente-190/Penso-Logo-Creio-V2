@@ -1,89 +1,61 @@
-# 🦅 Penso Logo Creio — Technical Documentation (v48.0)
+# Penso Logo Creio - Plataforma Web (v2.5 Stable)
 
-> **Status:** FINAL & SECURED
-> **Version:** v48.0 (Definitive System Snapshot)
-> **Tag:** `v48.0-FINAL-SNAPSHOT`
-> **Release Date:** February 05, 2026
-
----
-
-## 🛠 Project Architecture
-
-**Penso Logo Creio** is a high-performance, static-first web application designed for theological dissemination. It utilizes a modern JAMstack architecture to ensure speed, security, and scalability.
-
-### Core Stack
-*   **Frontend Runtime:** [Vite](https://vitejs.dev/) (v5.x) - Utilized for rapid development and optimized production builds.
-*   **UI Framework:** [React](https://reactjs.org/) (v18.x) - Component-based architecture for modular interface design.
-*   **Styling Engine:** [Tailwind CSS](https://tailwindcss.com/) (v3.x) - Utility-first CSS framework for consistent, responsive design systems.
-*   **Routing:** React Router DOM - Client-side routing for seamless navigation.
-
-### Automation & Backend Logic
-The project employs a sophisticated Python-based automation suite (`Automation Engine`), formerly "Spurgeon Engine", for content generation and management.
-*   **Language:** Python 3.10+
-*   **AI Integration:** DeepSeek API (via localized scripts) for theological content translation and formatting.
-*   **Markdown Processing:** Automated generation of devotionals, bible studies, and sermon outlines directly into the frontend content structure.
+**Versão:** 2.5 (Estabilização & Overhaul Admin)
+**Data do Snapshot:** 05/02/2026
+**Tag de Segurança:** `v2.5-BOTAO-SALVADOR`
 
 ---
 
-## 📂 Directory Structure
+## 📋 Visão Geral do Estado Atual
+Este repositório contém a versão estabilizada e otimizada da plataforma "Penso Logo Creio". Esta versão marca um ponto de inflexão no projeto, onde uma faxina massiva de código legado foi realizada (**-31.577 linhas**) e novas capacidades de UI/UX foram implementadas no painel administrativo.
 
-A high-level overview of the repository's technical organization:
+## 🚀 Principais Alterações & Funcionalidades (v2.5)
+
+### 1. Infraestrutura & Limpeza (The "Faxina")
+- **Remoção de Legado:** Eliminação completa de arquivos de backup antigos, scripts orfãos (`optimize-tags.sh`) e JSONs redundantes na raiz.
+- **Otimização:** O sistema agora opera apenas com os assets essenciais, resultando em builds mais rápidos e menor pegada de armazenamento.
+- **Padronização:** Estrutura de diretórios higienizada.
+
+### 2. Módulo Admin (/admin/publish)
+O painel de publicação sofreu um overhaul visual e funcional completo:
+- **UI Animada:** Implementação de CSS com transições suaves e efeitos visuais modernos para melhor experiência de autoria.
+- **Funcionalidades Vastas:** Otimização dos formulários de entrada para Devocionais e Mensagens Pastorais.
+- **Feedback Visual:** Efeitos de hover, focus e loading states refinados.
+
+### 3. Front-end Público & Responsividade
+- **Página Bíblia:** Correção crítica de responsividade. O layout agora se adapta fluidamente a dispositivos móveis (foco no Poco X6 e similares), eliminando quebras horizontais.
+- **Calibração Tipográfica:** Ajuste fino no `line-height`, `font-size` e espaçamentos (padding/margin) de todos os posts para garantir legibilidade máxima.
+- **CSS Mobile:** Refatoração do `responsive-mobile.css` para tratar edge-cases de resoluções.
+
+---
+
+## 🛡️ Protocolo de Segurança: O "Botão Salvador"
+
+Em caso de falha catastrófica no desenvolvimento futuro, esta versão foi "congelada" e etiquetada.
+
+**Para restaurar o sistema IMEDIATAMENTE para este estado seguro:**
 
 ```bash
-/src
-  ├── /assets          # Static assets (optimized images, icons)
-  ├── /components      # Reusable React components (ShareBar, Header, Footer)
-  ├── /contexts        # React Context API providers (Theme, Auth)
-  ├── /data            # JSON/JS data sources for static content hydration
-  ├── /pages           # Route-level components (Home, Post, Category)
-  └── /styles          # Global styles and Tailwind directives
-/public                # Publicly accessible assets (robots.txt, manifest)
-/scripts               # Python automation utilites (External to build process)
+# 1. Trazer a tag segura
+git checkout v2.5-BOTAO-SALVADOR
+
+# 2. (Opcional) Criar uma nova branch a partir dela para trabalhar
+git checkout -b hotfix-restauracao-emergencia
 ```
 
 ---
 
-## 🚀 Deployment & Build Pipeline
+## 🛠️ Stack Tecnológica
+- **Front-end:** React (Vite)
+- **Estilização:** CSS3 (Animações customizadas + Responsividade)
+- **Backend/DB:** Firebase (Firestore & Auth)
+- **Deploy:** Firebase Hosting
 
-The application is configured for atomic deployments.
-
-### Local Development
-```bash
-npm install   # Install dependencies
-npm run dev   # Start HMR development server
-```
-
-### Production Build
-```bash
-npm run build # Generate optimized static assets in /dist
-npm run preview # Test production build locally
-```
-
-**Optimization Protocol:**
-The build process includes tree-shaking, code-splitting, and asset minification to ensure specific performance budgets are met.
+## 📦 Estrutura de Pastas (Resumo)
+- `/src/pages`: Componentes de rota (Admin, Biblia, Home).
+- `/src/styles`: Arquivos CSS globais e modulares.
+- `/src/modules`: Lógica de negócio (carregamento Firestore).
 
 ---
 
-## 🛡️ Backup & Integrity Protocol (v48.0)
-
-This release (`v48.0`) serves as a comprehensive **System State Snapshot**.
-
-*   **Objective:** Full preservation of the codebase integrity.
-*   **Branch Strategy:** This backup resides in the protected branch `backup/v48.0-final-snapshot`.
-*   **Tagging Convention:** SemVer-compliant tagging for historical traceability (`v48.0-FINAL-SNAPSHOT`).
-*   **Content Hash:** All files are strictly versioned to prevent "bit rot" or accidental data loss during the next development cycle.
-
----
-
-### © 2026 Capelania Nascente
-*Engineering Logic & Theological Faith.*
-
-
-## v49.0 (Em Andamento)
-- Foco: Corrigir bug visual de sobreposição (Botão Tradução vs Voltar) no mobile.
-
-
-## v49.0 - Reinício Íntegro (LFS Ativado)
-- Data: 05/02/2026
-- Descrição: Histórico reestruturado para suportar arquivos grandes (LFS) mantendo integridade total.
-- Status: Branch de Segurança.
+> *"Penso, logo creio."* - Sistema estabilizado por Capelão Nascente.
