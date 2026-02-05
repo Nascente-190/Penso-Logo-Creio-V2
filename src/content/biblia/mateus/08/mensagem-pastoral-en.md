@@ -1,0 +1,39 @@
+---
+slug: "mateus-8-mensagem-pastoral"
+titulo: "The Touch that Purifies, the Word that Commands"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "mateus"
+capitulo: "8"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Mateus 8   O Toque que Purifica, a Palavra que Ordena   Introdução  Há uma solidão que não se mede pela ausência de pessoas, mas pela presença de um abismo intr..."
+tags: ["duvida", "medo"]
+---
+
+# PASTORAL MESSAGE
+# Matthew 8
+
+## ***The Touch that Purifies, the Word that Commands***
+
+## Introduction
+
+There is a loneliness not measured by the absence of people, but by the presence of an unbridgeable chasm between your soul and the world around you. Imagine for a moment not just being sick, but untouchable. Your very skin being a border no one dares to cross, your breath an announcement of contamination, your shadow something to be avoided. You exist, but you are socially dead. It is in this desolate territory of human existence that the eighth chapter of the Gospel of Matthew begins its powerful narrative, not with an abstract theological statement, but with a man coming down from a mountain, followed by crowds, and encountering the most absolute incarnate loneliness: a leper. This is not an account of just another miracle; it is a profound revelation about the nature of the Kingdom that has come down to us. The Kingdom of Heaven, proclaimed in the Sermon on the Mount, now descends into the valley of human misery and demonstrates its authority. It is not a set of ideas, but an invasive power that touches the untouchable, commands the uncontrollable, and calms the uncontrolled. **Martyn Lloyd-Jones**, in *Studies in the Sermon on the Mount* (1979), warns us that we cannot separate the ethics of the Kingdom from its power. Doctrine without demonstration is sterile; demonstration without doctrine is chaotic. Matthew 8 is the demonstration.
+
+## Development
+
+The leper breaks all conventions. He approaches. He worships. And his petition is a monument of theological faith mixed with visceral anguish: “Lord, if you are willing, you can make me clean.” Observe the contained tension: “if you are willing.” There is no doubt about Jesus’s *power*. There is a tremor concerning His *will*. Does the Holy One want to be contaminated with my sin, with my uncleanness? Christ’s response is not first verbal, but tactile. “Jesus reached out his hand and touched him.” **John Calvin**, in his *Commentary on a Harmony of the Gospels* (1555), reflects profoundly on this moment: “Christ could have healed him with a word, but touched him to show that his holiness was not fragile like that of the Pharisees, who feared ceremonial contamination. His purity is active, transformative; it is not stained by our impurity, but consumes it as fire consumes stubble.” Jesus’s touch is not a violation of His holiness; it is its supreme expression. It is holiness that does not isolate itself, but invades the territory of curse to redeem it. The word “I am willing” that follows is the sovereign decree of grace, echoing the creative voice of Genesis. The purification is instantaneous. The first act of the Kingdom’s power after the Sermon is an act of restorative grace that dissolves barriers.
+
+Next, the scene shifts to Capernaum, and Jesus’s authority is revealed over a new domain: the word. The centurion, a man accustomed to chains of command, understands something that Israel does not perceive. He understands *exousia* authority. “Just say the word.” He does not need Jesus to be contaminated by entering a Gentile’s house; the King’s word has operative power at a distance. Jesus marvels. And here, **Timothy Keller**, in *The Reason for God: Belief in an Age of Skepticism* (2008), makes a vital bridge: “The centurion’s faith was not a vague feeling, but a confident understanding based on the nature of Christ’s authority. He transferred his understanding of Roman military authority—which was derived, limited, and territorial—to the authority of Christ, which is intrinsic, absolute, and cosmic.” Jesus’s word heals the servant. The Kingdom is not limited by geography, blood, or ceremonial condition. His word is effective.
+
+And then, we come to Peter’s house. Peter’s mother-in-law is in bed with a fever. Again, the touch. He “took her hand.” The gesture is simple, domestic, almost intimate. The fever leaves her. And she gets up and begins to serve them. Healing in the Kingdom is not for ostentation, but for restored service. The narrative then accelerates, in a crescendo of authority. When evening came, they brought to him many who were demon-possessed. “He drove out the spirits with a word.” A word. The same one that created the worlds, the same one that healed the leper, the same one that healed the servant from a distance, now commands the powers of darkness. **Herman Bavinck**, in *Reformed Dogmatics* (1911), observes that “Christ’s victory over the demons in his miracles was the foreshadowing and guarantee of his final victory on the cross and in the resurrection, where he publicly disarmed the principalities and powers.” The authority is total.
+
+But it is in the storm scene that the revelation reaches an existential climax for the disciples. The same Jesus who touched the leper, who spoke the word of healing, is now asleep. The storm is real, threatening, deadly. The disciples’ panic is the confession of a faith still in formation: “Lord, save us! We are perishing!”. And he gets up. And he rebukes *the winds and the sea*. Inanimate creation, chaotic and fierce, obeys the voice of its Creator. The disciples’ amazement translates into the fundamental question: “What kind of man is this?”. **Charles Spurgeon**, in his sermon *The Rebuker of the Winds* (1887), exclaims: “They had seen his authority over diseases, over distances, over demons… but over the wind and the waves? This was something divine! The storm was calmed not to spare them fear, but to teach them who was the One traveling with them in the boat.” The Kingdom not only heals individuals; it imposes order on cosmic chaos. The final scene, with the Gadarene demoniacs and the pigs, is disturbing and profoundly symbolic. The liberation of two men comes at the cost of a herd. The power of the Kingdom is disruptive. It liberates, but also generates rejection. The Gadarenes ask him to leave. Sometimes, the world’s economy prefers pigs to the presence of the Liberator.
+
+## Conclusion
+
+Brother, sister, what does this chapter tell us, pastorally, today? It confronts us with the complete nature of Christ. He is not a distant ethics teacher. He is the King with total authority. His authority extends over your most secret sickness (the touch to the leper), over your most distant problems (the word to the centurion), over your domestic crises (the hand to Peter’s mother-in-law), over the spiritual forces that oppress you (the word to the demons), and over the most terrifying storms of your life (the rebuke to the sea). The disciples’ question echoes to us: “What kind of man is this?”. The chapter’s answer is clear: He is the One who has authority to touch your impurity and purify it. He is the One whose word, proclaimed in the Scriptures and in the Gospel, has effective power to save, even from a distance. He is the One who can calm the chaos within and around you.
+
+Are you today in the position of the leper, doubting not His power, but His will? Reach out to Him. Are you like the centurion, understanding that His word is enough? Believe in it. Are you in the storm, thinking He is asleep? Cry out to Him. He is not a passive spectator of your suffering. He is the King who descended into the valley, who enters the boat, who faces the tempest. His authority is our one and sufficient anchor. Rest in this. Rest in Him.

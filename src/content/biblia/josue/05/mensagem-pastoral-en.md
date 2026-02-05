@@ -1,0 +1,34 @@
+---
+slug: "josue-5-mensagem-pastoral"
+titulo: "The Removal of Sandals and the Taste of Grain"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "josue"
+capitulo: "5"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Josué 5  O Descalçar dos Sapatos e o Sabor do Grão   Introdução  Há um silêncio peculiar que precede os grandes recomeços, uma espécie de sábado da alma entre o..."
+tags: ["batalha"]
+---
+
+# PASTORAL MESSAGE
+# Joshua 5
+## ***The Removal of Sandals and the Taste of Grain***
+
+## Introduction
+
+There is a peculiar silence that precedes great new beginnings, a kind of sabbath for the soul between the end of a long journey and the start of a new chapter. Let us imagine, for a moment, that generation who grew up hearing their parents' stories. They knew no reality other than that of the desert: the taste of dust on bread, the weight of manna in their bags, the constant sound of tents being dragged. They crossed the Jordan with wet feet, their hearts gripped between fear and wonder, and camped at Gilgal. And then, the unexpected: the divine order ceased. The manna, that miraculous daily sustenance which for forty years punctuated their mornings with God's faithfulness, simply did not appear the next day. In its place, there were heads of grain in the promised land. There was, I believe, an emptiness in their stomachs and souls that first morning. The daily miracle had ended. Now, it was time to plant, to harvest, to work the land flowing with milk and honey. The transition from supernatural sustenance to the ordinary faithfulness of the land is one of the most delicate passages in the spiritual life, and it is precisely on this threshold that Joshua 5 places us, not with a blast of trumpets, but with the quiet and solemn surgery of grace.
+
+## Development
+
+The chapter unfolds in three sacramental acts, three rites that seem disconnected at first glance but which, seen in the light of the covenant, form a single and powerful diagnosis of the soul that intends to inherit the promises. The first act is that of circumcision. **John Calvin**, in his *Commentaries on the Book of Joshua* (1554), observes with acuity that this was an act of national humiliation and covenantal renewal. That exodus generation, due to their unbelief, had perished in the wilderness. Their children, though physically free, bore on their bodies the sign of the covenant which their hearts, formed in grumbling and nostalgia for Egypt, perhaps did not fully comprehend. At Gilgal, God subjects them to a collective surgery. It is not an act of conquest, but of submission. They do not advance with swords drawn, but lie vulnerable, in pain, while the sign of the promise made to Abraham is reapplied. It is as if God were saying: "Before you enjoy the land, you must remember who you are. You are a people set apart, marked by My covenant. The victory to come will not be by the might of your armies, but by faithfulness to the God who cut you for Himself." The circumcision of the heart, of which the physical was a seal, needed to be reaffirmed. They could not fight the Lord's wars with uncircumcised hearts, full of Egypt.
+
+The second act is the Passover. After healing, they celebrate the memorial feast par excellence. **Oswald Chambers**, in *My Utmost for His Highest* (1927), reflecting on moments of transition, writes that "obedience follows consecration." The Passover was the memorial of judgment upon the gods of Egypt and of liberation by the blood of the lamb. Celebrating it there, on enemy soil, before any battle, was a bold theological declaration. It was affirming that their identity and security were not in the military strategy they would employ at Jericho, but in the redemptive event already accomplished in Egypt. They ate the unleavened bread of sincerity and truth, and the roasted lamb, looking back to God's completed work, and forward to the land He would give them. The nourishment for the approaching war came from the table of sacred memory.
+
+Then arises the third and most mysterious act: the appearance of the "commander of the Lord's army" to Joshua. Joshua, the courageous strategist, approaches to question him: "Are you for us, or for our adversaries?" The response is a theological disorientation: "No; but I am the commander of the Lord's army. Now I have come." There are no human "sides" in this battle. There is only the Lord and His sovereign purpose. The order that follows is chilling: "Take off your sandals from your feet, for the place where you are standing is holy." **Martyn Lloyd-Jones**, in *Spiritual Depression: Its Causes and Cure* (1965), discoursing on the holiness of God, comments that this is always the first effect of a true encounter with the Divine: the nullification of any human pretense, the falling to the ground, the recognition that one treads on ground that does not belong to us. Joshua, the great leader, is reduced to the posture of Moses before the bush. The holy war to follow would not be his, but the Lord's. Jericho would fall not by military skill, but by obedience to a divine plan that would seem absurd to military logic. The holiness of the place was not because Gilgal was a special site, but because the presence of the Commander of the Lord's Army sanctifies any ground. The battle for the promised land begins, paradoxically, with the removal of sandals, with the surrender of strategy, with worship.
+
+## Conclusion
+
+Brothers and sisters, how many of us are, at this very moment, in our personal "Gilgal"? We have crossed some Jordan—the end of a treatment, the completion of a course, retirement, the marriage of children, a long-desired move—and we have camped on the threshold of the new phase. And then, the manna ceases. The miraculous and evident provision gives way to the ordinary need to plant and harvest. It is an extremely dangerous moment. The temptation is to rush into the first battle (be it professional, relational, or ministerial) with the old desert sandals, with the slave mentality, with the strength of our own arm. But Joshua 5 invites us to a sacramental pause. Before advancing, God calls us to the surgery of consecration (cutting away what binds us to "Egypt"), to the celebration of redemptive memory (looking to the cross, our Passover), and to humble worship that removes our sandals (the recognition that the war is the Lord's). The promised land is not conquered with the agitation of one who fears losing the blessing, but with the quiet confidence of one who knows that the blessing is already theirs in Christ, and that each step forward is, in truth, an act of rest in Him who is the true Commander of the Lord's Army. The taste of the grain of the land is sweeter when chewed by lips that first praised, and by hearts that first surrendered.

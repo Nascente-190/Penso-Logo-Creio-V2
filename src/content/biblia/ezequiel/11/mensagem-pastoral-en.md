@@ -1,0 +1,39 @@
+---
+slug: "ezequiel-11-mensagem-pastoral"
+titulo: "The Heart of Stone and the Heart of Flesh"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "ezequiel"
+capitulo: "11"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Ezequiel 11   O Coração de Pedra e o Coração de Carne   Introdução  Há uma solidão que não é do corpo, mas da alma. É a solidão de quem está cercado por uma mul..."
+tags: ["amor"]
+---
+
+# PASTORAL MESSAGE
+# Ezekiel 11
+
+## ***The Heart of Stone and the Heart of Flesh***
+
+### Introduction
+
+There is a loneliness that is not of the body, but of the soul. It is the loneliness of one who is surrounded by a crowd, yet inhabits an inner desert; of one who lives within the walls of a city, yet feels exiled in their own heart. It is the condition of the man who has erected barriers so high within himself that not even grace, it seems, can cross them. It is to this desolate condition, to this self-imposed exile at the center of one's own life, that the prophet Ezekiel addresses his word in the eleventh chapter of his book. He speaks to men who, in Jerusalem, felt secure in their arrogance, as if geography could guarantee God's faithfulness, as if walls of stone could substitute for the obedience of the heart. They said, with a presumption that cuts to the soul: "This city is the pot, and we are the meat." They considered themselves protected, chosen, untouchable. But the vision God grants Ezekiel reveals a terrible reality: they were not the precious meat in the broth, they were the dross about to be judged by fire. And at the center of this revelation of judgment, like a pearl in the mud, shines one of the most tender and revolutionary promises in all of Scripture: the promise of a new heart.
+
+### Development
+
+The scene is visceral and divine. The Spirit transports Ezekiel, in a vision, to the eastern gate of the temple, and behold, twenty-five men, leaders of the people, among them Jaazaniah and Pelatiah. Their counsels are perverse, their vision is short and deadly. **John Calvin**, in his *Commentaries on the Prophet Ezekiel* (1565), observes with surgical precision that these men represented the corruption of leadership, those who, meant to be guides for the people, became architects of their ruin. They advised building houses in Jerusalem at a time of profound crisis, counsel that sounded like human prudence but, in the divine economy, was an act of rebellion, a refusal to heed the call to repentance. They confused political stability with divine approval, an error as ancient as it is dangerous. The Lord's sentence then shatters the illusion: "Is not the city the pot, and are you not the meat? Well then, I will take you out of the midst of it." The metaphor is brutal. The pot, which they imagined as protection, would become the instrument of their judgment. The security they invented would be the scene of their dispersion.
+
+It is at this point in the narrative, when judgment seems the last and only word, that an event of abysmal theological significance occurs. While Ezekiel prophesies, Pelatiah, son of Benaiah, falls dead. The connection between the prophetic word and the fateful event is not accidental. **Martyn Lloyd-Jones**, in *Preaching and Preachers* (1971), reflecting on the proclamatory power of the Word, would say that this episode is a solemn reminder that preaching is not an academic discourse; it is an event in which heaven invades earth, eternity breaks into time, and the human heart is laid bare before the Judge of all the earth. The death of Pelatiah is a sacramental sign of the judgment that would fall upon all who shared his presumption. Faced with this event, Ezekiel cries out in anguish: "Ah, Lord God! Will you make a complete end of the remnant of Israel?" His intercession springs from the same pastoral heart we see in Moses and in Paul: a love for the people that survives even the most acute awareness of their sin.
+
+And then, like a ray of sun after the blackest storm, comes God's response. It is not a denial of judgment – the exiles would be dispersed, the wicked punished – but it is the revelation of a purpose that transcends punishment. The Lord declares that He will be a sanctuary for the exiles "for a little while" in the lands to which they have been taken. But the jewel of this passage, the verse that echoes through the centuries until finding its fulfillment in Christ, is Ezekiel 11:19-20. The Lord promises: "I will give them one *heart*, and a new *spirit* I will put within them. I will remove the *heart* of stone from their flesh and give them a *heart* of flesh." **J. I. Packer**, in *Knowing God* (1973), explores this promise as the core of the covenant of grace. The fundamental problem of the people, what led to idolatry, injustice, and exile, was not primarily behavioral, it was cardiac. They had a heart of stone: insensitive to the pain of others, deaf to God's voice, incapable of true love. Their religion was an external ritual over a dead internal reality.
+
+The promise of "one heart" speaks of unity, of a people reconciled with themselves and with their God, not by the force of law, but by internal transformation. The "new spirit" is the very Spirit of God, the One who gives life, who blows where He wills, who is the divine agent of regeneration. The exchange – the heart of stone for a heart of flesh – is the very essence of the anticipated gospel. It is not about moral reform, an attempt to polish the stone. It is about cosmic surgery, a spiritual transplantation performed by the hands of God Himself. A heart of flesh is a sensitive heart, which feels the weight of sin and the relief of forgiveness; which is moldable by God's will; which can love and be wounded in love; which beats in sync with the heart of the Father. **Timothy Keller**, in *The Prodigal God* (2008), applies this truth by exposing that both the prodigal son and the older son in the parable had hearts of stone, though manifested in different ways. The gospel of Jesus Christ is the definitive offer of this new heart, an offer purchased by the heart of flesh of the Son, pierced on the cross.
+
+### Conclusion
+
+Brother, sister, to whom this word reaches, allow me to ask pastorally: what is the substance of your heart? Have you built your life on the presumption that certain structures – a family religion, an exterior morality, a social position – are the "pot" that protects you? Do you feel, in the silence of your soul, the coldness and resistance of a heart that has become insensitive to the things of God, to the needs of your neighbor, to the very voice of conscience? The message of Ezekiel 11 is, first, a solemn invitation to abandon the illusion. No human pot can contain God's judgment on sin. But, gloriously, it is, above all, a gracious announcement. God does not merely desire to punish the heart of stone; He desires to replace it.
+
+This promise, made in exile, was fulfilled fully and powerfully in Jesus Christ. In His death and resurrection, He won the right to send the Holy Spirit to perform this transformation in all who believe. Baptism is not with water only, but with the life-giving Spirit. Communion is not a mere memorial, but a feast that strengthens the new heart. Today, if you hear God's voice through this ancient prophetic word, do not harden your heart. Cry out for mercy. The same God who diagnosed the disease of the heart of stone is the only One who can perform the miracle of the heart of flesh. He will not do it from a distance. He will do it by entering your exile, finding you in your dispersion, and, by His Spirit, causing Christ Himself to dwell in you, the hope of glory. And thus, you will no longer say "this city is the pot," but will sing, with the psalmist: "The Lord is my rock, my fortress, and my deliverer; my God, my rock in whom I take refuge."

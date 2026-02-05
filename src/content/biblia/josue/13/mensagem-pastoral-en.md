@@ -1,0 +1,35 @@
+---
+slug: "josue-13-mensagem-pastoral"
+titulo: "The Land That Remains and the God Who Fulfills"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "josue"
+capitulo: "13"
+data: "2026-01-20"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Josué 13   A Terra que Resta e o Deus que Cumpre   Introdução  Há um momento peculiar na vida de todo servo de Deus, um instante que se situa entre o cume da vi..."
+tags: ["ansiedade", "medo"]
+---
+
+# PASTORAL MESSAGE
+# Joshua 13
+
+## ***The Land That Remains and the God Who Fulfills***
+
+### Introduction
+
+There is a peculiar moment in the life of every servant of God, an instant that lies between the peak of victory and the valley of routine, between the blast of Jericho's trumpets and the silence of the daily work of possessing the inheritance. It is a place of transition, where the sight of what has been conquered mixes, in an almost disconcerting way, with the clear vision of what still remains to be conquered. It is to this moment of the soul, this threshold between triumph and task, that the thirteenth chapter of Joshua leads us, with a pastoral frankness that does not disguise reality, but illuminates it with the flame of divine promise. The text presents us with a Joshua now old, advanced in years, and the Lord who comes to speak to him with a declaration that is, at the same time, a diagnosis and a commission: "You are now very old, and there are still very large areas of land to be taken over" (Josh 13:1). It is not an epitaph for retirement, but a preface for a new phase of faithfulness. The message we draw from this portion is not about human weakness, but about divine faithfulness that manifests itself precisely in the midst of our limitations and our "lands that still remain."
+
+### Development
+
+The narrative begins with a deliberate and profoundly human contrast. On one side, the figure of Joshua, the leader who brought Israel across the Jordan, who saw the walls of Jericho fall, and who presided over resounding victories in the center and south of Canaan. The Bible describes him as "old, advanced in years." There is a weight in this description, an acknowledgment of finitude. **John Calvin**, in his *Commentaries on the Book of Joshua* (1581), observes with pastoral insight that "God, by mentioning Joshua's advanced age, did not intend to humble him, but rather to prepare his mind to receive with greater gratitude the grace that was being offered to him." The mention of age is not a discredit, but the backdrop against which the immutable character of God will shine more intensely. It is in the clay jar, cracked by time and use, that the light of the treasure becomes more visible. On the other side of this contrast is the voice of the Lord, who does not come to console for a mission completed, but to designate a continuing mission: "there are still very large areas of land to be taken over." God's work is never interrupted by our chronology. His purposes transcend the strength of our arms and the number of our days.
+
+What follows is a divine inventory, a meticulous list of the lands already distributed east of the Jordan (to the tribes of Reuben, Gad, and the half-tribe of Manasseh) and, more impactfully, a detailing of the "very large areas" that still remained unconquered: from the Philistines in the south to the Sidonians in the north. It is a geographical catalog that could sound arid, but which, under the lens of the covenant, transforms into a map of God's faithfulness. Every named region, every listed people, was a reminder of a promise made to Abraham, Isaac, and Jacob, which was now in the process of historical and concrete fulfillment. **Martyn Lloyd-Jones**, in his sermon *The Christian Warfare* (1976), reflecting on the Christian life as a progressive possession, argues that "God gives us the victory, but He calls us to occupy the territory. The promise is secure, but the possession is gradual, and often laboriously gradual." Israel did not need to conquer to gain the promise; the promise was already theirs, and the conquest was the act of walking in the reality of what already belonged to them by divine decree. The "land that remains" was not a sign of God's failure, but an invitation to Israel's persevering trust.
+
+There is, however, a key verse that serves as the theological axis of the entire chapter and transforms a list of borders into a hymn of security: "I myself will drive them out before the Israelites. Be sure to allocate this land to Israel for an inheritance, as I have instructed you" (Josh 13:6, referencing the oath of Josh 1:3). The divine order is paradoxical: "Divide this land as an inheritance" (Josh 13:7) even while much of it is still under enemy control. God commands them to distribute an inheritance they do not yet fully possess. This is covenant theology in its most practical and comforting form. **Geerhardus Vos**, in his work *Biblical Theology: Old and New Testaments* (1948), explains that "the distribution of the inheritance anticipates the final possession. It is an administrative act of faith, in which Israel acts in the certainty that the word of God is more real than the current presence of the giants." Faith does not deny the reality of the "land that remains"; it simply sees it under the stronger and truer light of the "land that was promised." Joshua's task, in his old age, was not to carry out new spectacular military campaigns, but to do the methodical, patient, and faith-filled work of assigning portions to the tribes, trusting that the hand that had parted the Red Sea and stopped the sun at Gibeon would complete the work.
+
+### Conclusion
+
+Brother, sister, you who today feel "advanced in years" not by chronological age, but by the weariness of the struggle, by the repetition of temptations, by the weight of the "lands that still remain" in your soul – this chapter is for you. Perhaps your "land that remains" is an ingrained habit that resists sanctification, a family relationship not yet healed, an area of your character where Christ does not yet seem to reign fully, or simply discouragement in the face of a long journey. The voice that came to Joshua comes to you: there is much to possess. But notice that God did not describe the remaining land and then abandon His servant. He described it and then reiterated the promise and gave clear instructions for the next step: the distribution of the inheritance. Your task today, in your spiritual "old age," is not necessarily a new heroism, but a new trust. It is to sit with the Word of God and, by faith, designate your anxiety as territory of His peace, your fear as possession of His courage, your loneliness as inheritance of His presence. Distribute by faith what you do not yet see fully conquered, because He who promised is faithful. The work is God's. The inheritance is certain. Your faithfulness, even when weary, is the instrument through which He fulfills, progressively and infallibly, His good, pleasing, and perfect will. Rest in that. Work from that.

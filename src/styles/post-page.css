@@ -1,0 +1,296 @@
+/* src/styles/post-page.css */
+/* Estilos Globais da Página de Leitura - Versão de Correção Universal */
+
+.post-page-main {
+  min-height: 100vh;
+  background-color: #010b0a !important;
+}
+
+/* HERO SECTION E IMAGEM INTEGRAL */
+.post-header-section-bg {
+  width: 100%;
+  background-color: #000;
+  padding-bottom: 2rem;
+}
+
+.post-hero-container {
+  position: relative !important;
+  width: 100% !important;
+  height: 60vh !important;
+  max-height: 500px !important;
+  background-color: #000 !important;
+  overflow: hidden !important;
+}
+
+.post-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+/* CABEÇALHO DO ARTIGO */
+.post-header-content {
+  max-width: 1100px;
+  margin: 1.5rem auto 0;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.post-biblical-address {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.8rem !important;
+  color: #D4AF37 !important;
+  font-weight: 700 !important;
+  font-style: italic !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.post-title-main {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 2.5rem !important;
+  color: #F5E3A1 !important;
+  line-height: 1.2;
+}
+
+/* O PERGAMINHO (CONTAINER DE LEITURA) */
+/* O PERGAMINHO (CONTAINER DE LEITURA) - DESIGN REFINADO V35.0 */
+.post-body-wrapper {
+  max-width: 1000px;
+  /* Reduzido levemente para compactar */
+  margin: -4rem auto 0;
+  /* Sobrepõe levemente o header (efeito Card Elegante) */
+  padding: 0 1rem 5rem;
+  position: relative;
+  z-index: 10;
+}
+
+.post-parchment-background {
+  background-image: url('/assets/template-read-card-home.webp') !important;
+  background-size: cover !important;
+  background-position: center !important;
+
+  /* Borda Dupla Estilo "Fio Dourado" */
+  border: 1px solid rgba(212, 175, 55, 0.8) !important;
+  /* Fio Dourado Sólido */
+  outline: 3px double rgba(212, 175, 55, 0.6);
+  /* Segundo fio mais suave */
+  outline-offset: -10px;
+
+  border-radius: 4px !important;
+  padding: clamp(3rem, 6vw, 5rem) !important;
+
+  /* Sombreamento Complexo + Brilho Dourado Sutil */
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.7),
+    0 0 100px rgba(0, 0, 0, 0.9) inset,
+    0 0 15px rgba(212, 175, 55, 0.15) !important;
+  /* Glow Dourado */
+}
+
+/* 
+   ==========================================================================
+   CORREÇÃO CRÍTICA E HOMOLOGAÇÃO DE TIPOGRAFIA (V35.0 - REFINADA)
+   Unifica fontes, tamanhos e cores em todo o conteúdo do post.
+   ==========================================================================
+*/
+.post-content-prose {
+  max-width: 68ch;
+  /* REGRA DE OURO: ~68 caracteres por linha (Leitura Confortável) */
+  margin: 0 auto;
+  /* Centraliza o bloco de texto no pergaminho */
+
+  /* MONERGISMO STYLE REPLICA V40.0 */
+  font-family: "Bookman Old Style", "URW Bookman L", "Georgia", serif !important;
+  font-size: 1.05rem !important;
+  /* Tamanho clássico (~17px) */
+  line-height: 1.6 !important;
+  /* Compacto mas legível (style clássico) */
+  text-align: justify !important;
+  color: #000000 !important;
+  /* Preto Puro ( conforme solicitado/original) */
+}
+
+/* Força herança para garantir uniformidade total (Divs, Spans, P) */
+.post-content-prose>*,
+.post-content-prose p,
+.post-content-prose span,
+.post-content-prose div,
+.post-content-prose li {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: inherit !important;
+  text-shadow: none !important;
+  background-color: transparent !important;
+}
+
+/* Restaura peso/estilo para negrito e itálico */
+.post-content-prose strong {
+  font-weight: 700 !important;
+  color: #000 !important;
+  /* Negrito é preto puro para contraste */
+}
+
+.post-content-prose em {
+  font-style: italic !important;
+}
+
+/* Oculta H1 redundante do markdown se houver */
+.post-content-prose h1 {
+  display: none !important;
+}
+
+/* TÍTULOS H2/H3 DOURADOS (Exceção à regra preta acima) */
+.post-content-prose h2,
+.post-content-prose h3,
+.artigo-biblico-headings h2,
+.artigo-biblico-headings h3 {
+  font-family: 'Playfair Display', serif !important;
+  color: #D4AF37 !important;
+  /* Dourado */
+  font-weight: 700 !important;
+  font-style: italic !important;
+  margin-top: 2.5rem !important;
+  /* Mais respiro antes do título */
+  margin-bottom: 1rem !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  width: 100%;
+}
+
+.post-content-prose h2,
+.artigo-biblico-headings h2 {
+  font-size: 1.6rem !important;
+  /* Tamanho controlado */
+}
+
+.post-content-prose h3,
+.artigo-biblico-headings h3 {
+  font-size: 1.35rem !important;
+  border-bottom: none !important;
+  /* H3 sem linha para hierarquia */
+}
+
+/* TIPOGRAFIA GERAL (Mantido apenas para fallbacks externos - REPLICA MONERGISMO) */
+.artigo-biblico-content p,
+article p {
+  font-family: "Bookman Old Style", "URW Bookman L", "Georgia", serif !important;
+  font-size: 1.05rem !important;
+  line-height: 1.6 !important;
+  text-align: justify !important;
+  margin-bottom: 1.25rem !important;
+}
+
+/* Listas */
+.post-content-prose ul,
+.post-content-prose ol {
+  margin-bottom: 1.5rem !important;
+  padding-left: 2rem !important;
+}
+
+.post-content-prose li {
+  margin-bottom: 0.5rem !important;
+}
+
+/* Citações (Blockquotes) */
+.post-content-prose blockquote {
+  border-left: 4px solid #D4AF37 !important;
+  padding-left: 1.5rem !important;
+  margin: 1.5rem 0 !important;
+  font-style: italic !important;
+  color: #4a4a4a !important;
+  /* Cinza escuro para diferenciar citações */
+}
+
+/* BOTÃO VOLTAR - PREMIUM COM EFEITO DE RESPIRAÇÃO */
+.btn-back-library {
+  background: transparent;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  color: #D4AF37;
+  padding: 12px 48px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: btn-breath 3s ease-in-out infinite;
+}
+
+/* Efeito de Respiração Suave */
+@keyframes btn-breath {
+
+  0%,
+  100% {
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.15),
+      0 0 20px rgba(212, 175, 55, 0.05);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3),
+      0 0 40px rgba(212, 175, 55, 0.15);
+  }
+}
+
+/* Brilho interno no hover */
+.btn-back-library::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg,
+      rgba(212, 175, 55, 0) 0%,
+      rgba(212, 175, 55, 0.1) 50%,
+      rgba(212, 175, 55, 0) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.btn-back-library:hover::before {
+  opacity: 1;
+}
+
+.btn-back-library:hover {
+  background: rgba(212, 175, 55, 0.08);
+  border-color: #D4AF37;
+  color: #F5E3A1;
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.4),
+    0 0 50px rgba(212, 175, 55, 0.2),
+    0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: none;
+  /* Para a respiração no hover */
+}
+
+.btn-back-library:active {
+  transform: translateY(-1px);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.post-navigation-back {
+  text-align: center;
+  margin-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.post-meta-data {
+  color: #9CA3AF;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.no-post {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  background: #010b0a;
+}

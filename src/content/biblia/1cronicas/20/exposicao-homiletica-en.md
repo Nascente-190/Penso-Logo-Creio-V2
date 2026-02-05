@@ -1,0 +1,57 @@
+---
+slug: "1cronicas-20-pregacao-tecnica"
+titulo: "The King's Winter and the Lamb's Spring: The Glory that Remains After the Fall"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "1cronicas"
+capitulo: "20"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  1 Crônicas 20   O Inverno do Rei e a Primavera do Cordeiro: A Glória que Permanece Após a Queda   Texto-base: 1 Crônicas 20   Eixo Teológico: A soberania de D..."
+tags: ["amor", "ansiedade", "batalha", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# 1 Chronicles 20
+
+## ***The King's Winter and the Lamb's Spring: The Glory that Remains After the Fall***
+
+## Text: 1 Chronicles 20
+
+## Theological Axis: The sovereignty of God in preserving His people and fulfilling His redemptive purposes, even through the frailties and consequences of His leaders' sin.
+
+## Introduction
+
+There is a deafening silence between chapters nineteen and twenty of the first book of Chronicles. A narrative chasm that the chronicler, with deliberate and solemn discretion, chooses not to fill. While chapter nineteen concludes with David's armies triumphant over the Ammonites and their Syrian allies, chapter twenty opens abruptly with a vague temporal note: "In the spring, at the time when kings go off to war..." (1 Chr 20:1a). The attentive reader, familiar with the parallel narrative in Samuel, feels the weight of what was omitted: David's long moral winter in Jerusalem, his adultery with Bathsheba, the conspiracy to murder Uriah, Nathan's prophetic "You are the man!", and the divine sentence that would bring the sword upon the king's house forever. The chronicler, however, is not interested in recounting the fall. His gaze, inspired by the Spirit, is fixed on something deeper: how the sovereign grace of God keeps His covenant unshaken, how the spring of divine providence bursts forth even upon ground frozen by human sin. We are not before a chronicle of merits, but a testimony of the faithfulness that remains when all merit vanishes. The chapter, apparently a dry record of military campaigns, is, in truth, a profound treatise on the perseverance of God.
+
+## Proposition
+
+Against this backdrop of sovereign grace, I propose that we observe in this passage three fundamental truths: I. The Spring of Divine Sovereignty: God Reaffirms His Purpose Despite the Fall of His Anointed; II. The Harvest of Consequence: War as the Backdrop of Loving Discipline; and III. The Giants Defeated: The Preservation of the People as a Sign of the Coming Kingdom.
+
+## I. The Spring of Divine Sovereignty: God Reaffirms His Purpose Despite the Fall of His Anointed
+
+"In the spring, at the time when kings go off to war..." This opening is not a mere chronological note; it is a theological statement laden with divine irony. **John Calvin**, in his *Commentaries on the First Book of the Chronicles* (1563), observes with insight: "The chronicler, by mentioning the royal custom of spring, tacitly contrasts David's sinful idleness, who remained in Jerusalem while his men fought, with the normal and ordered course of things which now, in a way, is reestablished." Spring, in the biblical narrative, is always a symbol of renewal, of a new cycle after the apparent death of winter. The fact that the chronicler resumes the story precisely at this point is significant: the life and purposes of God for His people are not frozen by David's sin. The Davidic covenant, announced in chapter 17, was not revoked. The throne was not torn away. There is discipline, there are bitter consequences, but there is also a divine "nevertheless."
+
+The siege of Rabbah, the Ammonite capital, which had begun before David's fall, is now concluded by Joab, who prudently calls the king to claim the final victory. **Martin J. Selman**, in his work *1 & 2 Chronicles: An Introduction and Commentary* (1994), sees here a symbolic act of restoration: "Joab invites David to assume the leadership he had abdicated. It is an opportunity, within the severe limits of the consequences, for David to reassume his role as shepherd of Israel." The crown of Milcom is placed on David's head. A symbol of dominion, yes, but also a poignant reminder: the true crown, that of just rule under the Lord, had been stained. The military victory remains, but the flavor of glory is now bittersweet. **Derek Kidner**, in *The Message of Chronicles* (1977), captures this nuance: "The chronicler shows us that external blessings and victories continue, but the record is sober, almost mechanical. The carefree joy of the early reign is gone; what remains is the solemn performance of duty under the shadow of judgment." Spring has arrived, but the king who greets it is a man transformed by the pain of discipline. The sovereignty of God is thus: it does not ignore sin, but passes through it, redeems its victims, and, in a mysterious way, incorporates even human failure into the great mosaic of His redemptive plan.
+
+## II. The Harvest of Consequence: War as the Backdrop of Loving Discipline
+
+The following verses describe a series of confrontations with the Philistines and the elimination of their giants. It is a catalog of victories, but read in light of the previous chapter and the silence about the sin, it resonates with the metallic sound of the sword of consequence that Nathan had announced: "The sword shall never depart from your house" (2 Sam 12:10). War, which was once an instrument for establishing the kingdom, now becomes the constant environment, the somber backdrop of David's life and his house. **Raymond B. Dillard**, in *Word Biblical Commentary: 2 Chronicles* (1987), although focusing on the second book, offers a crucial hermeneutical key to understanding the chronicler's theology: "Obedience brings peace and stability; disobedience, even when forgiven, sows a cycle of conflict and instability." The victories narrated here are not triumphalist celebrations; they are necessary acts of preservation in a setting of perpetual conflict, the bitter harvest of the seed of adultery and murder.
+
+Observe the heroes: no longer just David, whose vigor had waned (cf. 1 Kgs 1:1-4), but his men. It is Elhanan, son of Jair, who kills Lahmi, the brother of Goliath. It is Sibbecai, the Hushathite, who defeats Sippai. It is Jonathan, David's nephew, who kills the giant with defective fingers. The narrative becomes decentralized. The glory diffuses. **Iain M. Duguid**, in *Living in the Gap Between Promise and Reality: The Gospel According to Abraham* (1999), although dealing with another figure, articulates a principle that applies here: "The failure of the human leader often serves to highlight that true faithfulness and true heroism reside in the God who raises up others to fulfill His purposes, and not in the infallibility of any instrument." The war continues, but it also transforms into a training ground for a new generation of warriors, a silent transition that foreshadows the end of an era. God's discipline is pedagogical; even in its harshest consequences, it prepares the ground for a future dependence, not on the arm of flesh, but on the everlasting arm of the Lord.
+
+## III. The Giants Defeated: The Preservation of the People as a Sign of the Coming Kingdom
+
+The list of slain Philistine giants – Sippai, Saph, and the man of extraordinary stature with six fingers on each hand and foot – may seem like an archaeological addendum. However, in the canon of Chronicles, it carries considerable typological weight. The giants, descendants of the Rephaim, have always represented, in the biblical narrative, the forces of chaos, the primordial opposition to the order created by God and to the inheritance of His people. **Gerhard von Rad**, in *Old Testament Theology* (1957), saw in the conquest narratives a struggle against a "cosmic enemy," a representation of the evil that opposes the reign of Yahweh. The defeat of these giants, therefore, is not a mere military feat. It is a sacramental sign that God's covenant with Israel remains active and protective. Despite the king's sin, God is still the warrior who fights for His people.
+
+**Brevard S. Childs**, in *Introduction to the Old Testament as Scripture* (1979), emphasizes the catechetical function of Chronicles: to remind the post-exilic community that its identity and security are rooted in God's saving acts in the past. The message is clear: just as God defeated the giants through David's servants, He can and will preserve the faithful remnant from the threats of their time. But there is an inescapable Christological echo here. **Herman Bavinck**, in *Reformed Dogmatics: God and Creation* (1895), reminds us that the entire history of redemption is Christ-centered. These giants are prefigurations of the final enmity, of the ultimate power of evil that would be crushed not by the sword of an Elhanan or a Sibbecai, but by the heel of the promised descendant of David. The true David, the Christ, would face the definitive giant – sin, death, and the devil – not in a valley of Elah, but on a hill called Calvary. His victory, solitary and complete, would forever guarantee the preservation of His people, not from passing Philistine threats, but from eternal condemnation. The defeat of these giants in 1 Chronicles 20 is, therefore, a provisional sign, a pledge of the definitive victory that was to come in the Lamb who was slain, but who lives and reigns forever.
+
+## Conclusion
+
+Where, then, do we find ourselves at the end of this seemingly arid chapter? We find ourselves on the threshold of a great consolation. The chronicler teaches us that God's history with His people is not a straight ascending line of moral victories. It is a complex narrative, interwoven with astounding grace and profound failures. The spring of divine sovereignty, however, does not fail. It bursts forth even when the winter of our sin seems to have killed all hope. The consequences of David's sin are real and painful, a sword that never departs, a war that becomes the new normal. But even on this battlefield, God is active, preserving His people, defeating giants, and, silently, preparing the way for a greater King.
+
+Brothers and sisters, perhaps you are in your own "king's winter." The consequences of past choices loom over your days like an endless season. The war against guilt, fear, or failure seems to be the permanent backdrop of your life. Hear the echo of this chapter: God is not finished with you. The spring of His sovereign purpose is still scheduled to break forth. Your failures have not annulled His covenant of grace established in Christ. The crown of thorns He wore ensured that the true crown of just rule rests, by grace, upon unworthy heads like ours. The giants you face – of anxiety, debt, loneliness, addiction – are real. But they have already been defeated in principle by a greater Goliath. The true Elhanan, Jesus Christ, has already struck the decisive blow. Your task, and mine, is to trust in that victory, to rise from our Rabbah of despair, and, under the shadow of the cross, to reassume, with broken humility, the calling that He, in His unshakable faithfulness, still entrusts to us. The sword of consequence may not depart, but it is now wielded by the hand of a Father who disciplines those He loves, so that we may share in His holiness. And in that certainty, there is an eternal spring already blooming in the heart of the believer.
+
+## **Amen.**

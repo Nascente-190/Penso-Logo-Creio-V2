@@ -1,0 +1,38 @@
+---
+slug: "esdras-3-devocional"
+titulo: "The Altar Among the Ruins"
+tipo: "devocional"
+origem: "biblia"
+livro: "esdras"
+capitulo: "3"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "DEVOCIONAL  Esdras 3  O Altar Entre as Ruínas   Introdução Era uma tarde de outono em uma pequena cidade do interior, anos após uma enchente que havia varrido do mapa a igreja his..."
+tags: ["ansiedade", "futuro", "luto", "sonho"]
+---
+
+# DEVOCIONAL
+# Ezra 3
+## ***The Altar Among the Ruins***
+
+### Introduction
+It was a fall afternoon in a small country town, years after a flood had wiped the community's historic church off the map. The pastor, a man with graying hair and calloused hands, walked among the rubble of what had been the sanctuary. Charred stones, twisted beams, the persistent smell of ash and lament. The congregation was scattered, meeting in garages and borrowed halls, but the collective heart seemed as fragmented as those collapsed walls. On an ordinary Saturday, without fanfare, he saw old João, the retired carpenter, arrive at the lot with a bundle of tools. Alone, without a speech, the man began to clear a corner of the debris, to smooth a rescued piece of wood, to erect a simple, crude structure. When asked what he was doing, he lifted his moist eyes and said only: "We need a place to offer the morning fire. As long as there is fire, there is hope. As long as there is an altar, there is an address for God." In that rough structure, raised even before the foundation of the new temple, the life of the community began, slowly, to pulse again.
+
+### Development
+The narrative of Ezra 3 echoes this same truth, written not with the ink of nostalgia, but with the living blood of obedience. The people of Judah, newly returned from the Babylonian exile, find a Jerusalem that is a portrait of their own soul: rubble, memories of past glory, and the overwhelming reality of reconstruction. They do not begin with the impressive, the monumental. They do not start by raising the walls theatrically or laying the temple foundations in a spectacular ceremony. The first recorded act, the primordial gesture of a people who decide to become God's people again, is surprisingly simple and profoundly symbolic: "Then Jeshua the son of Jozadak and his fellow priests, and Zerubbabel the son of Shealtiel and his kinsmen, arose and built the altar of the God of Israel, to offer burnt offerings on it, as it is written in the Law of Moses the man of God" (Ezra 3:2). The altar comes first. The place of sacrifice, atonement, and encounter precedes the place of assembly, preaching, and choral worship.
+
+**Eugene H. Peterson**, in *A Long Obedience in the Same Direction* (1980), observes with pastoral insight that "the community of faith is always rebuilt from the altar, not from the pulpit; from mercy received, not from morality proclaimed." The people, frightened and vulnerable "because of the peoples of the lands" (Ezra 3:3), did not first seek military security or political fortification. They sought to restore the daily cycle of grace: "the regular burnt offerings, the offerings at the New Moons and at all the appointed feasts of the LORD" (Ezra 3:5). The altar was the practical affirmation that their identity, their protection, and their future were not founded on their ability to rebuild, but on their willingness to relate. It was an act of applied theology: God is the center. Relationship with Him, mediated by sacrifice, is the cornerstone of everything else.
+
+**Timothy Keller**, in *Prayer: Experiencing Awe and Intimacy with God* (2014), connects this moment to the dynamics of personal and communal spiritual life: "In times of internal or external collapse, our instinctive tendency is toward frenetic activity or paralyzing discouragement. Ezra shows us a third way: devotional priority. The altar was a visible commitment that, before attacking the problems, they would place themselves in the presence of the Problem-Giver. Before rebuilding their lives, they would reconsecrate their lives." The Feast of Tabernacles they celebrated (Ezra 3:4) was, in itself, a memory of pilgrimage and divine provision in the wilderness. It was saying: "We are again in the wilderness, among ruins. And, like our fathers, our first need is not a permanent house, but the permanent Presence."
+
+The chapter then describes the foundation of the temple. There is joy, trumpets, songs of praise for the foundation laid (Ezra 3:10-11). But the narrative is honest and pastorally profound in also recording the dissonant sound of weeping: "But many of the priests and Levites and heads of fathers' houses, old men who had seen the first house, wept with a loud voice when they saw the foundation of this house being laid" (Ezra 3:12). **John R. W. Stott**, in *The Cross of Christ* (1986), reminds us that "true worship does not anesthetize the pain of history; it brings it into the context of God's faithfulness." The weeping of the elders was not mere nostalgia. It was mourning for lost glory, for the awareness that some broken things will never be restored to their original form in this life. The beauty of the text lies in the mixture that became indistinguishable: "so that the people could not distinguish the sound of the joyful shout from the sound of the people's weeping" (Ezra 3:13). God inhabits both the joy for the new beginning and the tears for what is gone forever. The altar was already functioning, receiving this complex and human offering of jubilation and lament.
+
+### Conclusion
+What, then, is the "altar" we need to erect first in our personal ruins? In the anxiety that devastates your future plans, the altar is the silent moment of surrender, before you redo the spreadsheet. In the grief that left your life in rubble, the altar is the gut-wrenching prayer that says "Though he slay me, yet will I hope in him," before you try to reorganize the routine. In the marital crisis, the altar is the humble mutual "forgive us" before God, before the counseling session. In disillusionment with the church, the altar is the personal and obstinate seeking of Christ's face, before theological debate or changing denominations. Reconstruction always begins at the point of sacrifice, at the place where we recognize that without Him we can do nothing, and where, paradoxically, we discover that in Him everything is already accomplished. Do not wait for the ruins to disappear to then seek God. Seek God in the midst of the ruins, and you will discover that the altar, that crude and necessary place of encounter, is already the first and most important brick of the new construction.
+
+### Prayer
+Father, before the ruins I carry within me – crumbled dreams, certainties turned to dust, relationships in rubble – I confess that my first reaction is to try to remove the debris with my own strength. Or, to sit among them and weep indefinitely. Today, in the light of Ezra, I ask You: grant me the grace of correct priority. Help me to erect, first, the altar. May the first movement of my day, before the chaos, be the burnt offering of my will. May the first flame lit be that of the recognition that You are God, and I am not. May I, before trying to rebuild my life, restore the place of encounter with You. Receive, on this altar of my broken heart, the mixed offering of my day: my joy for Your faithfulness and my tears for my losses. May they blend into a single song of dependence. And may, from this simple and sacred place, the reconstruction that truly matters finally begin. In the name of Jesus, the final and definitive altar. Amen.
+
+## Amen

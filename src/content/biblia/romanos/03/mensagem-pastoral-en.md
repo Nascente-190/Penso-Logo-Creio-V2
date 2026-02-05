@@ -1,0 +1,40 @@
+---
+slug: "romanos-3-mensagem-pastoral"
+titulo: "The Abyss and the Bridge: When the Law Silences Us and Grace Calls Us"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "romanos"
+capitulo: "3"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Romanos 3  O Abismo e a Ponte: Quando a Lei nos Silencia e a Graça nos Chama   Introdução  Permita-me, filho amado, irmã querida, conduzi-lo a um lugar de profu..."
+tags: ["amor"]
+---
+
+# PASTORAL MESSAGE
+# Romans 3
+## ***The Abyss and the Bridge: When the Law Silences Us and Grace Calls Us***
+
+## Introduction
+
+Allow me, beloved son, dear sister, to lead you to a place of profound discomfort. Not to the comfort of a psalm, but to the arid and relentless terrain of a diagnosis. Imagine yourself, for a moment, before the most renowned of physicians. You complain of slight dizziness, of passing fatigue. He, after a meticulous and silent examination, hands you a report. There are no words of relief there, but a cold, precise, irrefutable sentence: every cell of your being is compromised. The disease is not an aspect of you; it *is* you. This is the crushing silence that precedes Romans 3. After exposing the moral ruin of the pagan Gentile and the religious hypocrisy of the legalistic Jew, the Apostle Paul makes a solemn pause. He listens, as if from the very mouth of a cornered humanity, to the desperate question: “Then what advantage has the Jew? Or what is the value of circumcision?”. The answer, in its first movement, is not a balm. It is the hammer of the Law, falling upon all human pretense, reducing us to a guilty silence. It is the abyss being fully revealed, so that the glory of the bridge that spans it may shine with unbearable intensity.
+
+## Development
+
+The chapter begins, therefore, not with a concession, but with a confirmation of the Jewish advantage: to them were entrusted the oracles of God. **John Stott**, in *The Message of Romans* (1994), comments with pastoral insight that possessing the Word was an immense privilege, but also a tremendous responsibility. It was not a talisman for immunity, but a clearer mirror to reveal the true condition. And it is here that Paul, with the skill of a theological surgeon, performs his masterful move. He anticipates the human objection – “does our unrighteousness serve to show God's righteousness more clearly?” – and rejects it vehemently: “By no means! If that were so, how could God judge the world?”. The apostle knows that the fallen heart tries to turn even grace into an excuse, a license for sin. He cuts off at the root any idea that God is a mere cosmic facilitator, whose holiness is negotiable. No, God's faithfulness stands out in contrast to our unfaithfulness, but that does not make Him an accomplice. His truth shines against the backdrop of our lie, but He remains the Judge.
+
+Then comes the verdict. Universal, unappealable, horizontal. “There is no one righteous, not even one.” Paul weaves a mosaic of quotations from the Psalms and Isaiah, showing that the very Law, which Israel kept as a distinctive mark, was the first to attest to its collective guilt. The throat is an open grave, the tongue practices deceit, the feet are swift to shed blood. There is no fear of God before their eyes. **Martyn Lloyd-Jones**, in his monumental *Romans: An Exposition of Chapter 3:20-4:25* (1970), insists that this is not a portrait only of the worst in society, but an X-ray of human nature *coram Deo*, before God. The Law, my friends, was not given to be a step by which we climb up to God. It was given to be a mirror that shows us the dirt on our face, and to be a fence that corners us, prevents us from escaping by our own merits, and leads us, in silence and despair, to a single place.
+
+And that place is verse 20: “Therefore no one will be declared righteous in his sight by observing the law; rather, through the law we become conscious of sin.” The primary function of the Law is theological, not moralistic. It is to lead us to the end of ourselves. It is to close all side exits and confront us head-on with our radical incapacity. It is the silence that precedes the cry. And it is at this precise moment, when the last curtain of self-righteousness closes, that Paul, with a drama that captivates the centuries, announces: “But now a righteousness from God, apart from law, has been made known.” “But now.” Two of the most beautiful words of the gospel. They mark the cosmic turning point, the divine intervention. Righteousness is no longer an unattainable target we pursue; it is a free gift that reaches us.
+
+How? “A righteousness from God, through faith in Jesus Christ to all who believe.” The bridge over the abyss has a name: Jesus Christ. And the means of crossing it has a name: faith. Paul then describes, with an economy of words that is a theological marvel, the mechanism of redemption: we are justified freely by his grace through the redemption that came by Christ Jesus. God presented him as a sacrifice of atonement, through faith in his blood. **J. I. Packer**, in *Knowing God* (1973), explains that “propitiation” is the word that dispels our greatest anguish: it tells us of a sacrifice that appeases God's just wrath against sin, not because God is capriciously angry, but because His loving holiness cannot make a pact with evil. The blood of Christ is the price paid, the justice satisfied, the wrath appeased. And all this is received not by works, but by faith. Faith, then, is not a meritorious work. It is the empty hand stretched out to receive an undeserved treasure. It is the sigh of the condemned who accepts the King's pardon.
+
+And it is here that Paul raises his great triumphant cry, which must echo in every corner of our weary soul: “We conclude, therefore, that a person is justified by faith apart from the works of the law.” Righteousness is alien; it comes from outside to inside. It is imputed, not infused. God, the Righteous Judge, declares the sinner who believes in Christ as righteous, not because he is intrinsically righteous, but because the perfect righteousness of Christ is credited to him. This, far from nullifying the Law, establishes it. For Christ fulfilled it perfectly in our place, and His sacrifice fully satisfied its demands against us. Faith, therefore, is not a shortcut. It is the humble recognition that the Way has already been walked by Another, and that we are simply invited to follow Him, under the cloak of His righteousness.
+
+## Conclusion
+
+So, what to do in the face of this text? First, allow yourself to be silenced by it. Let the diagnosis of Romans 3:9-20 do its complete work. Resist the temptation to say, “but I am not that bad.” The mirror of the Law does not show degrees of dirt, but the nature of the dirt. It reveals that the problem is not in what we do, but in what we are. Accept the silence of guilt. It is a sacred place.
+
+And then, at the height of that silence, hear the thunder of the “But now.” Turn your eyes, not to your empty hands, but to the wounded hands of Christ, stretched out on the wood. The righteousness you cannot produce in a lifetime of effort, God offers as a gift in a moment of faith. You do not need to build a titanic bridge over the abyss of your sin. The Bridge has already been built, at the infinite price of the Son's blood. Your only task – which is, in fact, a gift of the Spirit – is to set aside pride, merit, self-righteousness, and walk, with humble confidence, on that Bridge which is a Person. Today, if you have never done so, believe. And if you have already believed, remember. Always return to this abyss and this Bridge. For only those who know the depth of the first can appreciate the wonder of the second. And live, no longer under the heavy yoke of condemnation, but in the light and grateful service of Him who, being rich, became poor for our sake, so that through His poverty we might become rich. This is the pastoral message of the third chapter of Romans: a verdict to silence the world, and a grace to save it.

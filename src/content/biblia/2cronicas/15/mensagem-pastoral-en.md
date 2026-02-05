@@ -1,0 +1,39 @@
+---
+slug: "2cronicas-15-mensagem-pastoral"
+titulo: "The Fire That Feeds on the Wood That is Offered"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "2cronicas"
+capitulo: "15"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  2Crônicas 15   O Fogo que se Alimenta da Lenha que se Oferece   Introdução  Há, na memória afetiva de muitos de nós, a imagem de uma lareira no inverno. O fogo,..."
+tags: ["amor"]
+---
+
+# PASTORAL MESSAGE
+# 2 Chronicles 15
+
+## ***The Fire That Feeds on the Wood That is Offered***
+
+## Introduction
+
+In the affective memory of many of us, there is the image of a fireplace in winter. The fire, once vibrant and crackling, begins to wane, its flames recede, and a subtle chill begins to invade the room. The solution is not to shout at the fire to rekindle, nor is it merely to observe it with nostalgia. The answer is simple, practical, almost obvious: more wood must be added. The wood does not create the fire – that is a gift, it is the initial spark of grace – but without it, the fire destined to warm and illuminate is reduced to dying embers and, finally, to cold ashes. The fifteenth chapter of the Second Book of Chronicles places us before this profoundly real spiritual dynamic: the sincere search for God, which is always His initiative and gift, demands from us the continuous, practical, and persevering response of placing wood on the altar. The revival granted by God demands sustained consecration by the people.
+
+King Asa, faced with the prophecy of the seer Azariah, son of Oded, understood this truth not as a heavy burden, but as the path to freedom. The word of the Lord, brought by that man of God, sounded like a precise diagnosis and a clear remedy: "The Lord is with you when you are with him. If you seek him, he will let you find him, but if you forsake him, he will forsake you." This is not a bargain with the Divine, but the revelation of the very structure of the covenant. God's presence is not a magical state or a talisman that is won and kept in one's pocket; it is a living, dynamic relationship, which feeds on seeking, obedience, and the active renunciation of that which offends Him. **John Calvin**, in his *Commentaries on the Book of the Prophet Isaiah* (1559), observes with precision that "God does not allow Himself to be possessed by us except insofar as we, in turn, give ourselves to Him." Seeking, therefore, is a two-way movement: we are sought so that, responding, we may seek Him.
+
+Asa's heart was inflamed by this truth. The narrative tells us that, hearing these words and the prophecy, "he took courage" and removed the detestable idols from all the land of Judah and Benjamin and from the cities he had captured in the hill country of Ephraim. Note the sequence: the Word generates courage; courage translates into purifying action. The search for God is never just an introspective feeling; it externalizes in concrete acts of reform, beginning with private altars and reaching public spaces. **Timothy Keller**, in *God in the Secular Age* (2018), argues that modern idolatry is more subtle, but no less real – they are the "idols of the heart," as Ezekiel called them, where we place our security, identity, and happiness outside of God. Sincere seeking demands that we identify and remove these "abominations," whether they be arrogant self-sufficiency, the frantic pursuit of approval, the worship of comfort, or the adoration of success. The wood we place on the fire of revival is, to a large extent, composed of the idols we renounce burning on another altar.
+
+And the text continues, showing that collective consecration strengthens and is strengthened by individual consecration. The people, seeing the king's leadership, took an oath, "with all their heart and with all their soul," to seek the Lord. There was a solemn joy, a celebration of the covenant, because "they sought him with their whole desire, and he was found by them." Here lies a profound communal beauty. Revival is not an isolated phenomenon of ecstasy, but a collective and joyful return to the terms of the covenant. **Martyn Lloyd-Jones**, in *Joy Unspeakable* (1984), distinguishes between the common joy of salvation and the overflowing joy of revival, the latter often marked by a deep and shared sense of God's presence. The wood one places on the fire warms all who approach the hearth. Asa's courage in reforming public worship did not suffocate private faith; on the contrary, it created the environment where private faith could flourish safely and where the search for God became the common project of the nation.
+
+## Development
+
+However, the most pastoral and, at the same time, most challenging message of this chapter may lie in its seemingly abrupt ending. Verse seventeen informs us: "Although the idolatrous high places were not removed from Israel, Asa's heart was fully devoted to the Lord all his life." This note of realism is a balm for the weary soul and an antidote to paralyzing perfectionism. The sacred text, in its inspired honesty, recognizes that even in the most beautiful revival, even under the leadership of a fully devoted king, not all impurity is eradicated at once. There are remnants of the old system, there are strongholds of idolatry that resist, there are "high places" that remain. The total dedication of Asa's heart did not mean a total and immaculate reform of the kingdom, but a persevering and unshakable faithfulness in his personal search and in his governance. This frees us from the tyranny of "all or nothing." Often, we give up seeking God with all our heart because we know we cannot fix "everything" around us – in our family, in our church, in our society. Asa's life tells us: start with your own heart. Seek God with wholeness in the space you govern – your life, your thoughts, your affections, your home. Faithfulness in the sphere of your direct influence is the most precious wood you can offer.
+
+Seeking, therefore, is an exercise of daily dependence, not a one-time achievement. The fire of first love, kindled by grace, needs to be fed by the discipline of grace: prayer that persists even when words seem dry, meditation on Scripture that illuminates the dark corners of the soul, faithful participation in the community of saints even when it shows its imperfections, the practice of confession and forgiveness. **Augustus Toplady**, the poet of sovereign grace, captured this paradox in the hymn "Rock of Ages," writing: "Thy favor is the fountain where I drink / It is the wood that keeps the fire alive." The very grace that draws us is what sustains us in the search. We do not feed on our own strength to seek Him; we feed on Him Himself, who is both the Object and the Fuel of our search.
+
+## Conclusion
+
+Brother, sister, do you feel that the fire no longer burns with the same intensity? That God's presence seems more like a theological concept than a warm reality? The message of 2 Chronicles 15 is not a cry of rebuke, but a pastoral and paternal invitation: turn to the wood. Do not try to rekindle the flames with the breath of your own efforts. Simply, obediently, and daily, bring the wood of the Word read and meditated upon. Bring the wood of honest prayer. Bring the wood of practical obedience in the next step you know you must take. Bring the wood of renouncing that practice, that thought, that affection which competes with the loyalty due to Christ. Place it on the altar. The fire is God's gift. The responsibility to feed it with the means He Himself provides is ours. And the promise, echoed through the centuries from the days of Asa and Azariah, remains firm: "If you seek him, he will let you find him." The search is guaranteed to result in finding. The wood offered with courage and faithfulness will, by the mercy of the Holy Spirit, be consumed by the rekindled fire of His presence.

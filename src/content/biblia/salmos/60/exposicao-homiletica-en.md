@@ -1,0 +1,49 @@
+---
+slug: "salmos-60-pregacao-tecnica"
+titulo: "The Torn Banner and the Cry of Hope"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "salmos"
+capitulo: "60"
+data: "2026-01-23"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Salmos 60   O Estandarte Rasgado e o Grito da Esperança   Texto-base: Salmos 60   Eixo Teológico: A Soberania de Deus na Derrota e a Inabalável Esperança na S..."
+tags: ["batalha"]
+---
+
+# EXPOSITORY PREACHING
+# Psalm 60
+
+## ***The Torn Banner and the Cry of Hope***
+
+## Base Text: Psalm 60
+
+## Theological Axis: The Sovereignty of God in Defeat and the Unshakable Hope in His Promissory Word.
+
+## Introduction
+
+There are moments in the soul's journey and in the march of history when the ground seems to give way beneath our feet, not from a passing tremor, but from a tectonic fracture of the reality we once knew. The nation finds itself bathed not in the dew of blessing, but in the vinegar of defeat; the banner that once fluttered victoriously lies in the dust, torn and trampled. It is in this damp valley of despondency, between the stench of death and the bitter taste of humiliation, that Psalm 60 raises its dissonant voice. Not a song of easy triumph, but a didactic psalm, a divine map for navigating the shipwrecks of collective existence. The historical context, as **Bernhard W. Anderson** points out in *Out of the Depths: The Psalms Speak for Us Today* (2000), likely refers us to a grave military setback during the reign of David, perhaps the Edomite incursion recorded in 2 Samuel 8:13 and 1 Chronicles 18:12, which left open wounds in the national soul. This psalm is an X-ray of a crisis of faith on a corporate scale, a communal lament that, however, does not drown in its own bitterness, but learns to swim in the deep currents of God's promise.
+
+## Proposition
+
+Psalm 60 teaches us that, even when we experience apparent abandonment and humiliating defeat as a consequence of divine judgment, our only and unshakable hope rests in turning to the God who judges, who promises, and who, sovereignly, leads His people to the final victory that He Himself guarantees.
+
+## I. The Divine Diagnosis of Defeat: When God Tears the Earth and Serves the Wine of Staggering
+
+The psalm erupts not with a vague complaint, but with a theologically bold and pastorally honest accusation: "O God, you have rejected us, you have broken our defenses" (v.1). The language is one of cosmic rupture. The Hebrew verb *zānaḥ*, translated as "rejected," carries the weight of a marital repudiation, a breach of covenant. **John Calvin**, in his *Commentary on the Book of Psalms* (1557), observes with acuity that the first lesson of genuine piety is to correctly attribute the cause of our evils: not to blind fortune or enemy superiority, but to the hand of God. Defeat is first interpreted as judgment. The image that follows is of a traumatic divine intervention: "you have made the land to quake" (v.2). It is not just any earthquake; it is God acting as a surgeon who, to heal, must first cut open. **Derek Kidner**, in his concise and profound work *Psalms 1–72: An Introduction and Commentary* (1973), sees here the recognition that the greatest calamity is when God, in His holy wrath, seems to fight against His own people. The "wine of staggering" (v.3) that He gives them to drink is not the cup of communion, but that of dizziness and stumbling. It is the experience of Edom, of Moab, of all enemies, now served at Judah's table. This is the first movement of authentic faith in the midst of chaos: to see, through the smoke of the lost battle, the angry face of the God of the Covenant. It is a devastating blow to self-righteousness, a collapse of any theology of cheap glory. The nation is invited to read its history not through the lens of royal propaganda or nationalist optimism, but through the prism of offended holiness and Yahweh's retributive justice.
+
+## II. The Banner for Those Who Fear Him: The Promissory Word on the Battlefield of Despair
+
+After the initial cry and the diagnosis of the wound, a dizzying transition occurs that constitutes the theological heart of the psalm. From verse 4 onward, the atmosphere begins to change. Not because the circumstances have altered—the enemy is still at the gates—, but because the soul turns to a different object: the revealed Word of God. "You have set up a banner for those who fear you, that they may flee to it from the bow" (v.4). The banner (*nēs*) is not a new military flag; it is the visible symbol of God's promise, His word of faithfulness amidst collapse. **Hans-Joachim Kraus**, in *Psalms 1–59: A Continental Commentary* (1993), emphasizes that this "banner" is raised precisely "because of the truth" (*lā·nō·sê*), that is, in defense of the divine faithfulness that seems to be in question. Next, we have one of the most extraordinary sections of the Psalter: a divine oracle (v.6-8) inserted in the middle of the lament. God speaks. His voice cuts through the fog of desolation with the clarity of a sovereign decree. "God has spoken in his holiness" (v.6). He reclaims, in the language of geographical conquest, the total and inalienable possession of all the territory, including neighboring and hostile nations. "Gilead is mine; Manasseh is mine; Ephraim is my helmet; Judah is my scepter. Moab is my washbasin" (v.7-8a). **Willem A. VanGemeren**, in his comprehensive work *Psalms* (2008), in the *Expositor’s Bible Commentary*, sees in this oracle a reaffirmation of the promises of the Davidic covenant and a proclamation of God's universal sovereignty. Even the enemies (Moab, Edom, Philistia) are described as mere utensils in His hands. This is the antidote to despair: the audible, proclaimed remembrance of the Word of God that precedes and surpasses every circumstance. Faith, at this moment, ceases to feed on the fickle feelings of the heart and clings with tooth and nail to the immutable syllables of the promise. The psalmist, like a general in retreat, finds in the ancient command letters of his King the strategy for the next battle. Hope is born not from the denial of defeat, but from submission to a greater reality declared by God.
+
+## III. The Cry of Paradoxical Hope: From the Humiliation of Human Help to Trust in the Name
+
+With the oracle echoing in his ears, the psalmist turns his gaze to the immediate reality with a question that is, in itself, an act of faith: "Who will bring me to the fortified city? Who will lead me to Edom?" (v.9). The question exposes human impotence. After the defeat, after the judgment, military strength is exhausted. The guidance to victory cannot come from within the demoralized camp. And then comes the devastating and liberating confession: "Have you not rejected us, O God? You do not go forth, O God, with our armies" (v.10). It is the recognition that the previous defeat was, ultimately, because God did not march with them. Future victory, therefore, depends exclusively on Him. **C. H. Spurgeon**, in his monumental *The Treasury of David* (1870), comments on this verse with typical pastoral insight: "Here is the root of the problem: God had withdrawn, and therefore strength had vanished. The same must be our confession whenever we suffer setbacks." Human help is declared "vain" (v.11). The Hebrew word (*šāw*) means "empty," "illusory," "deceitful." To place hope in strategic capability, military might, or diplomacy, after God's judgment, is to chase the wind. Then, at the climax of the psalm, springs forth the purest declaration of confidence: "With God we shall do valiantly" (v.12). It is not a cry of arrogance, but of submission. The valiant deed (*ḥayil*) belongs to Him. We "shall do" it only to the extent that we are instruments in His hands. He is the one who "will tread down our foes." Hope is no longer in the immediate reversal of circumstance, but in the character and name of God. **Augustus H. Strong**, the great systematic theologian, in his work *Systematic Theology* (1907), would ground this hope in the doctrine of God's immutability: the same God who judged is the one who promised, and His nature does not change. The psalm, which began with the cry of abandonment, ends with a profession of confidence that crosses the abyss of present calamity because it is anchored in the rock of the past oracle and in the faithfulness of the eternal God.
+
+## Conclusion
+
+Brothers, Psalm 60 is a map for our defeats. It forbids us the easy path of skeptical despair, which sees only chaos, and the illusory path of triumphalism, which denies judgment. It leads us along the narrow and painful, yet safe, path of reformed faith: first, to kneel under the weight of God's disciplining hand, recognizing that our crises are, ultimately, theological. Second, to lift our eyes to the banner of His promissory Word, which declares His absolute sovereignty and His redemptive purpose even over our Edoms and Moabs. Finally, to rise with a paradoxical hope, which cries out to a God who seems to have absented Himself, precisely because it believes in the faithfulness of His revealed character. Your defeat today may be the wine of staggering that He, in His inscrutable wisdom, serves you to heal a deeper pride. Your fortified city, your personal Edom—be it a health crisis, a family failure, a national anguish—will only be conquered when you give up on the vain help of self-help and empty optimism, and cry out: "With God I shall do valiantly." Victory does not begin when the circumstance changes, but when the soul, humbled and broken, clings to the promise of the God who crushes and heals, who rejects and restores, who tears the earth only to, later, in that same fissure, plant the seed of resurrection. He is your banner. Raise it, even on the deserted battlefield.
+
+## **Amen.**

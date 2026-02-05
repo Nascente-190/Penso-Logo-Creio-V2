@@ -1,0 +1,92 @@
+---
+slug: "genesis-12-temas-controversos"
+titulo: "Controversial Issues Regarding the Call of Abraham"
+tipo: "temas-controversos"
+origem: "biblia"
+livro: "genesis"
+capitulo: "12"
+data: "2026-01-05"
+autor: "Capelão Nascente"
+readTime: "42 min read"
+imageUrl: ""
+tema_principal: "historicidade de abraao natureza da eleicao narrativas problematicas de sarai no egito teologia da promessa"
+tags: [""]
+---
+
+# COMPLEX AND CONTROVERSIAL THEMES
+
+<br>
+
+
+# Genesis 12
+
+<br>
+
+<br>
+
+
+## ***Controversial Issues Regarding the Call of Abraham***
+
+<br>
+
+
+Genesis 12 marks the decisive turning point in biblical history, the moment when the universal narrative (Adam, Noah, Babel) focuses on the particular story of one man and his family. The abrupt transition from the "table of nations" to the "history of the patriarchs" raises fundamental questions about the nature of divine election, the historicity of patriarchal traditions, and the problematic relationship between revelation and history. This chapter, seemingly simple in its narrative structure, concentrates four theological and historical controversies of the first magnitude: the historicity of Abraham and his journey from Ur to Canaan as a verifiable historical fact or a later theological construction; the nature of divine election—why Abraham, and what is the theological significance of this particular choice; the morally problematic narratives involving Sarai in Egypt (and later with Abimelech), which seem to contradict the ethical character of the promise; and finally, the tension between the particularism of the election ("to you and your offspring") and the universalism of the promise ("in you all the families of the earth shall be blessed"). These issues are not mere academic exercises but touch the heart of the biblical understanding of faith, obedience, divine providence, and the relationship between sovereign grace and human responsibility. Exploring them honestly requires navigating between radical historical criticism and traditional confessional affirmations, seeking a hermeneutic that honors both the historical integrity and the theological depth of the text.
+
+
+## The Historicity of Abraham: Historical Figure or Literary Construction?
+
+The first and most fundamental controversy revolves around the historical existence of Abraham. The account in Genesis 12 presents the divine call to a man named Abram, a resident of Ur of the Chaldeans, who departs for Canaan in obedience to a divine promise unverifiable by empirical means. Since the 19th century, with the development of the historical criticism of the Pentateuch, the historicity of the patriarchs has been the subject of intense debate. **Julius Wellhausen** (1844-1918), in his seminal work *Prolegomena zur Geschichte Israels* (1878), argued that the patriarchal narratives are not historical records but retrospective projections of the post-exilic Israelite community, created to legitimize its religious institutions and territorial claims. For Wellhausen and the source-critical school, Abraham, Isaac, and Jacob are eponymous figures, personifications of tribes or religious ideals, and their narrative cycles reflect concerns of the late monarchy or the exilic period.
+
+This view was challenged in the 20th century by archaeological discoveries in the Fertile Crescent region. **William F. Albright** (1891-1971), the prominent American biblical archaeologist, vehemently defended the basic historicity of the patriarchs, arguing that the customs, names, and social situations described in Genesis 12-50 corresponded precisely to the context of the second millennium B.C. (specifically the Middle Bronze Age, c. 2000-1550 B.C.). Albright pointed to parallels such as the practice of adopting servants as heirs (Gen 15:2-3), attested in texts from Nuzi (15th century B.C.), and the migration of semi-nomadic groups from Upper Mesopotamia to Canaan, documented in Mesopotamian sources. His student, **E. A. Speiser**, in his commentary on Genesis (1964), maintained that the patriarchs were *habiru* (or *apiru*), marginal social groups frequently mentioned in the Amarna letters (14th century B.C.), and that their mobility and agreements with local populations reflected plausible historical patterns.
+
+However, the "Albrightian" position suffered severe setbacks from the 1970s onward. Archaeologist **Thomas L. Thompson**, in *The Historicity of the Patriarchal Narratives* (1974), and historian **John Van Seters**, in *Abraham in History and Tradition* (1975), argued convincingly that the parallels cited by Albright were not exclusive to the second millennium and could be found in later periods. Thompson demonstrated that many patriarchal names (including Abraham) appear as common names in the first millennium, and that the supposed "patriarchal" customs were more general than assumed. Van Seters, in turn, proposed that the Abraham cycle was primarily composed during the exilic period (6th century B.C.), reflecting the theological concerns of Jews exiled in Babylon regarding land, offspring, and relationship with other nations.
+
+Faced with this impasse, many contemporary scholars adopt an intermediate position. **R. N. Whybray**, in *The Making of the Pentateuch* (1987), suggests that the patriarchal narratives may contain cores of ancient traditions (perhaps memories of tribal ancestors), but were profoundly shaped and elaborated by the final authors/editors to convey specific theological messages. **Gordon J. Wenham**, in his commentary on Genesis (1987-1994), maintains a healthy skepticism: while acknowledging that we cannot "prove" the historicity of Abraham as an individual, he argues that the general picture of semi-nomadic life, family relations, and journeys between Mesopotamia and Canaan is historically plausible for the second millennium B.C. Theologian **Brevard S. Childs** introduces a crucial distinction between *history* and *historicity*: even if the biographical details of Abraham cannot be verified, the narrative functions as "confessional history" that grounds Israel's identity and its understanding of its relationship with God. For Childs, the question is not "whether it happened exactly like this," but "what this story, told in this way, reveals about God and His people."
+
+
+## The Nature of Divine Election: Arbitrary Grace or Missional Purpose?
+
+Genesis 12:1-3 presents the call and promise to Abraham abruptly and without motivation. God provides no reasons for choosing this particular man. This lack of intrinsic motivation in the character himself (in contrast, for example, to Noah, who was "blameless in his generation") makes the election of Abraham a paradigmatic case of the theology of free grace. However, this raises profound questions about the nature of divine sovereignty and the apparent arbitrariness of election.
+
+Old Testament theologian **Gerhard von Rad** (1901-1971), in his *Old Testament Theology* (1957), sees in the call of Abraham a pure act of divine initiative that founds the history of salvation. The promise (land, offspring, blessing) is unconditional in its origin but will require a response of faith and obedience. For von Rad, Abraham is the model of the "believer," the one who "goes out" not knowing where he is going (Heb 11:8). This reading was profoundly influential in Protestant theology, especially through **Karl Barth** (1886-1968), who in his *Church Dogmatics* saw in Abraham the prototype of faith justified by grace, preceding and typifying justification by faith in Christ.
+
+On the other hand, scholars from the Jewish tradition often emphasize the aspect of *covenant* (*berit*) and *obedience* as a response to the promise. **Jon D. Levenson**, in *Inheriting Abraham* (2012), argues that the Jewish tradition, from the midrashim to medieval commentaries, sought to "fill" the motivational gap, attributing to Abraham prior merits or an innate disposition for righteousness. For example, the *Midrash Rabbah* (5th century A.D.) recounts that Abraham, while still in Ur, rejected his father's idolatry and recognized the one God, which is why he was chosen. This tradition emphasizes the cooperation between divine grace and the human response.
+
+A third interpretive line, represented by **Walter Brueggemann** in his *Theology of the Old Testament* (1997), focuses on the *missional* character of the election. The key phrase is "in you all the families of the earth shall be blessed" (Gen 12:3b). Brueggemann argues that Abraham is not chosen *for himself* or only for his biological offspring, but *for a universal purpose*. He is the channel through which the blessing lost at Babel (where humanity was scattered under judgment) begins to be restored. The election is, therefore, instrumental and inclusive, not exclusive. This view resonates strongly with the Christian reading of the apostle Paul (Gal 3:8), who sees the gospel of justification by faith prefigured in the promise to Abraham.
+
+A practical controversy arises here: does the election of Abraham (and, by extension, of Israel) justify forms of ethnic particularism or religious nationalism? **N. T. Wright** and other theologians of the "covenant people" emphasize that election always carries responsibility. Israel is the "suffering servant" (Isa 53) for the world. The exclusivist reading, which sees the promise as the private possession of a group, is challenged by verse 3 itself, which points to a cosmic blessing. **Christopher J. H. Wright**, in *The Mission of God* (2006), develops this systematically: the mission of Israel (and the Church) is to be a community of blessing, demonstrating the character of God so that the nations may be drawn to Him.
+
+
+## The Problematic Narratives of Sarai in Egypt: Ethical Crisis or Divine Pedagogy?
+
+Immediately after the grand promise, the narrative presents a crisis that seems to threaten everything: a famine leads Abraham to go down to Egypt (Gen 12:10-20). Fearing for his life because of Sarai's beauty, his wife, he convinces her to say she is his sister. Pharaoh takes Sarai into his harem, and God intervenes with plagues, causing Pharaoh to return her and expel Abraham with riches. This story, with an almost identical repetition in Genesis 20 (with Abimelech) and an echo in Genesis 26 (with Isaac and Rebekah), constitutes one of the most morally perplexing passages of the patriarchal cycle.
+
+The controversy revolves around how to interpret Abraham's conduct. Traditionally, Jewish and Christian commentators have attempted to mitigate the patriarch's fault. **Rashi** (1040-1105) argues that Sarai *was* indeed his half-sister (daughter of his father but not of his mother, according to Gen 20:12), so Abraham's statement was technically true, though deceptive by omission. **John Calvin** (1509-1564), in his commentary, vehemently condemns Abraham's lack of faith: "He went down to Egypt moved by his own anxiety, without consulting God... and then added a new error to the first, exposing his wife to danger." For Calvin, this narrative serves to show that even the heroes of faith are deeply flawed, and that the promise advances despite human frailty, by the sheer grace of God.
+
+Modern literary criticism approaches the story differently. **Robert Alter**, in *The Art of Biblical Narrative* (1981), sees in it a literary pattern of a "type-scene" (the endangered patriarchal woman) that highlights themes of threatened fertility and divine protection. The repetition of the scene serves to show that the promise of offspring is constantly put at risk by human action but is miraculously preserved by God. The irony is thick: Abraham, who received the promise of becoming a "great nation," acts in a way that endangers the only person who can give him an heir.
+
+The feminist approach, represented by **Phyllis Trible** in *Texts of Terror* (1984), brings the harshest criticism. Trible focuses on the silence and objectification of Sarai. She is passed from one man to another as property, with no record of her voice or consent. The text seems more concerned with the violation of Abraham's property rights (by Pharaoh) than with Sarai's well-being. This reading exposes the patriarchal structures of the text and challenges interpretations that ignore or justify them. **Esther Fuchs**, in *Sexual Politics in the Biblical Narrative* (2000), argues that such narratives served to legitimize female subordination within Israelite society.
+
+A theological response to this ethical crisis is offered by **Walter Moberly**, in *The Theology of the Book of Genesis* (2009). Moberly suggests that the story is not intended to be a model of ethical behavior but a realistic narrative about the paradox of divine providence. God fulfills His promises *through* and *despite* morally questionable human actions. The end of the narrative—Abraham leaves Egypt enriched—shows how God can even use evil (Pharaoh's intention) to provide for His people, anticipating the story of Joseph and, ultimately, the Exodus. The question remains: does this justify Abraham's conduct? Moberly would say no, but it shows that God's plan is greater than the fallibility of His instruments.
+
+
+## The Particularism of Election versus the Universalism of the Promise: An Unresolved Tension?
+
+The formula of the promise in Genesis 12:2-3 contains a dynamic tension that will run throughout the entire Bible. On one side, particular promises: "I will make of you a great nation," "I will bless you," "I will make your name great." On the other, a universal declaration: "in you all the families of the earth shall be blessed." This tension between the particular (Abraham/Israel) and the universal (all nations) is one of the most productive and enduring theological controversies in biblical interpretation.
+
+Traditional Rabbinic Judaism emphasized the particularism of election. Israel is the chosen people, guardians of the Torah, with a unique relationship with God. The blessing for the nations would come through Israel's example or through the nations' submission to the God of Israel at the end of time. The **Jewish philosopher Moses Maimonides** (1138-1204), in *Mishneh Torah*, saw Israel's mission as making the world monotheistic, while maintaining a clear distinction between Jews and Gentiles.
+
+Christianity, from the New Testament onward, radically reinterpreted this tension in favor of universalism, but without abandoning the particular. The apostle **Paul**, in Galatians 3, argues that the promise to Abraham precedes the Law and is fulfilled in Christ, thus becoming available to all who believe, Jews or Gentiles. The "seed" of Abraham is singular—Christ (Gal 3:16)—and all who are in Christ are heirs of the promise. Here, the particular (Christ) becomes the channel for the universal (all believers). **Lutheran theologian Krister Stendahl** (1921-2008) warned, however, that the Pauline reading should not lead to "supersessionism" (the idea that the Church replaced Israel) but should maintain the dialectical tension.
+
+In the 20th century, Reformed theologian **Karl Barth** addressed this tension in his doctrine of election. In *Church Dogmatics* II/2, Barth reinterprets election christologically: Jesus Christ is both the God who elects and the man elected. In Him, human rejection is borne and divine election is confirmed. The election of Israel and the Church are testimonies to this primordial election in Christ. Thus, the particular (Christ) contains and guarantees the universal.
+
+However, the tension reappears in contemporary missiological debates. The **Biblical Perspective Missiology** movement, associated with names like **Johannes Blauw** and **David J. Bosch**, insists that Genesis 12:3 is the "magnificent mission text," establishing that God's people exist for the blessing of the world. Election is *for* service, not *for* privilege. **Lesslie Newbigin** (1909-1998), in *The Open Secret* (1978), argued that the church is the elect community, but its election is completely outward-facing, to proclaim and demonstrate the lordship of Christ over all cultures and nations.
+
+Finally, the controversy is expressed in the politics of the modern State of Israel. Religious Zionisms base the claim to the land of Canaan on the particular promise to Abraham (Gen 12:7). Critics, such as Palestinian theologian **Naim Ateek**, in *Justice, and Only Justice* (1989), argue that this particularist reading ignores the universal dimension of the promise and the requirement of justice for all peoples of the land. This debate shows how an ancient theological tension has immediate geopolitical consequences.
+
+
+## Conclusion: Between History and Promise, the Journey of Faith
+
+Genesis 12 remains an axial text whose controversies cannot be definitively resolved but must be continually worked through by the community of faith. The historicity of Abraham may be unattainable for the positivist historian, but the figure of the patriarch who "goes out" in response to a divine word constitutes a permanent archetype of human existence before God. The inexplicable election confronts us with the mystery of sovereign grace that founds the relationship with God not on merit but on call. The moral failures of the patriarch, far from being scandals to be hidden, are honest narratives about how faith struggles with fear and how providence operates through frailty. And the tension between the particular and the universal challenges every community that understands itself as "elect" to remember that its vocation is to be a blessing, not a bastion.
+
+In the end, the deepest controversy may not be in the text but in us, its interpreters. Will we be able to hear, like Abraham, a call that takes us out of our certainties (Ur) and launches us on a journey toward a promise not yet seen? Can we live in the tension between possessing the promise and the vulnerability of pilgrimage? The questions raised by Genesis 12—history, grace, ethics, mission—are not academic; they are existential. They interrogate us about the nature of our own faith. As the philosopher **Søren Kierkegaard** wrote in *Fear and Trembling* (1843), Abraham is the "knight of faith" who lives in the absolute paradox between the divine promise and the reality that contradicts it. The greatest controversy, therefore, may be whether we have the courage to follow in his footsteps in the darkness, trusting only in the word that calls.

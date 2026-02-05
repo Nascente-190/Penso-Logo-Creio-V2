@@ -1,0 +1,590 @@
+/* src/components/Calendario.css */
+/* Versão v56 - Font Size Correction (Standard Readable) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+    /* Deepened Teal/Black to harmonize with #051F20 cards (No more plain black) */
+    --cal-bg: #030f11;
+    /* Matching Biblical Index Background as requested */
+    --cal-card-bg: #051F20;
+    --cal-sidebar-bg: #1a1a1a;
+    --cal-text: #e0e0e0;
+    --cal-text-sec: #a0a0a0;
+    --cal-border: rgba(255, 255, 255, 0.1);
+    --cal-accent: #D4AF37;
+    --cal-accent-glow: rgba(212, 175, 55, 0.4);
+    --cal-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme='light'] {
+    /* Soft Teal/Sage Tone (Matches the requested aesthetic, but light) */
+    --cal-bg: #e0ecea;
+    /* Pale Misty Teal */
+    --cal-card-bg: #eff7f6;
+    /* White with Mint tint */
+    --cal-sidebar-bg: #e0ecea;
+    --cal-text: #052b26;
+    /* Deep Jungle Green (High Contrast) */
+    --cal-text-sec: #3d5c58;
+    --cal-border: #b0c9c4;
+    --cal-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    --glass-border: 1px solid #e0e0e0;
+}
+
+/* --- BASE LAYOUT --- */
+.cal-container {
+    min-height: 100vh;
+    background: var(--cal-bg);
+    color: var(--cal-text);
+    font-family: 'Outfit', sans-serif;
+    transition: background 0.5s ease, color 0.5s ease;
+    padding: 60px 20px 120px;
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 20%);
+    overflow-x: hidden;
+}
+
+.cal-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* --- READING GRID SYSTEM --- */
+.cal-reading-grid {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 80px;
+    align-items: start;
+    position: relative;
+}
+
+.cal-bible-column {
+    order: 2;
+    min-width: 0;
+}
+
+.cal-extras-column {
+    order: 1;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 100px;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 10;
+    transition: top 0.3s ease;
+}
+
+.cal-extras-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--cal-accent);
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    letter-spacing: 0.5px;
+}
+
+/* --- CONTENT CARDS --- */
+/* --- CONTENT CARDS (REFINED & ELEGANT) --- */
+.cal-content-card {
+    /* Lighter Glassmorphism (More visibility against dark bg) */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 24px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+    backdrop-filter: blur(10px);
+}
+
+/* Elegant Hover Effect */
+.cal-content-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212, 175, 55, 0.5);
+    /* Even lighter on hover for interaction feedback */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.05) 100%);
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.3),
+        inset 0 0 20px rgba(212, 175, 55, 0.05);
+}
+
+.cal-content-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 1.15rem;
+    line-height: 1.4;
+    color: var(--cal-text);
+    transition: color 0.3s ease;
+}
+
+.cal-content-card:hover .cal-content-title {
+    color: #fff;
+    /* Highlight title on hover */
+}
+
+/* Refined Tag Style - Emphasized & Glowing */
+.cal-content-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    /* Aumentado */
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--cal-accent);
+    /* #D4AF37 */
+    opacity: 1;
+    /* Removido transparência */
+    font-weight: 700;
+    margin-bottom: 6px;
+    display: inline-block;
+    /* Luz sutíl (Glow) */
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+}
+
+.cal-read-btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    color: var(--cal-text-sec);
+    margin-top: 8px;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    letter-spacing: 0.5px;
+}
+
+.cal-content-card:hover .cal-read-btn {
+    color: var(--cal-accent);
+    opacity: 1;
+    transform: translateX(4px);
+}
+
+.cal-content-card:hover .cal-read-btn {
+    color: var(--cal-accent);
+}
+
+
+/* --- CHAPTER & VERSES (TEXTO BÍBLICO) --- */
+.cal-chapter-header {
+    background: var(--cal-card-bg);
+    backdrop-filter: blur(12px);
+    border: var(--glass-border);
+    border-radius: 12px;
+    padding: 20px 30px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-shadow: var(--cal-shadow);
+}
+
+.cal-chapter-header:hover {
+    transform: translateY(-2px);
+    border-color: var(--cal-accent);
+}
+
+.cal-card {
+    background: var(--cal-card-bg);
+    /* Subtle separation from background */
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 50px;
+    margin-bottom: 25px;
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.5),
+        /* Deep shadow for lift */
+        inset 0 1px 1px rgba(255, 255, 255, 0.05);
+    /* Highlight top edge */
+    transition: transform 0.3s ease;
+}
+
+.cal-biblical-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    line-height: 1.9;
+    line-height: 1.9;
+    /* Slightly increased for 'wonderful' reading */
+    color: var(--cal-text);
+    /* Adaptive color (White in Dark, Dark in Light) */
+    letter-spacing: 0.015em;
+}
+
+.cal-verse {
+    display: block;
+    position: relative;
+    padding: 4px 12px;
+    /* Reduzido padding */
+    border-radius: 4px;
+    margin-bottom: 2px;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+    cursor: pointer;
+}
+
+.cal-verse:hover {
+    background: rgba(212, 175, 55, 0.05);
+}
+
+.cal-verse.selected {
+    background: rgba(212, 175, 55, 0.15);
+    border-left-color: var(--cal-accent);
+}
+
+.cal-verse-num {
+    font-size: 0.7rem;
+    color: var(--cal-accent);
+    font-weight: 700;
+    margin-right: 8px;
+    opacity: 0.7;
+    font-family: 'Outfit', sans-serif;
+    vertical-align: super;
+}
+
+/* --- SCHEDULE & UI (MAINTAINED) --- */
+.cal-schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.cal-day-card {
+    padding: 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--cal-border);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    animation: popIn 0.5s forwards;
+}
+
+.cal-day-card:hover {
+    transform: translateY(-3px);
+    background: rgba(212, 175, 55, 0.1);
+    border-color: var(--cal-accent);
+}
+
+.cal-day-card.current {
+    background: var(--cal-accent);
+    color: #111;
+    border-color: transparent;
+}
+
+.cal-day-card.done {
+    background: rgba(76, 175, 80, 0.15);
+    border-color: rgba(76, 175, 80, 0.3);
+    color: #81c784;
+}
+
+.cal-day-number {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-family: 'Playfair Display', serif;
+}
+
+.cal-day-desc {
+    font-size: 0.75rem;
+    opacity: 0.85;
+}
+
+.cal-duration-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.cal-duration-option {
+    padding: 25px 20px;
+    border: 2px solid var(--cal-border);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.cal-duration-option:hover {
+    transform: translateY(-3px);
+    border-color: rgba(212, 175, 55, 0.5);
+    background: rgba(212, 175, 55, 0.05);
+}
+
+.cal-duration-option.selected {
+    border-color: var(--cal-accent);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.cal-duration-title {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--cal-accent);
+    font-family: 'Playfair Display', serif;
+}
+
+.cal-duration-desc {
+    font-size: 0.85rem;
+    color: var(--cal-text-sec);
+    font-weight: 500;
+    font-family: 'Outfit', sans-serif;
+}
+
+.cal-settings-menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 340px;
+    background: var(--cal-card-bg);
+    backdrop-filter: blur(24px);
+    padding: 30px;
+    border-radius: 12px;
+    border: var(--glass-border);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    z-index: 99;
+    animation: slideDown 0.3s;
+}
+
+.cal-menu-btn-primary {
+    background: var(--cal-accent);
+    color: #111;
+    border: none;
+    font-size: 1.2rem;
+    padding: 16px;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+}
+
+.cal-settings-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    cursor: pointer;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--cal-text-sec);
+    transition: all 0.4s;
+}
+
+.cal-settings-btn:hover {
+    color: var(--cal-accent);
+    transform: rotate(180deg) scale(1.1);
+    box-shadow: 0 0 15px var(--cal-accent-glow);
+}
+
+.cal-settings-divider {
+    height: 1px;
+    background: var(--cal-border);
+    margin: 20px 0;
+}
+
+.cal-menu-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid var(--cal-border);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--cal-text);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cal-menu-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.cal-menu-btn-danger {
+    color: #ff6b6b;
+    border-color: rgba(255, 107, 107, 0.3);
+}
+
+.cal-floating-action {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--cal-accent);
+    color: #111;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 200;
+    transition: all 0.3s;
+    opacity: 0;
+}
+
+.cal-floating-action.visible {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.cal-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.cal-tab {
+    padding: 10px 28px;
+    background: rgba(128, 128, 128, 0.1);
+    border-radius: 50px;
+    color: var(--cal-text-sec);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cal-tab.active {
+    background: linear-gradient(135deg, var(--cal-accent) 0%, #b89628 100%);
+    color: #fff;
+    box-shadow: 0 6px 20px var(--cal-accent-glow);
+}
+
+.cal-editor {
+    min-height: 500px;
+    padding: 40px;
+    border-radius: 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    background: #fff;
+    color: #333;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: 0.3s;
+}
+
+[data-theme='dark'] .cal-editor {
+    background: #1a1a1a;
+    color: #eee;
+    border: 1px solid #333;
+}
+
+@media (max-width: 900px) {
+    .cal-reading-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .cal-extras-column {
+        order: 2;
+        position: static;
+        max-height: none;
+    }
+
+    .cal-bible-column {
+        order: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .cal-card {
+        padding: 25px;
+    }
+
+    .cal-biblical-text {
+        font-size: 1.1rem;
+    }
+
+    .cal-content-card {
+        padding: 15px;
+    }
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) translateY(20px);
+    }
+
+    60% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cal-animate-enter {
+    animation: fadeUp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}

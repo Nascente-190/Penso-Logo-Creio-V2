@@ -1,0 +1,779 @@
+/* ================================================================
+   PENSO LOGO CREIO - RESPONSIVIDADE MOBILE
+   Versão: 5.0 - Cards Unificados + Centralização Forçada
+   ================================================================ */
+
+/* ================================================================
+   MOBILE (< 640px)
+   ================================================================ */
+@media (max-width: 639px) {
+
+  /* ============================================================
+     1. RESET E CENTRALIZAÇÃO FORÇADA
+     ============================================================ */
+  html,
+  body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  * {
+    box-sizing: border-box !important;
+  }
+
+  /* Remove QUALQUER padding lateral excessivo */
+  .px-4,
+  .px-6,
+  .px-8 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .container,
+  .mx-auto {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+    max-width: 100% !important;
+  }
+
+  /* ============================================================
+     2. TODOS OS 5 CARDS DA HOME - DESIGN UNIFICADO
+     (2 Reflexão + 3 Vitrine)
+
+     FONTE UNIFICADA: 0.9rem
+     LARGURA: 92% centralizado
+     ESTILO: Consistente
+     ============================================================ */
+
+  /* === WRAPPER DOS CARDS REFLEXÃO === */
+  .w-full.px-4 {
+    padding: 0 0.25rem !important;
+    width: 100% !important;
+  }
+
+  .reflexao-section {
+    padding: 1.5rem 0.25rem !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .reflexao-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.25rem !important;
+    align-items: center !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  /* === CARD REFLEXÃO (Versículo/Pensamento) === */
+  .reflexao-card {
+    width: 92% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    padding: 1.25rem !important;
+  }
+
+  /* Título do card reflexão */
+  .reflexao-title {
+    font-size: 0.7rem !important;
+    letter-spacing: 0.1em !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  /* TEXTO DO CARD REFLEXÃO - 0.9rem */
+  .reflexao-quote p {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+    font-style: italic !important;
+  }
+
+  .reflexao-reference {
+    font-size: 0.75rem !important;
+    margin-top: 0.75rem !important;
+  }
+
+  /* === WRAPPER DOS CARDS VITRINE === */
+  .flex.flex-col.items-center.gap-\[6rem\] {
+    gap: 1.5rem !important;
+    padding: 0 0.25rem !important;
+    width: 100% !important;
+    align-items: center !important;
+  }
+
+  /* Remove layout em Z - TUDO CENTRALIZADO */
+  .w-\[65\%\] {
+    width: 100% !important;
+  }
+
+  .self-start,
+  .self-end {
+    align-self: center !important;
+  }
+
+  .flex.flex-col.items-center.gap-\[6rem\]>div {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* === ARTICLE CARD (3 Cards Vitrine) === */
+  .article-card {
+    width: 92% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+  }
+
+  .article-card .article-content {
+    padding: 1rem !important;
+  }
+
+  /* Categoria */
+  .article-card .article-category {
+    font-size: 0.7rem !important;
+    letter-spacing: 0.1em !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Título do card vitrine */
+  .article-card .article-title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.05rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* TEXTO DO CARD VITRINE - 0.9rem (IGUAL AO REFLEXÃO) */
+  .article-card .article-excerpt-rico,
+  .article-card .article-excerpt-rico p {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.9rem !important;
+    line-height: 1.55 !important;
+    color: #d1d5db !important;
+  }
+
+  .article-card .article-excerpt-rico h2,
+  .article-card .article-excerpt-rico h3 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 0.95rem !important;
+    color: #D4AF37 !important;
+    margin: 0.5rem 0 0.25rem !important;
+  }
+
+  /* Imagem do card */
+  .article-card img {
+    max-height: 150px !important;
+    object-fit: cover !important;
+  }
+
+  .article-card .article-footer {
+    padding-top: 0.75rem !important;
+    margin-top: 0.75rem !important;
+  }
+
+  .article-card .article-button {
+    font-size: 0.7rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+
+  /* ============================================================
+     3. PÁGINA DE LEITURA (POST) - FONTE 0.78rem
+     ============================================================ */
+  .post-content,
+  .prose,
+  .markdown-body {
+    padding: 0 0.75rem !important;
+    max-width: 100% !important;
+  }
+
+  .post-content p,
+  .prose p,
+  .markdown-body p,
+  article p:not(.article-category):not(.reflexao-reference):not(.article-excerpt-rico p) {
+    font-size: 0.78rem !important;
+    line-height: 1.65 !important;
+  }
+
+  .post-content li,
+  .prose li,
+  article li {
+    font-size: 0.78rem !important;
+  }
+
+  .post-content h1,
+  .prose h1 {
+    font-size: 1.2rem !important;
+  }
+
+  .post-content h2,
+  .prose h2 {
+    font-size: 1rem !important;
+  }
+
+  .post-content h3,
+  .prose h3 {
+    font-size: 0.9rem !important;
+  }
+
+  /* ============================================================
+     4. FOOTER - COMPACTO
+     ============================================================ */
+  footer {
+    padding: 1.25rem 0.75rem !important;
+    overflow-x: hidden !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    max-width: 100vw !important;
+  }
+
+  footer img {
+    max-width: 120px !important;
+    height: auto !important;
+  }
+
+  footer p {
+    font-size: 0.7rem !important;
+    margin: 0.25rem 0 !important;
+  }
+
+  /* ============================================================
+     5. PÁGINA ORAÇÃO - JÁ CORRIGIDA
+     ============================================================ */
+  [style*="grid-template-columns: 380px"] {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  .oracao-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 1.25rem !important;
+    margin: 0 auto 1rem !important;
+  }
+
+  .oracao-btn {
+    width: 100% !important;
+    padding: 0.9rem !important;
+    font-size: 0.85rem !important;
+  }
+
+  [style*="display: flex"][style*="gap: 1.5rem"] {
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+  }
+
+  [style*="font-size: 2.5rem"] {
+    font-size: 1.4rem !important;
+  }
+
+  /* ============================================================
+     6. PÁGINA BÍBLIA - LAYOUT RESPONSIVO COMPLETO
+     ============================================================ */
+  .grid.grid-cols-1.lg\:grid-cols-4,
+  .grid.lg\:grid-cols-4,
+  .grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .lg\:col-span-3,
+  .col-span-3 {
+    width: 100% !important;
+    order: 1 !important;
+  }
+
+  .lg\:col-span-1,
+  .col-span-1,
+  aside {
+    width: 100% !important;
+    order: 0 !important;
+    margin-bottom: 1rem !important;
+  }
+
+  /* Editorial Swap Grid */
+  .editorialSwapGrid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .editorialPrincipal,
+  .editorialCard {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .editorialConteudo {
+    padding: 0 0.5rem !important;
+    font-size: 0.8rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .editorialConteudo p {
+    font-size: 0.8rem !important;
+  }
+
+  .editorialTitulo {
+    font-size: 1.1rem !important;
+  }
+
+  .editorialCard h3 {
+    font-size: 0.95rem !important;
+  }
+
+  /* Índice Bíblico / Accordion */
+  .indice-biblico,
+  [class*="IndiceBiblico"],
+  [class*="AccordionLivros"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 0.25rem !important;
+  }
+
+  /* ============================================================
+     7. HERO
+     ============================================================ */
+  section.relative.min-h-\[80vh\],
+  section[style*="background-image"] {
+    min-height: 42vh !important;
+    padding: 70px 0.5rem 1.5rem !important;
+  }
+
+  .animate-glow {
+    font-size: 1.4rem !important;
+    line-height: 1.2 !important;
+    padding: 0 0.25rem !important;
+  }
+
+  /* Subtítulo hero */
+  section.relative p {
+    font-size: 0.85rem !important;
+    margin-top: 0.5rem !important;
+  }
+
+  /* ============================================================
+     8. MARGENS VERTICAIS
+     ============================================================ */
+  .my-16 {
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100%;
+  }
+
+  .my-24 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100% !important;
+    /* Forçado 100% para soltar o conteúdo */
+  }
+
+  main {
+    padding-bottom: 1.5rem !important;
+  }
+
+  /* ============================================================
+     9. IMAGENS
+     ============================================================ */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* ============================================================
+     11. CORREÇÃO DE LAYOUT HOMILIA (MOBILE) - EXPANSÃO TOTAL
+     ============================================================ */
+
+  /* 1. FORÇA BRUTA NOS PAIS PARA LIBERAR O PERGAMINHO */
+  .editorialContent,
+  .editorialPrincipal,
+  .editorialCard,
+  .editorialSwapGrid>div {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+    display: block !important;
+    /* Remove comportamento flex/grid que encolhe item */
+  }
+
+  /* 2. PERGAMINHO EXPANDIDO AO MÁXIMO (98%) COM ELEGÂNCIA - UNIFICADO (HOMILIA + POST) */
+  .artigo-biblico-container,
+  .post-body-wrapper {
+    width: 98% !important;
+    max-width: 100% !important;
+    
+    /* Reduced padding for mobile */
+    padding: 2rem 1rem 4rem !important;
+
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+
+    /* OPTIMIZED FOR EDGE MOBILE / LOW-END DEVICES */
+    background-image: none !important;
+    background-color: #FDFBF7 !important; /* Solid smooth color */
+    box-shadow: none !important; /* No expensive shadow rendering */
+    border: 1px solid #e5e5e5 !important;
+    border-radius: 8px !important;
+
+    /* Text Safety */
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+    min-height: 60vh !important;
+  }
+
+  /* 3. CONTROLES (BOTÕES) NO TOPO E BEM POSICIONADOS */
+  .editorialSwapGrid {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Força a área lateral (botões) a ir para o topo */
+  .editorialSwapGrid>div:nth-child(2),
+  aside {
+    order: -1 !important;
+    width: 100% !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* Botões mais largos e clicáveis no mobile */
+  .editorialSwapGrid button {
+    width: 100% !important;
+    justify-content: center !important;
+    padding: 1rem !important;
+    font-size: 0.95rem !important;
+  }
+
+  /* Garante que o conteúdo principal ocupe tudo */
+  .editorialSwapGrid>div:nth-child(1),
+  div[style*="flex: 1"] {
+    width: 100% !important;
+    order: 1 !important;
+    /* Fica embaixo */
+  }
+
+  /* ============================================================
+     12. RESET E PADRONIZAÇÃO TIPOGRÁFICA (PERGAMINHO)
+     AGORA APLICA PARA AMBOS: HOMILIA (.artigo...) E HOME (.post...)
+     Garante que ambas as páginas de leitura sejam IDÊNTICAS.
+     ============================================================ */
+  .artigo-biblico-headings,
+  .post-content-prose,
+  .artigo-biblico-headings *,
+  .post-content-prose * {
+    font-family: 'Merriweather', 'Georgia', serif !important;
+    font-size: 1rem !important;
+    line-height: 1.8 !important;
+    /* Reset de cor APENAS para texto de leitura, excluindo botões e UI */
+    color: #000000 !important;
+    text-align: justify !important;
+    letter-spacing: normal !important;
+    font-weight: 400 !important;
+
+    /* Remove estilos de spans e divs */
+    /* background: transparent !important;  <-- REMOVIDO: Causava sumiço de fundos legítimos */
+    text-shadow: none !important;
+    text-decoration: none !important;
+
+    /* Garante visibilidade sobre o pergaminho */
+    position: relative !important;
+    z-index: 10 !important;
+    opacity: 1 !important;
+    /* Força opacidade total */
+    visibility: visible !important;
+    /* Força visibilidade */
+  }
+
+
+  /* REVERTER display block para spans e elementos inline DE TEXTO */
+  .artigo-biblico-headings span,
+  .post-content-prose span,
+  .artigo-biblico-headings strong,
+  .post-content-prose strong,
+  .artigo-biblico-headings b,
+  .post-content-prose b,
+  .artigo-biblico-headings i,
+  .post-content-prose i,
+  .artigo-biblico-headings em,
+  .post-content-prose em,
+  .artigo-biblico-headings a,
+  .post-content-prose a {
+    display: inline !important;
+  }
+
+  /* Exceções Controladas para Títulos e Negritos */
+  .artigo-biblico-headings h2,
+  .post-content-prose h2,
+  .artigo-biblico-headings h3,
+  .post-content-prose h3 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.5rem !important;
+    /* Títulos um pouco maiores */
+    line-height: 1.3 !important;
+    font-weight: 700 !important;
+    color: #D4AF37 !important;
+    /* Dourado apenas nos títulos */
+    margin-top: 1.5rem !important;
+    margin-bottom: 0.8rem !important;
+    text-align: center !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+    padding-bottom: 0.5rem !important;
+    width: 100% !important;
+    /* Garante que título ocupe tudo */
+  }
+
+  /* Remover H1 duplicado se houver */
+  .artigo-biblico-headings h1,
+  .post-content-prose h1 {
+    display: none !important;
+  }
+
+  .artigo-biblico-headings strong,
+  .post-content-prose strong,
+  .artigo-biblico-headings b,
+  .post-content-prose b {
+    font-weight: 700 !important;
+    color: #000000 !important;
+    /* Negrito preto, não dourado */
+  }
+
+  /* Espaçamento entre parágrafos */
+  .artigo-biblico-headings p,
+  .post-content-prose p,
+  .artigo-biblico-headings div,
+  .post-content-prose div,
+  .artigo-biblico-headings li,
+  .post-content-prose li {
+    margin-bottom: 1.25rem !important;
+  }
+
+  /* Remove margens de spans soltos para não quebrar o fluxo */
+  /* Remove margens de tags interligadas */
+  .artigo-biblico-headings span,
+  .post-content-prose span {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+}
+
+/* FIM MOBILE */
+
+/* FIM MOBILE */
+
+/* ================================================================
+   TELAS MUITO PEQUENAS (< 380px)
+   ================================================================ */
+@media (max-width: 379px) {
+
+  .article-card,
+  .reflexao-card {
+    width: 96% !important;
+    max-width: 100% !important;
+  }
+
+  .reflexao-quote p,
+  .article-card .article-excerpt-rico p {
+    font-size: 0.85rem !important;
+  }
+
+  .article-card .article-title {
+    font-size: 0.95rem !important;
+  }
+
+  .animate-glow {
+    font-size: 1.2rem !important;
+  }
+}
+
+/* ================================================================
+   TABLET (640px - 1024px)
+   ================================================================ */
+@media (min-width: 640px) and (max-width: 1024px) {
+  .flex.flex-col.items-center.gap-\[6rem\] {
+    gap: 2.5rem !important;
+  }
+
+  .article-card,
+  .reflexao-card {
+    max-width: 450px !important;
+  }
+
+  [style*="grid-template-columns: 380px"] {
+    grid-template-columns: 260px 1fr !important;
+  }
+}
+
+/* ================================================================
+   DESKTOP (> 1024px) - FOOTER COMPACTO
+   ================================================================ */
+@media (min-width: 1025px) {
+  footer {
+    padding: 1.5rem 2rem !important;
+  }
+
+  footer img {
+    max-width: 220px !important;
+  }
+
+  footer p {
+    font-size: 0.85rem !important;
+    margin: 0.3rem 0 !important;
+  }
+}
+
+/* ============================================================
+   13. FIX TEXTO BÍBLICO (Página da Bíblia) - MOBILE
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* 1. LAYOUT GERAL - Alta Especificidade para vencer inline styles */
+  body #root div[style*="padding: 60px 20px"],
+  body #root div[style*="padding: '60px 20px'"] {
+    padding: 20px 10px !important;
+    overflow: visible !important;
+    /* CORREÇÃO DO SCROLL: Permite que window.scrollTo funcione */
+    height: auto !important;
+  }
+
+  /* Container Interno */
+  body #root div[style*="padding-bottom: 60px"],
+  body #root div[style*="padding-bottom: '60px'"] {
+    padding: 0 5px 100px !important;
+    /* Mais espaço no bottom para os botões */
+    width: 100% !important;
+  }
+
+  /* Título H1 */
+  body #root h1[style*="font-family: 'Playfair Display'"] {
+    font-size: 2.2rem !important;
+    margin-bottom: 20px !important;
+    line-height: 1.2 !important;
+  }
+
+  /* 2. ÁREA DE LEITURA */
+  body #root .flipbook-container {
+    margin: 20px 0 !important;
+    width: 100% !important;
+    perspective: none !important;
+  }
+
+  body #root .page-content {
+    padding: 30px 20px !important;
+    border-radius: 20px !important;
+  }
+
+  body #root .page-content h2 {
+    font-size: 1.5rem !important;
+    margin-bottom: 25px !important;
+    letter-spacing: 2px !important;
+  }
+
+  body #root .bible-columns {
+    column-count: 1 !important;
+    column-gap: 0 !important;
+  }
+
+  body #root .bible-columns p {
+    font-size: 1.1rem !important;
+    line-height: 1.6 !important;
+    text-align: left !important;
+  }
+
+  /* 3. RESTAURAÇÃO FORÇADA DOS BOTÕES DE NAVEGAÇÃO */
+  /* Usamos 'body #root' para aumentar especificidade e vencer o style interno */
+  body #root button[style*="position: fixed"] {
+    display: flex !important;
+    top: auto !important;
+    bottom: 20px !important;
+    transform: none !important;
+    width: 55px !important;
+    height: 55px !important;
+    background: linear-gradient(145deg, #40c9a2, #2a9d8f) !important;
+    opacity: 1 !important;
+    z-index: 99999 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  }
+
+  /* Botão Anterior (Esquerda) */
+  body #root button[style*="position: fixed"][style*="left: calc"] {
+    left: 20px !important;
+    right: auto !important;
+  }
+
+  /* Botão Próximo (Direita) */
+  body #root button[style*="position: fixed"][style*="right: calc"] {
+    right: 20px !important;
+    left: auto !important;
+  }
+}
+
+/* ============================================================
+   14. HOMILIA (ARTIGO BÍBLICO) - MOBILE HOMOLOGATION
+   Garante que a homilia use o mesmo layout fluído dos Posts
+   ============================================================ */
+@media (max-width: 768px) {
+  .homilia-body-wrapper {
+    width: 100% !important;
+    padding: 0 10px !important;
+    margin: 0 !important;
+  }
+
+  .homilia-parchment-background {
+    padding: 1.5rem 1rem !important;
+    /* Mais compacto no mobile */
+    box-shadow: none !important;
+    /* Leveza no mobile */
+    background-image: none !important;
+    /* Fundo limpo ou simplificado */
+    background-color: #FDFBF7 !important;
+    /* Cor do pergaminho */
+    border: 1px solid #e5e5e5 !important;
+    /* Borda simples */
+    border-radius: 8px !important;
+  }
+
+  /* Ajuste de tipografia mobile para Homilia */
+  .artigo-biblico-headings p {
+    font-size: 1.05rem !important;
+    line-height: 1.6 !important;
+  }
+}
+
+
+/* ============================================================
+   PROTEÇÃO FINAL DE ESTILO - BOTÃO VOLTAR
+   Garante visual premium em TODAS as resoluções e vence overrides
+   ============================================================ */
+button.btn-back-library,
+.btn-back-library {
+  color: #D4AF37 !important;
+  border: 1px solid rgba(212, 175, 55, 0.6) !important;
+  background-color: transparent !important;
+  font-family: 'Playfair Display', serif !important;
+  text-transform: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 2rem auto !important;
+  padding: 0.8rem 2rem !important;
+  width: auto !important;
+}

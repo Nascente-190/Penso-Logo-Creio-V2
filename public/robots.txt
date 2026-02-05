@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /admin
+Disallow: /private
+
+Sitemap: https://pensologocreio.com.br/sitemap.xml

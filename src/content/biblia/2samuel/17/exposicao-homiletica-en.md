@@ -1,0 +1,56 @@
+---
+slug: "2samuel-17-pregacao-tecnica"
+titulo: "The Counsel of God and the Counsel of Men: A Tragedy in Three Acts"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "2samuel"
+capitulo: "17"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  2Samuel 17   O Conselho de Deus e o Conselho dos Homens: Uma Tragédia em Três Atos   Texto-base: 2 Samuel 17  Eixo Teológico: A Soberania Divina, em sua provi..."
+tags: ["batalha", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# 2 Samuel 17
+
+## ***The Counsel of God and the Counsel of Men: A Tragedy in Three Acts***
+
+## Text: 2 Samuel 17
+## Theological Axis: Divine Sovereignty, in its inscrutable providence, annuls the most astute human counsels to fulfill its redemptive purposes, revealing that true wisdom is to fear the Lord and that final ruin is to attempt to resist His anointed.
+
+## Introduction
+
+In human history, there are moments of profound darkness, where the destiny of nations and souls seems to hang on the slender thread of a decision, a whisper in a royal ear, a plan drawn up by lamplight in a council chamber. Such was the night of Israel's soul, narrated in this dense and dramatic chapter. David, the anointed king, flees Jerusalem, pursued by his own son, Absalom, who has usurped the throne. The kingdom is split, a father's heart is torn, and the people watch, perplexed, whom to follow. In this vacuum of power and certainty, two men rise to offer counsel to the new king, the usurper. On one side, Ahithophel, whose counsel was "as if one inquired of the word of God" (2 Samuel 16:23). On the other, Hushai the Archite, loyal to David, infiltrated as an agent of providence. My brethren, this chapter is not merely a record of political intrigue; it is a theological map of the battle between human wisdom in its utmost arrogance and the eternal counsel of God, which advances silent and inexorable like the tides. It is a mirror for our own souls, when, in the midst of personal crises, we waver between trusting in our own cunning and taking refuge in the providence of the Most High.
+
+## Proposition
+
+Confronted with the drama of 2 Samuel 17, I propose we observe how the sovereign hand of God operates through three distinct movements: first, **Nullifying the Wisdom that Seemed Infallible**; second, **Establishing the Means of Providence that Seemed Fragile**; and third, **Revealing the Judgment that Seemed Delayed**.
+
+## I. The Perfect Counsel that Turned to Dust: The Nullification of Infallible Wisdom
+
+The first act of this divine tragedy presents Ahithophel in all his strategic splendor. His plan, presented to King Absalom, is a model of brutal efficiency and surgical precision. **Ahithophel**, in his counsel recorded in verses 1 to 3, argues for immediate and decisive action: he himself would lead twelve thousand men that very night, surprise David while he was "weary and weak-handed," strike down only the king, and bring all the people back in peace. It was, in the words of the exegete **Walter Brueggemann**, in *First and Second Samuel* (1990), "the politics of *disenchanted realism*." It was logical, swift, and would minimize Israelite bloodshed. The strength of the counsel lay in its acute psychological perception – David was vulnerable – and its clear political objective – the elimination of the focal point of loyalty. **Robert Alter**, in *The David Story* (1999), observes that Ahithophel's language is direct, imperative, laden with confidence: "Let me choose twelve thousand men... I will come upon him...". There is no room for doubt. This was the man whose word was an oracle.
+
+Yet, behold the mystery of providence: "Nevertheless, Absalom and all the men of Israel said, 'The counsel of Hushai the Archite is better than the counsel of Ahithopel'" (v.14). How can a militarily superior counsel be rejected? The text is crystal clear: "For the LORD had ordained to defeat the good counsel of Ahithophel, so that the LORD might bring harm upon Absalom." Here lies the first great lesson: **There is no wisdom, however brilliant, pragmatic, or even "realistic" it may be, that can stand when it opposes the sovereign counsel of God.** **John Calvin**, in his *Sermons on 2 Samuel* (1562), comments with severity: "We see here that God has secret ways to confound the wise of this world. Ahithophel was considered an oracle, but God made his wisdom foolishness in a moment." The rejection of Ahithophel's counsel was not a political error by Absalom; it was a divine decree. Wisdom that does not begin in the fear of the Lord (Proverbs 9:10), even if functionally perfect, is destined to be reduced to dust. How many of our meticulous plans, our career strategies, our schemes for family security, crafted without genuine submission to the revealed will of God, end up, in the end, like Ahithophel's counsel – approved by human logic, but nullified by the invisible hand that governs history?
+
+## II. The Deceptive Counsel that Became Salvation: The Establishment of Fragile Providence
+
+The second movement introduces us to the unlikely instrument of providence: Hushai the Archite. His role is one of the most fascinating in the biblical narrative. He is the double agent of grace. Before Absalom, he must appear loyal, his counsel must surpass Ahithophel's in attractiveness, but his ultimate goal is to save King David. And how does he do it? By offering counsel that is, on the surface, wiser, more grandiose, safer. In verses 5 to 13, Hushai paints a terrifying picture: David is a battle-hardened veteran, embittered, hiding in a cave, and his men are valiant. A swift attack could end in disaster and demoralization. Instead, he proposes a total mobilization: gather all Israel, from Dan to Beersheba, an innumerable army like the sand by the sea, and lead it personally, Absalom, to crush David completely. **Joyce G. Baldwin**, in *1 and 2 Samuel* (1988), notes that Hushai's genius lies in appealing to Absalom's vanity and fear. He transforms the campaign into a glorious and personal conquest for the usurper, while sowing fear of an initial defeat.
+
+This counsel, militarily inferior for giving David crucial time to reorganize, is accepted. Why? Because it sounded better to Absalom's pride-swollen ears. **Dale Ralph Davis**, in *2 Samuel: Out of Every Adversity* (1999), states: "God's providence often works through the sinful weaknesses of men. Absalom's pride was the channel through which Hushai's saving counsel flowed." Providence, therefore, does not operate only through spectacular miracles, but through fallen human psychology, through calculated words, through a plan that seemed merely a political alternative. The fragile thread of Hushai's loyalty became the strong rope that pulled the chariot of history back onto the tracks of the Davidic promise. This teaches us that God's means may seem fragile, slow, or even morally ambiguous to us (here, Hushai's tactical lie). However, **divine providence is sovereign even over the means it itself employs.** It does not need armies of angels; one faithful man in the right place, with timely words, is enough. How often do we despise the "weak" means of grace – a word from a brother, a simple sermon, an apparently casual event – without realizing they are the instruments chosen by God for our preservation?
+
+## III. The Net that Turns Against the Weaver: The Revelation of Delayed Judgment
+
+The third act unfolds with the speed of a thriller. Ahithophel, seeing his counsel rejected, immediately understands the profound meaning: Absalom's cause is lost. His subsequent action is one of somber and desperate realism: he returns home, sets his house in order, and hangs himself (v.23). **P. Kyle McCarter Jr.**, in *II Samuel* (1984), sees in this act not merely the disappointment of a politician, but the recognition of a theologian. Ahithophel, who once was like the word of God, now understands that God has spoken against him. His suicide is the final admission that resisting the Lord's anointed is a futile and doomed endeavor. It is the anticipated judgment upon himself.
+
+Meanwhile, Hushai's counsel, now accepted, triggers a chain of events that exposes the net of judgment upon Absalom. The time gained allows Hushai to warn David through the priests Zadok and Abiathar and their sons (vv. 15-22). David's escape becomes possible. The narrative then takes us to a moment of almost unbearable tension: David's spies are discovered, but hidden in a well and covered with grain (vv. 17-20). **F. B. Meyer**, in *David: Shepherd, Psalmist, King* (1895), sees in this well a symbol: "The messengers of truth are often hidden in the depths, but providence prepares an unexpected covering for them." The woman of Bahurim, with her quick thinking, becomes another unconscious agent of providence. The judgment upon Absalom, which seemed to have been postponed by the acceptance of Hushai's counsel, was in fact being meticulously armed. The massive mobilization he ordered would not be the instrument of his victory, but the stage for his future defeat (which will occur in chapter 18). **The judgment of God, though it may seem delayed to our anxious eyes, is inevitable and precise.** It turns against the very architect of evil. **Herman Bavinck**, in *The Doctrine of God* (1951), reflecting on providence, writes: "God is not a spectator; He is the author of the drama. And even when the rebellious characters think they are writing their own script, they are, unconsciously, performing the lines that lead to the climax He has ordained." The net that Absalom and Ahithophel were weaving to trap David became the very snare of their own destruction.
+
+## Conclusion
+
+What, then, do we learn from this dark and suspense-filled chapter? We learn that there are two counsels operating in the universe: the counsel of men, which is variable, proud, and ultimately ephemeral; and the counsel of the Lord, which stands forever (Psalm 33:11). Ahithophel's wisdom, though brilliant, was divorced from the fear of God and opposed to His anointed. It became foolishness. Hushai's cunning, though involved in deception, was in service to the divine purpose and became the channel of salvation.
+
+For us today, the application is direct and pastoral. In the midst of your crises, your flights, your hours of deep uncertainty, in whom do you trust? In the "Ahithophel" counsel of the world – pragmatic, quick, self-confident, but which ignores Christ, the true Anointed One? Or do you take refuge in the apparent "weakness" of God's counsel – the cross, prayer, submission, patient trust in providence? Remember, brother, sister: the same God who frustrated Ahithophel's counsel and used Hushai's to preserve the royal line of David, from which Christ would come, is in command of your history. His plans cannot be thwarted. His providence is infallible. His judgment upon evil is certain. And His salvation for those who take refuge in His Anointed One is secure. Therefore, stop trusting in the wisdom that begins and ends in you. Incline your ear to the eternal counsel revealed in Jesus Christ. In Him, and only in Him, will you be safe, even when everything around you seems to be crumbling.
+
+## **Amen.**

@@ -1,0 +1,57 @@
+---
+slug: "joao-9-pregacao-tecnica"
+titulo: "From Darkness to Light: The Work of God in the Soul's Blindness"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "joao"
+capitulo: "9"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  João 9   Das Trevas à Luz: A Obra de Deus na Cegueira da Alma   Texto-base: João 9:1-41   Eixo Teológico: A manifestação das obras de Deus na vida humana ocor..."
+tags: ["ansiedade", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# John 9
+
+## ***From Darkness to Light: The Work of God in the Soul's Blindness***
+
+## Text: John 9:1-41
+
+## Theological Axis: The manifestation of God's works in human life occurs through the decisive encounter with Christ, the Light of the world, who exposes, heals, and judges the varying degrees of spiritual blindness.
+
+## Introduction
+
+Walking along the dusty streets of Jerusalem, under the shadow of the Temple, the disciples came upon a scene as common as it was disturbing: a man blind from birth, sitting by the roadside, begging. His condition was a walking theological enigma, a flesh-and-blood question cast upon divine justice. The question they asked Christ — "Rabbi, who sinned, this man or his parents, that he was born blind?" — still echoes today in the corridors of our simplistic faith, which insists on tying suffering to a direct moral equation. In this ninth chapter of the Gospel of John, we are not before a mere miracle narrative, but before a profound, incarnate theodicy, a living parable that unfolds, in acts and dialogues, the cosmic conflict between Light and darkness, between the gracious revelation of God and the self-imposed blindness of the religious. **John Stott**, in *The Cross of Christ* (1986), observes that this chapter is a microcosm of the Johannine gospel, where the sign points to the greater reality of the coming of the Light into the world and the rejection of that Light by those who think they see. It is upon this drama, which unfolds from physical darkness to spiritual illumination and, paradoxically, from presumed sight to condemnatory blindness, that we will reflect.
+
+## Proposition
+
+The encounter with Jesus Christ, the Light of the world, is a decisive event that, by healing spiritual blindness, simultaneously reveals the works of God, inaugurates a crisis of identity and faith, and serves as final judgment upon those who refuse to see.
+
+## I. The Manifest Work: Blindness as the Stage for Divine Glory
+
+Jesus' response to the disciples dismantles, with tranquil authority, centuries of simplistic retributive theology. "It was not that this man sinned, or his parents, but that the works of God might be displayed in him." This statement is not a cold instrumentalization of human suffering, but a radical reorientation of perspective. The question ceases to be "why?" and becomes "for what purpose?". The man is not a pathological case to be dissected by theology, but a vessel prepared for the manifestation of divine glory. **D. A. Carson**, in *The Gospel According to John* (1991), emphasizes that the Greek construction stresses purpose: the blindness exists *so that* (*hina*) the works of God might be displayed. Suffering, even the most deep-rooted and congenital, is placed within the sovereign horizon of God's redemptive action.
+
+And how are these works manifested? Not through philosophical discussion, but through an incarnate, almost sacramental action. Jesus spits on the ground, makes mud, and anoints the blind man's eyes. There is an intentional echo here of creation, where God formed man from the dust of the earth. **Andreas Köstenberger**, in *A Theology of John’s Gospel and Letters* (2009), sees in this act a "new creation," a sign that the Logos, who was in the beginning, now acts to remake what is broken. The command that follows — "Go, wash in the pool of Siloam" — carries profound symbolism. Siloam means "sent." The man is healed not by the mud itself, but by obedience to the word of the "Sent One" from the Father. Obedience in darkness precedes sight. He goes, washes, and comes back seeing. His healing is complete, instantaneous, and public. But, as **Martyn Lloyd-Jones** notes in his sermons on John, the true wonder is not the physical sight, but what it inaugurates: a process of discovery that will lead him, step by step, from knowing Jesus merely as "a man called Jesus" (v.11), to "a prophet" (v.17), to "from God" (v.33), until finally confessing Him as "Lord" and worshiping Him (v.38). The work of God manifests itself first as sovereign grace that intervenes in misery, and then as progressive revelation that illuminates the heart.
+
+## II. The Revealed Crisis: The Light that Divides and Defines Identities
+
+The return of the healed man triggers not a celebration, but a crisis. His new condition functions as a prism that refracts the light of truth upon all around him, revealing their true spiritual colors. The neighbors waver between recognition and doubt — "Is this not the man who used to sit and beg?". The healing is so disruptive that it shakes even the man's identity. He insists: "I am the man." Next, the Pharisees enter the scene, and the drama deepens into a theological inquest. The healing occurred on the Sabbath. This chronological detail is crucial for John. It is not a mere legal infraction, but the clash between the religious system that petrified grace into rules and the very Author of grace, who acts with sovereign freedom. **George R. Beasley-Murray**, in *John* (1987), comments that the Sabbath, meant to be a delight in God's completed work, had become a prison preventing God's own work from proceeding.
+
+The Pharisees' investigation exposes their incremental blindness. First, they interrogate the man. Faced with his simple and irrefutable testimony — "One thing I do know, that though I was blind, now I see" — they are divided. Some cling to the letter of the law: "This man is not from God, for he does not keep the Sabbath." Others, touched by the evidence of power, ponder: "How can a man who is a sinner do such signs?". The division is the first crack. Next, they discredit the man's testimony, calling his parents. The fear of the parents — "We fear the Jews, for the Jews had already agreed that if anyone should confess Jesus to be Christ, he was to be put out of the synagogue" — paints a somber picture of the coercive power of institutionalized religion. Finally, they summon the man again, in a final effort to force his experience into their pre-fabricated theology: "Give glory to God. We know that this man is a sinner." The response of the former blind man is a monument of spiritual logic and growing courage: "Whether he is a sinner I do not know. One thing I do know, that though I was blind, now I see." **J. C. Ryle**, in *Expository Thoughts on the Gospels* (1856), sees in this man a magnificent example of Christian testimony: he clings tenaciously to the incontestable fact of his experience with Christ. The pressure only makes him see more clearly, until, exasperated, he hurls an ironic and devastating question at the doctors: "Do you too want to become his disciples?". The reaction is excommunication: "You are his disciple, but we are disciples of Moses. We know that God has spoken to Moses, but as for this man, we do not know where he comes from." They choose tradition over truth, the system over the encounter, comfortable darkness over disturbing light.
+
+## III. The Consummated Judgment: The Sight that Blinds and the Blindness that Condemns
+
+The narrative reaches its theological climax when Jesus, hearing that they had cast him out, goes to meet the outcast. Finding him is an act of pastoral grace. The question — "Do you believe in the Son of Man?" — is the final invitation to the fullness of sight. The man, now humble and open, asks: "And who is he, sir, that I may believe in him?". Jesus' self-revelation — "You have seen him, and it is he who is speaking to you" — is the moment of final illumination. The response is the most beautiful in the Gospel: "Lord, I believe." And he worshiped him. The journey is complete: from physical blindness to spiritual sight, from ignorance to confession, from begging to worship. In him, the purpose of the works of God is fulfilled.
+
+But the chapter does not end there. There is a solemn and terrifying epilogue. Some Pharisees, perhaps those who had conducted the inquest, are present. Jesus then pronounces the words that function as the final sentence: "For judgment I came into this world, that those who do not see may see, and those who see may become blind." The Pharisees, offended, ask: "Are we also blind?". Jesus' answer is the verdict: "If you were blind, you would have no guilt; but now that you say, ‘We see,’ your guilt remains." **Herman Bavinck**, in *Reformed Dogmatics* (1906), explains that herein lies the profound irony of divine judgment. The blindness of involuntary ignorance could have room for mercy. But the blindness that asserts itself as sight, the self-justification that refuses to acknowledge its own need, is the sin that "remains," that abides, because it rejects the only remedy. They closed themselves to the light. **Augustine**, in his *Tractates on the Gospel of John* (c. 416), comments with acute sadness: "They were not blinded, but their blindness was made manifest to them." The Light, by shining, did not create their blindness; it merely revealed it in its horrible reality. They preferred the darkness. The judgment is not an arbitrary act of God, but the ratification of a human choice. The man who confessed his blindness was healed; those who claimed to see clearly remained, by their own choice, in eternal darkness.
+
+## Conclusion
+
+Brothers and sisters, the story of the man born blind is the mirror of the entire history of redemption. It confronts us with inevitable questions: On which side of this drama do we find ourselves? Are we still, like the disciples, trying to decipher the causes of others' suffering, when God calls us to be agents of His manifest work? Are we, like the parents, paralyzed by fear of exclusion from the religious world, unable to testify to the work God has done in our family? Or are we, like the Pharisees, so sure of our orthodoxy, of our theological vision, that we have become impervious to the disruptive miracle of grace, to the point where the very light blinds us?
+
+Jesus, the Light of the world, passes by our street today. He stops before our congenital blindness — the blindness of selfishness, pride, anxiety, unbelief. He anoints our eyes with the mud of His crucified and risen humanity and commands us: "Go, wash." Obedience to the Sent One, the plunge into the waters of His Spirit and His Word, is the path to true sight. But let us prepare ourselves. Sight will bring crisis. It will place us in conflict with internal and external "Pharisees." It may cost us the "synagogue" of worldly approval. But, in the end, it will lead us to the personal encounter with the One who says: "You have seen him, and it is he who is speaking to you." And then, from the deepest darkness, will spring the clearest and sweetest confession: "Lord, I believe." And we will bow in worship. May God grant us the grace to confess our blindness, so that, by faith in the Son of Man, the works of God may be manifested in us, from darkness to eternal light.
+
+## **Amen.**

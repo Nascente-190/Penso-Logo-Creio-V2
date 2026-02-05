@@ -1,0 +1,49 @@
+---
+slug: "salmos-99-pregacao-tecnica"
+titulo: "The Trembling Throne and the Grace that Descends from It"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "salmos"
+capitulo: "99"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Salmos 99   O Trono Tremendo e a Graça que Dele Desce   Texto-base: Salmos 99   Eixo Teológico: A Santidade Transcendente de Deus não é um abismo intransponív..."
+tags: ["amor", "ansiedade", "luto", "medo"]
+---
+
+# EXPOSITORY PREACHING
+# Psalm 99
+
+## ***The Trembling Throne and the Grace that Descends from It***
+
+## Text: Psalm 99
+
+## Theological Axis: The Transcendent Holiness of God is not an impassable abyss, but the firm ground from which springs the justice that governs and the mercy that responds.
+
+## Introduction
+
+There are thrones that inspire servile fear, erected upon brute force and sustained by terror. There are thrones that provoke disdain, adorned with vanity and empty of real authority. But there is a Throne, described in the pages of eternity and echoed in the strings of the Psalter, that is different from all others. Psalm 99 places us before this Throne. It is not the vision of a distant and indifferent monarch, nor of a capricious despot. It is the vision of the King whose majesty makes the earth tremble, whose name is Holy, and whose government, paradoxically, is the only place where the sinner finds forgiveness and the contrite finds an answer. **Abraham Kuyper**, in *The Work of the Holy Spirit* (1900), observes that true worship is born from the simultaneous encounter with the *maiestas Dei* and the *gratia Dei* – the majesty and the grace of God. It is precisely this seemingly impossible conjunction that the psalmist weaves before us: a God so holy that creation trembles, yet so gracious that He speaks from the cloud to those who seek Him. We live in an age that seeks a domesticated God, a "friend" without a crown, a "counselor" without a scepter. This psalm is a divine antidote to this idolatrous reduction. It snatches us from triviality and places us, on our knees, before the *Rex Tremendae Majestatis* – the King of Tremendous Majesty – who, nevertheless, stoops to listen.
+
+## Proposition
+
+Psalm 99 reveals, in three majestic movements, that the absolute government of God, founded on His ineffable holiness, is the source of impartial justice for the nations and accessible grace for His people, summoning us to a worship that unites trembling and trust.
+
+## I. The Throne that Makes the Heavens Tremble: Holiness as the Foundation of Universal Government
+
+The psalm erupts with a cry of reign: "The LORD reigns!". This is not an announcement of a new event, but the proclamation of the ultimate metaphysical reality. He reigns. He has always reigned. And His reign is not passive or nominal; it is active and transformative. The psalmist paints the peoples trembling, the earth moving, and the heavens, the very symbolic dwelling of God, quaking before this reality. Why? Because the foundation of this throne is not raw power, but pure character: "He is great in Zion, and exalted above all peoples. Praise your great and awesome name, for it is holy." Holiness here is not one attribute among others; it is the atmosphere of His being, the quality that defines His radical otherness. **John Owen**, in *The Glory of Christ* (1684), argues that the holiness of God is the "harmonious beauty of all His attributes in perfect operation." His wrath is holy, His love is holy, His justice is holy. It is this consuming holiness that makes the cosmos tremble. The "quaking" is not of blind fear, but of awe-struck recognition of the Presence that is wholly Other. **Herman Bavinck**, in *The Doctrine of God* (1901), reminds us that "holiness is the highest concept Scripture has to express the excellence of God." It is because He is Holy that His government is inevitably just. He cannot be bribed, cannot be influenced, cannot be distracted. His throne, established in holiness, is a throne of absolute moral rectitude. It is from this immovable center, this unshakable character, that all His decrees and actions in history emanate. The first lesson for us, accustomed to fallible governments and corruptible leaders, is that the universe is not a ship adrift. It has a Captain whose moral compass never fails, whose rudder is fixed in the safe harbor of His own holy being. Our anxiety about the course of the world dissolves when we contemplate, not a cosmic dictator, but a Holy King whose government is the very expression of His spotless nature.
+
+## II. The Scepter that Judges with Equity: Justice as the Expression of Government among the Nations
+
+From the foundation of holiness rises the pillar of justice. "The King's strength loves justice," sings the psalmist. The word "strength" here (*oz*) speaks of His vigorous power, His active might. And this royal might is not exercised in tyranny, but in love for justice. It is a powerful image: the most formidable power in the universe is directed, not toward oppression, but toward establishing what is right, true, and equitable. "You have established equity," the verse continues. God's government is not reactive; it is proactive. He institutes, founds, establishes justice as the operational law of His dominion. And this is an inclusive government: "Exalt the LORD our God, and worship at His footstool; He is holy! Moses and Aaron were among His priests, Samuel among those who called upon His name; they called upon the LORD, and He answered them." Here we see a glimpse of divine government in Israel's history. Moses, the lawgiver; Aaron, the high priest; Samuel, the prophet and judge. They represent the means through which the Holy King governed His people: the Law, the Sacrifice, the Prophetic Word. **Geerhardus Vos**, in *Biblical Theology* (1948), emphasizes that the theocratic government in the Old Testament was a "pedagogical shadow" of Christ's eschatological reign, demonstrating how the holy justice of God must shape a society. The psalm shows that God answered them. The Judge of all the earth is not mute. He speaks. He gives direction. He judges cases. And the standard of that judgment is always His justice, which is the practical reflection of His holiness. For us, living amidst glaring injustices and perverted powers, this truth is a balm and a challenge. It is a balm because we know that no act of wickedness, no systemic corruption, escapes the gaze of the King who loves justice. His final judgment is certain. And it is a challenge, because as subjects of this Kingdom, we are called to love what He loves, to seek the justice He establishes, to be agents of the equity that emanates from His throne, even in a fallen world.
+
+## III. The Cloud where Grace Responds: Mercy as the Coronation of Government for the Contrite
+
+Behold the climax of the psalm, the vertex that resolves the apparent paradox between the Trembling God and the Accessible God: "He spoke to them in the pillar of cloud; they kept His testimonies and the statute that He gave them." The same holiness that makes the heavens tremble condenses into a cloud to guide. The same justice that judges the nations articulates itself in commandments to bless. And then, the final jewel: "O LORD our God, You answered them; You were a forgiving God to them, but an avenger of their wrongdoings." Here is the glorious mystery! The Holy God is the Forgiving God. The trembling throne is also a throne of grace. The cloud of His impenetrable presence is the means by which He communicates with His people. **A. W. Tozer**, in *The Knowledge of the Holy* (1961), writes that "the holiness of God, infinitely beyond our understanding, is also the source of a mercy equally incomprehensible." Forgiveness is not a cheap concession that ignores holiness; it is the costly achievement of satisfied holiness. The psalm foreshadows, in shadow, the cross where justice and mercy would kiss. Did He punish them for their crimes? Yes, for His just government does not suspend consequences. But did He forgive them? Gloriously, yes, for His character is also love. God's response to His people's invocation is shaped by this dual reality: forgiveness for the repentant, discipline for the child. This is not inconsistency; it is the profound consistency of a Father who is perfectly just and perfectly loving. The psalm's final invitation – "Exalt the LORD our God, and worship at His holy hill; for the LORD our God is holy!" – now sounds with new richness. We do not bow only before the Terrible One, but before the Gracious One. Our "holy hill" of worship is Calvary, where the holiness that would consume us was consumed in Christ, and where the mercy that welcomes us was purchased with His blood.
+
+## Conclusion
+
+Brothers and sisters, Psalm 99 is a divine portrait that our generation desperately needs to contemplate. It destroys our idol of a small, safe God. It raises before us the King whose holiness should make us fall like dead men, but whose grace raises us up as forgiven children. Have you trembled before Him? Or have you reduced Him to a useful concept, a heavenly therapist? Have you rejoiced in His justice, trusting that evil will not have the last word, and engaged in promoting it? Or have you conformed to the injustices of this age? Have you approached the cloud, calling upon Him as the Forgiving God, receiving His discipline as proof of His paternal care, and resting in the forgiveness purchased by Christ? The trembling throne is not empty. The Holy King reigns. And this is, simultaneously, the most terrifying and most comforting fact in the universe. Let us tremble. Let us trust. Let us worship. Let us bow down at His holy hill. For holy is the LORD our God.
+
+## **Amen.**

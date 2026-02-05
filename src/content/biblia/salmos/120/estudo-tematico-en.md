@@ -1,0 +1,43 @@
+---
+slug: "salmos-120-estudo-tematico"
+titulo: "The Cry of Exile: A Theology of Displacement and Language in Psalm 120"
+tipo: "estudo-tematico"
+origem: "biblia"
+livro: "salmos"
+capitulo: "120"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "95 min read"
+imageUrl: ""
+tema_principal: "ESTUDO TEMÁTICO  Salmos 120   O Grito do Exílio: Uma Teologia do Deslocamento e da Linguagem no Salmo 120  O Salmo 120, inaugural dos assim chamados Cânticos dos Degraus ou Cântic..."
+tags: []
+---
+
+# THEMATIC STUDY
+# Psalm 120
+
+## ***The Cry of Exile: A Theology of Displacement and Language in Psalm 120***
+
+Psalm 120, the inaugural song of the so-called *Songs of Ascents* or *Pilgrim Psalms*, stands as a solitary and piercing lament on the threshold of a collection that, in its entirety, traces a spiritual journey toward Zion. It is not a hymn of arrival, but a groan of departure; not a song of communion, but a sigh of isolation. Its theological value lies precisely in this liminal location, on this first step ascended from the valley of existential and social anguish. The psalmist, a figure of the believing pilgrim in a hostile world, cries out from a dual condition of exile: a geographical one, but, more profoundly, a moral and linguistic one. The analysis of this psalm therefore requires attentive listening not only to its petitionary content, but to its poetic form and its canonical place, revealing a profound theology about the nature of evil, divine faithfulness, and language as the arena of redemption and corruption.
+
+## Poetic Structure as a Theology of Invasion
+
+The psalm organizes itself in a concentric structure that reflects the petitioner's experience of siege and cry. **Hermann Gunkel**, in *The Psalms: A Form-Critical Introduction* (1967), classifies it primarily as an *Individual Lament*, but notes its uniqueness as a "lament of the deceived," where the complaint against false accusers takes center stage. The structure, however, goes beyond mere literary form to mirror a spiritual reality. The psalm opens and closes with a direct invocation to Yahweh (vv. 1, 7), creating an *inclusio* that frames all anguish within the dialogue with the God of the covenant. At the center (vv. 2-4) lies the core of the conflict: a double cry for deliverance from the "lying tongue" and an imprecation against it. Verses 5-6 then describe the social and geographical consequence of this condition: dwelling among those who hate *shalom*. This arrangement is not accidental. It demonstrates that the experience of evil, initiated in the sphere of language (deceit), culminates in physical and social displacement. The theology here is one of progressive invasion: false speech corrupts relationships, which in turn expel the righteous to a land of hostility. The poetic structure is thus the anatomy of his pain.
+
+## Language as Weapon and Poison: An Exegesis of Deceit
+
+The core of the psalmist's petition is twofold: "Deliver me, O LORD, from lying lips, from a deceitful tongue" (v. 2). The synonymous repetition ("lying lips," "deceitful tongue") is not mere poetic parallelism but a diagnostic intensification. The psalmist identifies the root of his anguish not in a natural catastrophe or a military defeat, but in a perverted act of speech. **John Calvin**, in his *Commentary on the Book of Psalms* (1557), offers a penetrating analysis: "The deceitful tongue is here set in opposition not only to truth, but to equity and goodness... It is a pestilence that infects all society." For Calvin, the sin of the tongue is not a minor evil; it is an attack on the very structure of human communion, which is founded on trust and truthfulness. The psalmist, a victim of this weapon, turns to the only court capable of judging words and intentions: the God who hears (v. 1).
+
+The divine response, anticipated in the rhetorical question of verses 3-4, is of a striking judicial violence: "What shall be given to you? What shall be done to you, you deceitful tongue? A warrior's sharp arrows, with glowing coals of the broom tree!" **Martin Luther**, in his *Observations on the Psalms* (1519-1521), sees in this imprecation not a personal vengeful desire, but the proclamation of *dei revelata* justice. "The lying tongue," writes Luther, "seems a small thing, but God sees it as a bow that shoots deadly arrows. And the punishment He prepares is not of water, but of fire – coals of the broom tree, which burn with a more intense and lasting fire." The imagery is of a proportional and inescapable judgment. The tongue, an instrument of dissimulated death, will be struck by sharp arrows; falsehood, which burns in secret hatred, will be consumed by an even more ardent fire. This is the theology of divine retribution applied to the intimate and intersubjective world of human communication.
+
+## Geographical Exile as a Symbol of Eschatological Conflict
+
+The second half of the psalm (vv. 5-7) overflows the crisis from the linguistic realm to the geographical and tribal one. "Woe is me, that I sojourn in Meshech, that I dwell among the tents of Kedar!" Meshech and Kedar, nomadic Arab tribes known for their belligerence and isolation (cf. Genesis 25:13, Ezekiel 27:13), become powerful symbols of an antagonistic spiritual habitat. The psalmist is not merely far from Jerusalem; he is *among* those whose worldview is founded on brute force and tribal autonomy, not on the law and covenant of Yahweh. **Augustus H. Strong**, in his *Systematic Theology* (1907), uses this concept to illustrate the doctrine of the *communion of saints* by contrast. "The psalmist's groan," argues Strong, "is the groan of regenerated nature compelled to reside in an unregenerate environment. Meshech and Kedar represent the *world* in its essential hostility to the people of God." Exile, therefore, is not an accident, but a consequence. The soul that longs for peace (v. 7) cannot find a dwelling where language is an instrument of war (v. 7b).
+
+The final declaration – "I am for peace, but when I speak, they are for war!" – encapsulates the tragedy of the prophet, the preacher, the faithful witness in any age. **Dietrich Bonhoeffer**, in his *Psalms: The Prayer Book of the Bible* (1940), written from his own experience of exile and opposition, sees in this verse the essence of the Christian conflict with the world. "The believer's word," reflects Bonhoeffer, "is a word of *shalom*, of reconciliation in Christ. The word of the world, even when it uses the same vocabulary, is a word of war, of self-assertion and domination. The psalmist experiences the fundamental incommunicability between these two kingdoms." The quest for peace is not for a mere truce or subjective tranquility, but for biblical *shalom* – the relational integrity, wholeness, and justice that emanate from God's character. In an environment where language is corrupted, this *shalom* is impossible, generating the lament that is, in itself, an act of faith.
+
+## Psalm 120 in the Journey of the Ascents: Christology and Pilgrimage
+
+A Christ-centered and canonical interpretation of this psalm cannot ignore its place as the first of the Songs of Ascents. **John Piper**, in *The Psalms as Christian Lament* (2014), argues that the pilgrimage portrayed in this collection is a type of the spiritual journey of the church and, supremely, of Christ's own experience. "Jesus," writes Piper, "was the true Pilgrim who cried out from His exile. He dwelt among us, in the land of spiritual Meshech, surrounded by deceitful tongues that falsely accused Him. His cry on the cross – 'My God, why have you forsaken me?' – is the climax of all the laments in the Psalter, including that of Psalm 120." From this perspective, the psalm finds its interpretive fullness in Christ, the Innocent One who suffered the falsehood of human tongues (Matthew 26:59-61) and knew the deepest exile to bring us to the true Zion.
+
+Thus, Psalm 120 ceases to be merely the isolated lament of a betrayed individual. It becomes the necessary starting point for all authentic pilgrimage. The acute awareness of evil – especially the evil propagated by words – and the sense of displacement in the world are the first steps that lead the soul to seek, with an inextinguishable longing, the city that has foundations, whose architect and builder is God (Hebrews 11:10). The cry "Deliver me, O LORD!" is the beginning of wisdom and the engine of the journey of faith. The psalmist, still in Meshech, is already on the way to Jerusalem, because his cry is directed to the God who hears and who, at the end of all the ascents, receives the pilgrim into His presence.

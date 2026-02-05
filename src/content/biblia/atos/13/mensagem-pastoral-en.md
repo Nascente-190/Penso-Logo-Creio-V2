@@ -1,0 +1,35 @@
+---
+slug: "atos-13-mensagem-pastoral"
+titulo: "The Spirit Who Sets Apart and Sends"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "atos"
+capitulo: "13"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Atos 13   O Espírito que Separa e Envia   Introdução  Há um momento na vida da igreja, e na vida de cada discípulo, em que a consolidação, por mais doce e segur..."
+tags: ["esperanca", "fe"]
+---
+
+# PASTORAL MESSAGE
+# Acts 13
+
+## ***The Spirit Who Sets Apart and Sends***
+
+### Introduction
+
+There is a moment in the life of the church, and in the life of every disciple, when consolidation, however sweet and secure it may be, is not the ultimate end. Nestling in the fellowship of the saints, in the comfort of familiar liturgy, in local and established ministry, is an undeniable blessing. However, the breath of the Holy Spirit sometimes comes as a wind that not only warms but propels. It breaks the placidity of fruitful work to inaugurate an unknown work. This is what we witness, with solemnity and trembling, in the thirteenth chapter of Acts. The church in Antioch was not idle; prophets and teachers served there, fasted, worshipped. But the Spirit looked beyond the walls of that fellowship and said, "Set apart for me Barnabas and Saul for the work to which I have called them." The immediate obedience of that church—releasing their best, their pillars—is one of the purest and most challenging portraits of ecclesiastical faith that Scripture offers us. It was not a human expansion plan, but a divine interruption. The Spirit did not consult committees; He declared. And the church listened, fasted, prayed, laid hands on them, and let them go. This narrative is not merely the record of the beginning of the first missionary journey; it is the X-ray of a healthy ecclesiastical heart: one that, nourished by the Word and prayer, is always ready to be emptied, if it is for the advancement of the Kingdom.
+
+### Development
+
+The chapter then unfolds like an inspired logbook, where we see the pattern that would become normative for the church's mission. Paul and Barnabas, now explicitly sent by the Holy Spirit, do not wander aimlessly. They go down to Seleucia, sail to Cyprus, and immediately proclaim the word of God in the synagogues of the Jews. There is an order here, a theological priority that **John Stott**, in *The Message of Acts* (1990), highlights with precision: "Paul's mission was, first of all, to 'the children of the household,' the Jews, and only afterwards to the Gentiles." In Paphos, the confrontation with the magician Elymas, "son of the devil" and "enemy of all righteousness," reveals that the proclamation of the Gospel is never a neutral academic debate. It is a cosmic conflict. The temporary blindness that falls upon Elymas, by an apostolic judgment, is not a mere exercise of power, but a visceral dramatization of the spiritual blindness he himself was promoting. The apostle's word is severe, direct, and establishes a dividing line: on one side, the truth of the Lord; on the other, the perversities of the evil one.
+
+Upon arriving in Perga of Pamphylia and then in Antioch of Pisidia, the core of the chapter is revealed in Paul's sermon in the synagogue. This discourse is a masterful model of Christ-centered preaching from the Hebrew Scriptures. Paul does not present a new philosophy; he narrates the history of Israel as a long preparation, a crescendo that finds its climax in Jesus. He traces the line of divine election: from the patriarchs, the exodus, the judges, the kings, until reaching David, "a man after my own heart." And then, with irrefutable logic, he shows that the Savior promised to David could be none other than Jesus, the one whom the leaders of Jerusalem rejected and condemned, but whom God raised from the dead. The application is piercing: "Let it be known to you therefore, brothers, and through you to all the people of Israel, that by the name of Jesus Christ of Nazareth, whom you crucified, whom God raised from the dead—by him this man is standing before you well." The resurrection is not a doctrinal appendix; it is the seal of divine validation upon the identity and work of Christ.
+
+The reaction to the sermon is profoundly instructive. On the following Sabbath, "almost the whole city gathered to hear the word of God." The numerical success, however, aroused the envy and furious opposition of the unbelieving Jews. Here lies one of the hardest and most necessary pastoral lessons. **Martyn Lloyd‑Jones**, in *The Acts of the Apostles: An Expositional Commentary* (1985), reflects on this moment: "Religious envy is one of the most satanic and destructive forces in the world. It cannot bear to see others receiving the blessing it itself has rejected." The Jewish rejection led Paul and Barnabas to a declaration of principle that would echo through the centuries: "It was necessary that the word of God be spoken first to you. Since you thrust it aside and judge yourselves unworthy of eternal life, behold, we are turning to the Gentiles." This is not a decision made out of spite, but in obedience to the Servant of the Lord's own prophetic calling, to be "a light for the Gentiles." The joy of the Gentiles who believed and were "appointed to eternal life" contrasts with the fury of those who rejected, who stirred up the influential people of the city and expelled the apostles. Paul and Barnabas's final gesture—shaking the dust from their feet against them—is an act of solemn judicial testimony, not of personal vengeance. And, in the glorious paradox of the Gospel, they departed "filled with joy and with the Holy Spirit." Persecution did not empty their joy; paradoxically, it confirmed it, for they were suffering for the Name.
+
+### Conclusion
+
+Brothers, what Acts thirteen ultimately delivers to us is a living theology of missionary sending. The initiative is of the Spirit. The content is Christ, crucified and risen, the fulfillment of the promises. The reaction is polarized: acceptance with joy or rejection with hostility. And the sustaining strength, for those sent and for the church that sends them, is the joy of the Holy Spirit. This passage challenges us in our comfort. It asks our local church: are we attentive to the breath of the Spirit who may want to set apart some of our best to go where we cannot go? It asks every disciple: is my life so immersed in worship, fasting, and the Word, like the church in Antioch, that I can discern and obey a disruptive call from on High? And, above all, it reminds us that the message is non-negotiable. It is not self-help therapy, nor a life philosophy. It is the historical and salvific announcement that God has fulfilled His promise in Jesus of Nazareth. May we, like that early church, be a community that prays, that listens, that obeys, and that rejoices—even when obedience costs us our best—because the Spirit who sets apart and sends is the same who fills and sustains with a joy that no opposition can extinguish.

@@ -1,0 +1,80 @@
+
+export function translateBook(nome, idioma) {
+    if (!nome) return "";
+    if (idioma === 'pt') return nome;
+
+    // Normalização: lowercase e trim
+    const n = nome.toLowerCase().trim();
+
+    // Mapa Completo (SBB/IndiceBiblico)
+    const map = {
+        'gênesis': 'Genesis', 'genesis': 'Genesis',
+        'êxodo': 'Exodus', 'exodo': 'Exodus',
+        'levítico': 'Leviticus', 'levitico': 'Leviticus',
+        'números': 'Numbers', 'numeros': 'Numbers',
+        'deuteronômio': 'Deuteronomy', 'deuteronomio': 'Deuteronomy',
+        'josué': 'Joshua', 'josue': 'Joshua',
+        'juízes': 'Judges', 'juizes': 'Judges',
+        'rute': 'Ruth',
+        '1 samuel': '1 Samuel', '1samuel': '1 Samuel',
+        '2 samuel': '2 Samuel', '2samuel': '2 Samuel',
+        '1 reis': '1 Kings', '1reis': '1 Kings',
+        '2 reis': '2 Kings', '2reis': '2 Kings',
+        '1 crônicas': '1 Chronicles', '1 cronicas': '1 Chronicles', '1cronicas': '1 Chronicles',
+        '2 crônicas': '2 Chronicles', '2 cronicas': '2 Chronicles', '2cronicas': '2 Chronicles',
+        'esdras': 'Ezra',
+        'neemias': 'Nehemiah',
+        'ester': 'Esther',
+        'jó': 'Job', 'jo': 'Job',
+        'salmos': 'Psalms', 'salmo': 'Psalms',
+        'provérbios': 'Proverbs', 'proverbios': 'Proverbs',
+        'eclesiastes': 'Ecclesiastes',
+        'cantares': 'Song of Solomon', 'cânticos': 'Song of Solomon', 'canticos': 'Song of Solomon',
+        'isaías': 'Isaiah', 'isaias': 'Isaiah',
+        'jeremias': 'Jeremiah',
+        'lamentações': 'Lamentations', 'lamentacoes': 'Lamentations',
+        'ezequiel': 'Ezekiel',
+        'daniel': 'Daniel',
+        'oseias': 'Hosea', 'oséias': 'Hosea',
+        'joel': 'Joel',
+        'amós': 'Amos', 'amos': 'Amos',
+        'obadias': 'Obadiah',
+        'jonas': 'Jonah',
+        'miqueias': 'Micah', 'miquéias': 'Micah',
+        'naum': 'Nahum',
+        'habacuque': 'Habakkuk',
+        'sofonias': 'Zephaniah',
+        'ageu': 'Haggai',
+        'zacarias': 'Zechariah',
+        'malaquias': 'Malachi',
+        'mateus': 'Matthew',
+        'marcos': 'Mark',
+        'lucas': 'Luke',
+        'joão': 'John', 'joao': 'John',
+        'atos': 'Acts', 'atos dos apóstolos': 'Acts', 'atos dos apostolos': 'Acts',
+        'romanos': 'Romans',
+        '1 coríntios': '1 Corinthians', '1 corintios': '1 Corinthians', '1corintios': '1 Corinthians',
+        '2 coríntios': '2 Corinthians', '2 corintios': '2 Corinthians', '2corintios': '2 Corinthians',
+        'gálatas': 'Galatians', 'galatas': 'Galatians',
+        'efésios': 'Ephesians', 'efesios': 'Ephesians',
+        'filipenses': 'Philippians',
+        'colossenses': 'Colossians',
+        '1 tessalonicenses': '1 Thessalonians',
+        '2 tessalonicenses': '2 Thessalonians',
+        '1 timóteo': '1 Timothy', '1 timoteo': '1 Timothy', '1timoteo': '1 Timothy',
+        '2 timóteo': '2 Timothy', '2 timoteo': '2 Timothy', '2timoteo': '2 Timothy',
+        'tito': 'Titus',
+        'filemom': 'Philemon',
+        'hebreus': 'Hebrews',
+        'tiago': 'James',
+        '1 pedro': '1 Peter', '1pedro': '1 Peter',
+        '2 pedro': '2 Peter', '2pedro': '2 Peter',
+        '1 joão': '1 John', '1 joao': '1 John', '1joao': '1 John',
+        '2 joão': '2 John', '2 joao': '2 John', '2joao': '2 John',
+        '3 joão': '3 John', '3 joao': '3 John', '3joao': '3 John',
+        'judas': 'Jude',
+        'apocalipse': 'Revelation'
+    };
+
+    return map[n] || nome.charAt(0).toUpperCase() + nome.slice(1);
+}

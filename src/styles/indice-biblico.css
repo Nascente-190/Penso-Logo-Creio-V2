@@ -1,0 +1,200 @@
+/* src/styles/indice-biblico.css */
+
+/* container geral, versão compacta para Homilia */
+.indice-container.compacto {
+  padding: 1.5rem 1.75rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+
+  max-width: 980px;
+  /* largura máxima da faixa */
+  margin-left: auto;
+  /* centraliza horizontalmente */
+  margin-right: auto;
+
+  background: #051F20;
+  /* fundo sólido da paleta */
+  border-radius: 14px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+/* Layout em 2 colunas para separar AT e NT lado a lado */
+.indice-duas-colunas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* bloco por testamento em linha */
+.testamento-bloco-inline {
+  /* Remove margens e bordas antigas */
+  margin-top: 0;
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Separação visual apenas se empilhado (mobile) */
+@media (max-width: 1024px) {
+  .indice-duas-colunas-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.testamento-titulo-inline {
+  font-size: 1.2rem;
+  color: #d4af37;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  padding-bottom: 0.5rem;
+}
+
+/* linha de grupos (Pentateuco, Históricos etc.) */
+.grupos-linha {
+  display: flex;
+  flex-direction: column;
+  /* Empilha grupos verticalmente */
+  gap: 1.5rem;
+  /* Mais espaço entre categorias */
+}
+
+/* cada grupo em linha */
+.grupo-inline {
+  display: flex;
+  flex-direction: column;
+  /* Rótulo em cima, livros embaixo */
+  align-items: flex-start;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+/* rótulo do grupo */
+.grupo-label {
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  /* Mais discreto */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-left: 0.2rem;
+}
+
+/* livros em pills horizontais */
+.livros-linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.livro-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  /* Quadrado arredondado */
+  cursor: pointer;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.livro-pill:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: #D4AF37;
+  transform: translateY(-2px);
+}
+
+.livro-pill.ativo {
+  background: #D4AF37;
+  border-color: #D4AF37;
+  color: #111;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+/* Seta apontando para baixo quando ativo */
+.livro-pill.ativo::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #D4AF37;
+}
+
+/* capítulos em faixa logo abaixo do grupo ativo */
+.capitulos-linha {
+  width: 100%;
+  flex-basis: 100%;
+  /* Força quebra de linha no flex-wrap */
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  margin-bottom: 0.8rem;
+  animation: slideDown 0.3s ease-out;
+  cursor: default;
+  /* Evita cursor pointer no container */
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.capitulo-pill {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  font-size: 0.8rem;
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.capitulo-pill:hover {
+  background: #D4AF37;
+  color: #111;
+  border-color: #D4AF37;
+  transform: scale(1.1);
+}
+
+/* responsivo: empilha melhor em telas pequenas */
+@media (max-width: 768px) {
+  .indice-container.compacto {
+    padding: 1.25rem 1rem;
+  }
+
+  .grupos-linha {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .capitulos-linha {
+    margin-left: 1.4rem;
+  }
+}

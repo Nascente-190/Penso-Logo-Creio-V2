@@ -1,0 +1,37 @@
+---
+slug: "jo-5-mensagem-pastoral"
+titulo: "The Sound That Awakens the Dead"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "jo"
+capitulo: "5"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  João 5   O Som que Desperta os Mortos   Introdução  Há um silêncio que é mais do que a ausência de ruído; é um estado de alma. Por trinta e oito anos, um homem..."
+tags: ["esperanca", "fe"]
+---
+
+# PASTORAL MESSAGE
+# John 5
+
+## ***The Sound That Awakens the Dead***
+
+## Introduction
+
+There is a silence that is more than the absence of noise; it is a state of soul. For thirty-eight years, a man knew this silence by the pool of Bethesda, a silence ingrained with resignation, with frustrated waits, with averted gazes. His story was not merely one of physical paralysis, but the chronicle of a paralysis of hope. He was bound not only to a bed, but to a cycle: the legend that an angel stirred the waters, the rush of others, his own impossibility of arriving in time. Year after year, he saw the stirring from a distance, heard the murmur of those who succeeded, and withdrew again to his corner, defining his life by what he could never attain. How many of us, my beloved, do not have our own "pool of Bethesda"? A symbolic place where we deposit the faint hope that if something external would move, if a circumstance would change, if a person would extend a hand to us, then, and only then, would our life take off. We live waiting for the movement of the waters, forgetting that He who created all waters stands before us, asking a question that pierces decades of immobility: "Do you want to be made well?"
+
+## Development
+
+The encounter narrated in the fifth chapter of the Gospel of John is a sacred violence against the logic of passive hope. Jesus does not ask about the legend of the angel, nor does He discuss the veracity of the pool's phenomenon. He goes straight to the heart of the human question, which is always a question of will: "Do you want to be made well?" The question seems almost cruel, for it supposes a possibility of choice where apparently there is none. **Martyn Lloyd‑Jones**, in *Preaching and Preachers* (1971), observes that the great obstacle to divine healing is often not the severity of the disease, but the sick person's accommodation to their condition. The man answers not with a fervent "yes," but with an explanation that is, at its core, an accusation: "I have no one to put me into the pool." His identity was fused to his lack. His narrative was one of need. Christ, however, does not debate the narrative; He shatters it with a creative command: "Rise, take up your bed and walk." Christ's word is not a therapeutic suggestion; it is a generative force. It does not adapt to the man's reality; it creates a new reality *for* the man. Immediately, the man finds himself strong, capable, lifting what once carried him. The healing is instantaneous, but its meaning is procedural: he must publicly carry the symbol of his former weakness, walking with it.
+
+This miracle, however, is merely the opening of a much deeper drama. It occurs on a Sabbath, and by ordering the man to carry his bed, Jesus intentionally touches the nerve of a religiosity that had transformed God's gift – the Sabbath rest – into a burden of prohibitions. The reaction of the religious authorities is not one of joy for the restored life, but of fury for the transgressed rule. They interrogate the healed man, but their interest is not in the source of grace, but in the source of the infraction. **John Stott**, in *The Cross of Christ* (1986), comments that legalism is blind to the person, seeing only the principle; it is deaf to praise, hearing only the breach of protocol. The man then points to Jesus. And it is here that the conflict expands, from the periphery of behavior to the center of identity. Confronted, Jesus does not apologize. He radically elevates the level of the discussion: "My Father has been working until now, and I have been working." He is not merely asserting authority over the Sabbath; He is asserting identity with the Father. The words that follow are among the most dense and revolutionary in the Gospel: the Son can do nothing of Himself; the Father shows the Son all that He does; the Father gives life to the dead, and the Son gives life to whom He will; the Father has entrusted all judgment to the Son.
+
+Here, the healing of the paralytic is revealed as a sign-prophecy. It was a living illustration of an absolute spiritual truth: just as Jesus's word gave strength to atrophied muscles, His voice gives life to dead souls. **J. I. Packer**, in *Knowing God* (1973), reminds us that the doctrine of regeneration – the new birth – is the heart of the gospel. It is not a moral reformation, but a spiritual resurrection. "Most assuredly, I say to you, the hour is coming, and now is, when the dead will hear the voice of the Son of God; and those who hear will live." That man by the pool was a walking metaphor of the human condition under sin: physically alive, but spiritually dead, unable to move toward God. The voice of the Son is the only agent capable of producing this awakening. The miracle at Bethesda was a microcosm of the great miracle Christ came to perform.
+
+Jesus then presents witnesses of His identity and authority: John the Baptist, the very works He performed, the Father who sent Him, and, climactically, the Scriptures. He accuses His listeners of a fatal error: "You search the Scriptures, for in them you think you have eternal life; and these are they which testify of Me. But you are not willing to come to Me that you may have life." Behold the tragic paradox that still haunts many religious hearts today: a great zeal for the sacred text, a dedication to its letter, accompanied by an intimate resistance to the person who is its central theme. We study the Bible as an end in itself, and not as the means that leads us to Christ. We cling to its ordinances, like the Sabbath, but close our ears to its personal and transformative voice. The pastoral message emerging from this chapter is an urgent call to move from venerating the book to encountering the Author; from seeking life in rules, to receiving Life in the person of Jesus.
+
+## Conclusion
+
+My brother, my sister, what is your "pool of Bethesda"? In what secondary and fallible hope have you deposited your desire to be healed, to be made whole, to have life? Is it in the stirring of certain circumstances? In the help of certain people? In the meticulous fulfillment of certain religious obligations? Christ passes by your place of stagnant waiting and asks you the question that dissolves thirty-eight years of excuses: "Do you want to be made well?" The answer is not in explaining to Him why you have not yet succeeded. The answer is in hearing the command that follows: "Rise." His word is creative. It does not wait for you to become strong in order to rise; it is upon hearing it and obeying it that strength is granted. Perhaps obedience begins by publicly carrying the mark of your former weakness, now as a trophy of grace. Do not fear the reproach of those who prefer the order of rules to the glorious disorder of a miracle. He came to give life to the dead. His voice is sounding. This is not the day to wait for the movement of the waters. It is the day to hear the Son of God and live.

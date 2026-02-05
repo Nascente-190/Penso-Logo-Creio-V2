@@ -1,0 +1,35 @@
+---
+slug: "apocalipse-9-mensagem-pastoral"
+titulo: "The Sound of the Trumpet and the Breath of Mercy"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "apocalipse"
+capitulo: "9"
+data: "2026-01-22"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  Apocalipse 9   O Toque do Trompete e o Sopro da Misericórdia   Introdução  Há uma quietude que precede a tempestade, um silêncio carregado que parece suspender..."
+tags: ["luto", "medo"]
+---
+
+# PASTORAL MESSAGE
+# Revelation 9
+
+## ***The Sound of the Trumpet and the Breath of Mercy***
+
+## Introduction
+
+There is a stillness that precedes the storm, a charged silence that seems to suspend the very air before the breaking of thunder. So it is with the human soul when, in its most introspective moments, it encounters the darkest chapters of divine revelation. Revelation nine is one of those rugged places in Scripture, where the landscape is of smoke rising from the abyss, of locusts with the power of scorpions, of armies mounted on horses whose heads are like lions, and of fire, smoke, and sulfur issuing from their mouths. It is natural, my child, for the heart to contract and the mind to seek refuge in allegorical interpretations that soften the blow of the image. But come, sit here, not as before a treatise on systematic eschatology, but as a child listening to a father speak of serious things, things that hurt, but are necessary. For even here, at the epicenter of judgment, the Shepherd of our souls does not cease to shepherd.
+
+## Development
+
+The vision unfolds from the fifth angel and his trumpet blast. A star, which is a person, receives the key to the shaft of the abyss. **Herman Bavinck**, in his *Reformed Dogmatics* (1918), with the solidity peculiar to him, reminds us that the abyss, in the biblical worldview, is the place of restraint for the forces of chaos and evil, awaiting judgment. When the key turns in the lock, it is not chaos loosed by accident or by a successful rebellion. It is a sovereign act, permitted within the inscrutable designs of God. The smoke that darkens the sun and the air is not a symbol of doubt, but of a deliberate judicial action. And from the smoke come the locusts, hybrid and terrible creatures, with a specific instruction: not to harm the grass, nor any green plant, nor any tree, but only those people who do not have the seal of God on their foreheads. Here, dear friend, is the first sigh of grace in the midst of judgment. The judgment is selective. There is a mark, a seal, that separates. It is the mark of the Lamb, purchased not with gold or silver, but with His precious blood. While the world suffers the plague, God's people are preserved. Not from circumstantial pain, not from the mourning or deprivation that a collapsing world brings, but from the final sting, from the spiritual torture of being unprotected from the wrath of God. **John Stott**, in *The Cross of Christ* (1986), articulated with pastoral clarity that divine wrath is not a vengeful whim, but His holy and inevitable response to evil. And the seal is the shield that guards us from that which is the only true calamity.
+
+The suffering inflicted by these locusts is described as a torture, similar to that of a scorpion. And people will seek death, but death will flee from them. There is an existential depth in this image that goes beyond physical punishment. It speaks of the agony of the unredeemed soul, of the conscience under conviction, of the horror of existing under the weight of one's own sin without the possibility of the final oblivion of death. It is a portrait of absolute hopelessness. And what is humanity's response, after five months of this agony? The text is devastatingly clear: "They did not repent of the works of their hands." Idolatry, murders, sorceries, sexual immorality, thefts—all remain. **Timothy Keller**, in *Counterfeit Gods* (2013), often argues that sin progressively hardens the heart. Pain, instead of leading to repentance, can lead to a deepening into self, to a tighter clinging to the idol that promises relief, even when it is the source of the torment. God's judgment, then, also serves as a mirror, revealing the true condition of the unregenerate human heart: its almost infinite capacity to resist grace, even when manifested through the most severe discipline.
+
+And then, the sixth angel sounds. The voice that releases the four angels bound at the great river Euphrates is not Satan's, but comes from the four horns of the golden altar which is before God. This detail, often overlooked, is of immense pastoral importance. **Martyn Lloyd-Jones**, in his sermons on *Romans* (1970s), emphasized that nothing, absolutely nothing, escapes God's sovereign control, not even the most destructive forces. They are released to fulfill a specific purpose and a specific time: an hour, a day, a month, and a year. The mathematics of sovereignty is precise. The mounted army, with their breastplates of fire, hyacinth, and sulfur, with heads like lions and tails like serpents, is an overwhelming force of destruction. A third of mankind is killed. The scale is apocalyptic. And, again, the refrain repeats, like a divine lament: "The rest of mankind, who were not killed by these plagues, did not repent." The list of sins repeats, now with a significant addition: "nor of their thefts." The hardening is complete. The hand extended in judgment is interpreted not as a call, but as a reason to cling more tightly to mute idols, fleeting pleasures, illicit gains.
+
+## Conclusion
+
+What then, beloved child, should we take from this valley of shadows? First, the solemn sovereignty of God. Nothing happens beyond the reach of His scepter. The abyss has a key, and the key is in His hands. This is not a cause for terror for the one who has the seal, but for reverent fear and deep trust. Our world may seem ungoverned, but every force, even the most evil, moves only within the limits He has drawn. Second, the horrifying and persistent reality of unrepentant sin. The chapter is a severe diagnosis of the human heart, showing that pain, by itself, does not cure. It can only reveal what is already there. This should lead us to a radical dependence on the regenerating grace of the Holy Spirit. No sermon, no disaster, no tribulation can replace the miracle of the new birth. Finally, and most importantly, the infallible security of the seal. While the locusts are permitted to torment, they have an absolute prohibition: to touch the one who belongs to Christ. Your life, your final soul, is hidden with Christ in God. The trumpets sound, the judgments unfold, but over the head of the redeemed there is a divine *Hinneni*—"Here I am." Therefore, when reading these pages, do not read with fear of being consumed by the plague, but with a heart grateful for the blood that has marked you. And, moved by that gratitude, pray with tears for those who, hardened, seek the death that flees, while you, marked by grace, possess the life that is eternal.

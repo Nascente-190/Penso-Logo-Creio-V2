@@ -1,0 +1,39 @@
+---
+slug: "joao-20-mensagem-pastoral"
+titulo: "The Sound of Emptiness and the Sound of the Name"
+tipo: "mensagem-pastoral"
+origem: "biblia"
+livro: "joao"
+capitulo: "20"
+data: "2026-01-21"
+autor: "Capelão Nascente"
+readTime: "7 min read"
+imageUrl: ""
+tema_principal: "MENSAGEM PASTORAL  João 20   O Tom Vazio e o Som do Nome   Introdução  Há um silêncio que pesa mais do que qualquer barulho; um vazio que ecoa mais alto que qualquer grito. É o si..."
+tags: ["amor", "luto", "medo"]
+---
+
+# PASTORAL MESSAGE
+# John 20
+
+## ***The Sound of Emptiness and the Sound of the Name***
+
+### Introduction
+
+There is a silence that weighs more than any noise; an emptiness that echoes louder than any scream. It is the silence that settles after departure, the void left by an absence that was, until yesterday, a presence. Mary Magdalene walked in the dim light of dawn carrying this silence within her. The tomb, which should have been the final point of her pain, had become just another echo chamber for her despair. The removed stone was not an invitation, but a violation. The stolen body was not a mystery, but a final cruelty. She runs, and her hurried steps on the dusty path beat to the same rhythm as her broken heart: *He is gone. They have taken even this from us*. How many of us have not walked, in some dawn of the soul, under the same leaden sky, towards a tomb that promised at least the sad dignity of an end, only to find it violated and empty? Life, at times, does not seem to merely take what we love, but to mock the little we had left: the right to weep before a headstone.
+
+### Development
+
+The narrative that John, the beloved disciple, delivers with the precision of an eyewitness and the depth of a theologian, begins in the dark. **F. F. Bruce**, in his classic *The Gospel of John* (1983), observes that "the first day of the week" is not a mere chronological detail, but a silent theological declaration. While the world still slept on the Sabbath of the old creation, a new creation, imperceptible to human eyes, was already breaking the bonds of death. Mary, Peter, and John represent the three archetypal human responses to the unexpected divine: the response of desolate love that sees only absence (Mary), the response of impulsive action that enters the mystery but does not comprehend it (Peter), and the response of silent perception that, even without understanding everything, begins to believe (John). They see the linen cloths, the face cloth folded by itself. They are details that shout. A body thief would not have such care; disorder would be the rule. That order was a message. **William Hendriksen**, in his *Exposition of the Gospel of John* (1953), comments that the position of the cloths was an eloquent sign that Jesus's body was not removed, but *transfigured*, passing through them like light through glass, leaving the mortal shell intact, like the empty cocoon left by the butterfly.
+
+But Mary remains outside, trapped in the cycle of weeping. She sees angels and is not amazed; she sees Jesus and mistakes Him for the gardener. Pain can blind us so much that it renders us incapable of recognizing the answer that is before our eyes. She seeks a corpse and is confronted with Life. And then, the pivotal moment of all human history, and the most intimate moment of any faith journey, happens not with a thundering theophany, but with a single word: "Mary." Jesus does not convince her with theological arguments about the resurrection. He does not present the evidence of the folded cloths. He simply pronounces her name. And in the familiar cadence of that voice she knew so well – the voice that once cast out seven demons from her soul, the voice that forgave her and dignified her – the whole world reconfigured itself. **C. H. Spurgeon**, in his sermon *The First Appearance of the Risen Lord* (1887), exclaims: "Oh, what power there is in the familiar tone of grace! The demons knew His voice, and trembled; Mary knew it, and lived. It is the same voice that calls His sheep by name, and they follow Him." Faith in the resurrection, for Mary, was not born from a syllogism, but from a sound. It was not a logical conclusion, but a relational recognition.
+
+The scene shifts to the closed setting where the disciples, seized by fear, were hiding. The locked doors are a powerful symbol of the human heart in retreat, trying to protect itself from more pain, more persecution, more disappointment. And it is precisely through these closed doors that the risen Christ presents Himself. His peace is not the absence of trouble, but His sovereign presence in the midst of it. He shows His hands and His side. The resurrection does not erase the marks of the cross; it transforms them into seals of authenticity and emblems of victory. He who conquered death eternally bears the scars of the love that led Him to face it. And then, He breathes on them and says: "Receive the Holy Spirit." **John Calvin**, in his *Commentary on the Gospel of John* (1553), sees here a symbolic and proleptic act, a visible promise of what would be poured out at Pentecost. It is the breath of the new Exodus, the new creation. Adam received the breath of natural life; the new humanity, represented by the disciples, receives the breath of spiritual and missional life. The peace received is not to be kept behind locked doors; it is to be carried, with the authority of forgiveness, to a world fractured by sin.
+
+And yet, there is Thomas. The skeptic, the realist, the one who demands tangible evidence. How often are we Thomas, confusing healthy skepticism with a hardness of heart that refuses to believe the reliable testimony of the community of faith? Jesus, in His condescending grace, meets Thomas's demand. "Put your finger here…" But note that Thomas, before the living reality of Christ, no longer needs to touch. His demands evaporate before worship. His declaration, "My Lord and my God!", is the confessional pinnacle of the Gospel of John. **J. C. Ryle**, in his *Expository Thoughts on the Gospels* (1856), argues that the beatitude Jesus pronounces – "Blessed are those who have not seen and yet have believed" – is not a rebuke to Thomas, but an extension of grace to us, who are centuries removed from that closed setting. Our faith, nourished by the apostolic testimony written under the inspiration of this same Spirit, is equally valid and equally blessed.
+
+### Conclusion
+
+Brother, sister, what is your empty tomb? What is the pain that made you believe everything ended in failure, in loss, in silence? You may be, like Mary, looking into the place of death and seeing only absence. You may be, like the disciples, locked behind the doors of fear and discouragement. You may be, like Thomas, demanding proofs that life seems to refuse to give. The pastoral message of this chapter is that the risen Christ specializes in appearing precisely in those places. He comes to the garden of individual weeping and calls you by name, in the intimate cadence that only you and He know. He passes through the locked doors of your deepest fears and offers a peace that the world can neither give nor take away. He does not despise your doubts, but presents Himself to you, scars and all, inviting you to a faith that goes beyond mere empirical verification.
+
+Do not seek among the dead the One who lives. Your mourning may be real, but it is not the end of the story. Your fear is understandable, but it is not the final word. Your doubt is permitted, but it is not the final state. He is risen. And because He lives, your weeping can be transformed into proclamation, your fear into mission, and your doubt into prostrate worship. The tomb is empty. The gardener is the King. And your name, whatever it may be, is on the tip of His tongue, ready to be pronounced in this dawn that, although still dark, is already the first day of a new creation.

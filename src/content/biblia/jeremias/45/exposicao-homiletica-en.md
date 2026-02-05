@@ -1,0 +1,65 @@
+---
+slug: "jeremias-45-pregacao-tecnica"
+titulo: "The Breath of God and the Dust of the Palace: A Word for the Man Who Saved the Scrolls and Lost the World"
+tipo: "pregacao-tecnica"
+origem: "biblia"
+livro: "jeremias"
+capitulo: "45"
+data: "2026-01-24"
+autor: "Capelão Nascente"
+readTime: "75 min read"
+imageUrl: ""
+tema_principal: "PREGAÇÃO EXPOSITIVA  Jeremias 45   O Sopro de Deus e o Pó do Palácio: Uma Palavra para o Homem que Salvou os Pergaminhos e Perdeu o Mundo   Texto-base: Jeremias 45:1-5   Eixo Teol..."
+tags: ["batalha", "luto", "sonho"]
+---
+
+# EXPOSITORY PREACHING
+# Jeremiah 45
+
+## ***The Breath of God and the Dust of the Palace: A Word for the Man Who Saved the Scrolls and Lost the World***
+
+## Text: Jeremiah 45:1-5
+
+## Theological Axis: God's faithfulness amidst the collapse of all human securities is not cheap comfort, but a radical reorientation of the soul, which exchanges worldly greatness for participation in the preservation of the Eternal.
+
+## Introduction
+
+Let us imagine the scene, brothers and sisters. The year is 586 B.C., or shortly before. The air in Jerusalem is heavy, not only with the desert heat, but with the smell of ashes and the bitter taste of siege. The Chaldeans, merciless, tighten their grip on the city. Within the walls, hopelessness is an epidemic deadlier than famine. And in the midst of this institutional, national, and spiritual chaos, there is a man in a perhaps stuffy room, illuminated by the flickering light of an oil lamp. His name is Baruch, son of Neriah. He is not a prophet, not a priest, not a prince. He is a scribe. His weapons are the stylus and the parchment; his battlefield, the wax tablet. He is the secretary, the amanuensis, the right hand of the prophet Jeremiah, whose voice was as inconvenient as it was true. While the world around him – the world of Solomon's Temple, of David's throne, of the chosen nation – crumbles to pieces, Baruch has a seemingly quixotic task: to record, copy, preserve words. Words of judgment. Words of lament. Words that seemed to hasten the very ruin they described. And it is at this moment, when the scribe's soul reaches its lowest point, crushed between faithfulness to a rejected ministry and the natural instinct for self-preservation and success, that the Lord, through Jeremiah, addresses to him – and to him alone – an entire chapter. A personal chapter. A divine sigh in the ear of a disillusioned man. Jeremiah 45 is not about nations, but about a heart. It is not about the collapse of a kingdom, but about the construction of a perspective. Let us come to this intimate oracle.
+
+## Proposition
+
+Faced with Baruch's lament, who sought greatness for himself in a collapsing world, the Lord reveals, in this brief and powerful passage, three immutable truths: first, that **the divine action of undoing is sovereign, total, and intentional**; second, that **human ambition for security and status within condemned structures is a vain fatigue**; and third, that **God's gift to the faithful believer is not exemption from suffering, but life itself as spoil amidst universal ruin**.
+
+## I. The Sovereign Undoing: The Building God Is Plucking Up, Breaking Down, and Destroying
+
+The oracle begins not with an embrace, but with a reminder of cosmic reality. The Lord speaks to Baruch: "Thus you shall say to him, 'Thus says the Lord: Behold, what I have built I am breaking down, and what I have planted I am plucking up, that is, the whole land'" (Jer 45:4). Observe the language, my friends. **John Calvin**, in his *Commentaries on the Book of the Prophet Jeremiah* (1854), notes with precision that God here claims authorship. It is not the Chaldeans, it is not bad luck, it is not the natural course of history. It is *I*, says the Lord. *I* built. *I* planted. And now, *I* am breaking down and plucking up. The image is of a divine farmer and a celestial architect reversing His own work. What He planted – the cedar of the kingdom of Judah, the chosen vineyard – He now plucks up. What He built – the holy city, the house of David – He now breaks down.
+
+This is the first lesson for the troubled soul: our suffering often occurs within the greater theater of God's sovereign action. Baruch saw the Babylonian siege. God shows him that behind Nebuchadnezzar is the hand that once anointed David. **Walter Brueggemann**, in *A Commentary on Jeremiah: Exile and Homecoming* (1998), emphasizes that this verse is the hermeneutical key not only for chapter 45, but for the entire trauma of the exile. The pain is not accidental; it is pedagogical. The ruin is not chaotic; it is judicial. The Eternal One is not a bewildered spectator, but the primary agent. And why? Because what was built and planted had become corrupt. The vineyard produced wild grapes. The building became a den of thieves. God's action, therefore, is not capricious, but the necessary and painful surgery of the Faithful Gardener upon His diseased orchard.
+
+Brothers and sisters, how many of us, like Baruch, lament the collapse of our "building" – be it career plans, health, relationships, financial stability – without realizing that we may be weeping over the demolition of something God Himself is undoing? He plants and He plucks up. He builds and He breaks down. Our anguish is amplified when we interpret the demolition as a failure of His care, when, in fact, it may be the deepest expression of His zeal. He does not destroy for destruction's sake, but to release the ground for a new planting, a new building, which He Himself, in due time, will accomplish. The question for Baruch – and for us – is not "Why is this happening?", but "What is the God who both builds and breaks down teaching me amidst the rubble?". The undoing is sovereign. And because it is sovereign, it is not without purpose.
+
+## II. The Vain Fatigue: The Pursuit of Greatness in a Passing World
+
+And then we come to the heart of Baruch's lament, exposed by the Lord: "And do you seek great things for yourself? Seek them not" (Jer 45:5a). What a pastoral blow! What a precise diagnosis! Baruch never verbalized this. His discouragement was generic: "Woe is me now! For the Lord has added grief to my sorrow; I am weary with my groaning, and I find no rest" (Jer 45:3). It sounds like exhaustion, self-pity, overload. It even sounds pious. But God goes straight to the hidden tumor: behind the weariness in the Lord's work, there was a wounded expectation. Baruch, the faithful scribe, perhaps expected that his association with the prophet – however unpopular – would bring him some kind of distinction, honor, security, or influence. He was seeking "great things." In Hebrew, *gedolot*: big, important, magnificent things.
+
+**J. A. Thompson**, in *The Book of Jeremiah* (1980), suggests that Baruch, belonging to a prominent family (his brother Seraiah was a royal official, Jer 51:59), may have nurtured political or social ambitions that were frustrated by Jeremiah's ministry, which inevitably placed his associates on a collision course with the establishment. His work of preserving God's Word placed him at odds with the entire system that conferred status. And he grew weary. Baruch's fatigue, therefore, was not physical, but existential. It was the fatigue of investing in an enterprise that only brought social loss. It was the weariness of carrying the scrolls of truth in a world that paid in gold to the bearers of pleasant lies.
+
+Here, the Lord's voice echoes through the centuries with cutting clarity. He asks each of us: "And do you seek great things for yourself?" Greatness of recognition, of applause, of uninterrupted comfort, of a life exempt from the pains of your time. Do you seek to build your little palace of security and prestige within a world, an age, an order that I, the Lord, have declared to be under judgment and in the process of dissolution? It is vain fatigue. It is like trying to elegantly furnish a ship that is already sinking. **Martyn Lloyd-Jones**, in his sermons on the Christian life, often warned against the danger of seeking "great worldly success," even in religious spheres, as a substitute for true joy and contentment in Christ. Baruch sought greatness *for himself*. And God says: "Seek them not." The command is direct. Self-centered ambition, even when disguised as religious service, is an idol that crumbles along with the idols of the nation. The call is for radical detachment. Do not seek your name in the annals of the palace that will be set ablaze. Seek, rather, to have your name written in the Book of Life by the Eternal One who remains.
+
+## III. The Spoil of Grace: Your Life as War Booty
+
+And then, comes the promise. Not the promise Baruch wanted – of immediate rescue, of restored honor, of the siege lifting – but the promise he *needed*. "Behold, I will bring disaster on all flesh, declares the Lord. But I will give you your life as a prize of war in all places to which you may go" (Jer 45:5b). Oh, what a declaration! After the description of universal judgment ("all flesh") and the prohibition of seeking greatness, behold the gift: your life. **John Goldingay**, in *Uprooting and Planting: A Commentary on Jeremiah* (2021), highlights the brutal contrast. Everything will be destroyed. Everything will be the invader's spoil. But for you, Baruch, your spoil, your precious war plunder, will be… your own life. Not your life of status, not your life of comfort in the palace, not your life of fulfilled ambitions. Just life. Breath. Continued existence.
+
+Brothers and sisters, let us understand the depth of this. In a national holocaust, where everything that gave value, identity, and meaning to a Jew's life – Temple, Land, King, City – would be reduced to ashes, God promises Baruch the most fundamental and, at that hour, most precious good: survival. But note the condition: "in all places to which you may go." Baruch would go into exile. He would not be spared the collective trauma. He would experience uprooting, humiliation, loss. The promise was not of exemption, but of preservation *within* the judgment. His life would be his "spoil," his *shalal*. A soldier risks everything in battle for the hope of plunder. God tells Baruch: your battle for faithfulness, fought in the solitude of the scribe, will have as its reward the very fact that you are alive to tell the story. Your life will be the tangible proof of my faithfulness amidst the collapse.
+
+**Geerhardus Vos**, the great theologian of biblical eschatology, would remind us that here lies an eschatological principle. Present life, as a gift from God, is a pledge, a foretaste of eternal life. **Charles Spurgeon**, in his sermon "Life a Prize," drawn from this text, would proclaim with eloquence: "Brother, your life is a spoil! Guard it! Value it! Do not trade it for the ephemeral greatness of Egypt! A man who has his life given by God as a spoil of grace is a rich man, even if he begs for bread; he is a secure man, even if he wanders through foreign lands." This is the final reorientation. God does not grant Baruch's specific request for relief and greatness. Instead, He gives him a new lens through which to see everything: your life, sustained by my hand, is the treasure. Everything else may be taken, but this gift – existence under my providential care – this, neither the Babylonian sword, nor the furnace of affliction, nor the captivity of the soul can steal. It is the spoil of the war that I, the Lord, wage against sin.
+
+## Conclusion
+
+What, then, do we learn from the divine sigh in the ear of the disillusioned scribe? We learn that when our particular worlds collapse – be it health, job, family, dreams – our first instinct, like Baruch, is to lament the grief added to sorrow and to seek, even if secretly, a greatness, a security, a solution that restores the old order. And then, the Word of the Lord reaches us in our dark corner.
+
+It tells us: "See what I am doing. This undoing is mine. Trust in my sovereignty, even when it is clothed in judgment." It asks us, penetrating the depths: "Are you seeking great things for yourself? Stop seeking. The palace is in flames." And finally, it gifts us with the most austere and sweetest promise: "Amidst this disaster that strikes all flesh, to you, I will give your life as a spoil."
+
+Brothers and sisters, the call for us today is the call for Baruch. It is the call to be faithful scribes of an unpopular Word in a collapsing world. It is the call to abandon the pursuit of the greatness of perishing Egypt, and to accept, with solemn gratitude and tear-filled eyes, the supreme gift: our life, preserved by grace, as spoil from the battle that Christ has already won on the cross. You may lose everything. But if you have Christ, you have life. And life in Christ is the spoil that no Babylonian, no crisis, no grief, and not even death itself can snatch away. Hold your stylus, scribe of God. Keep writing. Your story does not end in captivity. It ends in the city whose architect and builder is God.
+
+## **Amen.**
