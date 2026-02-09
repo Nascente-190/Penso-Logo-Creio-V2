@@ -1,32 +1,26 @@
 ---
 slug: "cantares-05-oracao"
-titulo: ""
+titulo: "O Sleeping Bride, Awake!"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "05"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "5 min read"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "PRAYER Song of Songs 5 O Sleeping Bride, Awake! Lord, God of the Covenant, we, Your Church, call upon You this night with the hoarse voice of one who slept while the Beloved knocked at the door..."
+tags: ["love"]
 ---
+
 # PRAYER
-<br>
+# Song of Songs 5
+## ***O Sleeping Bride, Awake!***
 
-# Song of Solomon 05
-<br>
+Lord, God of the Covenant, we, Your Church, call upon You this night with the hoarse voice of one who slept while the Beloved knocked at the door. Song of Songs five is the mirror of our collective soul, and in it we see, with terror and tears, our own image: the complacent bride, the wife who hears the voice of her Well-Beloved, who feels the latch tremble under His wounded hand, and yet invents excuses. “I had put off my garment; how could I put it on? I had bathed my feet; how could I soil them?” Oh, what a wretched portrait of our settled piety! We have installed ourselves in the comfort of salvation received, put on the robe of justification like pajamas, and consider it too great a nuisance to get up to open to the Bridegroom who yearns for intimacy. Forgive us, O Christ. Forgive this spiritual lethargy that we call rest, this sacred laziness masquerading as holiness.
 
-<br>
+We hear You, Comforter Spirit. We hear Your call through the preached Word, through the groaning of creation, through the crushing silence of our empty altars. We feel the latch of our conscience tremble under the touch of Your insistent grace. And yet, Lord, how often do we respond with the dead logic of convenience? “I have already prayed today; I have already read the Scriptures; I have already tithed.” And while we entertain these petty calculations, You withdraw. “My beloved had turned and gone,” cries the bride. This is the greatest tragedy of church life: the felt presence becoming agonizing absence. We provoke You to jealousy, O Zealous God. We seek You too late, and when we go out into the streets of our religiosity, of our frenetic activity without anointing, we find only emptiness. The sentinels of empty tradition wound us, take from us the veil of pretended holiness, and we are left naked, wounded, and desperate for the loss we ourselves caused.
 
-## ******
-<br>
+Therefore, in this hour, we cry out for a miracle, O God of Elijah. We cry out for a revival that is not a spectacle, but an awakening. A tremor that begins in the pastor's heart and reaches the last pew, that melts the wax of deaf ears and ignites the wet wood of our hearts. Tear us from this sleep, Lord! Rip apart the flimsy excuses with which we cover our spiritual nakedness. Make us run, like the repentant bride, through the streets and squares, not to display wounds, but to ask, with the urgency of one who has lost the greatest treasure: “Have you seen him whom my soul loves?” May this be the only question of Your Church: Where is the Lord? Where is His glory? We surrender to Your search. Invade our selfish repose. Knock with such force that the hinges of our complacency come loose. We want to find You, not for our comfort, but for our astonishment. So that, upon seeing You, we may be transfigured by Your love, which is strong as death and whose coals are flashes of fire.
 
-O Lord God, our heavenly Father, before Thee we bow with reverence, acknowledging that Thou art the Beloved of our souls, He who seeketh us even when our doors are shut and our hearts are slumbering. Thou, who passest by in the street and puttest forth Thy hand by the hole of the door, art He who giveth not up on Thy love, even when our negligence and sloth make us slow to open unto Thee. We worship Thee, O Faithful One, whose perseverance in loving is stronger than our unfaithfulness in answering. Thy voice is sweet, and Thy countenance is more desirable than thousands of gold and silver, and in Thee alone do we find the rest for which our souls do yearn.
-
-We confess, O God, our guilt and our poor estate. How often, Lord, have we heard Thy call at the midnight hour of our soul, and delayed to rise, being settled in the bed of our selfish comfort! Our heart trembleth, but our body remaineth slothful. We seek Thee afterward, but find Thee not; we call upon Thy name, but the answer seemeth delayed, and the watchmen of the city, the circumstances and afflictions of life, seem to wound us and to strip us bare. We are sick with love, but the object of our love seemeth absent. Our soul longeth, but our eyes behold Him not. In our weakness and slowness, we cry out for mercy. Have pity upon us, O Beloved of the elect, and leave us not in the anguish of Thy seeming absence.
-
-And behold, even in this pain, even in this seeking and not finding, Thou revealest the depth of Thy purpose. For this longing, this sickness of love, is more precious than a full and easy satisfaction. Thou teachest us, through the dark night of the soul, to value the light of Thy presence as the greatest of all treasures. This anguished seeking sanctifieth our affection, purifieth our desire, and maketh us cry with more passion: "Tell me, O Thou whom my soul loveth, where Thou feedest Thy flock?" The absence Thou allowest maketh the reunion infinitely sweeter, and the delay in opening the door teacheth us never again to hesitate when we hear Thy voice. Thus, O God, even our weakness and our failure become a stage for the manifestation of Thy persevering grace and Thy love which overcometh all resistance.
-
-## Amen
+Here we are, sleeping Bride and now awakened by remorse and hope. Take us. Possess us. Do not let us return to the lukewarm bed of indifference. May our “open to me, my sister, my love, my dove, my perfect one” be the unison cry of a generation that, finally, rises to open the door. In the name of Jesus, the coming Bridegroom. Amen.

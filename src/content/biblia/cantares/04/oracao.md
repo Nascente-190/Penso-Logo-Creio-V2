@@ -1,32 +1,31 @@
 ---
 slug: "cantares-04-oracao"
-titulo: ""
+titulo: "Ó Fogo do Céu, Consome-nos!"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "04"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min de leitura"
+readTime: "5 min de leitura"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "ORAÇÃO  Cantares 4   Ó Fogo do Céu, Consome-nos!  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não com palavras polidas de um ritual frio, mas com..."
+tags: ["amor", "medo"]
 ---
+
 # ORAÇÃO
-<br>
+# Cantares 4
 
-# Cantares 04
-<br>
+## ***Ó Fogo do Céu, Consome-nos!***
 
-<br>
+Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não com palavras polidas de um ritual frio, mas com a língua desatada do desespero e a voz rouca da mais profunda saudade. Nós Te contemplamos, através da janela embaçada deste Cântico, e vemos um retrato que nos fere. Vemos o Amado descrevendo a Amada: “És toda formosa, amiga minha, e em ti não há defeito”. E estas palavras, ó Deus, caem sobre nossa geração como sentença. Elas ecoam nos corredores vazios de nossas igrejas, nas reuniões onde discutimos métodos, mas perdemos o primeiro amor; elas sussurram em nossos ouvidos enquanto priorizamos a estética do culto e negligenciamos o ardor do coração. Nós, que nos chamamos de Tua Noiva, somos confrontados com a visão daquela que é *sem defeito* aos olhos do seu Amado, e a comparação nos esmaga. Onde está o nosso brilho? Onde está o perfume do nardo, derramado em adoração extravagante? Nossos lábios são como fio de escarlata? Ou estão selados pelo medo, pela crítica, pela frieza? Nossas têmporas, Senhor, estão elas rubras como a romã do amor sacrificial, ou pálidas pela indiferença?
 
-## ******
-<br>
+Ah, Senhor! O Amado fala de jardim fechado, fonte selada. E nosso coração geme. Nós abrimos as portas para todo vento de doutrina, para toda moda passageira, para todo entretenimento disfarçado de espiritualidade. Nossa fonte não está selada para Ti; está poluída pelos córregos turvos deste século. Permiti-mos que estranhos colhessem nossas especiarias mais preciosas – nossa intimidade, nossa devoção silenciosa, nossa capacidade de maravilhar-nos com a Tua Palavra simples. Clamamos por avivamento, mas tememos o fogo que consome a palha. Desejamos o poder, mas fugimos da pureza que o precede. Queremos ver milagres nas ruas, mas nos recusamos ao milagre mais profundo: a transformação do nosso caráter à imagem do Noivo.
 
-Ó grande e glorioso Deus, cujo amor é mais forte do que a morte e cujas brasas são fogo de chama divina, nós nos prostramos diante de Ti, maravilhados. Tu nos contemplas, ó Noivo das nossas almas, e em Teus olhos há um brilho que nos santifica. Tu vês não o que somos por nossa própria culpa, mas o que seremos por Tua graça soberana. Cada elogio que sai de Tua boca, cada palavra de deleite, é um decreto de transformação, um sussurro do céu que nos chama à beleza que nos destinaste desde a fundação do mundo. Nós Te adoramos, ó Amado das almas, porque o Teu olhar nos redime e o Teu amor nos constrange.
+Por isso, hoje, com as lágrimas da noiva que se reconhece longe do seu Senhor, nós clamamos. Não por espetáculo. Não por fama. Clamamos pelo fogo santo do teu ciúme. **Jonathan Edwards**, em *Uma Narrativa de Surpreendentes Conversões* (1737), descreveu aquele avivamento como um tempo em que “as pessoas estavam cheias de amor a Cristo, e cheias de terror ao perceberem sua própria vileza”. É isto que pedimos, ó Espírito Santo! Rasga os céus e desce! Derrama sobre nós esse amor avassalador por Cristo, acompanhado do terror santo que nos faz ver nossa própria miséria. Quebra nossa dureza. Inunda nosso jardim fechado com as torrentes do Líbano – as águas vivas da Tua graça que lavam, regeneram e fazem brotar vida onde há morte.
 
-Mas, ah, Senhor! Como podemos responder a um amor tão sublime? Nossa vida é um jardim fechado, uma fonte selada, quando deveria ser para Ti um pomar de frutos preciosos. Confessamos que as muralhas de nosso coração muitas vezes Te excluem, e as portas estão trancadas pela desconfiança e pelo pecado. Invadimos este recinto sagrado com nossos próprios desejos, e os canteiros que deveriam exalar aroma para Ti estão cheios de ervas daninhas. Ó, vem, vento norte! Sopra, vento sul! Soprai sobre este jardim e fazei correrem as suas fragrâncias. Arranca as nossas cercas, quebra os nossos selos, e permite que as correntes de águas vivas, que são o Teu Espírito, fluam livremente do nosso interior para Ti.
+Faz de nós, outra vez, um jardim de romãs, com frutos excelentes. Que o cício e o nardo, a açafrão e o cálamo, o incenso e a mirra – todos os aromas de uma vida sacrificada e consagrada – possam subir até Ti como perfume de repouso. Que nossos lábios destilem o mel puro da Tua verdade, e que nossas palavras sejam como leite e mel debaixo da língua, para alimentar os famintos e curar os feridos. Nós não suportamos mais a mediocridade disfarçada de piedade. Não suportamos mais um cristianismo sem lágrimas, sem riscos, sem o êxtase doloroso de ser totalmente Teu.
 
-Eis, então, o mistério e a maravilha: Tu não amas uma beleza já realizada, mas amas para realizar a beleza. Teu “És toda formosa” não é um retrato do que vês, mas uma promessa do que farás. Tu chamas à existência as coisas que não são. O Teu amor é criador, ó Divino Artífice! Ele não se contenta em admirar; ele labuta, ele poda, ele irriga, ele transforma o deserto em jardim regado. Portanto, mesmo nosso clamor por pureza e nosso lamento por esterilidade são prova de que Teu Espírito já começou a boa obra. Nós Te entregamos este terreno fechado do nosso ser, confiantes de que o Teu olhar de fogo consumirá as impurezas e o Teu sopro de vida fará brotar, para Tua própria glória, as plantas de especiarias, os lírios e os frutos excelentes. Amém.
+Vem, Noivo Divino. Sopra do norte, sopra do sul do teu jardim. Que os teus aromas se espalhem. Arranca-nos do comodismo. Atrai-nos para o deserto, para ali falar-nos ao coração. E que, ao fim deste clamor, possamos ouvir, não dos lábios de homens, mas do céu, a doce e transformadora sentença: “Entra no teu jardim, ó minha amada… comei, amigos, bebei abundantemente, ó amados”. Que a nossa vida, lavada, renovada e inflamada, seja um convite aberto para que o mundo faminto venha e veja, venha e prove que o Senhor é bom. Nós nos rendemos. Nós nos quebrantamos. Nós clamamos. Por Tua misericórdia, ouve-nos. Por amor do Teu Nome, responde-nos.
 
-## Amém
+## Amém.

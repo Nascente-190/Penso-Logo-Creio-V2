@@ -1,46 +1,41 @@
 ---
 slug: "cantares-07-mensagem-pastoral"
-titulo: ""
+titulo: "The Dazzlement of Consummated Love"
 tipo: "mensagem-pastoral"
 origem: "biblia"
 livro: "cantares"
 capitulo: "07"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
 readTime: "7 min read"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "PASTORAL MESSAGE Song of Songs 7 The Dazzlement of Consummated Love Introduction There is, in the economy of the human soul, a territory of reverent silence that is established..."
+tags: ["love"]
 ---
 
-# The Bride's Beauty and the Bridegroom's Praise
+# PASTORAL MESSAGE
+# Song of Songs 7
 
-## The Bridegroom's Adoration (Song of Solomon 7:1-9)
+## ***The Dazzlement of Consummated Love***
 
-The seventh chapter of the Song of Solomon opens with the Bridegroom's voice, offering a detailed and poetic description of the Bride's beauty. He begins with her feet, adorned with sandals, and ascends, praising each part of her form: her thighs, her navel, her waist, her breasts, her neck, her eyes, her nose, her head, and her flowing hair. This is not a mere physical inventory but a sacred gaze that sees and celebrates the totality of the beloved, crafted by the Divine Artist. "How beautiful are your feet in sandals, O noble daughter!" (Song of Solomon 7:1, ESV). Each feature is compared to exquisite works of art and nature—rounded goblets, a heap of wheat, a tower of ivory—symbolizing grace, fertility, strength, and purity.
+### Introduction
 
-This passage invites us to contemplate how God sees His people, the Church, the Bride of Christ. He does not see us with a critical or fragmented eye but contemplates us with delight, recognizing the beauty of His own work of grace within us. Even in our imperfections, He declares us "all beautiful" and "without flaw" (Song of Solomon 4:7) in Christ. The Bridegroom's praise culminates in a desire for intimate communion: "I say I will climb the palm tree and lay hold of its fruit." (Song of Solomon 7:8, ESV). His admiration leads to a longing for shared life, for tasting the sweetness of fellowship with His beloved.
+There is, in the economy of the human soul, a territory of reverent silence that is established when words, no matter how well chosen, seem insufficient. It is the silence that is not empty, but full; it is not absence, but overwhelming presence. It is what we feel when entering, with the barefoot of the soul, into the seventh chapter of the Song of Songs. We are no longer in the initial flirtation, nor in the anxious search. We cross, here, the threshold of unveiled intimacy, of love that, having overcome trials and jealousies, expands into a tranquil and total celebration. It is the garden that is no longer closed, but open, where the fruits are ripe and the aroma, intoxicating. Let us come, then, not as curious onlookers, but as pilgrims, to this sacred place where the dialogue between the Beloved and the Loved reaches a cadence of mutual admiration and joyful possession. If before love was a desire, now it is a fact. If before it was a promise, now it is possession. And in this possession, there is no diminution of the charm, but its dizzying deepening.
 
-## The Bride's Response and Invitation (Song of Solomon 7:10-13)
+### Development
 
-Touched and empowered by this love, the Bride responds with confidence and initiative. "I am my beloved's, and his desire is for me." (Song of Solomon 7:10, ESV). This is the secure confession of one who knows she is loved and desired. Her identity is anchored in this mutual belonging. From this place of security, she becomes the one who invites: "Come, my beloved, let us go out into the fields and lodge in the villages; let us go out early to the vineyards..." (Song of Solomon 7:11-12, ESV).
+The chapter opens with a song from the Beloved, a poem of detailed admiration that descends, literally, from the Beloved's feet to her head. It is not the vision of a stranger, but the joyful contemplation of one who has the right to look. **Matthew Henry**, in his *Commentary on the Whole Bible* (1706), observes with pastoral insight that here “Christ praises his church, where she is laudable, to encourage her and so that she strives to be increasingly acceptable to him.” Each praise – “How beautiful are your feet in sandals, O prince's daughter!”; “Your belly is a heap of wheat, encircled with lilies” – transcends mere eroticism. It is a theology of created and redeemed beauty. The Beloved sees not only forms; he sees symbols of fertility, dignity, sweetness, and strength. He sees in her an *enclosed garden* (as he had already declared), but now accessible; a *sealed fountain*, but whose living waters are for him alone. This detailed description speaks of a love that delights in details, that knows and celebrates every part of the loved being. It is the divine antidote to our tendency to, in familiarity, become blind. Marital love, in the image of Christ for the Church, must cultivate this sacred art of attentive admiration.
 
-Her invitation is an appeal to shared mission and fruitful labor. She wants to be with him not only in the intimacy of the chamber but in the active life of the field and the vineyard. She promises that in this shared journey, she will give him "her love"—the fruits of a life lived in communion with him. The "mandrakes" that give fragrance (Song of Solomon 7:13) are ancient symbols associated with love and fertility; at the door of her life are stored "every choice fruit," both new and old, treasures of experience and fresh graces to be shared exclusively with her beloved.
+And then, in verse six, the exclamation that is the pinnacle of this gaze: “How fair and how pleasant you are, O love, with your delights!”. The Hebrew word for “delights” (*ta‘anugim*) carries the idea of luxurious pleasure, of deep delight. **Charles H. Spurgeon**, in the sermon *The Church’s Love unto Her Beloved* (1873), extracts from this passage a poignant Christocentric application: “Oh, if we could understand that we are like this to Christ! That He does not see us with our rags, but with His own righteousness; not with our deformities, but with the beauty He himself placed upon us. His Church is His ‘delight’. He rests in His love for her.” This is the sure foundation of every believer's identity: we are not loved because we are intrinsically beautiful; we become and are declared beautiful because we are loved with a love that transforms us.
 
-## Pastoral Application: From Intimacy to Mission
+The Beloved's response, from verse seven onwards, is one of total and confident surrender. “I am my beloved's, and his desire is for me.” Possession is mutual, but it is initiated by him. She then invites him to go out into the field, to spend the night in the villages, to go to the vineyard. There is an interesting inversion: she, who was previously sought, now takes the initiative to propose an escape, an active communion in the world. **John Piper**, in *Desiring God* (1986), reflecting on mutual joy in the relationship with God, comments that “the wife, secure in her husband's love, does not want to stay only at home. She wants to venture with him, work with him, see life flourish under their joint care.” This is love that does not isolate, but engages; that does not close itself in a selfish ecstasy, but desires to bear fruit in the world. “The mandrakes give a smell,” she says. The mandrake was associated with fertility and love. The time of perfume, of ripe fruit, has arrived.
 
-This chapter beautifully illustrates the dynamic of a healthy spiritual life: **intimacy fuels mission, and mission deepens intimacy.**
+The conclusion of the chapter is one of the boldest and most beautiful declarations in the entire book: “Your lips drip as the honeycomb, my spouse; honey and milk are under your tongue... I am my beloved's, and his desire is for me.” **D. A. Carson**, in *The Gospel according to John* (1991), although commenting on another book, captures the theological essence of this dynamic when he says that “the deepest love is that which, knowing and being known, longs for an even more complete union.” The Beloved knows she is desired. And this knowing does not fill her with vain pride, but with a sweetness that overflows (“honey and milk”) and a reciprocal desire that leads her to invite the Beloved to hurry, like a gazelle or a young stag, on the mountains of spices. The cycle of love is complete: his admiration generates security in her; security in her generates surrender and invitation; her invitation feeds his admiration again.
 
-1.  **Receiving God's Gaze:** Our service and fruitfulness often become wearying and dry when we lose sight of how God sees us. We must regularly pause to listen to the Bridegroom's voice in Scripture, allowing His Word to reaffirm our identity: beloved, beautiful in Christ, and the object of His desire. Our "doing" must flow from our "being" in Him.
+### Conclusion
 
-2.  **Confident Belonging:** The Bride's response, "I am my beloved's," is the antidote to insecurity, comparison, and the need for human approval. When our heart is settled in the certainty of Christ's love, we are freed to love and serve without self-seeking motives.
+Brothers, what we have before us is not a manual of marital techniques, although it sanctifies marriage. It is a prophetic mirror of Christ's love for His Church. The pastoral message we extract from this mutual dazzlement is, above all, a call to *rest*. Rest in the truth that we are Christ's delights. He sees us, in His justifying grace, with all these praises. He delights in us. This is not a truth to inflate us, but to humble us and free us from the desperate search for validation anywhere else.
 
-3.  **The Invitation to Shared Labor:** True intimacy with Christ naturally expands beyond personal devotion. It compels us to say, "Let us go out..." It invites Him into our daily work, our relationships, our challenges. It desires that our life together bear fruit that nourishes others. The Christian life is not a solitary retreat but a partnership where we work alongside our Lord in His harvest field (Matthew 9:38).
+Secondly, it is a call to the *initiative of communion*. Secure in this love, we are not called to a passive life of selfish enjoyment. Like the Beloved, we must say: “Let us go to the field.” Life with Christ is a missionary adventure, a work in the vineyard of the world, a pilgrimage with Him through the “villages,” through the common and difficult places of existence. Consummated love does not take us out of the world; it launches us into it, with Him.
 
-4.  **New and Old Fruits:** The Bride promises both "new and old" fruits. This speaks of a rich spiritual life that values both the fresh experiences of God's grace today and the enduring truths and lessons learned from walking with Him over time. Our testimony encompasses both.
-
-## Conclusion
-
-Song of Solomon 7 reveals a love that both admires and activates. Christ, our Bridegroom, gazes upon His Church with profound love and declares her beauty. This love, when received, transforms us. It moves us from passive recipients to active partners, inviting Him into every sphere of life to produce lasting fruit. May we learn to rest in His affirming gaze and, from that place of secure love, join Him with joy in the work of His kingdom.
-
-> "Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need." (Hebrews 4:16, ESV).
+Finally, it is a call to the *sweetness of testimony*. “Your lips drip as the honeycomb.” Security in Christ's love produces a sweet speech, full of grace, that nourishes and attracts. When we know we are deeply loved and desired, our speech loses the harshness of defense and gains the smoothness of sharing. May our life, individual and collective as a church, echo this double confession that ends the chapter: “I am my beloved's, and his desire is for me.” Everything begins and ends in this. He desired us first. And this holy desire is the sun under which all the flowers of our soul can, finally, bloom.

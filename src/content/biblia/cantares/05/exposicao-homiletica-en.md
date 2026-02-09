@@ -1,83 +1,57 @@
 ---
-slug: "cantares-05-pregacao-tecnica"
-titulo: ""
-tipo: "pregacao-tecnica"
+slug: "cantares-05-exposicao-homiletica"
+titulo: "The Awakening of Slumber: The Tragedy and Grace of the Tepid Heart"
+tipo: "exposicao-homiletica"
 origem: "biblia"
 livro: "cantares"
 capitulo: "05"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "75 min read"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "EXPOSITORY PREACHING Song of Songs 5 The Awakening of Slumber: The Tragedy and Grace of the Tepid Heart Base Text: Song of Songs 5:2-8 Theological Axis: Communion with Christ, though..."
+tags: ["love"]
 ---
 
-# Song of Songs 5: A Technical Preaching
+# EXPOSITORY PREACHING
+# Song of Songs 5
+
+## ***The Awakening of Slumber: The Tragedy and Grace of the Tepid Heart***
+
+## Base Text: Song of Songs 5:2-8
+
+## Theological Axis: Communion with Christ, though offered with tenderness, can be lost through spiritual lethargy; however, divine love compels the repentant to an anguished and restorative search.
 
 ## Introduction
 
-The fifth chapter of the Song of Songs presents a dramatic and poignant scene within the unfolding love story. It depicts a moment of missed opportunity, longing, and the painful consequences of hesitation. This passage, rich in sensory imagery and emotional depth, serves as a powerful allegory for the believer's relationship with God, highlighting the necessity of immediate and wholehearted response to the Divine call.
+There is, in the economy of the soul, a sound that should be more desired than breath itself: the call of the Beloved at the door. **Bernard of Clairvaux**, in his *Sermons on the Song of Songs* (12th century), saw in this scene not merely a marital idyll, but the deepest drama of spiritual life — the Divine Spouse who comes, at the midnight of the soul, to offer His sweet communion. Chapter five of Songs transports us to the closed room of the heart, where the bride, the Church, the believing soul, rests in a false security. She is lying down, but her heart is vigilant. It is that paradoxical state described by so many mystics: the body in the bed of conformism, but the conscience, however faint, alert to a more sublime reality. The immediate context is of intimacy already established; in the previous chapter, the Beloved declared her "my perfect one," a locked garden. Now, from fullness to penury, from presence to absence, a living parable of our own spiritual inconsistency unfolds. **Matthew Henry**, in his *Commentary* (1706), observes that here "we have the representation of the church's neglect towards Christ, and of her spiritual lethargy and drowsiness, followed by a painful repentance." It is to this universal drama — that of divine love rejected by human laziness, and the subsequent and agonizing search — that we turn our eyes.
 
-## Exegetical Analysis
+## Proposition
 
-### The Structure of the Passage (Song of Songs 5:2-8)
+Through the lens of this nuptial poem, we understand that cold neglect of Christ's call results in a painful absence, but that this very pain, sent by love, is the sovereign instrument to awaken the soul to a more fervent, more humble, and more determined search than any previous complacency.
 
-The core narrative of this chapter can be structured as follows:
+## I. The Call in the Night and the Tepid Response: The Anatomy of Spiritual Negligence
 
-1.  **The Beloved's Call (v. 2):** "I slept, but my heart was awake. A sound! My beloved is knocking." The Shulammite is in a state of inward alertness despite physical rest. The knock represents the initiative of love.
-2.  **The Hesitant Response (v. 3):** "I have taken off my robe; how can I put it on again? I have washed my feet; how can I soil them?" Practical excuses mask spiritual lethargy. This symbolizes reluctance to leave a state of comfort for the demands of communion.
-3.  **The Missed Opportunity (v. 4-6):** The beloved withdraws his hand from the latch. Her delayed action leads to a frantic but futile search. "I opened to my beloved, but my beloved had turned and gone." The consequence of delay is the felt absence of the lover.
-4.  **The Costly Search (v. 7):** The watchmen find her, strike her, and wound her, taking away her veil. Seeking after the withdrawn beloved exposes her to misunderstanding and suffering from the world (the "watchmen").
-5.  **The Charge to the Daughters of Jerusalem (v. 8):** "I adjure you, O daughters of Jerusalem, if you find my beloved, tell him I am sick with love." Her desperation leads to a public plea, acknowledging her lovesickness.
+"I slept, but my heart was awake. A sound! My beloved is knocking. 'Open to me, my sister, my love, my dove, my perfect one!'" (v.2). The scene is of almost unbearable tenderness. The Beloved does not burst in; He knocks. His voice is not a thunder; it is an appeal. He names her with a cascade of affections: sister, love, dove, perfect one. Each term, as noted by **Duane A. Garrett** in *Proverbs, Ecclesiastes, Song of Songs* (1993), carries a dimension of covenant and granted purity. He comes with the dew of the night, his hair filled with the drops of the night (v.2). **Tremper Longman III**, in *Song of Songs* (2001), sees here a possible allusion to the coming of the Messiah in the "time of favor," even when it seems a time of dampness and discomfort. However, the bride's response is a monument to spiritual procrastination: "I had put off my garment; how could I put it on? I had bathed my feet; how could I soil them?" (v.3). Here is the essence of sin against love: not a hostile rejection, but a comfortable refusal. It is the sin of *acedia*, the spiritual sloth of the ancient monks, which does not hate divine goods, but is bored with them. **Gregory the Great**, in *Moralia in Job* (6th century), described this *acedia* as a "paralyzing sadness," which makes good seem difficult and immediate rest, indispensable.
 
-### Key Theological Terms and Concepts
+The bride invents inconveniences. Her garment is folded, her feet clean. The ritual of personal comfort trumps the privilege of divine communion. How often, my brothers, does the Holy Spirit knock at the door of our conscience through a convicting Word, an appeal to prayer, to an act of sacrificed love, and we respond with calculations of inconvenience? "I am already settled in my spiritual routine; to disturb it now would be laborious." This is the sleep of self-sufficiency. But observe the persistent grace: the Beloved does not leave immediately. He tries the latch from the inside (v.4). **George Burrowes**, in *A Commentary on the Song of Solomon* (1853), sees here the action of the Holy Spirit, who "puts his hand through the opening of the lock," attempting to move the obstinate will from the inside out. It is a last and tender effort to awaken affection. The bride's heart is moved — "my heart was thrilled within me" (v.4) — but the action is late. Emotion did not translate into movement. And then, the saddest sound in Scripture: the Beloved withdraws. He is gone. The opportunity, offered in the kairos, the opportune time, passes. The door locked from the inside keeps the Beloved outside. This is the terrible reality: we can, by our inertia, grieve the Spirit (Eph 4:30) and cause the sensitivity of His presence to withdraw. Not that He abandons us, but *communion* is broken. The spiritual night deepens.
 
-*   **Knocking (v. 2):** A symbol of divine initiative and invitation (cf. Revelation 3:20). It is grace seeking a response.
-*   **"My heart was awake":** Denotes a latent spiritual sensitivity, a conscience stirred by the Spirit.
-*   **Excuses (v. 3):** Represent the "old self," comfort, inertia, and the trivialities that hinder immediate obedience.
-*   **Withdrawn Hand (v. 6):** Signifies the grief of the Holy Spirit (Ephesians 4:30) and the experiential distance that follows neglected grace.
-*   **Sick with Love (v. 8):** (*KJV: "I am sick of love"*). Not disgust, but a consuming, painful longing born from absence. It is the holy discontent of a soul that has tasted communion and now lacks it.
+## II. The Exit to Empty Streets: The Agony of the Soul that Woke Too Late
 
-## Homiletical Development
+Verse 5 marks the catastrophic turning point: "I arose to open to my beloved." Emotion finally galvanized the will. Repentance wakes up, but, oh, what a bitter awakening! She gets up, her hands dripping with myrrh on the handle (a sign she intended to honor Him), opens the door... and the threshold is empty. "But my beloved had turned and gone" (v.6). The word "gone" echoes like a tomb. She seeks Him, calls Him, but there is no answer. Silence is more terrifying than any rebuke. Now, the soul that once found it inconvenient to get up, throws herself into the city streets, at night, barefoot and unclothed, in a desperate search. "The watchmen found me as they went about in the city; they beat me, they bruised me, they took away my veil, those watchmen of the walls" (v.7). **Marvin H. Pope**, in his commentary for the *Anchor Bible* (1977), associates these "watchmen" with the forces of law, dead religion, and worldly oppression that wound the soul which, in its state of spiritual despair, seeks God disorderly. It is the experience of the psalmist: "Why have you forgotten me? Why do I go mourning?" (Ps 42:9). The search, now, is no longer comfortable. It is costly. It is humiliating. It is violent.
 
-### Central Proposition
+This is the divine pedagogy of the wilderness. God, in His severe mercy, withdraws the sensation of His presence so that we learn to value His person. **John Owen**, in *Communion with God* (1657), discourses deeply on this "absence" of Christ, arguing that it is not a final abandonment, but a means of sanctification. "The soul, thus deprived, discovers more of the value, excellence, and necessity of Christ in one day than in previous years of peaceful possession." The bride, wounded and stripped, makes an oath to the "daughters of Jerusalem" (v.8): "I adjure you, O daughters of Jerusalem, if you find my beloved, that you tell him I am sick with love." This "sickness" is no longer the languor of sleep, but the consuming fever of repentance. It is divine *eros*, transformed into suffering *agape*. She does not ask to be brought back to her comfortable room; she admits her own condition as sick, as needy. Her search has become public, vulnerable, and charged with a longing that previous complacency never knew. **François de Salignac de la Mothe-Fénelon**, in *The Seeking of Heart* (17th century), would write: "God often hides to be found; He withdraws to be desired; He seems to reject us to make us seek Him with a more unshakeable fidelity."
 
-Communion with the Divine Lover requires an immediate, unhesitating response to His gracious initiative; delay breeds painful absence and necessitates a costly, desperate search for restoration.
+## III. The Song of Memory and the Hope of Reunion: Recovering the Object of Faith
 
-### Sermon Outline
+Challenged, the "daughters of Jerusalem" ask the crucial question: "What is your beloved more than another beloved...?" (v.9). This challenge forces the bride, at the height of her pain and desolation, to perform the most salutary exercise for a soul that has lost the sense of God's presence: to remember. She must articulate, describe, confess the excellence of the One who seems absent. Verses 10 to 16 are, therefore, not a poem of possession, but a creed of longing. It is faith operating in the vacuum of the senses. She sings His attributes, from head to toe. "My beloved is radiant and ruddy" (v.10) — purity and life. His hair is "wavy, black as a raven" (v.11) — perennial youth and dignity. His eyes are "like doves beside streams of water" (v.12) — serenity and depth of the Spirit. **Richard S. Hess**, in *Song of Songs* (2005), sees in this *wasf* (poetic description) a recentering. The soul, which was previously fixed on its own comfort, now has its affections totally reoriented towards the beauty of the Beloved.
 
-**Title:** The Knocking, The Delay, and The Search
-
-**Introduction:** Describe the universal human experience of missing an opportunity due to hesitation. Connect this to the spiritual life.
-
-**I. The Gracious Initiative: The Knock at the Door (v. 2)**
-    *   God's persistent, loving call through His Word, Spirit, and circumstances.
-    *   The state of the heart: asleep to the world, yet awake to Him.
-
-**II. The Fatal Hesitation: The Litany of Excuses (v. 3)**
-    *   Analyzing our excuses: comfort, inconvenience, perceived cost, minor obstacles.
-    *   How spiritual lethargy dresses itself in practical reasoning.
-
-**III. The Painful Consequence: Withdrawal and Absence (v. 4-6)**
-    *   The reality of God's "withdrawal"—not in His essential presence, but in the felt comfort of His communion.
-    *   The agony of "too late": "I opened... but he had gone."
-
-**IV. The Costly Pursuit: Wounds and a Plea (v. 7-8)**
-    *   The search in the dark streets: repentance and seeking.
-    *   Wounds from the watchmen: the world's scorn, self-reproach, the pain of conviction.
-    *   The public admission of need: "I am sick with love." True spiritual desperation.
-
-**Conclusion:** The chapter ends not with restoration, but with longing. This points us to Christ, who never hesitates to open to us. He was wounded for our seeking. Respond to His knock today, lest you know only the sorrow of His absence. Let the lovesick soul find its cure in persistent, faithful seeking, assured that "those who seek me diligently find me" (Proverbs 8:17).
-
-## Application for the Contemporary Believer
-
-1.  **Examine Your Response Time:** When convicted by the Spirit through Scripture, prayer, or a brother/sister, do you rationalize delay?
-2.  **Identify Your "Robe and Feet":** What are the specific comforts, habits, or minor inconveniences you use to excuse disobedience?
-3.  **Cultivate Immediate Obedience:** Practice the discipline of acting on the first prompting of conscience in small things.
-4.  **If You Feel Absence, Seek Relentlessly:** Do not accept a state of spiritual coldness. Seek Him in prayer, the Word, and confession, even if the process is painful.
-5.  **Find Hope in Christ's Faithfulness:** Our failures to open are met with His unwavering commitment. He is the true seeker (Luke 19:10).
+Every detail is a theological affirmation. His cheeks are "like beds of spices" (v.13) — fragrance that heals. His lips are "lilies dripping liquid myrrh" (v.13) — words of grace and embalming. His arms are "rods of gold" (v.14) — precious strength to sustain. His body is "polished ivory" (v.14) — purity and incomparable value. His legs are "alabaster columns" (v.15) — eternal stability. His appearance is "like Lebanon, choice as the cedars" (v.15) — majesty and fragrance that fill the horizon. Finally, his mouth is "most sweet" (v.16). This exercise of liturgical memory is the antidote to lethargy. **Jonathan Edwards**, in *Religious Affections* (1746), would argue that true spiritual affections are fed by the "moral and divine excellencies" of Christ, seen by the illumination of the Spirit. By describing Him, the bride is not recovering Him physically, but is recovering Him in her mind and heart. She is reaffirming the object of her faith. And she concludes with a declaration of belonging and community appeal: "He is altogether desirable. This is my beloved and this is my friend, O daughters of Jerusalem." The lonely and agonizing search culminates in a public testimony. The soul that was wounded by the watchmen now becomes an evangelist, pointing others to the beauty of the One she lost and now yearns for. The chapter ends in suspense, but not in despair. The search has begun, the Beloved has been magnified, and the "daughters of Jerusalem" are now involved. The awakening, however painful, has placed the bride on the right path.
 
 ## Conclusion
 
-Song of Songs Chapter 5 is a masterful and sobering portrait of relational dynamics applied to the soul's journey. It strips away pretense, revealing that the greatest enemy of deep communion is often not blatant sin, but subtle delay. It calls the believer to a posture of vigilant, eager responsiveness to the ever-knocking Christ, lest we exchange the joy of His presence for the anguish of seeking Him in the night.
+What, then, do we learn from this spiritual nocturne? First, that the greatest danger to the soul is not the storm of doubt, but the calm of complacency. Sleep in the bed of dead orthodoxy, of empty ritualism, of past emotional experience, is more lethal than persecution. Second, that Christ's response to our coldness is not eternal contempt, but a loving withdrawal, intended to ignite in us a longing that peaceful possession never produced. He wounds us to heal us; leaves us so we seek Him. And third, that the way back from absence begins not with frantic effort, but with deliberate remembrance. When the night closes in and He seems distant, open the eyes of faith and begin to enumerate: "He is radiant and ruddy... His eyes are like doves... His mouth is sweetness itself." Sing the creed of His beauty, even through tears.
+
+Brothers, there are knocks at the door tonight. Perhaps they are not knocks of first visitation, but knocks of revival for a heart that already knows Him, but has treated Him with tepid familiarity. Do not tell Him you have already washed your feet. Do not speak of the folded garment. Arise, even if in the dark, and open. For blessed is he who, hearing the voice, readily opens the door, that the Beloved may enter and sup with him, and he with the Beloved (Rev 3:20). But if, through unfaithfulness, you wake to find the threshold empty, do not give in to despair. Go out. Seek Him. And while you seek, remember. Describe Him. Proclaim Him. For the soul that seeks Him in truth, even if wounded by the watchmen of this world, will find that He was never truly far, but only waiting to be desired as the One Altogether Lovely.
+
+## **Amen.**

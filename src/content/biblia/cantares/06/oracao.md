@@ -1,34 +1,27 @@
 ---
 slug: "cantares-06-oracao"
-titulo: ""
+titulo: "Ó Fonte dos Jardins, Chama-nos de Volta"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "06"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min de leitura"
+readTime: "5 min de leitura"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "ORAÇÃO  Cantares 6   Ó Fonte dos Jardins, Chama-nos de Volta  Senhor, Deus dos exércitos e Pai das misericórdias, nós nos prostramos diante de Ti, não como estranhos, mas como fil..."
+tags: ["amor", "medo"]
 ---
+
 # ORAÇÃO
-<br>
+# Cantares 6
 
-# Cantares 06
-<br>
+## ***Ó Fonte dos Jardins, Chama-nos de Volta***
 
-<br>
+Senhor, Deus dos exércitos e Pai das misericórdias, nós nos prostramos diante de Ti, não como estranhos, mas como filhos errantes que, lendo as palavras ardentes do Cântico, sentem o coração apertado de saudade. Saudade do primeiro amor. Saudade daquele tempo em que Te buscávamos de madrugada, e o nosso espírito anelava por Ti, como a terra sedenta anela pelas águas. Vemos a Sulamita, Senhor, e vemos a Tua noiva ideal, a Igreja que almejas: “Uma só é a minha pomba, a minha imaculada”. E nós, aqui, somos tantos, somos dispersos, somos divididos em afetos e lealdades. O nosso coração se reparte por outros amores, por outros jardins que não o Teu. Avivamento, Senhor! Começa em mim. Rasga os céus e desce, para que os montes tremam diante da Tua face. Derrama sobre nós um espírito de choro e de súplicas, até que cada olho se encha de lágrimas de arrependimento, não pelo medo do castigo, mas pela dor de havermos ferido o Teu coração amoroso.
 
-## ******
-<br>
+Nós Te ouvimos perguntar, através da voz do Amado: “Para onde foi o teu amado, ó mais formosa entre as mulheres? Para onde se retirou o teu amado, para que o busquemos contigo?”. Eis a nossa confissão, ó Pastor das nossas almas: nós O perdemos de vista. Deixamos de buscá-Lo. Entretivemo-nos com os cuidados deste mundo, com a fascinação enganosa das riquezas, com os prazeres passageiros da vida, e as ervas daninhas sufocaram o caminho que levava ao Seu jardim. E agora, vagueamos. Agora, sentimos o vazio. Agora, percebemos que os outros poços estão secos e os outros pães são cinza. Nós Te vimos, Senhor, descendo ao Teu jardim, aos canteiros de bálsamo, para pastorear os Teus rebanhos e colher os lírios. E nós não estamos lá. As nossas vestes não estão perfumadas com a mirra e o incenso do Teu culto. Os nossos lábios não proferem, com a devoção da Sulamita, que somos do nosso Amado, e o nosso Amado é nosso. Converte-nos outra vez! Faz de cada coração um canteiro de bálsamo. Faz da nossa vida coletiva um pomar de romãs, com frutos preciosos. Realiza o milagre de nos tornarmos outra vez desejáveis, não pela nossa justiça, mas pela Tua graça que nos cobre e nos transforma.
 
-Ó Deus Eterno, cujo amor é mais forte do que a morte e cujas chamas são labaredas do Senhor, muitas águas não podem apagar este amor, nem os rios afogá-lo. Nós nos prostramos diante de Ti, reconhecendo que Tu és o Amado das nossas almas, o Rei a quem pertencem todos os nossos afetos. Tua beleza é inefável, Tua excelência sobrepuja tudo o que os olhos podem ver ou o coração conceber. Tu nos atraíste com cordas de amor, e agora nossos olhos estão fixos em Ti, ó Tu que és formoso mais do que os filhos dos homens.
+Oh, Fonte selada! Manancial de águas vivas! Nós clamamos por um batismo de fogo e de amor. Que o Teu Espírito, que é como labareda de fogo, consuma em nós toda a palha da indiferença, da rotina religiosa, da frieza calculista. Que Ele acenda em nosso peito a chama do primeiro amor, aquele amor que não calcula, que não poupa esforços, que atravessa desertos e sobe montes apenas para estar na presença do Amado. Faze-nos voltar, com toda a pressa, aos pés da cruz. Ali, onde o amor foi definitivamente provado e consumado. Ali, onde a minha dívida foi paga. Ali, onde a Sulamita – a Igreja – foi comprada, não com ouro ou prata, mas com o precioso sangue de Cristo. Que essa visão nos arrebate. Que essa graça nos constranja. Que esse amor nos una, até que sejamos, de fato, “uma só” pomba, um só corpo, um só coração pulsando de gratidão e paixão pelo Noivo que há de vir. Nós nos rendemos. Nós nos entregamos. Toma-nos, Senhor. Sê Tu o nosso único jardim. O nosso único tesouro. A nossa única paixão. Até que a noite passe e raie o dia, e as sombras fujam, e nós O vejamos face a face. Em nome de Jesus, o Amado das nossas almas, oramos.
 
-Mas ah, Senhor! Nossa alma anseia por Ti em terra seca e sedenta. Muitas vezes, permitimos que outros amores invadam o jardim fechado do nosso coração. O mundo, com seus encantos passageiros, tenta roubar o nosso olhar da Tua face gloriosa. Confessamos que temos olhado para os nossos próprios vales, para as nossas próprias vinhas, e nos perdemos de vista. Buscamos-Te, ó Amado da nossa alma, mas nossos passos são vacilantes. Nossa lembrança de Ti é intermitente como o orvalho da manhã. Aflige-nos esta distância, esta fria formalidade que por vezes substitui o ardente afeto que deveríamos ter. Nós Te clamamos: volta-Te, ó Tu, o mais formoso, e permite que Te vejamos.
-
-E eis que, em Tua misericórdia, Tu nos falas. Tu nos dizes que somos todo formoso, ó amada minha, e que não há defeito em nós. Que maravilha é esta graça! Tu vês a Cristo em nós, e é a Sua perfeição que nos cobre. Ainda que tenhamos descido ao jardim das nozes, ao vale, para observar os renovos do vinhedo, Tu não nos abandonaste. Tu nos chamas de volta com ternura, dizendo que os nossos cabelos são como manada de cabras, que os nossos dentes como manada de ovelhas tosquiadas. Esta é a linguagem do amor imerecido, do Esposo que santifica a Sua noiva. Oh, que esta verdade nos humilhe e nos eleve ao mesmo tempo!
-
-Portanto, com ousadia santa, nos achegamos. Não porque sejamos dignos, mas porque foste Tu mesmo que nos tornaste aceitáveis no Amado. Que o nosso único anelo seja habitar no jardim das nozes, não para nossa própria contemplação, mas para contemplar a Ti, ó Tu, que és o lírio entre os espinhos. Que o nosso amor por Ti seja exclusivo, fervoroso e constante, até que a noiga passe e surja o dia eterno, e nos vejamos face a face, completamente conformados à imagem dAquele que nos amou e a Si mesmo Se entregou por nós. Amém.
-
-## Amém
+## Amém.

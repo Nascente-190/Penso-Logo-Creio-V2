@@ -1,70 +1,55 @@
 ---
 slug: "cantares-02-temas-controversos"
-titulo: ""
+titulo: "The Enclosed Garden: The Tension Between Sacred Eros and Spiritual Allegory in the Song of Songs"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "cantares"
 capitulo: "02"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "25 min read"
 imageUrl: ""
-tema_principal: ""
+tema_principal: "COMPLEX AND CONTROVERSIAL THEMES  Song of Songs 2   The Enclosed Garden: The Tension Between Sacred Eros and Spiritual Allegory in the Song of Songs   The Tension  The second chapter of ..."
 tags: []
 ---
 
-# Song of Songs 2: Controversial Themes
+# COMPLEX AND CONTROVERSIAL THEMES
+# Song of Songs 2
 
-## Introduction
+## ***The Enclosed Garden: The Tension Between Sacred Eros and Spiritual Allegory in the Song of Songs***
 
-The second chapter of the Song of Songs presents a rich tapestry of imagery and dialogue that has been the subject of extensive theological and exegetical debate throughout the centuries. While the surface narrative continues the poetic exchange between the lovers, underlying this dialogue are themes that touch on the very nature of divine love, human desire, and the relationship between the sacred and the sensual. This study aims to navigate these controversial waters with both scholarly rigor and spiritual sensitivity.
+## The Tension
 
-## The Nature of the "Garden" (Song of Songs 2:12)
+The second chapter of the Song of Songs presents itself as a lyrical and sensitive dialogue between lovers, filled with images of nature—the lily among thorns, the rose of Sharon, the flowering almond tree, the voice of the turtledove—and declarations of possession and burning desire. “My beloved is mine, and I am his,” proclaims the Shulamite (Song 2:16). Here, the centuries-old hermeneutical tension reaches its critical peak. On one side, the natural, literal reading, which sees a poem of human, erotic, and nuptial love, celebrating sexuality within the marital design. On the other, the dominant allegorical tradition in Church history, which, disturbed by the text’s apparent carnality, desperately sought a spiritual key that would transcend the body and point to the soul, to Christ, and to the Church. Chapter two, with its descriptive intimacy and its atmosphere of exclusive love (“My beloved is for me, and I for him” – Song 2:16), serves as a battleground for these two conflicting worldviews. The fundamental controversy lies in this question: Are we facing a song that sanctifies physical love, or a complex metaphor that must be decoded to reveal truths about the divine-human relationship? Acceptance of the literal runs up against the economy of Old Testament revelation and the ascetic sensibility of centuries of exegesis. Insistence on pure allegory, however, risks disincarnating the text, denying the goodness of creation and the body, declared good by God. This is the enclosed garden of interpretation: a space of undoubted beauty, but whose walls are guarded by deep and antagonistic theological presuppositions.
 
-> "The flowers appear on the earth; the time of the singing of birds is come, and the voice of the turtle is heard in our land;" (Song of Songs 2:12, KJV)
+## Historical Perspective A: The Predominant Allegorical and Mystical Tradition
 
-The imagery of the garden in bloom is one of the most potent in the chapter. Traditionally, within allegorical interpretation, the garden has been seen as a symbol of the soul, the Church, or paradise. However, a literal reading confronts us with a celebration of seasonal, sensual renewal. The controversy lies in the tension between these interpretations:
+Since the first centuries of the Christian era, the allegorical current became hegemonic in the interpretation of the Song. Bothered by the explicit absence of God in the text and the vividness of its sensual images, Church fathers and reformers saw in allegory not only a safe exit but the only legitimate entrance to the book’s spiritual meaning. For them, human love was merely the vehicle, never the final destination of the narrative.
 
-*   **Allegorical View:** The garden represents spiritual fertility, the blossoming of virtue, and the presence of God. The "flowers" are the saints, and the "singing of birds" is the sound of praise.
-*   **Literal/Human Love View:** The garden is a metaphor for the beloved herself or for the experience of love, celebrating physical beauty and the awakening of desire in springtime.
-*   **Theological Tension:** Can both be true? Does the text's celebration of created, physical beauty inherently point to the Creator, or does an allegorical reading risk diminishing the God-given goodness of human love and the natural world?
+**Origen of Alexandria**, in the 3rd century, was the seminal architect of this approach. In his *Commentary on the Song of Songs*, he established with rigor that the book could not be read by the immature in faith in its “carnal” sense. For Origen, the Shulamite is the individual human soul or the collective Church, and the Beloved is Christ. The kiss mentioned in Song 1:2 becomes the communication of divine mysteries. The declaration “My beloved is mine, and I am his” (Song 2:16) transforms into the supreme expression of the mystical and reciprocal union between the soul and the Logos. **Origen** argues that Scripture possesses a body (literal sense), a soul (moral sense), and a spirit (spiritual/allegorical sense), the latter being the highest and the only appropriate one for a book as sublime as the Song. His influence was so profound that it shaped almost all medieval exegesis.
 
-## The "Voice of the Turtle" and Symbolic Language
+**Bernard of Clairvaux**, in the 12th century, took this mystical tradition to its most moving and pious expressions. In his *Sermons on the Song of Songs*, he interprets every image of chapter two through the lens of devotional experience. The “lily among thorns” (Song 2:2) is the soul that maintains its purity (the lily) amidst the temptations and tribulations of the world (the thorns). The “voice of the turtledove” (Song 2:12) is the Holy Spirit’s call to a spiritual awakening, the spring of grace after the winter of sin. The famous exclamation “My beloved is mine, and I am his” (Song 2:16, in the Vulgate) is, for **Bernard**, the peak of contemplation, where the soul, in humble possession, knows itself possessed by Christ. His focus was less intellectual and more affective, using the language of eros to inflame the *affectus*, divine love, in the hearts of monks. The text’s sensuality is, thus, emptied of its physical content and recycled as fuel for spiritual ardor.
 
-The phrase "the voice of the turtle" (KJV) – more commonly translated today as "the voice of the turtledove" (ESV) – is a key example of the book's symbolic density. The turtledove is often associated with love, fidelity, and sacrifice in Scripture (cf. the offering in Leviticus). Its voice heralds a new season.
+Even within the Reformation, this paradigm was not abandoned, but reformulated. **John Calvin**, in his *Sermons on the Song of Songs*, maintained the allegorical structure, though with a more ecclesiological and Christocentric emphasis. For him, the Song was a prophetic representation of the relationship between Christ and his Church. The Beloved who “leaps over the mountains” (Song 2:8) is Christ, who overcomes all obstacles to redeem his people. The “winter” that is past (Song 2:11) is the era of the law and obscurity, overcome by the “spring” of the Gospel. **Calvin** saw in allegory a defense against lascivious readings, but also a tool to instruct the Church on the nature of Christ’s love—active, pursuing, and eager for communion with his bride. Historical Perspective A, therefore, unifies disparate authors in the conviction that the *true* meaning of the Song is hidden under the veil of marital love, demanding a hermeneutic that transcends the literal to reach the spiritual.
 
-The controversy here is hermeneutical: **How fixed are these symbols?** Is the author invoking a known cultural symbol, or is the primary meaning simply the sound of a bird contributing to the pastoral scene? Insisting on a single, dogmatic symbolic meaning (e.g., the Holy Spirit, prophetic voice) can lead to overly speculative interpretations. Conversely, dismissing symbolic potential entirely may flatten the poetic and theological depth the text has held for millennia of believers.
+## Historical Perspective B: The Rehabilitation of the Literal Sense and the Theology of the Body
 
-## The "Foxes" that Spoil the Vines (Song of Songs 2:15)
+From the Enlightenment onwards, with the advent of historical criticism and a new appreciation of ancient Near Eastern literature, a countercurrent began to gain strength. This perspective challenges allegorical hegemony, arguing that it is a foreign addition to the text, the fruit of a Hellenistic dualism (which despises the body) that infected Christian theology. For these interpreters, the Song is, first and foremost, what it appears to be: a poetic celebration of erotic love and the beauty of the heterosexual marital relationship.
 
-> "Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes." (Song of Songs 2:15, KJV)
+**Franz Delitzsch**, in the 19th century, in his monumental *Commentary on the Song of Songs*, was an exponent of this turn. Although he did not completely discard typological applications, **Delitzsch** insisted that the book’s primary and historical sense was literal. He analyzed the Song as a lyrical drama celebrating the love between Solomon and a Shulamite peasant. For him, the phrase “My beloved is mine, and I am his” (Song 2:16) is the legal-affective expression of the marriage covenant, a vow of exclusivity and mutual belonging. **Delitzsch** saw in traditional allegory an exegetical violence, a flight from the clear testimony of the text which, instead of being a problem, should be seen as divine confirmation of the goodness of sex and romantic love within the limits of marriage. His philological and historical approach paved the way for the text to be appreciated in its literary integrity.
 
-This verse introduces a sudden shift in tone—a warning or a call to action. The identity of the "foxes" is one of the most debated elements in the chapter.
+In the 20th century, **Phyllis Trible**, a feminist scholar, in *God and the Rhetoric of Sexuality*, took a step further. She argues that the Song is a “recovery of the Garden of Eden.” While in Genesis 3 the relationship between man and woman is marked by perverted desire and domination after the Fall, in the Song we see a return to Edenic *shalom*. Love is mutual, speech is reciprocal (the woman speaks more than the man), and sexuality is celebrated without shame. The image of the garden, so prominent in the chapter (“My beloved has gone down to his garden” – Song 6:2, echoing the environment of ch. 2), is, for **Trible**, the reaffirmation of the original goodness of creation. In this reading, the book is deeply theological, but not through allegory; it is theological because it is *incarnational*, affirming that human love, in its physical and emotional fullness, reflects something of God’s own nature, which is love.
 
-*   **In the Human Love Narrative:** They represent the small annoyances, jealousies, misunderstandings, or external pressures that can damage a growing relationship. The call is for mutual vigilance in protecting love.
-*   **In Allegorical Interpretation (Christ and the Church):** The foxes are heresies, false teachings, or sins that creep in and spoil the fruitfulness of the believer or the community. The "vines with tender grapes" are new converts or spiritual growth vulnerable to corruption.
-*   **Moral Application:** Often used in preaching to warn against "little sins" that gradually erode spiritual life.
-*   **Controversy:** The verse feels proverbial and somewhat detached from the immediate lyrical context. Is it a fragment of a work song? A metaphorical intrusion? Its placement challenges interpreters to decide if it is integral to the lovers' dialogue or a broader commentary inserted into the poem.
+More recently, **Duane A. Garrett**, in *Proverbs, Ecclesiastes, Song of Songs*, defends a robust literary and canonical position. He rejects allegory as a primary method, classifying it as “subjective and unverifiable.” For **Garrett**, the Song is God’s wisdom applied to romance and marriage, a divine antidote to the distorted and sinful view of sexuality prevalent in any culture. Chapter two, with its natural metaphors, hides no Christological mystery but exalts the beauty and delicacy of courtship and pure love. The “voice of the turtledove” is simply the sign of the season of love, and the “winter” that is past is the end of the period of separation or difficulty in the relationship. The strength of Perspective B lies in its literary simplicity and its courage to face the text on its own terms, restoring to the Song its human voice and, paradoxically, its earthly holiness.
 
-## The Charge to the "Daughters of Jerusalem" (Song of Songs 2:7)
+## Reformed Synthesis: The Literal as Foundation, the Typological as Consummation
 
-Repeated from Chapter 1, the adjuration returns with heightened urgency:
-> "I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please." (Song of Songs 2:7, KJV)
+The confessional Reformed tradition, anchored in the solidity of covenant theology and the centrality of Christ in all Scripture, offers a synthetic path that honors the intuitions of both perspectives, but within a controlled hermeneutical structure. This synthesis avoids the excesses of unruly allegory and the reductionism of a literalism devoid of redemptive perspective.
 
-This refrain frames a section of the poem. The controversy surrounds its meaning and function:
+First, the **literal, historical, and grammatical sense** is affirmed with conviction as the non-negotiable foundation of any interpretation. The Song is, at its primary level, a poem about human love between a man and a woman in the context of marriage. **Geerhardus Vos**, in his *Biblical Theology*, reminds us that God’s revelation occurs in history and through created realities. Denying the human reality of the Song is denying the goodness of creation that God declared to be “very good.” Sexuality, romantic desire, physical beauty, and marital exclusivity celebrated in chapter two are divine gifts to be received with thanksgiving. The declaration “My beloved is mine, and I am his” is, therefore, first of all, the sacred bond of the marriage covenant, an echo of Eden’s “they shall be one flesh.”
 
-*   **Literal:** A request for privacy and non-interference in the intimate, unfolding relationship.
-*   **Allegorical (Soul and God):** A warning against trying to force or precipitate spiritual experiences or divine visitation. Love (God's presence) operates on its own sovereign timetable.
-*   **Ecclesiological:** An instruction to the broader community (the "daughters") not to disturb the unique, mystical union between Christ and His Church through well-intentioned but misguided activism or doctrine.
-*   **Structural Debate:** Is it a mere poetic refrain, or does it mark a structural division in the text, indicating the end of a distinct poetic unit or a shift from dream to reality?
+However, the Reformed synthesis does not stop there. It advances to a **typological and Christocentric** reading. If marriage is a good reality in itself, Scripture also reveals that it is a *mystery* pointing to a greater reality (Eph 5:32). **Herman Bavinck**, in *Reformed Dogmatics*, develops this idea masterfully. The relationship between man and woman, especially in marriage, was ordained by God from the beginning to be a *natural sacrament*, a visible sign of an invisible grace. In this case, the grace of the covenant between Christ and his Church. Therefore, the Beloved’s love for the Shulamite in the Song, in its purity, intensity, sacrifice, and delight, becomes a *shadow* or a *figure* of Christ’s love for his people.
 
-## Conclusion: Holding the Tension
+In this key, chapter two gains redemptive depth without losing its literal texture. The Beloved who “looks through the window” and “peers through the lattice” (Song 2:9) is not just a young man in love; he is a typological image of Christ, the Word who became flesh and tabernacled among us (John 1:14), seeking communion with his bride. The spring that arrives, with its flowers and bird songs (Song 2:11-13), can be seen as an anticipation of the new creation, of the messianic era inaugurated by Christ, where ancient sorrows (“the winter”) are past. The Shulamite, in turn, as bride, represents the Church, which is beautiful in Christ’s eyes (the lily) even in a fallen world (the thorns).
 
-Song of Songs 2 does not resolve its controversies; it embodies them. It presents a love that is palpably human and yet has been consistently experienced by the faithful as a mirror of the divine. The garden, the dove, the foxes, and the solemn charge—each element exists in a field of tension between the earthly and the heavenly, the particular and the universal.
-
-A responsible engagement with this chapter requires holding these tensions in balance:
-1.  Honoring the text's obvious celebration of human love and beauty as part of God's good creation.
-2.  Respecting the centuries-old Christian and Jewish tradition of seeking deeper, spiritual meaning in its poetry.
-3.  Avoiding interpretations that either dismiss the physical as unimportant or that become so allegorically abstract that they lose connection to the text's powerful emotional core.
-
-In the end, perhaps the controversy itself is part of the text's gift—a perpetual invitation to ponder the mysterious ways in which human love can become a parable for the love that "many waters cannot quench" (Song of Songs 8:7).
+Crucially, this typology does not annul the literal sense; it *presupposes and elevates it*. **O. Palmer Robertson**, in *The Christ of the Covenants*, emphasizes that biblical typology always starts from a concrete historical reality to point to its consummation in Christ. Human marriage is real and good, but finds its ultimate meaning and perfection in the “marriage of the Lamb” (Rev 19:7). Thus, the Reformed synthesis allows one to appreciate the beauty of marital love described in Song of Songs 2, while at the same time, by faith, glimpsing in it the pale, yet true reflection of Christ’s infinite, sacrificial, and nuptial love for his Church—love that is the source, model, and consummation of all legitimate human love. The enclosed garden of the text is, thus, open: it is a real garden of earthly delights, but whose aromas and beauties point prophetically to the Garden of the City of God, where communion will be perfect and eternal.

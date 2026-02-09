@@ -1,88 +1,45 @@
 ---
 slug: "cantares-04-temas-controversos"
-titulo: ""
+titulo: "The Locked Garden: The Hermeneutical Controversy of the Song of Songs"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "cantares"
 capitulo: "04"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "25 min read"
 imageUrl: ""
-tema_principal: ""
+tema_principal: "COMPLEX AND CONTROVERSIAL THEMES Song of Songs 4 The Locked Garden: The Hermeneutical Controversy of the Song of Songs The Tension The fourth chapter of the Song of Songs presents..."
 tags: []
 ---
 
-# Song of Songs 4: Controversial Themes
+# COMPLEX AND CONTROVERSIAL THEMES
+# Song of Songs 4
 
-## Introduction
+## ***The Locked Garden: The Hermeneutical Controversy of the Song of Songs***
 
-The fourth chapter of the Song of Songs presents a rich and evocative poetic dialogue between the Lover and the Beloved. While its beauty is undeniable, this passage has been the subject of intense theological and hermeneutical debate throughout history. The central question is: **How should we interpret the intimate and sensual language used here?** This study will address the controversial themes of this chapter, analyzing the main interpretative lines and their implications for faith and practice.
+## The Tension
 
-## The Text and Its Immediate Context
+The fourth chapter of the Song of Songs presents the interpreter with one of the most beautiful landscapes and, simultaneously, one of the most mined terrains of biblical exegesis. The voice of the Beloved, which dominates the entire chapter, describes the Bride with a richness of metaphors that borders on the sublime: her eyes are doves, her hair a flock of goats, her teeth shorn ewes, her lips a scarlet thread, her cheeks pomegranate halves. The climax of this ode is found in the central declaration: “A garden locked is my sister, my bride, a garden locked, a fountain sealed” (Song 4:12). It is precisely in this poetic beauty that the secular controversy resides. How should the community of faith, over the centuries, interpret this text? Is it a song of human, erotic, and literal love, celebrating marriage? Or is it a spiritual allegory, where the love between Solomon and the Shulamite represents the love between Christ and His Church? Or even, a middle way, a human song that, by its excellence, *becomes* a type and shadow of a higher reality? The hermeneutical tension is not peripheral; it touches on the nature of inspiration, on the function of poetic language in Scripture, and on the very doctrine of the union between Christ and His people. **Bernard of Clairvaux**, in his *Sermons on the Song of Songs* (12th century), already perceived this abyss: “Here, love is sung; but what love? If it is carnal love, how can it be the Song of Songs, the most sublime? If it is spiritual, how can it use such earthly images?” This dilemma, formulated by a Cistercian father, echoes through the centuries, dividing Augustinians and literalists, Reformers and humanists, modern critics and confessional theologians.
 
-> **Song of Songs 4:1-7 (ESV)**
-> 1 Behold, you are beautiful, my love, behold, you are beautiful! Your eyes are doves behind your veil. Your hair is like a flock of goats leaping down the slopes of Gilead.
-> 2 Your teeth are like a flock of shorn ewes that have come up from the washing, all of which bear twins, and not one among them has lost its young.
-> 3 Your lips are like a scarlet thread, and your mouth is lovely. Your cheeks are like halves of a pomegranate behind your veil.
-> 4 Your neck is like the tower of David, built in rows of stone; on it hang a thousand shields, all of them shields of warriors.
-> 5 Your two breasts are like two fawns, twins of a gazelle, that graze among the lilies.
-> 6 Until the day breathes and the shadows flee, I will go away to the mountain of myrrh and the hill of frankincense.
-> 7 You are altogether beautiful, my love; there is no flaw in you.
+## Historical Perspective A: The Dominant Allegorical and Typological Tradition
 
-The chapter continues with the Beloved's invitation (v. 8-15) and a metaphorical garden (v. 16), culminating in the Lover's acceptance (v. 16). The detailed physical description (*wasf*, in Arabic poetic tradition) and the frank eroticism are the epicenter of the controversy.
+For nearly eighteen centuries, the allegorical and typological interpretation of the Song, and particularly of the fourth chapter, was the dominant current in the Church, both in the East and in the West. This reading, which found its most systematic expression in **Origen of Alexandria** in his *Commentary on the Song of Songs* (c. 240 AD), starts from the premise that the literalness of the text, if taken as an end in itself, is insufficient and even improper for a canonical book. For Origen, the flesh of the text, its *historia*, invariably points to spiritual realities, the *theoria*. Thus, the physical description of the Bride is not a catalog of bodily attributes, but a symbolic panel of the virtues of the Church's soul or the individual soul of the believer. The “eyes of doves” (v.1) signify the simplicity and purity of spiritual vision; the “lips like a scarlet thread” (v.3) point to confessions of faith dyed by the blood of Christ; the “neck like the tower of David” (v.4) is the fortress of faith that resists the enemy's siege.
 
-## Main Controversial Themes
+The “locked garden” and the “sealed fountain” (v.12) become, in this key, the most powerful images of the exclusivity and holiness of the Church. The garden is locked because it belongs only to its Owner, Christ; its delights – the nectars, the rare spices, the living waters (vv.13-15) – are the gifts of the Holy Spirit, accessible only to those who are in union with Him. **Honorius of Autun**, in the 12th century, in *Expositio in Cantica Canticorum*, goes further: the “locked garden” is the virginal womb of Mary, which, sealed by integrity, became the source of salvation for the world. The Protestant Reformation, although skeptical of medieval allegorical excesses (Luther even called Bernard's interpretation “dreams”), did not completely abandon this structure. **John Owen**, the Puritan, in *Communion with God* (1657), while avoiding a forced allegorization of every detail, maintains the central typology: “The communion expressed in the Song is the liveliest representation of that union and communion which is between Christ and his Church… The locked garden speaks of Christ's exclusive ownership over his church, and of the holiness that sets it apart for his use and delight.” In this perspective, chapter 4 of Songs is not about sex or physical attraction; it is a treatise of high theology on the intimate, possessive, and fruitful nature of the covenant of grace.
 
-### 1. Literal Eroticism vs. Allegorical Symbolism
+## Historical Perspective B: The Literal, Humanist, and Historical-Critical Reaction
 
-This is the oldest and most profound divide in interpreting the Song.
+A radical turn began to emerge with the Renaissance and its return *ad fontes*, gaining critical momentum with the Enlightenment. This perspective rejects the allegorical reading as an exegetical imposition, an artifice to save the canonicity of a text that, on its face, is clearly secular. **Johann Gottfried Herder**, in *Lieder der Liebe* (1778), argued that the Song was simply a collection of love songs from the East, beautiful in their simplicity, and that the allegory was a “veil” placed by embarrassed theologians. The historical-critical method of the 19th and 20th centuries consolidated this view. **Robert Gordis**, in *The Song of Songs* (1954), and more recently, **Marvin H. Pope**, in his commentary for the Anchor Bible Series (1977), defend the literal interpretation. For them, Songs 4 is a *wasf*, a traditional Arabic nuptial song where the groom poetically enumerates the parts of the bride's body.
 
-*   **The Allegorical View (Traditional):** Predominant in Jewish and Christian tradition for centuries. The physical descriptions are not about human bodies, but symbols of spiritual realities.
-    *   **Jewish Interpretation:** The Lover is God (Yahweh) and the Beloved is Israel. The "eyes like doves" represent the purity of the people's gaze toward God; the "neck like the tower of David" symbolizes strength and fidelity to the Covenant.
-    *   **Christian Interpretation:** The Lover is Christ and the Beloved is the Church (or the individual soul). The "lips like a scarlet thread" point to the confession of faith or the preached word; the "two breasts" are often interpreted as the two testaments of Scripture or the dual commandment of love.
-    *   **Argument:** This view seeks to preserve the book's canonicity, elevating it from mere human love poetry to a theological treatise on divine love. It finds support in the prophetic tradition where marital imagery describes God's relationship with His people (e.g., Hosea, Ezekiel 16).
+Under this lens, the “locked garden” (v.12) loses all ecclesiological or Marian connotation. It is a direct metaphor for the bride's virginity, a concept of honor in the ancient Near East. The “sealed fountain” is her intact sexuality, reserved exclusively for the husband. The descriptions of the spices – nard, saffron, cinnamon, frankincense, myrrh, aloes (vv.13-14) – are not symbols of spiritual gifts, but references to the luxury and sensual pleasure of the couple. This school sees in the allegorical insistence a Gnostic or Platonic distrust of the body and conjugal love, which the text itself, in its literalness, seems to celebrate. **Tremper Longman III**, in his commentary (2001), although more moderate, situates himself in this line: “The Song is primarily a poem about erotic human love… The attempt to read every image as a coded symbol of spiritual truths empties the text of its literary potency and of its positive testimony about sexuality given by God.” The theological implication is profound: if this view is correct, then the main lesson of Songs 4 is the beauty and exclusivity of sexual love within marriage, and any Christocentric application would be, at best, a secondary application by analogy, not the *mens* principal of the text.
 
-*   **The Literal View (Modern Prevalent):** Argues that the book is, first and foremost, a celebration of human, conjugal, and sexual love within the covenant of marriage.
-    *   **Argument:** The text does not contain explicit theological indicators to justify an allegory. The descriptions are too specific and physical. This view values the goodness of creation and sexuality as gifts from God (cf. Genesis 1:31; 2:24-25), seeing the Song as a divine sanction for marital intimacy.
-    *   **Challenge:** How does a book with no direct mention of God fit into the biblical canon? Proponents respond that it teaches about God *indirectly*, by affirming the goodness of what He created.
+## Reformed Synthesis: The Typological Literal and the Doctrine of the Two States
 
-*   **The Typological View (Bridge):** Accepts the literal, historical meaning (celebration of human love) but sees it as a *typos* (pattern) that finds its fullest and supreme fulfillment in the love between Christ and the Church.
-    *   **Argument:** Similar to how the historical Exodus also prefigures spiritual salvation. Human marriage is a living metaphor instituted by God to reflect a greater reality (Ephesians 5:31-32). Thus, both meanings are valid and complementary.
+The Reformed confessional tradition, anchored in solid hermeneutical principles, seeks a synthesis that avoids the extremes of an unruly allegory and a secularizing literalism. This synthesis can be called “typological literal” or “redemptive-historical.” It starts from a fundamental assumption: the unity of Scripture and its progressively revealing nature. **Geerhardus Vos**, in *Biblical Theology* (1948), provides the structure: the history of redemption unfolds in patterns (*typoi*) where events, people, and institutions of the Old Covenant foreshadow and anticipate the reality of the New Covenant in Christ.
 
-### 2. The Description of the Female Body: Objectification or Celebration?
+Applying this principle to Songs 4, the Reformed synthesis argues the following: In its primary and historical sense, the Song *is* a poem about human conjugal love. One should not deny or spiritualize its literalness. **John Calvin** himself, in his *Sermons on the Book of Job and Others* (16th century), although he did not comment extensively on Songs, made it clear in his hermeneutics that the literal sense is the foundation. The “locked garden” was, for Solomon and his bride, a declaration of marital fidelity and exclusivity. However, and here is the typological leap, human marriage is not an end in itself. **Francis Roberts**, in *Mysterium & Medulla Bibliorum* (1657), develops: marriage was instituted in Eden not only for propagation and companionship, but as “the first gospel,” a living type of the union between Christ and His Church (Eph 5:31-32). Therefore, the perfect, pure, exclusive, and fruitful love portrayed in Songs 4, because it is an *ideal* (albeit real) expression of conjugal love, inevitably becomes a shadow of the higher reality.
 
-The detailed description from head to breasts (vv. 1-5) is seen by some modern readers as a fragmenting and objectifying gaze, reducing the woman to parts.
+Thus, the “locked garden” is, on the first level, the virginity and fidelity of the bride towards Solomon. But, on the redemptive plane, it is a powerful image of the Church as the exclusive property of Christ (1 Cor 6:19-20), sanctified and reserved for Him. The “living waters” that flow from the garden (v.15) are, literally, the source of life and pleasure that the couple is for each other; typologically, they point to the Holy Spirit, who flows from union with Christ (John 7:38-39). **Herman Witsius**, in *The Economy of the Covenants* (1677), articulates this double layer precisely: “Conjugal love, in its divinely ordained purity, is the fittest and liveliest earthly representation of the spiritual union between the Head and the body. To deny the first is to destroy the type; to deny the second is to blind oneself to the substance.”
 
-*   **Defense of the Text as Celebration:**
-    1.  **Cultural Context:** The *wasf* is a recognized literary genre in ancient Near Eastern love poetry, a convention of praise.
-    2.  **Mutuality:** The Song features mutual descriptions (the Beloved also describes the Lover in detail in Chapter 5). It is a dialogue of admiration.
-    3.  **Holistic Conclusion:** The passage concludes with a holistic declaration: "**You are altogether beautiful, my love; there is no flaw in you**" (v. 7). The parts lead to the appreciation of the whole.
-    4.  **Dignity:** The metaphors are largely drawn from nature (goats, pomegranates, fawns, towers) and craftsmanship (tower, shields), conferring dignity and strength, not passive objectification.
-
-### 3. The "Mountain of Myrrh" and the "Hill of Frankincense" (v. 6)
-
-This is one of the most debated verses. "I will go away to the mountain of myrrh and the hill of frankincense."
-
-*   **Allegorical Interpretation:** The spices myrrh and frankincense are associated with worship (Exodus 30:23-24) and the offering of the Magi to Jesus (Matthew 2:11). The "mountain" and "hill" would thus be places of prayer, communion, or even a reference to the Temple.
-*   **Literal/Erotic Interpretation:** Many commentators see here a clear **euphemism for the female body**. Myrrh and frankincense are precious, fragrant, and intimate. The "mountain" and "hill" would be a poetic and respectful reference to the Beloved's intimate regions. This reading aligns with the subsequent verse about the "garden" (v. 12-16), another common ancient metaphor for female sexuality.
-*   **Controversy:** The explicit acceptance of this interpretation challenges more reserved traditions, but it is widely accepted in contemporary exegesis that seeks to take the poetic-literary dimension seriously.
-
-### 4. The "Sealed Garden" and Exclusive Access (v. 12)
-
-> "A garden locked is my sister, my bride, a spring locked, a fountain sealed."
-
-*   **Theme of Exclusive Fidelity:** This is a non-controversial theme in its essence but controversial in its application. The image unequivocally advocates sexual purity and exclusivity within marriage.
-*   **Contemporary Controversy:** In a context that often relativizes sexual norms, this text presents a clear, poetic, and powerful defense of chastity before marriage and fidelity within it. The controversy lies in its countercultural application.
-*   **Positive View:** The text does not present this "sealing" as a negative restriction, but as something precious, reserved, and protected, which makes the gift within the covenant even more valuable and joyful ("your shoots are an orchard of pomegranates with all choicest fruits", v. 13).
-
-## Conclusion: Navigating Controversy with Wisdom
-
-Song of Songs 4 confronts us with the challenge of reading Scripture in its entirety. Denying the literal, erotic dimension is to ignore the plain text. Reducing it to *only* that can diminish its spiritual depth for the believing community.
-
-A **wise approach** may be to hold both dimensions in tension:
-
-1.  **Affirm the Goodness of Creation:** Recognize and celebrate, with the text, the beauty of human love and sexuality as a divine gift, designed for the covenant of marriage.
-2.  **Discern the Greater Pattern:** Allow this perfect human portrait to point to the even more perfect love of God in Christ—a love that pursues, delights, praises, and commits itself eternally.
-
-The controversy surrounding this chapter ultimately reveals our own discomforts and cultural assumptions. The text itself, in its boldness and beauty, invites us to a holistic view: to love God with all our being, and to experience human love, in its proper context, as a sacred reflection of the Divine.
+This synthesis resolves the hermeneutical tension by seeing the text in its canonical fullness. Songs 4 need not be *either* a sex manual *or* a treatise on mysticism. It is, in the Reformed view, a song about conjugal love that, because it is a divine institution and a Christological type, naturally and supernaturally resonates with the deepest truths of the gospel. The physical beauty of the Shulamite foreshadows the beauty of the Church, washed and adorned by Christ. Solomon's delight anticipates Christ's delight for His bride, the Church. The controversy, therefore, is not resolved by choosing a side of the abyss, but by recognizing that the bridge between the human and the divine was built by God Himself in the structure of created and redeemed reality. The garden is locked, but its fragrances, emanating from the faithful love between a man and a woman, perfume the whole house of God with the aroma of a greater mystery: the great mystery of Christ and the Church.

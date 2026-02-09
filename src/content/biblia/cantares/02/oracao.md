@@ -1,34 +1,31 @@
 ---
 slug: "cantares-02-oracao"
-titulo: ""
+titulo: "Ó Rosa de Sarom, Desabrocha em Nós"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "02"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min de leitura"
+readTime: "5 min de leitura"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "ORAÇÃO  Cantares 2   Ó Rosa de Sarom, Desabrocha em Nós  Senhor, Deus da Aliança, cujo amor é mais forte do que a morte e cujas brasas são fogo, uma chama do Senhor. Nós nos aprox..."
+tags: ["amor", "ansiedade"]
 ---
+
 # ORAÇÃO
-<br>
+# Cantares 2
 
-# Cantares 02
-<br>
+## ***Ó Rosa de Sarom, Desabrocha em Nós***
 
-<br>
+Senhor, Deus da Aliança, cujo amor é mais forte do que a morte e cujas brasas são fogo, uma chama do Senhor. Nós nos aproximamos, não como espectadores de um idílio distante, mas como uma noiva ressequida, cujo coração é um deserto, clamando pela chuva. O cântico que ecoa em nossos ouvidos — “Eu sou a rosa de Sarom, o lírio dos vales” — nos confronta com uma beleza que não geramos, com um perfume que não emitimos. Nós somos o vale. Áridos, Senhor. Nossos vales são de ossos secos, de afetos esgotados, de liturgias sem aroma. E neste vale, ouvimos a voz do Amado, e ela nos fende a alma.
 
-## ******
-<br>
+Ah, Senhor! O teu amor nos cerca como um pavilhão, mas nós nos escondemos atrás de cortinas de ansiedade e muralhas de autossuficiência. Tu dizes: “O meu amado fala e me diz: Levanta-te, vem, minha querida, minha formosa”. Mas nossos pés estão pesados, presos ao lodo do pecado e à inércia do coração. Nós ouvimos o convite para o tempo do canto, para a primavera após o inverno da alma, e contudo, preferimos a sombra familiar de nossas cavernas à luz arriscada do teu jardim. Arranca-nos, Pai. Arranca-nos desta letargia. Que o teu chamado não seja um eco poético, mas um terremoto que derrube nossas fortalezas. Faz de nossa vida uma resposta, um “sim” que ecoe o teu “sim” consumado em Cristo, o verdadeiro Amado.
 
-Oh, Senhor, Deus de toda afeição e Fonte do amor que excede todo entendimento, nós Te adoramos. Tu, que em Tua infinita sabedoria, inspiraste um cântico de amor tão ardente e tão puro, revelando em sombras terrenas o mistério do amor entre Cristo e Sua Igreja. Nós nos prostramos diante da Tua majestade, reconhecendo que cada suspiro do coração, cada anseio por comunhão, encontra sua origem e seu fim perfeito em Ti. Tu és o Amado das nossas almas, o Lírio dos vales, a Rosa de Sarom em meio ao deserto deste mundo.
+Nós vemos a figura do Amado, olhando pelas janelas, espreitando pelas grades. Ele está à porta e bate. E nossa resposta, Senhor? Muitas vezes é o murmúrio adiado: “Até refresque o dia e fujam as sombras”. Adiamos o avivamento para um amanhã conveniente, a rendição para uma hora mais segura, o milagre para quando estivermos mais presentáveis. Que loucura! Que insensatez mortal! O Amado já se apresentou, ferido de amor, com as mãos perfuradas. **Jonathan Edwards**, em *Uma História do Trabalho de Redenção*, observa que o avivamento é o tempo designado em que Cristo, de forma especial, “vem a sua igreja” para cortejá-la e desposá-la novamente. Ele está aqui. Agora. Espreitando pelas grades de nossa indiferença. Não O faças esperar mais.
 
-E agora, ó Amado das nossas almas, nós clamamos a Ti com os anseios expressos neste sagrado cântico. Nossos ouvidos estão atentos à Tua voz, que diz: "Levanta-te, vem, minha amada." Mas, ah, Senhor! Quantas vezes nos escondemos atrás das nossas muralhas, atrás das janelas gradeadas do nosso temor e da nossa acomodação. Nós Te ouvimos chamar, mas o inverno da nossa alma parece longo, e a chuva parece ter passado, mas ainda relutamos em sair. Nossos pés estão presos ao chão da indolência, e nossos olhos, embora Te busquem, são ofuscados pelas raposinhas, pelos pequenos pecados que estragam as vinhas da nossa comunhão contigo. Nós Te suplicamos: arranca-nos deste torpor! Que Tua voz seja mais doce ao nosso ouvido do que qualquer melodia deste mundo.
+Por isso, clamamos: Vem, ó Rosa de Sarom, e desabrocha neste vale árido que somos nós! Vem, lírio, e perfuma nossa adoração insípida. Não permitas que teu cântico seja para nós apenas uma melodia antiga, mas que seja a partitura de um novo êxtase. Aviva-nos! Faz-nos ouvir tua voz com o tremor dos primeiros amores. Que ela nos acorde, como ao cervo, para um salto de fé sobre os montes de Bether, sobre as divisões e obstáculos que nós mesmos criamos. Converte o nosso olhar, para que não vejamos mais as raposas, os pequenos estragos, mas fixemos os olhos somente em Ti, pendurado na cruz, a Rosa esmagrada por nosso amor.
 
-Portanto, ó Espírito Santo, sopra sobre o nosso jardim. Faze com que os seus aromas se difundam, para que possamos correr após o Teu cheiro. Coloca-nos como um selo sobre o Teu coração, como um selo sobre o Teu braço, pois o amor é forte como a morte e o ciúme é cruel como a sepultura. Ensina-nos a repousar à Tua sombra com grande deleite, a encontrar o Teu fruto doce ao nosso paladar. E que, nesta santa dependência, aprendamos que o verdadeiro descanso, a verdadeira segurança, não está em nossas fortalezas construídas, mas em sermos carregados para os Teus aposentos, para o Teu banquete de amor, onde a Sua bandeira sobre nós é o amor.
+Rende-nos. Quebra nossa vontade própria. Faz de tua Igreja, tua noia, uma comunidade de ardentes expectadores da tua volta, que grita com o anseio do Espírito: “Apressa-te, amado meu!”. Que este clamor não seja de nossos lábios apenas, mas do nosso viver, do nosso gastar-se, do nosso prostrar-se. Faz-nos viver no milagre permanente da tua graça, onde os invernos passam, as chuvas cessam, e as flores aparecem na terra. O tempo do canto chegou. Canta em nós, Senhor. Canta o teu amor até que todas as lágrimas do arrependimento se transformem no orvalho que refresca o teu jardim. Nós estamos aqui. Rendidos. Esperando o milagre. Esperando a Ti.
 
-Sim, Senhor, que este amor não seja um mero sentimento, mas uma força viva que nos impele. Que a lembrança de que somos Teus, e Tu és nosso, nos sustente nos vales sombrios e nos faça anelar pelo dia em que a voz da rola for ouvida em nossa terra, o dia da eterna primavera. Até lá, guarda-nos, como a Sulamita era guardada, entre os lírios, até que o dia refresque e as sombras fujam. E que nossa única ocupação, nosso único anelo, seja ouvir e responder ao Teu chamado: "Levanta-te, vem, minha amada." Pois só em Ti nossa alma encontra o seu descanso completo, seu jardim fechado, sua fonte selada. Amém.
-
-## Amém
+Amém.

@@ -1,34 +1,29 @@
 ---
 slug: "cantares-07-oracao"
-titulo: ""
+titulo: "O Love That Cannot Be Contained"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "07"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "5 min read"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "PRAYER Song of Songs 7 O Love That Cannot Be Contained Lord, we come before You with dry lips and shrunken hearts, contemplating, stupefied, this song of love that overflo..."
+tags: ["love", "fear"]
 ---
+
 # PRAYER
-<br>
+# Song of Songs 7
 
-# Song of Solomon 07
-<br>
+## ***O Love That Cannot Be Contained***
 
-<br>
+Lord, we come before You with dry lips and shrunken hearts, contemplating, stupefied, this song of love that overflows. The sacred poem unfolds, and we, in our affective poverty, can barely whisper. It speaks of feet shod with grace, of thighs like jewels turned by an artist, of a navel like a rounded bowl lacking no mixture, of a belly like a heap of wheat encircled with lilies. It is a geography of ecstasy, a map of sanctified desire that exposes and accuses us. We, who reduce love to transaction and the body to merchandise, face here a mirror: the Beloved's vision of the Loved, pure, total, ecstatic, a worship made through the senses. And this mirror shows us, Lord, how far we are from Your original design. We hide, cover the beauty You minted with the coarse garments of sin, and exchange the look of surrender and awe for the look of possession and consumption. Forgive us, O God. Tear this profane vision from us. Give us new eyes, the eyes of the Bridegroom, who sees the church — who sees us — in all her potential beauty, redeemed and awaiting consummation.
 
-## ******
-<br>
+Ah, Lord Jesus, You are the sung Beloved! The One whose eyes are like doves by the streams of water, whose cheeks are like a bed of spices, whose lips are like lilies causing liquid myrrh to flow. This chapter is a hymn to Your perfection, and to the beauty of Your Bride, the Church, when seen through the blood of Your covenant. But we, who are part of this Bride, feel the weight of nonconformity. We cry out for a revival that is not merely emotional agitation, but a radical recalibration of the soul. A miracle of perception. We want to see the beauty of holiness with the same greed with which the world seeks its ephemeral pleasures. We want Your love, so vivid and physical in this poetry, to become in us a spiritual reality so intense that it melts our coldness. Make us desire You, as the Beloved declares: “I am my beloved's, and his desire is for me.” Transform our religious service into longing. Transform our correct doctrine into yearning. Make our prayer not a speech, but a sigh of one who cannot bear the distance.
 
-O Father, whose love is stronger than death and whose flames are more ardent than the most vehement fire, we bow before Thee. Thou, who didst create beauty and ordain desire within the holy bonds of matrimony, art the Author of every pure affection. We behold Thee as the heavenly Bridegroom, whose heart yearns for His bride with a holy and eternal jealousy, and we see in this earthly song a pale reflection of Thine untiring love for Thy people. To Thee belong worship and praise, for Thou hast given us a poem of human love that points, in every line, to the divine.
+The final cry echoes in our ears as a call to the deepest repentance: “Come, my beloved, let us go out into the field... There I will give you my love.” It is an invitation to intimacy outside the walls, in the simplicity of the field, in the freshness of the villages. This breaks us, Father. We build high walls of tradition, of format, of fear of what is spontaneous and living. We prefer the safety of the courts to the adventure of the field with the Beloved. We are afraid to go out, to surrender to a love we do not control. But that is where You call. To a revival that does not fit inside our temples. To a surrender expressed in going, in leaving, in giving love on the paths of common life, in the fields of culture, in the villages of human suffering. We cling to the cups, but You invite us to give love. It is a miracle of inversion we ask for: take away our heart of stone, miserly and withholding, and give us a heart of flesh, overflowing and giving.
 
-Behold, our own nature is so ruined, O Lord, that even the holiest gifts Thou hast bestowed we can corrupt. We confess that we have looked upon this song with profane eyes or with skeptical minds, unable to lift our thoughts from the marriage bed to the marriage supper of the Lamb. Our own love is so inconstant, so mingled with selfishness, so quickly grown cold. Ah, Lord! Pour out upon us Thy Spirit, that we may comprehend the depth, the height, and the breadth of a love not founded on passing merit, but on an everlasting covenant. Warm our cold hearts with the flame of Thy zeal.
+Therefore, in this hour, we surrender. There is no more argument. The vision of this divine love, so ardent and so pure, strips us and conquers us. We surrender, O Holy Spirit. Breathe on us with your sanctifying fire. Convert us again, every day. Perform the miracle of making this poetic love a pulsating reality in our lives. May the church awaken, not for spectacle, but for a holy ecstasy of worship and surrender. May every heart here be like the Beloved, saying with wholeness: “I am my beloved's, and his desire is for me.” We are Yours. Take us. Lead us to the field. And there, in the simplicity of total surrender, we will give You our love. In the name of Jesus, the Beloved of our souls, we pray.
 
-Therefore, teach us, O God, to see in this dance of delight a portrait of the fellowship Christ desires to have with us. May every praise of the beloved for his love echo in our souls as the voice of our Savior, who delights in His church, despite all her blemishes. And may our response be that of the bride: a total longing to belong to Him, to be where He is, to labor in His vineyard. May this holy love sanctify us, purify us from all lust, and unite us to Thee in a bond that neither life nor death can break.
-
-Thus, transform our sight, Lord. Let us not see only human poetry, but the divine reality it veils and reveals. Make our own earthly relationships a mirror, however dim, of that heavenly joy, and let our greatest longing be to hear, one day, the sweet voice of our Bridegroom say, “Rise up, come, my beloved.” Until that day arrives, keep us in hope and in love, awaiting the feast of the marriage that shall have no end.
-
-## Amen
+## Amen.

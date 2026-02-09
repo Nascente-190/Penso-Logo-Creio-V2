@@ -1,32 +1,31 @@
 ---
 slug: "cantares-08-oracao"
-titulo: ""
+titulo: "Ó Fogo Que Não Se Apaga"
 tipo: "oracao"
 origem: "biblia"
 livro: "cantares"
 capitulo: "08"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min de leitura"
+readTime: "5 min de leitura"
 imageUrl: ""
-tema_principal: ""
-tags: []
+tema_principal: "ORAÇÃO  Cantares 8   Ó Fogo Que Não Se Apaga  Senhor, Deus da Aliança, nós nos prostramos diante de Ti, não com palavras polidas da razão, mas com o grito rouco da alma que anseia..."
+tags: ["amor", "ansiedade", "medo"]
 ---
+
 # ORAÇÃO
-<br>
+# Cantares 8
 
-# Cantares 08
-<br>
+## ***Ó Fogo Que Não Se Apaga***
 
-<br>
+Senhor, Deus da Aliança, nós nos prostramos diante de Ti, não com palavras polidas da razão, mas com o grito rouco da alma que anseia. Cantamos, com o amado e a amada, um cântico que nos transcende, um poema de união que nos expõe a nossa mais profunda solidão. Vemos a sombra do selo sobre o coração, do sinete sobre o braço, e confessamos: quantos de nós carregamos selos de cinza, marcas de ilusões que se desfazem ao primeiro sopro da realidade. Nosso amor é fraco, Senhor. É sazonal, é condicional, é um riacho de verão que seca diante do primeiro calor da provação. Mas Tu, ó Deus, escreveste no último capítulo deste cântico um amor que é forte como a morte, cujas brasas são fogo, labareda do próprio Yah. É por este fogo que nós clamamos. Nós choramos por ele.
 
-## ******
-<br>
+Nós Te suplicamos, ó Espírito Santo, Fogo consumidor: incendeia a Tua Igreja. Arranca de nossos peitos este coração de pedra, insensível e comercial, que trata o relacionamento contigo como transação, e implanta em nós um coração de carne que arde. Que o nosso amor por Cristo, o Noivo celestial, tenha a força inexorável da morte, que não recua, que não negocia, que vence. Que ele tenha o ardor implacável da Tua própria glória, uma chama que muitas águas não podem apagar, que rios não podem extinguir. Nossas águas—as torrentes do entretenimento vazio, as enxurradas da ansiedade, as inundações do pecado acariciado—têm apagado o primeiro amor. Resta-nos, muitas vezes, apenas a fumaça cinzenta de um ritual vazio. Sopra, ó Vento poderoso! Reacende as brasas! Faz de nós, outra vez, uma labareda.
 
-Ó Deus Eterno, cujo amor é mais forte do que a morte e cujas brasas são fogo de chama do Senhor, nós nos prostramos diante de Ti. Reconhecemos que este cântico de amor sublime, este desejo ardente da noiva, é apenas um pálido reflexo do amor infinito que Tu tens por Teu povo. Tua paixão é imutável, um selo posto sobre o coração, um selo posto sobre o braço, que nem muitas águas podem apagar, nem os rios afogar. Nós Te adoramos, ó Fonte de todo amor verdadeiro, pois em Ti encontramos o amor que não se vende por riqueza e que tudo suporta.
+Senhor, o amado diz: “Quem me dera que fosses como meu irmão”. Nós, a Noiva adormecida, clamamos com a mesma saudade desesperada: Quem nos dera que fôssemos como a Igreja primitiva, de coração unânime, que o mundo não podia resistir! Nós Te pedimos o milagre da unidade genuína, forjada não em programas, mas no altar comum da rendição. A amada é despertada, não por sua própria força, mas por uma voz. Desperta-nos, Senhor! Grita o nosso nome no jardim do nosso comodismo. Que a Tua voz, mais doce que o vinho, rompa o nosso sono profundo. Que ela nos tire das camas do secularismo e nos coloque de pé, com o rosto voltado para o Teu monte santo, com os pés calçados de prontidão para o evangelho.
 
-Aqui estamos, ó Senhor, com nossos corações muitas vezes frios e distantes. Confessamos que temos buscado fontes rasas para saciar nossa sede, quando Tu és a fonte de águas vivas. Temos permitido que muros se levantem entre Ti e nós — muros da indiferença, do pecado, da autossuficiência. Clamamos, como a noiva clama pelo amado: coloca-nos como um selo sobre o Teu coração, como um selo sobre o Teu braço. Apega-Te a nós com essa força divina que nada pode separar. Faze-nos Teus, inteiramente Teus, para que nosso fraco amor seja consumido pelo fogo do Teu amor eterno.
+Vemos a amada, pequena, insignificante aos olhos do mundo, mas com uma vinha que dá seus frutos. Nós Te entregamos a nossa vinha, ó Dono da seara. Esta vinha é a nossa vida, a nossa família, o nosso ministério, o nosso pedaço no Reino. Toma-a, Senhor. Nós a vendemos a tantos outros senhores—à ambição, ao reconhecimento, ao prazer efêmero. Compra-a de volta, com o sangue precioso do Cordeiro. Faze-a frutificar. Que os nossos mil talentos enterrados na terra do medo sejam desenterrados pelo arado do Teu chamado e produzam para a Tua glória. Dá-nos a ousadia da amada, que declara: “O meu amor é meu, e eu sou dele”. Que esta seja a nossa única e soberana declaração de posse: Cristo é meu, e eu sou dEle. O mundo, a carne e o diabo não têm mais ação de propriedade sobre esta alma.
 
-E assim, ó Pai, compreendemos que este clamor por união é o próprio clamor do Espírito e da Noiva. Tu nos criaste para Ti, e nosso coração estará inquieto até que descanse em Ti. Este amor que os cânticos descrevem aponta para o mistério profundo de Cristo e Sua igreja — um amor que O levou à cruz, um amor que O fez comprar-nos com Seu próprio sangue. Portanto, que este amor soberano não seja apenas nossa esperança, mas nossa realidade presente. Transforma nossa alma num jardim fechado, uma fonte selada, para que Tu, ó Divino Jardineiro, possas entrar e colher os frutos do Teu próprio Espírito. E que, ao final de nossa jornada, possamos ouvir a doce voz que diz: “Vem, apressa-te, amado meu”, e sermos levados para a eterna comunhão do Teu amor. Amém.
+Por fim, Senhor, ouvimos o último refrão: “Foge, amado”. É o desejo da consumação. É o grito da Noiva que anseia pelo fim do noivado e pelo início da eternidade conjugal. Infunde em nós este santo desespero pela Tua vinda. Que a nossa oração final não seja por conforto, mas por consumação. Que o nosso “Amém” seja um “Vem, Senhor Jesus!”. Até que este dia raie, nos sustenta neste amor forte, neste fogo inextinguível. Faze-nos ouvir, na quietude de nossa alma, a doce resposta do Noivo, que encerra as Escrituras e encerra nossa espera: “Certamente, venho sem demora”. A Ti, que nos amas com amor eterno, rendemos este clamor.
 
-## Amém
+## Amém.

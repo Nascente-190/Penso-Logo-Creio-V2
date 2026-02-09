@@ -1,80 +1,43 @@
 ---
 slug: "cantares-01-temas-controversos"
-titulo: ""
+titulo: "The Enclosed Garden: The Tension Between the Literal, the Allegorical, and the Nuptial in the Song of Songs"
 tipo: "temas-controversos"
 origem: "biblia"
 livro: "cantares"
 capitulo: "01"
-data: "2025-11-29"
+data: "2026-01-23"
 autor: "Capelão Nascente"
-readTime: "7 min read"
+readTime: "9 min read"
 imageUrl: ""
-tema_principal: ""
+tema_principal: "COMPLEX AND CONTROVERSIAL THEMES  Song of Songs 1   The Enclosed Garden: The Tension Between the Literal, the Allegorical, and the Nuptial in the Song of Songs   The Tension  The first..."
 tags: []
 ---
 
-# Song of Songs 1: Controversial Themes
+# COMPLEX AND CONTROVERSIAL THEMES
+# Song of Songs 1
 
-## Introduction
+## ***The Enclosed Garden: The Tension Between the Literal, the Allegorical, and the Nuptial in the Song of Songs***
 
-The Song of Songs, also known as the Song of Solomon, is one of the most unique and debated books in the biblical canon. Its poetic language, rich in metaphors and imagery, celebrates human love and desire. However, its inclusion in the Holy Scriptures has raised profound theological and hermeneutical questions throughout history. This study aims to address some of the controversial themes present in the first chapter, analyzing them from historical, literary, and theological perspectives.
+## The Tension
 
-## 1. The Nature of the Book: Allegory or Literal Love Poetry?
+The first chapter of the Song of Songs bursts into the biblical canon like an enigma wrapped in fragrance. From the very first verses — "Let him kiss me with the kisses of his mouth! For your love is better than wine" (Song 1:2) — the community of faith is confronted with poetry of explicit desire, loving dialogue, and corporeal imagery that finds no direct parallel in any other book of the Holy Scriptures. This absence of nominal reference to God, this celebration of human *eros* in its sensory fullness, has raised, over the centuries, one of the deepest and most enduring controversies in the history of biblical interpretation. The fundamental tension lies in the nature of the textual object: are we facing a secular love poem, incorporated into the canon by a historical accident, or a divinely inspired work whose ultimate meaning transcends, without annulling, the letter? The opening chapter, with the Shulamite's ardent confession, her self-consciousness about her "dark" skin "burned by the sun" (Song 1:5-6), and her desire to find and lead the beloved to "my mother's chambers" (Song 1:4), places the interpreter at a hermeneutical crossroads. On one side, the palpable reality of marital love, celebrated in creation. On the other, the conviction that all Scripture is breathed out by God and useful (2 Tim 3:16), demanding a reading that integrates it into the redemptive narrative. This tension between the literal and the allegorical, between the human and the divine, between the body and the spirit, defines the exegetical battlefield of the Song.
 
-The primary controversy surrounding the Song of Songs concerns its fundamental nature. Traditionally, both Jewish and Christian exegesis has favored an **allegorical interpretation**.
+## Historical Perspective A: The Dominant Allegorical and Typological Tradition
 
-*   **Jewish Tradition:** Interprets the song as an allegory of the love between **Yahweh and Israel**. The beloved represents God, and the Shulammite symbolizes the people of Israel (cf. Hosea 2:14-20; Isaiah 54:5-8).
-*   **Christian Tradition:** Sees it as an allegory of the love between **Christ and the Church** (Ephesians 5:25-32) or between **Christ and the individual soul**. This view was predominant among the Church Fathers, such as Origen and Bernard of Clairvaux.
+For nearly eighteen centuries, the predominant voice in the Church, both in the East and in the West, was one that read the Song as a spiritual allegory. This reading, which found its seminal formulation in **Origen of Alexandria**, in his *Commentary on the Song of Songs* (c. 240 AD), saw in the loving dialogue not the story of a man and a woman, but the portrait of the relations between God and his people, or between Christ and the individual soul or the collective Church. For Origen, a text of such high sensual content, if taken literally, would be improper for the Scriptures. Therefore, it was necessary to "ascend from the letter to the spirit." The Shulamite becomes the faithful soul or the Church; King Solomon, a figure of Christ, the true "Prince of Peace." The kiss of Song 1:2 is interpreted as the communication of divine revelation or the outpouring of the Holy Spirit. The "fragrant oils" (Song 1:3) are spiritual graces. The "bed" (Song 1:16) is the rest of contemplation. **Bernard of Clairvaux**, in the 12th century, in his *Sermons on the Song of Songs*, took this tradition to its mystical peak, focusing almost exclusively on the relationship between Christ and the soul. For him, "Let him kiss me..." was the cry of the soul thirsty for the direct and affective experience of Christ, a longing for a union that transcends intellectual knowledge. The "darkness" of the Shulamite (Song 1:5) was the humble consciousness of sin and the soul's imperfection, which, nevertheless, is loved by the Divine Bridegroom.
 
-However, since the 19th century, many scholars have advocated for a **literal interpretation**, viewing the book as a collection of secular love poems, perhaps used in wedding celebrations, that were later canonized. The controversy lies in whether the text's primary meaning is human love, which then *points to* divine love (a typological or analogical view), or whether the human dimension is merely a vehicle for a purely spiritual message.
+This approach was embraced and systematized by the Reformers, albeit with a crucial adjustment. **John Calvin**, in his *Sermons on the Book of Canticles* (published posthumously in 1565), rejected arbitrary and fanciful allegorizations that despised the historical sense, but adopted a solid typological reading. For Calvin, the book was primarily a poem by Solomon about marital love, instituted by God. However, in the divine plan, this love was a *typos*, a figure or shadow, of the much more sublime love between Christ and His Church. He saw in the covenant relationship between husband and wife (Eph 5:22-33) the hermeneutical key. Thus, the desire expressed in Song 1:2-4 could be applied, by analogy, to the Church's longing for communion with her Lord. **John Gill**, the Particular Baptist of the 18th century, in his *Exposition of the Old and New Testament* (1748-63), followed a similar path, but with meticulous typological detailing. He saw in every image a reference to aspects of Christ's work or the Church's privileges. The "bed" was the doctrine of the gospel; the "clusters of henna" (Song 1:14) were Christ's sufferings; the "vineyards" (Song 1:6, 14) were local churches. The strength of this perspective lay in its ability to Christianize the text, integrate it into the economy of salvation, and provide rich material for devotion and preaching. Its danger, as later critics would note, was to disembody the text, spiritualizing a song that viscerally celebrates corporeality and human love as goods of creation.
 
-**Key Question:** Can a text that so vividly describes physical and emotional attraction be *primarily* about spiritual reality without diminishing the goodness of created love?
+## Historical Perspective B: The Literal, Naturalistic, and Historical-Critical Reaction
 
-## 2. Erotic Language and Biblical Sanctity
+A radical counterpoint to the allegorical tradition began to gain strength from the Enlightenment onwards and reached its peak in the 19th and 20th centuries with the advent of historical criticism. This perspective, represented by scholars like **J. G. Herder** in *Lied der Lieder* (1778) and, later, **Robert Gordis** in *The Song of Songs* (1954), insisted that the Song was, first and foremost, a collection of secular love poems from the ancient Near East, without any original theological or allegorical intent. For these interpreters, insertion into the canon was attributed to a later rereading (perhaps in the time of Ezra) or to an already established allegorical interpretation that resignified the text. The literal reading saw in the book a celebration of erotic love in the context of marriage, a hymn to the beauty of human sexuality as part of God's good creation.
 
-Chapter 1 immediately presents sensual and intimate language:
+Under this optic, Song 1 acquires impressive dramatic and psychological force. The Shulamite is not an abstract soul, but a young woman, possibly a peasant from Shunem, whose skin was tanned by hard work in her brothers' vineyards (Song 1:6). Her initial exclamation is an internal monologue of intense and intimate desire. The dialogue with the "daughters of Jerusalem" (Song 1:5) reveals a social tension: she is "dark, but lovely," contrasting with the pale skin valued in the courts. The beloved is described in pastoral terms ("a bundle of myrrh... a cluster of henna," Song 1:13-14), which, for some critics like **Marvin H. Pope** in his Anchor Bible commentary (1977), suggests that he is not King Solomon, but a rural shepherd, and that the poem contains an element of flight from the royal harem (symbolized by "Pharaoh's chariots," Song 1:9) to a simple and genuine love. The literalist approach, therefore, focused on recovering the original *Sitz im Leben* (life context), analyzing the poetic structure (dialogues, monologues, choruses), and comparing it with Egyptian and Mesopotamian love literature. Its great merit was rescuing the human, psychological, and aesthetic texture of the text, freeing it from centuries of spiritualization that sometimes carried a subtext of contempt for the body. Its great challenge was explaining its presence in the Jewish and Christian canon without resorting to the allegorism it rejected, often appealing to a very tenuous notion of "inspiration" or a merely "sapiential" value (love as a gift from God).
 
-> "Let him kiss me with the kisses of his mouth! For your love is better than wine" (Song of Songs 1:2, ESV).
-> "My beloved is to me a sachet of myrrh that lies between my breasts" (Song of Songs 1:13, ESV).
+## Reformed Synthesis: The Nuptial Covenant and Typological Marriage Theology
 
-This explicit eroticism has caused discomfort in various religious contexts. How can such language be part of **Holy Scripture**? The controversy touches on the biblical view of the human body, sexuality, and marriage.
+The confessional Reformed position, built upon the foundations laid by Calvin and purified of medieval allegorical excesses, seeks a *tertium quid*, a synthesis that honors both the letter and the spirit, both creation and redemption. This synthesis is not an eclecticism, but a covenantal and Christocentric reading that emerges from the very presuppositions of biblical theology. The starting point is the conviction that heterosexual and monogamous marital love, celebrated so vividly and un-apologetically in the Song, is a creational institution (Gen 2:18-25). **Herman Bavinck**, in his *Reformed Dogmatics* (1906-1911), argues that marriage is the first and most fundamental of all human institutions, a communion of life ordained by God that reflects, at a human level, aspects of His own relational being. Therefore, reading the Song as a poem about true human love is legitimate and necessary. One should not spiritualize by fleeing the erotic, for the erotic, within the limits of the marital covenant, is holy.
 
-*   **Ascetic View:** Some traditions, emphasizing celibacy and the mortification of the flesh, struggled to integrate the Song into their spirituality, often forcing an exclusively allegorical reading.
-*   **Integrative View:** Other traditions argue that the Song **sanctifies human love** within the covenant of marriage. It presents sexuality not as something shameful, but as a divine gift to be enjoyed (Proverbs 5:18-19). The controversy, therefore, is also about the extent to which the Bible affirms the material and physical world.
+However, the Reformed synthesis advances crucially from this point. It recognizes that, in the economy of revelation, the creational reality of marriage was elevated to the status of *types* or *symbols* of the redemptive reality of the covenant. **Moses** himself, in recording the institution of marriage in Genesis 2, already prepares the ground for this analogy, which will be developed by the prophets (Hosea, Isaiah, Ezekiel) and made explicit in the New Testament by Paul (Eph 5:22-33) and John (Rev 19:7-9; 21:2). **Geerhardus Vos**, in his *Biblical Theology* (1948), demonstrates how the theme of divine-human marriage is a scarlet thread in the history of redemption. Therefore, the Song is not *only* a poem about human love, nor *only* an allegory about Christ and the Church. It is, rather, a poem *about human love which, by divine design, was constituted to be a living and prophetic image of Christ's love for His Church*.
 
-## 3. The Role and Voice of the Woman
-
-The Song of Songs is notable for giving a **predominant and active voice to the female protagonist**. She initiates the dialogue, expresses her desire, searches for her beloved, and speaks with striking assertiveness.
-
-> "I am very dark, but lovely, O daughters of Jerusalem, like the tents of Kedar, like the curtains of Solomon" (Song of Songs 1:5, ESV).
-> "Tell me, you whom my soul loves, where you pasture your flock, where you make it lie down at noon" (Song of Songs 1:7, ESV).
-
-In the patriarchal context of the ancient Near East—and even in many religious contexts today—this portrait is subversive. The controversy involves **biblical hermeneutics and gender**:
-
-*   Does the text present an idealized vision of mutual and egalitarian relationship within love?
-*   How should this female voice be understood in light of other biblical passages that prescribe more hierarchical structures (e.g., Ephesians 5:22-24, 1 Peter 3:1-6)?
-*   Is the Shulammite a model only in an allegorical sense (the soul/Church in a receptive posture), or does her literal characterization have something to say about human relationships?
-
-## 4. "I am Black and Beautiful": Identity and Self-Perception
-
-In verse 5, the beloved declares: "I am black and beautiful" (NRSV) or "I am dark, but lovely" (ESV). The Hebrew conjunction *"וְ" (ve)* can be translated as "and" or "but," generating different nuances.
-
-*   **"I am black *and* beautiful":** An affirmative statement of identity, where blackness and beauty are inseparable and equally positive qualities.
-*   **"I am dark, *but* lovely":** Suggests a concession, as if darkness were an obstacle overcome by beauty.
-
-This verse raises questions about **ethnicity, beauty standards, and self-acceptance**. Is the beloved a foreigner (like an Egyptian or Cushite)? Is she sun-tanned from working in the vineyards (v.6)? The controversy extends to how we read identity markers in the text and what they reveal about the biblical worldview in contrast to human prejudices.
-
-## 5. The "Daughters of Jerusalem"
-
-The beloved repeatedly addresses a group called the "daughters of Jerusalem" (vv. 5, 8). Who are they? Chorus? Friends? Onlookers? Their role is ambiguous:
-
-*   They are confidantes to whom the beloved reveals her feelings.
-*   They are also warned: "I adjure you, O daughters of Jerusalem, by the gazelles or the does of the field, that you not stir up or awaken love until it pleases" (Song of Songs 2:7, ESV – a refrain that first appears later).
-
-The controversy lies in their **hermeneutical function**. In an allegorical reading, they could represent nominal believers, the immature, or even false churches. In a literal reading, they are companions in the social context. Their presence creates a dynamic between the intimacy of the couple and the public community, a tension between private love and social observation.
-
-## Conclusion
-
-The first chapter of the Song of Songs already introduces the profound tensions that make this book a perennial source of theological and hermeneutical controversy. It challenges readers to reconcile the sacred and the sensual, the allegorical and the literal, the voice of woman and traditional structures, personal identity and social standards.
-
-Perhaps the greatest lesson of the controversy is that the text resists simplistic reductions. It invites a reading that holds these tensions in balance, recognizing that human love, in all its passion and beauty, can be a legitimate and powerful metaphor—and perhaps even a tangible experience—of the divine love that the entire Scripture proclaims. The journey through the Song has only just begun.
+Applying this synthesis to Song of Songs 1, the exclamation "Let him kiss me..." can and must be appreciated as the legitimate longing of a bride for her groom. But, in the light of all Scripture, the believer is invited to see in this longing an echo of the Church's longing for Christ's comforting presence through the Spirit (the "kiss" of communion). The Shulamite's beauty, "lovely" despite her "darkness" (Song 1:5), speaks of justification: the Church, though stained by sin, is declared and made lovely by Christ's imputed righteousness. The desire to be led to the "king's chambers" (Song 1:4) points to the desire for eschatological communion in the Father's house. **O. Palmer Robertson**, in *The Christ of the Song of Songs* (1990), emphasizes that this typological reading does not annul the literal sense, but presupposes it and transforms it into a window to a greater reality. The Shulamite and her beloved are not mere fleshless symbols; they are real characters whose real love was, by the Spirit's inspiration, recorded to teach us about Christ's real love. The controversy, therefore, finds its resolution not in the choice between the literal and the allegorical, but in the understanding of the *typological* or *analogical*, a mode of reading that sees in the institutions and relations of creation shadows cast by the substance that is in Christ (Col 2:17). Song of Songs 1, thus, remains an enclosed garden, a sealed fountain (Song 4:12), whose delights are at once human and divine, earthly and heavenly, an invitation to savor the gift of marital love and, through it, glimpse the unfathomable depth of Christ's love for His Bride, the Church.
