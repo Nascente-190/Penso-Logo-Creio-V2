@@ -369,7 +369,7 @@
     border: var(--glass-border);
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
     z-index: 99;
-    animation: slideDown 0.3s;
+    animation: slideDownCalendar 0.3s;
 }
 
 .cal-menu-btn-primary {
@@ -561,7 +561,7 @@
     }
 }
 
-@keyframes slideDown {
+@keyframes slideDownCalendar {
     from {
         opacity: 0;
         transform: translateY(-15px);

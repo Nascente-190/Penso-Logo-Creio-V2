@@ -331,13 +331,60 @@
     font-size: 0.95rem !important;
   }
 
-  /* Índice Bíblico / Accordion */
-  .indice-biblico,
-  [class*="IndiceBiblico"],
-  [class*="AccordionLivros"] {
+  /* Índice Bíblico / Accordion - CORREÇÃO REAL DO MOBILE */
+  .indice-container.compacto,
+  .accordion-container {
     width: 100% !important;
     max-width: 100% !important;
-    padding: 0 0.25rem !important;
+    padding: 0 0.5rem !important;
+  }
+
+  /* DROPDOWN DO TEXTO BÍBLICO (FIX MOBILE) */
+  .biblia-dropdown {
+    max-height: 80vh !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    /* Vital para iOS */
+    width: 95vw !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    border-radius: 12px !important;
+    padding: 15px !important;
+    position: fixed !important;
+    /* Garante que fica na tela */
+    top: 15% !important;
+    /* Posição segura */
+  }
+
+  /* ESTADOS DO ACORDEÃO - FECHADO */
+  .biblia-grupo-conteudo.grupo-fechado {
+    max-height: 0;
+    overflow: hidden;
+  }
+
+  /* ESTADOS DO ACORDEÃO - ABERTO (MOBILE) */
+  .biblia-grupo-conteudo.grupo-aberto {
+    max-height: 350px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: wrap !important;
+    padding: 10px 5px !important;
+  }
+
+  /* WRAPPER DO GRUPO - libera overflow no mobile */
+  .biblia-grupo-wrapper {
+    overflow: visible !important;
+  }
+
+  /* BOTÕES DE LIVROS NO MOBILE */
+  .biblia-grupo-conteudo button {
+    padding: 12px 5px !important;
+    font-size: 0.85rem !important;
+    min-width: 46% !important;
+    /* 2 por linha */
+    flex: 1 0 46% !important;
+    margin: 2px !important;
   }
 
   /* ============================================================
@@ -418,7 +465,7 @@
   .post-body-wrapper {
     width: 98% !important;
     max-width: 100% !important;
-    
+
     /* Reduced padding for mobile */
     padding: 2rem 1rem 4rem !important;
 
@@ -427,8 +474,10 @@
 
     /* OPTIMIZED FOR EDGE MOBILE / LOW-END DEVICES */
     background-image: none !important;
-    background-color: #FDFBF7 !important; /* Solid smooth color */
-    box-shadow: none !important; /* No expensive shadow rendering */
+    background-color: #FDFBF7 !important;
+    /* Solid smooth color */
+    box-shadow: none !important;
+    /* No expensive shadow rendering */
     border: 1px solid #e5e5e5 !important;
     border-radius: 8px !important;
 
@@ -602,6 +651,20 @@
   .animate-glow {
     font-size: 1.2rem !important;
   }
+}
+
+/* ================================================================
+   ESTADOS DO ACORDEÃO - DESKTOP (fora de media query)
+   ================================================================ */
+.biblia-grupo-conteudo.grupo-fechado {
+  max-height: 0;
+  overflow: hidden;
+}
+
+.biblia-grupo-conteudo.grupo-aberto {
+  max-height: 2000px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* ================================================================

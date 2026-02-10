@@ -316,17 +316,19 @@ export default function TextoBiblico() {
     zIndex: 1000,
     minWidth: '300px',
     maxWidth: '90vw',
-    maxHeight: '70vh',
+    maxHeight: '85vh',
     overflowY: 'auto',
     padding: '20px',
     transformOrigin: 'top center',
     animation: menuAberto ? 'dropdownFadeIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)' : 'none'
   };
 
+  const isMobile = window.innerWidth <= 768;
+
   const estiloGrupoAcordeao = {
     marginBottom: '10px',
     borderRadius: '1.5rem',
-    overflow: 'hidden',
+    overflow: isMobile ? 'visible' : 'hidden',
     background: 'rgba(255, 255, 255, 0.03)',
     border: '1px solid rgba(212, 175, 55, 0.1)',
     boxShadow: '0 4px 12px rgba(0, 0, 0, 0.2)'
@@ -350,7 +352,7 @@ export default function TextoBiblico() {
 
   const estiloConteudoGrupo = {
     padding: gruposAbertos['Pentateuco'] ? '15px 20px' : '0',
-    maxHeight: gruposAbertos['Pentateuco'] ? '500px' : '0',
+    maxHeight: gruposAbertos['Pentateuco'] ? '2000px' : '0',
     overflow: 'hidden',
     transition: 'all 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
     display: 'flex',
@@ -552,7 +554,8 @@ export default function TextoBiblico() {
       color: '#EDEDED',
       padding: '60px 20px',
       position: 'relative',
-      overflow: 'hidden'
+      overflowX: 'hidden',
+      overflowY: 'visible'
     }}>
 
       <div style={{
@@ -646,9 +649,9 @@ export default function TextoBiblico() {
               </button>
 
               {menuAberto && (
-                <div style={estiloDropdownContainer}>
+                <div style={estiloDropdownContainer} className="biblia-dropdown">
                   {Object.entries(gruposBiblicos).map(([grupo, livrosGrupo]) => (
-                    <div key={grupo} style={estiloGrupoAcordeao}>
+                    <div key={grupo} style={estiloGrupoAcordeao} className="biblia-grupo-wrapper">
                       <div
                         style={estiloCabecalhoGrupo}
                         onClick={() => toggleGrupo(grupo)}
@@ -664,10 +667,15 @@ export default function TextoBiblico() {
                       </div>
 
                       <div style={{
-                        ...estiloConteudoGrupo,
-                        maxHeight: gruposAbertos[grupo] ? '500px' : '0',
-                        padding: gruposAbertos[grupo] ? '15px 20px' : '0'
-                      }}>
+                        padding: gruposAbertos[grupo] ? '15px 20px' : '0',
+                        maxHeight: gruposAbertos[grupo] ? (isMobile ? '350px' : '2000px') : '0',
+                        overflowY: gruposAbertos[grupo] && isMobile ? 'auto' : 'hidden',
+                        WebkitOverflowScrolling: 'touch',
+                        transition: 'all 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
+                        display: 'flex',
+                        flexWrap: 'wrap',
+                        gap: '8px'
+                      }} className={`biblia-grupo-conteudo ${gruposAbertos[grupo] ? 'grupo-aberto' : 'grupo-fechado'}`}>
                         {livrosGrupo.map(livro => (
                           <button
                             key={livro}

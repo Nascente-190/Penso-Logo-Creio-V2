@@ -57,10 +57,10 @@ export default function AccordionLivros({ livrosAgrupados, onSelectPost, slugAti
             <div
               key={livro}
               className={`border transition-all duration-300 rounded-lg overflow-hidden mb-2 shadow-lg ${isExpanded
-                  ? "border-[#D4AF37] bg-[#161b22]" // Fundo escuro opaco quando aberto
-                  : temAtivo
-                    ? "border-[#D4AF37]/50 bg-[#0d1117]" // Fundo escuro quando tem ativo
-                    : "border-gray-700 bg-[#0d1117] hover:border-gray-500" // Fundo escuro padrão
+                ? "border-[#D4AF37] bg-[#161b22]" // Fundo escuro opaco quando aberto
+                : temAtivo
+                  ? "border-[#D4AF37]/50 bg-[#0d1117]" // Fundo escuro quando tem ativo
+                  : "border-gray-700 bg-[#0d1117] hover:border-gray-500" // Fundo escuro padrão
                 }`}
             >
               {/* Botão do Título do Livro */}
@@ -86,7 +86,7 @@ export default function AccordionLivros({ livrosAgrupados, onSelectPost, slugAti
 
               {/* Lista de Capítulos (Abre/Fecha) */}
               <div
-                className={`transition-all duration-500 ease-in-out ${isExpanded ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"
+                className={`transition-all duration-500 ease-in-out ${isExpanded ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0"
                   }`}
               >
                 <ul className="flex flex-col divide-y divide-gray-800 bg-[#050505]">
@@ -98,8 +98,8 @@ export default function AccordionLivros({ livrosAgrupados, onSelectPost, slugAti
                           // AQUI ESTÁ A MUDANÇA: Usamos a nova função inteligente
                           onClick={() => handleSelecionarCapitulo(post)}
                           className={`w-full text-left py-3 px-6 text-sm transition-all duration-200 flex items-center gap-3 border-l-4 ${isAtivo
-                              ? "text-[#D4AF37] bg-yellow-900/20 font-bold border-[#D4AF37]"
-                              : "text-gray-300 hover:text-white hover:bg-gray-900 border-transparent hover:border-gray-600"
+                            ? "text-[#D4AF37] bg-yellow-900/20 font-bold border-[#D4AF37]"
+                            : "text-gray-300 hover:text-white hover:bg-gray-900 border-transparent hover:border-gray-600"
                             }`}
                         >
                           <span className={`w-1.5 h-1.5 rounded-full ${isAtivo ? "bg-[#D4AF37]" : "bg-gray-600"}`}></span>

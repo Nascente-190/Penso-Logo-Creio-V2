@@ -144,12 +144,12 @@
   gap: 0.4rem;
   margin-top: 0.8rem;
   margin-bottom: 0.8rem;
-  animation: slideDown 0.3s ease-out;
+  animation: slideDownIndex 0.3s ease-out;
   cursor: default;
   /* Evita cursor pointer no container */
 }
 
-@keyframes slideDown {
+@keyframes slideDownIndex {
   from {
     opacity: 0;
     transform: translateY(-10px);
