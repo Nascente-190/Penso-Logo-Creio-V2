@@ -203,6 +203,51 @@ export default function TextoBiblico() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Swipe horizontal para navegar capítulos (somente mobile)
+  useEffect(() => {
+    if (window.innerWidth > 768) return;
+    const el = flipbookContainerRef.current;
+    if (!el) return;
+
+    let startX = 0;
+    let startY = 0;
+
+    const onTouchStart = (e) => {
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    };
+
+    const onTouchEnd = (e) => {
+      const endX = e.changedTouches[0].clientX;
+      const endY = e.changedTouches[0].clientY;
+      const deltaX = endX - startX;
+      const deltaY = endY - startY;
+
+      // Ignora se movimento vertical foi maior (era scroll)
+      if (Math.abs(deltaY) > Math.abs(deltaX)) return;
+      // Ignora se o arraste foi curto demais
+      if (Math.abs(deltaX) < 50) return;
+
+      if (deltaX < 0) irParaProximo();   // ← esquerda = avançar
+      else irParaAnterior();              // → direita = voltar
+
+      // Scroll para o início do pergaminho após troca
+      setTimeout(() => {
+        if (flipbookContainerRef.current) {
+          flipbookContainerRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 900);
+    };
+
+    el.addEventListener('touchstart', onTouchStart, { passive: true });
+    el.addEventListener('touchend', onTouchEnd, { passive: true });
+
+    return () => {
+      el.removeEventListener('touchstart', onTouchStart);
+      el.removeEventListener('touchend', onTouchEnd);
+    };
+  }, [livros, selecao, isAnimating, dados]);
+
   const scrollToTop = () => {
     if (flipbookContainerRef.current) {
       const yOffset = -60;

@@ -1,9 +1,9 @@
 # Penso Logo Creio — Plataforma Web
 
-**Versão:** v50.0 — Refinamento Teológico do Credo
-**Data do Snapshot:** 19/02/2026
-**Tag de Segurança:** `v50.0-credo-refinamento-teologico`
-**Branch de Backup:** `backup/v50.0-credo-refinamento-teologico-2026-02-19`
+**Versão:** v51.0 — Tradução Bilíngue do Credo + Swipe Mobile
+**Data do Snapshot:** 20/02/2026
+**Tag de Segurança:** `v51.0-traducao-credo-en-swipe-mobile-2026-02-20`
+**Branch de Backup:** `backup/v51.0-traducao-credo-en-swipe-mobile-2026-02-20`
 
 ---
 
@@ -13,54 +13,99 @@ Plataforma teológica e editorial do projeto **Penso Logo Creio** — site de co
 
 ---
 
-## Novidade desta versão — Credo Apostólico do Penso Logo Creio
+## Novidades desta versão — v51.0
 
-### O que foi adicionado
+### 1. Tradução bilíngue do Credo Apostólico (PT / EN)
 
-Esta versão marca a criação e publicação da **declaração doutrinária e apostólica** do projeto: o **Credo Apostólico do Penso Logo Creio** — um credo original, teologicamente rigoroso, correlato ao Credo Niceno mas de identidade própria.
+#### `src/pages/Credo.jsx` — Internacionalização completa
 
-#### `src/pages/Credo.jsx` — Página criada do zero
+A página do Credo passou a responder ao botão de idioma do site (`FloatingLanguageToggle`). Quando o usuário alterna para inglês, **todo o conteúdo da página é traduzido** — incluindo título, subtítulo, seções, termos latinos com suas traduções entre parênteses, e o "Amém" final.
 
-Página completa com o credo final, estruturada em seções teológicas, cada uma encabeçada por seu termo latino correspondente com tradução em português.
+**Implementação:**
 
-**Estrutura do Credo por seções:**
-
-| Termo Latino | Tradução | Conteúdo |
+| Elemento | Antes | Depois |
 |---|---|---|
-| *Deus Excelsus et Propinquus* | Deus Altíssimo e Próximo | Deus Pai, criador de tudo |
-| *Verbum Aeternum* | O Verbo Eterno | Preexistência de Cristo |
-| *Verbum Incarnatum — Genitum, non Genitrix* | O Verbo Encarnado — O Gerado, não a Geradora | Encarnação, Christotokos/não Theotokos |
-| *Mysterium Paschale* | O Mistério Pascal | Paixão, morte e sepultamento |
-| *Ascensio et Adventus* | Ascensão e Advento | Ascensão e Segunda Vinda |
-| *Spiritus Paracletus* | O Espírito Parácleto | Espírito Santo como Consolador |
-| *Scriptura Sacra et Inspirata* | A Escritura Sagrada e Inspirada | Inspiração bíblica e hermenêutica |
-| *Ecclesia Sanctorum* | A Igreja dos Santos | Igreja universal sem placa denominacional |
-| *Unum Baptisma* | Um só Batismo | Batismo pela água, livre no modo |
-| *Spes Aeterna* | A Esperança Eterna | Ressurreição e vida eterna |
-| *Unitas in Christo* | Unidade em Cristo | Rejeição das divisões eclesiásticas |
-| *Corpus Unum* | Um só Corpo | Igreja una, justificada e humilde |
+| Hook `useLanguage` | ❌ ausente | ✅ importado e ativo |
+| Textos | hardcoded em português | objeto `{ pt: "...", en: "..." }` por seção |
+| Título | `"Credo Apostólico"` (fixo) | `"Apostles' Creed"` em EN |
+| Subtítulo | `"Penso Logo Creio"` (fixo) | `"I Think, Therefore I Believe"` em EN |
+| Traduções latinas | só em português | bilíngue |
+| Corpo de cada artigo | só em português | bilíngue |
+| Encerramento | `"Amém."` (fixo) | `"Amen."` em EN |
 
-**Posições teológicas distintivas do Credo:**
-- **Christotokos, não Theotokos** — Maria é madre do Filho encarnado, não "mãe de Deus". O mérito está no Verbo que nela se gerou, não no ventre que o recebeu.
-- **Unum Baptisma pela água** — um só batismo, uno na graça, livre no modo (aspersão ou imersão são igualmente válidas).
-- **Hermenêutica de joelhos dobrados** — crítica literária séria unida à fé. Deus não pode ser encaixotado em sistemas.
-- **Igreja sem placa denominacional** — convocada pelo nome de Cristo, não aprisionada em nome que homem algum tem direito de dar.
-- **Filioque** — o Espírito procede do Pai e do Filho (tradição ocidental).
-
-**Design da página:**
-- Pergaminho escuro com borda dourada e sombras em camadas
-- Fonte do corpo: **Cormorant Garamond** (elegante, ascendentes e descendentes longos)
-- Títulos: **UnifrakturMaguntia** (blackletter gótico)
-- Termos latinos em itálico dourado, com tradução em parênteses
-
-#### `src/AppRoutes.jsx` — Rota adicionada
-```
-/credo → <Credo />
+**Estrutura dos dados após refatoração:**
+```js
+const secoes = [
+  {
+    latin: "Deus Excelsus et Personalis",        // imutável — é latim
+    traducao: {
+      pt: "Deus Altíssimo e Pessoal",
+      en: "God Most High and Personal",
+    },
+    texto: {
+      pt: `Creio em um só Deus...`,
+      en: `I believe in one God...`,
+    },
+  },
+  // ... 9 seções + 2 de conclusão
+];
 ```
 
-#### `src/components/NavBar.jsx` — Item adicionado ao menu
-- Item **"Credo"** inserido antes de **"Contato"**
-- 40px de margem esquerda para respiração visual entre o Plano de Leitura e o Credo
+**Seções do Credo traduzidas:**
+
+| Termo Latino | PT | EN |
+|---|---|---|
+| *Deus Excelsus et Personalis* | Deus Altíssimo e Pessoal | God Most High and Personal |
+| *Verbum Aeternum* | O Verbo Eterno | The Eternal Word |
+| *Verbum Caro* | O Verbo Encarnado | The Incarnate Word |
+| *Mysterium Paschale* | O Mistério Pascal | The Paschal Mystery |
+| *Ascensio et Adventus* | Ascensão e Advento | Ascension and Advent |
+| *Spiritus Paracletus* | O Espírito Parácleto | The Spirit Paraclete |
+| *Scriptura Sacra et Inspirata* | A Escritura Sagrada e Inspirada | The Sacred and Inspired Scripture |
+| *Ecclesia Sanctorum* | A Igreja dos Santos | The Church of the Saints |
+| *Unum Baptisma* | Um só Batismo | One Baptism |
+| *Spes Aeterna* | A Esperança Eterna | The Eternal Hope |
+| *Unitas in Christo* | Unidade em Cristo | Unity in Christ |
+| *Corpus Unum* | Um só Corpo | One Body |
+
+**Zero risco para outras páginas:** apenas `Credo.jsx` foi modificado. O hook `useLanguage`, o botão e todas as demais páginas permanecem intocados.
+
+---
+
+### 2. Navegação por swipe horizontal no Leitor Bíblico (mobile)
+
+#### `src/pages/TextoBiblico.jsx` — Swipe para troca de capítulo
+
+Em dispositivos móveis (`width ≤ 768px`), o usuário agora pode **deslizar horizontalmente** para navegar entre capítulos da Bíblia, sem precisar tocar nos botões de seta.
+
+**Comportamento:**
+- Deslize para a **esquerda** → avança para o próximo capítulo
+- Deslize para a **direita** → volta ao capítulo anterior
+- Swipe vertical (scroll) não é interceptado
+- Movimentos menores que 50px são ignorados (evita acionamento acidental)
+- Após a troca, o scroll volta automaticamente ao início do pergaminho
+
+**Implementação:**
+```js
+// Ativado somente em mobile
+if (window.innerWidth > 768) return;
+
+// Detecta direção do gesto
+const deltaX = endX - startX;
+const deltaY = endY - startY;
+if (Math.abs(deltaY) > Math.abs(deltaX)) return; // era scroll vertical
+if (Math.abs(deltaX) < 50) return;               // gesto curto demais
+
+if (deltaX < 0) irParaProximo();
+else irParaAnterior();
+```
+
+---
+
+### 3. Sitemap atualizado
+
+#### `public/sitemap.xml`
+Datas de `<lastmod>` das entradas de Cantares atualizadas para `2026-02-20`.
 
 ---
 
@@ -71,6 +116,7 @@ Página completa com o credo final, estruturada em seções teológicas, cada um
 - **Backend / Banco de dados:** Firebase Firestore + Firebase Auth
 - **Deploy:** Firebase Hosting
 - **Fontes:** Google Fonts (Cormorant Garamond, UnifrakturMaguntia, Playfair Display)
+- **Internacionalização:** sistema próprio via `useLanguage` hook + `localStorage`
 
 ---
 
@@ -79,15 +125,15 @@ Página completa com o credo final, estruturada em seções teológicas, cada um
 ```
 /src
   /assets         → Imagens e ícones do projeto
-  /components     → Componentes reutilizáveis (NavBar, Footer, etc.)
+  /components     → Componentes reutilizáveis (NavBar, Footer, FloatingLanguageToggle, etc.)
   /hooks          → Hooks customizados (useAuth, useLanguage)
   /layouts        → Layout principal com NavBar e Footer
-  /pages          → Páginas de rota (Home, Credo, Privacidade, etc.)
+  /pages          → Páginas de rota (Home, Credo, TextoBiblico, Privacidade, etc.)
   /styles         → CSS global, animações, responsividade
   /firebase       → Configuração e utilitários Firebase
 /functions        → Cloud Functions Firebase
 /scripts          → Scripts de build e geração de índices
-/public           → Assets públicos (favicon, robots, sitemap)
+/public           → Assets públicos (favicon, robots.txt, sitemap.xml)
 ```
 
 ---
@@ -98,10 +144,10 @@ Em caso de falha catastrófica, restaure este snapshot com:
 
 ```bash
 # Opção 1 — via tag
-git checkout v49.0-credo-apostolico
+git checkout v51.0-traducao-credo-en-swipe-mobile-2026-02-20
 
-# Opção 2 — via branch de backup
-git checkout backup/v49.0-credo-apostolico-2026-02-19
+# Opção 2 — via branch de backup (imaculada, sem novos commits)
+git checkout backup/v51.0-traducao-credo-en-swipe-mobile-2026-02-20
 
 # Criar branch de trabalho a partir do backup
 git checkout -b hotfix-restauracao
@@ -113,11 +159,12 @@ git checkout -b hotfix-restauracao
 
 | Versão | Data | Descrição |
 |---|---|---|
+| v51.0 | 20/02/2026 | Tradução bilíngue do Credo (PT/EN) + swipe mobile no Leitor Bíblico |
 | v50.0 | 19/02/2026 | Refinamento teológico do Credo — termos latinos e seção de Maria |
 | v49.0 | 19/02/2026 | Credo Apostólico do Penso Logo Creio — página, rota e navbar |
-| v2.5 | 05/02/2026 | Estabilização Admin, faxina de legado (-31.577 linhas) |
-| v41 | — | Projeto concluído — Bíblia completa |
-| v30 | — | UI refinements |
+| v2.5  | 05/02/2026 | Estabilização Admin, faxina de legado (-31.577 linhas) |
+| v41   | —          | Projeto concluído — Bíblia completa |
+| v30   | —          | UI refinements |
 
 ---
 
