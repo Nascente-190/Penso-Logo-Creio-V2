@@ -4,8 +4,8 @@ import "../styles/contato.css";
 
 const secoes = [
   {
-    latin: "Deus Excelsus et Propinquus",
-    traducao: "Deus Altíssimo e Próximo",
+    latin: "Deus Excelsus et Personalis",
+    traducao: "Deus Altíssimo e Pessoal",
     texto: `Creio em um só Deus, Pai todo-poderoso,
 criador do céu e da terra,
 de todas as coisas visíveis e invisíveis.`,
@@ -20,17 +20,17 @@ não feito, não criado, não subordinado:
 igual ao Pai em natureza, em glória e em eternidade.`,
   },
   {
-    latin: "Verbum Incarnatum — Genitum, non Genitrix",
-    traducao: "O Verbo Encarnado — O Gerado, não a Geradora",
+    latin: "Verbum Caro — Deus non ex Utero, sed in Utero",
+    traducao: "O Verbo Encarnado — Deus não do ventre, mas no ventre",
     texto: `Por nós, e para nossa salvação, desceu dos céus;
-e por obra do Espírito Santo
-se encarnou no ventre de Maria —
-matriz terrena, Christotokos, madre do Filho encarnado.
-Não Theotokos: pois não foi o ventre que gerou a Deus,
-mas o Verbo eterno que, ao ser nela concebido,
-tornou-se o Deus encarnado — plenamente homem, plenamente Deus.
-A ela cabe a honra devida a toda mãe;
-a Ele, o louvor devido a todo ser.`,
+assumiu nossa carne por obra do Espírito Santo,
+gerado de Maria — Christotokos —
+que o conteve sem o circunscrever,
+que o gerou sem o originar.
+O Verbo não recebeu ser do ventre;
+o ventre foi santificado por Aquele que o habitou.
+A honra pertence ao que foi gerado,
+não àquela que o gerou.`,
   },
   {
     latin: "Mysterium Paschale",
