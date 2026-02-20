@@ -31,6 +31,7 @@ const getLinks = (language) => {
     { to: "/oracoes", label: isEn ? "Prayer" : "Oração" },
     { to: "/texto-biblico", label: isEn ? "Bible" : "Bíblia" },
     { to: "/calendario", label: isEn ? "📜 Annual Bible Reading Plan" : "📜 Plano de Leitura Bíblica Anual" },
+    { to: "/credo", label: isEn ? "Creed" : "Credo" },
     { to: "/contato", label: isEn ? "Contact" : "Contato" },
   ];
 };
@@ -89,8 +90,9 @@ export default function NavBar() {
           (to !== "/" && path.startsWith(to));
 
         const isContact = to === "/contato";
+        const isCredo = to === "/credo";
         return (
-          <li key={to} style={{ margin: 0, padding: 0, marginLeft: isContact ? '60px' : '0' }}>
+          <li key={to} style={{ margin: 0, padding: 0, marginLeft: isContact ? '60px' : isCredo ? '40px' : '0' }}>
             <Link
               to={to}
               className={`nav-link ${active ? "active" : ""} ${isCalendario ? "calendar-link" : ""

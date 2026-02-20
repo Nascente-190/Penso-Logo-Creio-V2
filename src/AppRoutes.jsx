@@ -27,6 +27,7 @@ const Login = lazy(() => import("./pages/Login.jsx"));
 const AdminPublish = lazy(() => import("./pages/AdminPublish.jsx"));
 const PaginaNaoEncontrada = lazy(() => import("./pages/PaginaNaoEncontrada.jsx"));
 const Privacidade = lazy(() => import("./pages/Privacidade.jsx"));
+const Credo = lazy(() => import("./pages/Credo.jsx"));
 
 export default function AppRoutes() {
   const { isAdmin, loading: authLoading } = useAuth();
@@ -59,6 +60,7 @@ export default function AppRoutes() {
           <Route path="biblioteca" element={<Biblioteca />} />
           <Route path="calendario" element={<CalendarioNovo />} />
           <Route path="privacidade" element={<Privacidade />} />
+          <Route path="credo" element={<Credo />} />
 
           {/* 🛡️ ROTA DE ACESSO (LOGIN) */}
           <Route path="login" element={<Login />} />
