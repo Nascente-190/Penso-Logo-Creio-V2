@@ -1,9 +1,9 @@
 # Penso Logo Creio — Plataforma Web
 
-**Versão:** 3.0 — Credo Apostólico
+**Versão:** v50.0 — Refinamento Teológico do Credo
 **Data do Snapshot:** 19/02/2026
-**Tag de Segurança:** `v49.0-credo-apostolico`
-**Branch de Backup:** `backup/v49.0-credo-apostolico-2026-02-19`
+**Tag de Segurança:** `v50.0-credo-refinamento-teologico`
+**Branch de Backup:** `backup/v50.0-credo-refinamento-teologico-2026-02-19`
 
 ---
 
@@ -113,6 +113,7 @@ git checkout -b hotfix-restauracao
 
 | Versão | Data | Descrição |
 |---|---|---|
+| v50.0 | 19/02/2026 | Refinamento teológico do Credo — termos latinos e seção de Maria |
 | v49.0 | 19/02/2026 | Credo Apostólico do Penso Logo Creio — página, rota e navbar |
 | v2.5 | 05/02/2026 | Estabilização Admin, faxina de legado (-31.577 linhas) |
 | v41 | — | Projeto concluído — Bíblia completa |
