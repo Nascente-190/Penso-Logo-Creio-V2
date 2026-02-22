@@ -2,6 +2,7 @@
 // Versão v54 — Fixes: Schedule Interactivity (Click to Open) & Staggered Animations
 import React, { useEffect, useState, useRef } from "react";
 import { useNavigate } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import "../components/Calendario.css";
 import planoAnualBase from "../data/plans/plano_anual.json";
 import { bibliaService } from "../utils/bibliaService";
@@ -375,6 +376,10 @@ export default function CalendarioNovo() {
 
   return (
     <div className="cal-container" data-theme={darkMode ? 'dark' : 'light'}>
+      <Helmet>
+        <title>Plano de Leitura Bíblica | Penso Logo Creio</title>
+        <meta name="description" content="Plano de leitura bíblica anual com calendário mensal. Leia a Bíblia completa em 12, 24 ou 39 meses. Penso Logo Creio." />
+      </Helmet>
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) - REMOVIDO POIS JÁ EXISTE NO LAYOUT */}
 

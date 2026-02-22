@@ -436,6 +436,8 @@ export default function Credo() {
         style={{ width: "100%", maxWidth: "760px", margin: "0 auto", border: "none" }}
       >
         <style>{`
+          @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
           .credo-titulo {
             font-family: 'UnifrakturMaguntia', cursive;
             color: var(--color-gold);
@@ -486,28 +488,35 @@ export default function Credo() {
           .credo-pergaminho::after  { bottom: 24px; right: 24px; }
 
           .credo-secao {
-            margin-bottom: 36px;
+            margin-bottom: 52px;
+            padding-left: 18px;
+            border-left: 2px solid rgba(212, 175, 55, 0.22);
           }
-          @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:wght@300;400;500&display=swap');
-
-          .credo-latin {
+          .credo-label {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.1rem;
+            font-size: 1.64rem;
+            font-style: italic;
+            letter-spacing: 1.8px;
+            color: rgba(212, 175, 55, 0.78);
+            margin-bottom: 4px;
+          }
+          .credo-traducao-titulo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.28rem;
+            font-weight: 600;
             font-style: italic;
             color: rgba(212, 175, 55, 0.9);
-            letter-spacing: 1.5px;
-            text-align: center;
-            margin-bottom: 8px;
+            margin: 0 0 14px 0;
+            line-height: 1.4;
           }
           .credo-paragrafo {
             font-family: 'Cormorant Garamond', serif;
-            color: var(--color-text-light);
-            font-size: 1.15rem;
-            font-weight: 300;
-            line-height: 2.4;
-            letter-spacing: 1px;
-            word-spacing: 3px;
-            text-align: center;
+            color: rgba(232, 222, 204, 0.93);
+            font-size: 1.13rem;
+            font-weight: 400;
+            line-height: 1.95;
+            letter-spacing: 0.15px;
+            text-align: justify;
             white-space: pre-line;
             font-style: normal;
             text-rendering: optimizeLegibility;
@@ -516,12 +525,12 @@ export default function Credo() {
           .credo-divisor {
             border: none;
             border-top: 1px solid rgba(212, 175, 55, 0.2);
-            margin: 48px auto;
-            width: 50%;
+            margin: 56px auto;
+            width: 40%;
           }
           .credo-amen {
             display: block;
-            margin-top: 48px;
+            margin-top: 52px;
             font-family: var(--font-playfair);
             color: var(--color-gold);
             font-size: 1.5rem;
@@ -538,7 +547,8 @@ export default function Credo() {
 
           {secoes.map(({ latin, traducao, texto }) => (
             <div className="credo-secao" key={latin}>
-              <p className="credo-latin">{latin} <span style={{ opacity: 0.7 }}>({traducao[idioma]})</span></p>
+              <p className="credo-label">{latin}</p>
+              <h3 className="credo-traducao-titulo">{traducao[idioma]}</h3>
               <p className="credo-paragrafo">{texto[idioma]}</p>
             </div>
           ))}
@@ -547,7 +557,8 @@ export default function Credo() {
 
           {secoesConclusion.map(({ latin, traducao, texto }) => (
             <div className="credo-secao" key={latin}>
-              <p className="credo-latin">{latin} <span style={{ opacity: 0.7 }}>({traducao[idioma]})</span></p>
+              <p className="credo-label">{latin}</p>
+              <h3 className="credo-traducao-titulo">{traducao[idioma]}</h3>
               <p className="credo-paragrafo">{texto[idioma]}</p>
             </div>
           ))}

@@ -2,6 +2,7 @@
 // Versão v23.9 — Homologada: Remoção de redundância e manutenção integral da estrutura triple
 
 import React from "react";
+import { Helmet } from "react-helmet-async";
 import EditorialLayout from "../layouts/EditorialLayout.jsx";
 import IndiceBiblico from "../components/IndiceBiblico.jsx";
 import useCapituloSelecionado from "../hooks/useCapituloSelecionado.js";
@@ -48,6 +49,10 @@ export default function EscadariaDoConhecimento() {
       // 🛡️ INTERFACE: Índice Bíblico para navegação por capítulos
       indice={<IndiceBiblico onSelecionarCapitulo={selecionarCapitulo} />}
     >
+      <Helmet>
+        <title>{t.title} | Penso Logo Creio</title>
+        <meta name="description" content="Estudos temáticos, terminologias bíblicas e temas controversos organizados por livro e capítulo. Penso Logo Creio." />
+      </Helmet>
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO - AGORA NO NAVBAR */}
       {/* SEM CAPÍTULO SELECIONADO → CONTEÚDO DO DIA */}
       {!capitulo && (

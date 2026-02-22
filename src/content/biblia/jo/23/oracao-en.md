@@ -20,7 +20,7 @@ tags: ["amor"]
 
 <br>
 
-## ***Derrama, Ó Fogo, Tua Chama***
+## ***Pour Out, O Fire, Your Flame***
 <br>
 
 O Eternal and Sovereign God, whose throne is encircled with fire and whose glory fills the heavens and the earth, we Thy servants bow down before Thee. We acknowledge that Thou art the Consuming Fire, the same that spoke on Sinai and descended at Pentecost. Thou art the fountain of all life, the breath that shapes the chaos and quickens that which is dead. Thine are the power, the kingdom, and the glory, and only in Thy presence is there fullness of joy.

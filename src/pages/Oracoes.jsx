@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import oracaoPaginaImg from "../assets/oracao-pagina.webp";
 import { versiculosChave } from "../data/versiculos-chaves.js";
 import oracoesIndex from "../data/oracao-index.json";
@@ -143,6 +144,10 @@ export default function Oracoes() {
       color: "#e8e8e8",
       fontFamily: "Georgia, serif"
     }}>
+      <Helmet>
+        <title>{t.title} | Penso Logo Creio</title>
+        <meta name="description" content="Orações bíblicas diárias organizadas por tema e livro. Encontre palavras para elevar seu coração a Deus. Penso Logo Creio." />
+      </Helmet>
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL (Top Right) */}
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO - AGORA NO NAVBAR */}
       {/* CSS PARA ANIMAÇÕES */}

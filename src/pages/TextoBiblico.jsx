@@ -1,6 +1,7 @@
 // src/pages/TextoBiblico.jsx
 // Versão v49.7 — Fix: Mobile Responsivo (Fitinha, Colisão, Botão Fantasma)
 import React, { useState, useEffect, useRef } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { bibliaService } from '../utils/bibliaService';
 import { useLanguage } from '../hooks/useLanguage';
 import ShareBar from '../components/ShareBar';
@@ -602,6 +603,10 @@ export default function TextoBiblico() {
       overflowX: 'hidden',
       overflowY: 'visible'
     }}>
+      <Helmet>
+        <title>{selecao.livro} {selecao.cap} — Bíblia Sagrada | Penso Logo Creio</title>
+        <meta name="description" content={`Leia ${selecao.livro} capítulo ${selecao.cap} na Bíblia Sagrada. Penso Logo Creio — Teologia Reformada, Devocionais e Estudos Bíblicos.`} />
+      </Helmet>
 
       <div style={{
         position: 'absolute',

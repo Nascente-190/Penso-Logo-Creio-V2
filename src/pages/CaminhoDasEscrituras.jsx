@@ -1,5 +1,6 @@
 // src/pages/CaminhoDasEscrituras.jsx
 import React from "react";
+import { Helmet } from "react-helmet-async";
 
 import ConteudoDoDia from "../components/ConteudoDoDia.jsx";
 import EditorialLayout from "../layouts/EditorialLayout.jsx";
@@ -68,6 +69,10 @@ export default function CaminhoDasEscrituras() {
       titulo={t.title}
       indice={<IndiceBiblico onSelecionarCapitulo={selecionarCapitulo} />}
     >
+      <Helmet>
+        <title>{t.title} | Penso Logo Creio</title>
+        <meta name="description" content="Mensagens pastorais e pregações técnico-homéliticas organizadas por livro e capítulo bíblico. Penso Logo Creio." />
+      </Helmet>
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO - AGORA NO NAVBAR */}
       {/* CARDS DE HOMILIA */}
       <div className="mt-4">

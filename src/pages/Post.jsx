@@ -7,6 +7,7 @@ import DOMPurify from "dompurify";
 import { useLanguage } from "../hooks/useLanguage.js";
 import "../styles/post-page.css";
 
+import { Helmet } from "react-helmet-async";
 import { markdownToHtml } from "../utils/markdownProcessor.js";
 import Loading from "../components/Loading";
 import ShareBar from "../components/ShareBar";
@@ -186,7 +187,10 @@ export default function Post() {
     if (post.titulo_en) tituloExibicao = post.titulo_en;
   }
 
-  const conteudoProcessado = removerH1Duplicado(rawContent);
+  const semH1 = removerH1Duplicado(rawContent);
+  const conteudoProcessado = idioma === 'en'
+    ? semH1.replace(/<h2[^>]*>.*?<\/h2>/i, `<h2 style="margin-bottom:2rem"><em><strong>${tituloExibicao}</strong></em></h2>`)
+    : semH1;
   const conteudoFinal = conteudoProcessado ? DOMPurify.sanitize(conteudoProcessado) : "";
 
   // 📖 FUNÇÃO: Tradução de Livros Bíblicos
@@ -252,8 +256,18 @@ export default function Post() {
 
   const enderecoBiblico = bookDisplay && post.capitulo ? `${bookDisplay} ${post.capitulo}` : "";
 
+  const tituloSEO = enderecoBiblico
+    ? `${tituloExibicao} — ${enderecoBiblico} | Penso Logo Creio`
+    : `${tituloExibicao} | Penso Logo Creio`;
+
+  const descricaoSEO = `${tipoFormatado ? tipoFormatado + " — " : ""}${enderecoBiblico ? enderecoBiblico + ". " : ""}Penso Logo Creio — Teologia Reformada, Devocionais e Estudos Bíblicos.`;
+
   return (
     <main className="post-page-main">
+      <Helmet>
+        <title>{tituloSEO}</title>
+        <meta name="description" content={descricaoSEO} />
+      </Helmet>
       {/* 🌍 BOTÃO DE IDIOMA GLOBAL REMOVIDO DAQUI - AGORA NO NAVBAR */}
 
       {/* === CABEÇALHO HERO - Imagem Inteira (Contain) === */}

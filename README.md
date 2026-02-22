@@ -1,9 +1,9 @@
 # Penso Logo Creio — Plataforma Web
 
-**Versão:** v51.0 — Tradução Bilíngue do Credo + Swipe Mobile
-**Data do Snapshot:** 20/02/2026
-**Tag de Segurança:** `v51.0-traducao-credo-en-swipe-mobile-2026-02-20`
-**Branch de Backup:** `backup/v51.0-traducao-credo-en-swipe-mobile-2026-02-20`
+**Versão:** v52.0 — SEO Dinâmico (Helmet) + Correção Bilíngue EN + Legibilidade do Credo
+**Data do Snapshot:** 21/02/2026
+**Tag de Segurança:** `v52.0-seo-helmet-bilingue-credo-2026-02-21`
+**Branch de Backup:** `backup/v52.0-seo-helmet-bilingue-credo-2026-02-21`
 
 ---
 
@@ -13,99 +13,70 @@ Plataforma teológica e editorial do projeto **Penso Logo Creio** — site de co
 
 ---
 
-## Novidades desta versão — v51.0
+## Novidades desta versão — v52.0
 
-### 1. Tradução bilíngue do Credo Apostólico (PT / EN)
+### 1. SEO — Títulos dinâmicos via React Helmet
 
-#### `src/pages/Credo.jsx` — Internacionalização completa
+#### Problema resolvido
+O Google Analytics e o Google Search enxergavam todas as páginas do site com o mesmo título genérico `"Penso Logo Creio"`, incluindo os 1.000+ posts bíblicos individuais. Isso prejudicava o ranqueamento orgânico e impossibilitava a segmentação por página no GA.
 
-A página do Credo passou a responder ao botão de idioma do site (`FloatingLanguageToggle`). Quando o usuário alterna para inglês, **todo o conteúdo da página é traduzido** — incluindo título, subtítulo, seções, termos latinos com suas traduções entre parênteses, e o "Amém" final.
+#### Arquivos alterados
 
-**Implementação:**
-
-| Elemento | Antes | Depois |
+| Arquivo | Tipo de título | Exemplo |
 |---|---|---|
-| Hook `useLanguage` | ❌ ausente | ✅ importado e ativo |
-| Textos | hardcoded em português | objeto `{ pt: "...", en: "..." }` por seção |
-| Título | `"Credo Apostólico"` (fixo) | `"Apostles' Creed"` em EN |
-| Subtítulo | `"Penso Logo Creio"` (fixo) | `"I Think, Therefore I Believe"` em EN |
-| Traduções latinas | só em português | bilíngue |
-| Corpo de cada artigo | só em português | bilíngue |
-| Encerramento | `"Amém."` (fixo) | `"Amen."` em EN |
+| `src/pages/Post.jsx` | Dinâmico — frontmatter | `Quando a Vida Está Sem Forma — Gênesis 1 \| Penso Logo Creio` |
+| `src/pages/TextoBiblico.jsx` | Dinâmico — livro/capítulo | `Gênesis 1 — Bíblia Sagrada \| Penso Logo Creio` |
+| `src/pages/Oracoes.jsx` | Fixo bilíngue | `Oração \| Penso Logo Creio` |
+| `src/pages/CaminhoDasEscrituras.jsx` | Fixo bilíngue | `Caminho das Escrituras \| Penso Logo Creio` |
+| `src/pages/EscadariaDoConhecimento.jsx` | Fixo bilíngue | `Escadaria do Conhecimento \| Penso Logo Creio` |
+| `src/pages/CalendarioNovo.jsx` | Fixo | `Plano de Leitura Bíblica \| Penso Logo Creio` |
 
-**Estrutura dos dados após refatoração:**
-```js
-const secoes = [
-  {
-    latin: "Deus Excelsus et Personalis",        // imutável — é latim
-    traducao: {
-      pt: "Deus Altíssimo e Pessoal",
-      en: "God Most High and Personal",
-    },
-    texto: {
-      pt: `Creio em um só Deus...`,
-      en: `I believe in one God...`,
-    },
-  },
-  // ... 9 seções + 2 de conclusão
-];
-```
-
-**Seções do Credo traduzidas:**
-
-| Termo Latino | PT | EN |
-|---|---|---|
-| *Deus Excelsus et Personalis* | Deus Altíssimo e Pessoal | God Most High and Personal |
-| *Verbum Aeternum* | O Verbo Eterno | The Eternal Word |
-| *Verbum Caro* | O Verbo Encarnado | The Incarnate Word |
-| *Mysterium Paschale* | O Mistério Pascal | The Paschal Mystery |
-| *Ascensio et Adventus* | Ascensão e Advento | Ascension and Advent |
-| *Spiritus Paracletus* | O Espírito Parácleto | The Spirit Paraclete |
-| *Scriptura Sacra et Inspirata* | A Escritura Sagrada e Inspirada | The Sacred and Inspired Scripture |
-| *Ecclesia Sanctorum* | A Igreja dos Santos | The Church of the Saints |
-| *Unum Baptisma* | Um só Batismo | One Baptism |
-| *Spes Aeterna* | A Esperança Eterna | The Eternal Hope |
-| *Unitas in Christo* | Unidade em Cristo | Unity in Christ |
-| *Corpus Unum* | Um só Corpo | One Body |
-
-**Zero risco para outras páginas:** apenas `Credo.jsx` foi modificado. O hook `useLanguage`, o botão e todas as demais páginas permanecem intocados.
+**Dependência:** `react-helmet-async` já estava instalado (`v2.0.5`). `HelmetProvider` já estava em `main.jsx`. Zero novas dependências.
 
 ---
 
-### 2. Navegação por swipe horizontal no Leitor Bíblico (mobile)
+### 2. Correção bilíngue EN — subtítulo em português nos posts
 
-#### `src/pages/TextoBiblico.jsx` — Swipe para troca de capítulo
+#### Problema resolvido
+Ao alternar para inglês, o subtítulo `H2` dentro do pergaminho dos posts permanecia em português (ex: `"Derrama, Ó Fogo, Tua Chama"` aparecia mesmo com o site em EN). Isso afetava 1.031 arquivos EN do conteúdo bíblico.
 
-Em dispositivos móveis (`width ≤ 768px`), o usuário agora pode **deslizar horizontalmente** para navegar entre capítulos da Bíblia, sem precisar tocar nos botões de seta.
+#### Solução — `src/pages/Post.jsx`
+Correção cirúrgica no código: quando `idioma === 'en'`, o primeiro `<h2>` do conteúdo é substituído pelo título em inglês extraído do frontmatter (`titulo_en`), em vez de removido.
 
-**Comportamento:**
-- Deslize para a **esquerda** → avança para o próximo capítulo
-- Deslize para a **direita** → volta ao capítulo anterior
-- Swipe vertical (scroll) não é interceptado
-- Movimentos menores que 50px são ignorados (evita acionamento acidental)
-- Após a troca, o scroll volta automaticamente ao início do pergaminho
-
-**Implementação:**
 ```js
-// Ativado somente em mobile
-if (window.innerWidth > 768) return;
-
-// Detecta direção do gesto
-const deltaX = endX - startX;
-const deltaY = endY - startY;
-if (Math.abs(deltaY) > Math.abs(deltaX)) return; // era scroll vertical
-if (Math.abs(deltaX) < 50) return;               // gesto curto demais
-
-if (deltaX < 0) irParaProximo();
-else irParaAnterior();
+const semH1 = removerH1Duplicado(rawContent);
+const conteudoProcessado = idioma === 'en'
+  ? semH1.replace(/<h2[^>]*>.*?<\/h2>/i, `<h2 style="margin-bottom:2rem"><em><strong>${tituloExibicao}</strong></em></h2>`)
+  : semH1;
 ```
+
+- Cobre os 1.031 arquivos EN com uma única alteração de código
+- PT mode: comportamento idêntico ao anterior
+- EN mode: subtítulo correto, em inglês, com respiro visual
+
+Arquivo de conteúdo também corrigido:
+- `src/content/biblia/jo/23/oracao-en.md` — linha 23: `## ***Pour Out, O Fire, Your Flame***`
 
 ---
 
-### 3. Sitemap atualizado
+### 3. Legibilidade e hierarquia visual da página Credo
 
-#### `public/sitemap.xml`
-Datas de `<lastmod>` das entradas de Cantares atualizadas para `2026-02-20`.
+#### Problema resolvido
+A página `/credo` apresentava tipografia ilegível para texto teológico denso: texto centralizado, peso 300, line-height 2.4, sem hierarquia visual entre seções.
+
+#### `src/pages/Credo.jsx` — refatoração visual
+
+| Propriedade | Antes | Depois |
+|---|---|---|
+| `text-align` | `center` | `justify` |
+| `line-height` | `2.4` | `1.95` |
+| `font-weight` | `300` | `400` |
+| `letter-spacing` | `1px` | `0.15px` |
+| `word-spacing` | `3px` | removido |
+| `font-size` (label latim) | `0.72rem` | `1.64rem` |
+| Hierarquia de seção | latim + tradução juntos | label latim → título em destaque → corpo |
+| Acento visual | nenhum | borda esquerda dourada (`border-left`) |
+| Cor do label latim | `rgba(..., 0.55)` | `rgba(..., 0.78)` |
 
 ---
 
@@ -144,10 +115,10 @@ Em caso de falha catastrófica, restaure este snapshot com:
 
 ```bash
 # Opção 1 — via tag
-git checkout v51.0-traducao-credo-en-swipe-mobile-2026-02-20
+git checkout v52.0-seo-helmet-bilingue-credo-2026-02-21
 
 # Opção 2 — via branch de backup (imaculada, sem novos commits)
-git checkout backup/v51.0-traducao-credo-en-swipe-mobile-2026-02-20
+git checkout backup/v52.0-seo-helmet-bilingue-credo-2026-02-21
 
 # Criar branch de trabalho a partir do backup
 git checkout -b hotfix-restauracao
@@ -159,6 +130,7 @@ git checkout -b hotfix-restauracao
 
 | Versão | Data | Descrição |
 |---|---|---|
+| v52.0 | 21/02/2026 | SEO dinâmico (Helmet) + correção bilíngue EN + legibilidade Credo |
 | v51.0 | 20/02/2026 | Tradução bilíngue do Credo (PT/EN) + swipe mobile no Leitor Bíblico |
 | v50.0 | 19/02/2026 | Refinamento teológico do Credo — termos latinos e seção de Maria |
 | v49.0 | 19/02/2026 | Credo Apostólico do Penso Logo Creio — página, rota e navbar |
