@@ -439,9 +439,9 @@ export default function Credo() {
           @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
 
           .credo-titulo {
-            font-family: 'UnifrakturMaguntia', cursive;
+            font-family: 'UnifrakturMaguntia', normal;
             color: var(--color-gold);
-            font-size: 1.6rem;
+            font-size: 1.90rem;
             text-align: center;
             margin-bottom: 6px;
             font-weight: 400;
@@ -450,7 +450,7 @@ export default function Credo() {
           .credo-subtitulo {
             font-family: 'UnifrakturMaguntia', cursive;
             color: var(--color-gold);
-            font-size: 1.6rem;
+            font-size: 1.95rem;
             text-align: center;
             font-weight: 400;
             letter-spacing: 1px;
@@ -494,7 +494,7 @@ export default function Credo() {
           }
           .credo-label {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.64rem;
+            font-size: 1.95rem;
             font-style: italic;
             letter-spacing: 1.8px;
             color: rgba(212, 175, 55, 0.78);
@@ -502,7 +502,7 @@ export default function Credo() {
           }
           .credo-traducao-titulo {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.28rem;
+            font-size: 1.95rem;
             font-weight: 600;
             font-style: italic;
             color: rgba(212, 175, 55, 0.9);
@@ -512,7 +512,7 @@ export default function Credo() {
           .credo-paragrafo {
             font-family: 'Cormorant Garamond', serif;
             color: rgba(232, 222, 204, 0.93);
-            font-size: 1.13rem;
+            font-size: 1.26rem;
             font-weight: 400;
             line-height: 1.95;
             letter-spacing: 0.15px;

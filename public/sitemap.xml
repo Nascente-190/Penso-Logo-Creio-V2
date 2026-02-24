@@ -51,12 +51,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pensologocreio.com.br/credo</loc>
-    <lastmod>2026-02-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pensologocreio.com.br/biblia/1corintios/1corintios-1-devocional</loc>
     <lastmod>2026-02-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20722,7 +20716,7 @@
   </url>
   <url>
     <loc>https://pensologocreio.com.br/biblia/genesis/genesis-08-devocional</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-02-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -20800,7 +20794,7 @@
   </url>
   <url>
     <loc>https://pensologocreio.com.br/biblia/genesis/genesis-09-terminologias-chave</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-02-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
