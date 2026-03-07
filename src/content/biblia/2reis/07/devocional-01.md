@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  2Reis 7  O Silêncio dos Pés que Correm   Introdução  Era uma manhã de inverno em Berlim, 1989. Um homem comum, um carpinteiro chamado Hans, acordou com o som de um sil..."
-tags: ["ansiedade", "batalha", "desemprego", "duvida", "luto"]
+tags: ["ansiedade", "batalha", "desemprego", "duvida", "luto", "insonia"]
 ---
 
 # DEVOCIONAL

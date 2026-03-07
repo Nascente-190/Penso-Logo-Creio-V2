@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Isaías 36   Das Cinzas do Desespero, o Fogo do Teu Nome  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti neste dia, não com a arrogância de um exército vitorio..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Cânticos 5   O Despertar Tardio e a Porta Fechada   Introdução  Era uma noite de inverno em uma cidade qualquer, e o telefone tocou no silêncio da madrugada. Do outro..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 
 # DEVOCIONAL

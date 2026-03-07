@@ -319,7 +319,8 @@
     "titulo": "Ó Arca da Tua Presença, Vem!",
     "slug": "1cronicas-15-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "depressao"
     ],
     "livro": "1cronicas",
     "capitulo": "15",
@@ -781,7 +782,8 @@
     "titulo": "O Sussurro que Abala os Céus",
     "slug": "1reis-19-oracao",
     "tags": [
-      "sonho"
+      "sonho",
+      "depressao"
     ],
     "livro": "1reis",
     "capitulo": "19",
@@ -1115,7 +1117,8 @@
       "amor",
       "ansiedade",
       "batalha",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "1samuel",
     "capitulo": "27",
@@ -1191,7 +1194,8 @@
     "slug": "1tessalonicenses-3-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "insonia"
     ],
     "livro": "1tessalonicenses",
     "capitulo": "3",
@@ -1212,7 +1216,8 @@
     "titulo": "Das Vigílias da Noite ao Amanhecer da Graça",
     "slug": "1tessalonicenses-5-oracao",
     "tags": [
-      "batalha"
+      "batalha",
+      "insonia"
     ],
     "livro": "1tessalonicenses",
     "capitulo": "5",
@@ -1275,7 +1280,8 @@
     "titulo": "Ó Fonte da Vida, Sacode-nos do Sono",
     "slug": "1timoteo-6-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "insonia"
     ],
     "livro": "1timoteo",
     "capitulo": "6",
@@ -1308,7 +1314,8 @@
     "slug": "2corintios-3-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "dividas"
     ],
     "livro": "2corintios",
     "capitulo": "3",
@@ -1617,7 +1624,8 @@
     "titulo": "Ó Fogo do Teu Tribunal, Consome-nos!",
     "slug": "2cronicas-19-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "depressao"
     ],
     "livro": "2cronicas",
     "capitulo": "19",
@@ -2588,7 +2596,8 @@
     "titulo": "Ó Fogo Que Não Se Apaga, Ó Voz Que Não Se Cansa",
     "slug": "apocalipse-2-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "insonia"
     ],
     "livro": "apocalipse",
     "capitulo": "2",
@@ -3135,7 +3144,8 @@
     "titulo": "No Leito da Noite, a Busca do Coração",
     "slug": "cantares-03-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "depressao"
     ],
     "livro": "cantares",
     "capitulo": "03",
@@ -3308,7 +3318,8 @@
     "slug": "daniel-7-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "daniel",
     "capitulo": "7",
@@ -3321,7 +3332,8 @@
       "amor",
       "batalha",
       "futuro",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "daniel",
     "capitulo": "8",
@@ -4103,7 +4115,8 @@
     "titulo": "O Insone da Glória",
     "slug": "ester-6-oracao",
     "tags": [
-      "ansiedade"
+      "ansiedade",
+      "insonia"
     ],
     "livro": "ester",
     "capitulo": "6",
@@ -4126,7 +4139,8 @@
     "tags": [
       "ansiedade",
       "luto",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "ester",
     "capitulo": "8",
@@ -5328,7 +5342,8 @@
       "oracao",
       "confissao",
       "alianca",
-      "misericordia"
+      "misericordia",
+      "dividas"
     ],
     "livro": "genesis",
     "capitulo": "09",
@@ -5341,7 +5356,8 @@
       "solidao",
       "futuro",
       "esperanca",
-      "medo"
+      "medo",
+      "dividas"
     ],
     "livro": "genesis",
     "capitulo": "10",
@@ -5369,7 +5385,8 @@
       "esperanca",
       "futuro",
       "medo",
-      "duvida"
+      "duvida",
+      "dividas"
     ],
     "livro": "genesis",
     "capitulo": "12",
@@ -5432,7 +5449,8 @@
       "mudanca",
       "futuro",
       "duvida",
-      "esperanca"
+      "esperanca",
+      "dividas"
     ],
     "livro": "genesis",
     "capitulo": "17",
@@ -5712,7 +5730,8 @@
     "tags": [
       "amor",
       "medo",
-      "sonho"
+      "sonho",
+      "depressao"
     ],
     "livro": "genesis",
     "capitulo": "42",
@@ -5800,7 +5819,8 @@
     "slug": "genesis-50-oracao",
     "tags": [
       "medo",
-      "sonho"
+      "sonho",
+      "depressao"
     ],
     "livro": "genesis",
     "capitulo": "50",
@@ -6365,7 +6385,8 @@
     "slug": "isaias-36-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "isaias",
     "capitulo": "36",
@@ -6377,7 +6398,8 @@
     "tags": [
       "duvida",
       "luto",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "isaias",
     "capitulo": "37",
@@ -6668,7 +6690,8 @@
     "titulo": "Oh, Se Rasgasses os Céus e Descesses!",
     "slug": "isaias-64-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "dividas"
     ],
     "livro": "isaias",
     "capitulo": "64",
@@ -7436,7 +7459,8 @@
     "slug": "jo-18-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "jo",
     "capitulo": "18",
@@ -7534,7 +7558,8 @@
     "slug": "jo-27-oracao",
     "tags": [
       "amor",
-      "luto"
+      "luto",
+      "depressao"
     ],
     "livro": "jo",
     "capitulo": "27",
@@ -7914,7 +7939,8 @@
       "amor",
       "futuro",
       "luto",
-      "medo"
+      "medo",
+      "insonia"
     ],
     "livro": "joao",
     "capitulo": "20",
@@ -9756,7 +9782,8 @@
     "slug": "neemias-2-oracao",
     "tags": [
       "esperanca",
-      "fe"
+      "fe",
+      "depressao"
     ],
     "livro": "neemias",
     "capitulo": "2",
@@ -9780,7 +9807,8 @@
       "ansiedade",
       "batalha",
       "medo",
-      "sonho"
+      "sonho",
+      "depressao"
     ],
     "livro": "neemias",
     "capitulo": "4",
@@ -9790,7 +9818,8 @@
     "titulo": "Ó Deus dos Muros Caídos e dos Corações Endividados",
     "slug": "neemias-5-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "dividas"
     ],
     "livro": "neemias",
     "capitulo": "5",
@@ -9820,7 +9849,8 @@
     "titulo": "O Fogo da Palavra e o Choro do Coração",
     "slug": "neemias-8-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "depressao"
     ],
     "livro": "neemias",
     "capitulo": "8",
@@ -10851,7 +10881,8 @@
     "slug": "romanos-10-oracao",
     "tags": [
       "amor",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "romanos",
     "capitulo": "10",
@@ -11012,7 +11043,8 @@
     "titulo": "O Alvorecer da Alma",
     "slug": "salmos-5-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "insonia"
     ],
     "livro": "salmos",
     "capitulo": "5",
@@ -11387,7 +11419,8 @@
     "titulo": "Se deres, Senhor, o Despertar",
     "slug": "salmos-127-oracao",
     "tags": [
-      "batalha"
+      "batalha",
+      "insonia"
     ],
     "livro": "salmos",
     "capitulo": "127",
@@ -11472,7 +11505,8 @@
     "titulo": "Das Vigílias da Noite ao Alvorecer da Graça",
     "slug": "salmos-134-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "insonia"
     ],
     "livro": "salmos",
     "capitulo": "134",
@@ -11744,7 +11778,8 @@
     "tags": [
       "amor",
       "duvida",
-      "luto"
+      "luto",
+      "depressao"
     ],
     "livro": "salmos",
     "capitulo": "22",
@@ -11810,7 +11845,8 @@
     "titulo": "Das Profundezas ao Rochedo Eterno",
     "slug": "salmos-28-oracao",
     "tags": [
-      "amor"
+      "amor",
+      "depressao"
     ],
     "livro": "salmos",
     "capitulo": "28",
@@ -11907,7 +11943,8 @@
     "titulo": "Das Cinzas do Desespero ao Jardim da Fé",
     "slug": "salmos-37-oracao",
     "tags": [
-      "ansiedade"
+      "ansiedade",
+      "depressao"
     ],
     "livro": "salmos",
     "capitulo": "37",
@@ -12668,7 +12705,8 @@
     "tags": [
       "amor",
       "luto",
-      "medo"
+      "medo",
+      "depressao"
     ],
     "livro": "tito",
     "capitulo": "1",

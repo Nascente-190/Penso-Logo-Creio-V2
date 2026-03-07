@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 4  O Silêncio que Responde ao Caos   Introdução Era uma noite de terça-feira comum, mas para Marcos, o relógio digital da cabeceira marcava 3h17 da madrugada co..."
-tags: ["amor", "ansiedade", "medo"]
+tags: ["amor", "ansiedade", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

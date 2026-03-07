@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Gênesis 32   O Vale da Bênção que Machuca   Introdução  Era madrugada no pronto-socorro. O ar carregado de antisséptico e angústia. Em uma maca, um homem de meia-idade..."
-tags: ["futuro", "luto", "sonho"]
+tags: ["futuro", "luto", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

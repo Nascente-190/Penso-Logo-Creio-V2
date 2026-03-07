@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 130   Das Profundezas ao Amanhecer   Introdução  Ela me encontrou no corredor do hospital, às três da madrugada, quando o silêncio pesa mais que a escuridão. Se..."
-tags: ["amor", "futuro", "luto", "medo"]
+tags: ["amor", "futuro", "luto", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

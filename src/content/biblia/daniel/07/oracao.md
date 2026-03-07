@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Daniel 7   Das Visões do Céu ao Desespero da Terra: Um Clamor por Tua Vinda  Ó Senhor, Deus dos deuses, Soberano sobre os reinos dos homens, nós, nesta tarde, viemos diant..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

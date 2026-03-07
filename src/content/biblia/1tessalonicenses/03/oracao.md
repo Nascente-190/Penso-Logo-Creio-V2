@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1Tessalonicenses 3  O Fogo da Saudade e a Vigília da Fé  Senhor, Deus da Aliança e Pai das misericórdias, nós nos prostramos diante de Ti não com palavras polidas, mas com..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "insonia"]
 ---
 # ORAÇÃO
 <br>

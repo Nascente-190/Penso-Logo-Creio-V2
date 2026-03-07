@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Deuteronômio 33   A Bênção que Antecipa o Fim   Introdução  Conheci um homem, nos últimos anos de meu pastorado, cuja história jamais me abandonou. Chamava-se Elias, n..."
-tags: ["futuro", "luto", "medo"]
+tags: ["futuro", "luto", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

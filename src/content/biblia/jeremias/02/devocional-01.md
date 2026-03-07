@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Jeremias 2  O Poço Quebrado e a Fonte Esquecida   Introdução  Conheci um homem, nos anos de meu primeiro pastorado, cuja história jamais me abandonou. Chamava-se Elias..."
-tags: ["amor", "ansiedade"]
+tags: ["amor", "ansiedade", "depressao"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 2  Das Cinzas do Desespero, o Sopro do Teu Milagre  Senhor, Deus dos impossíveis, nós vimos a Neemias, um homem cujo coração era um muro em ruínas, cuja alma era u..."
-tags: ["esperanca", "fe"]
+tags: ["esperanca", "fe", "depressao"]
 ---
 # ORAÇÃO
 <br>

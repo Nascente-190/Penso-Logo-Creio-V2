@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 3  O Grito Noturno e o Despertar da Graça   Introdução Era uma madrugada de inverno, e o silêncio do apartamento era tão denso que parecia pesar sobre o peito...."
-tags: ["ansiedade", "medo"]
+tags: ["ansiedade", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

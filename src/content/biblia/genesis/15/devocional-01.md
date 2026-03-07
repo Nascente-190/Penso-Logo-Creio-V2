@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "8 min de leitura"
 imageUrl: ""
 tema_principal: "A fé que nasce na dúvida, a justiça imputada pela confiança e a aliança unilateral de Deus em meio à escuridão humana."
-tags: ["medo", "duvida", "esperanca", "futuro"]
+tags: ["medo", "duvida", "esperanca", "futuro", "dividas"]
 ---
 
 # DEVOCIONAL

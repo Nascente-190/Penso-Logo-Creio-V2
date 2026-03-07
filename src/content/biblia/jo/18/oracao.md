@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  João 18  No Jardim das Nossas Traições  Senhor, nós viemos a Ti nesta noite da alma, com os pés descalços sobre a terra úmida do Getsêmani. Nossos corações são este jardim..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

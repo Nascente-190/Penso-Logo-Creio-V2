@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Isaías 62  O Vigia que Não Se Cala   Introdução Era uma noite de inverno em uma pequena cidade do interior, e o relógio da torre da igreja já marcava três da madrugada..."
-tags: ["amor", "sonho"]
+tags: ["amor", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

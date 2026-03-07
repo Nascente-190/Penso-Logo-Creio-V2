@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  2Pedro 1  A Herança que Ninguém Pode Roubar   Introdução Conheci um homem, nos meus primeiros anos de ministério, cuja história nunca me abandonou. Herdeiro de uma for..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 19  O Sussurro que Abala os Céus  Senhor, nós viemos a Ti como Elias veio ao Horebe, à caverna do nosso próprio desespero. Nossos altares estão derrubados, nossos pr..."
-tags: ["sonho"]
+tags: ["sonho", "depressao"]
 ---
 # ORAÇÃO
 <br>

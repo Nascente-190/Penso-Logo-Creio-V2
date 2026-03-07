@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 127   Se deres, Senhor, o Despertar  Senhor, nós, teus filhos, estamos aqui, diante do teu salmo de pedra e vigília, com as mãos vazias e os corações cansados. Conf..."
-tags: ["batalha"]
+tags: ["batalha", "insonia"]
 ---
 # ORAÇÃO
 <br>

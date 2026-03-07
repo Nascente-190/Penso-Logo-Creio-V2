@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Deuteronômio 24  O Pano e o Penhor da Alma   Introdução  Era uma pequena loja de tecidos, herdada do avô, que mantinha a família de Samuel. O cheiro de algodão cru e l..."
-tags: ["ansiedade"]
+tags: ["ansiedade", "dividas"]
 ---
 
 # DEVOCIONAL

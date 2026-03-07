@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1Tessalonicenses 5  Das Vigílias da Noite ao Amanhecer da Graça  Senhor, nós, teus vigias cansados, clamamos das trincheiras desta era adormecida. A noite é espessa sobre..."
-tags: ["batalha"]
+tags: ["batalha", "insonia"]
 ---
 # ORAÇÃO
 <br>

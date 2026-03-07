@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Êxodo 16  O Pão Que Desce do Céu e a Desconfiança do Coração   Introdução  Era uma manhã de inverno, nos anos 90, quando visitei um homem em seu leito de hospital. A d..."
-tags: ["ansiedade", "duvida", "futuro", "medo"]
+tags: ["ansiedade", "duvida", "futuro", "medo", "dividas"]
 ---
 
 # DEVOCIONAL

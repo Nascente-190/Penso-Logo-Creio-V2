@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1 Timóteo 6   Ó Fonte da Vida, Sacode-nos do Sono  Senhor, Deus de toda graça e Pai das luzes, nós, Teus filhos, viemos diante de Ti com o coração exposto, como a terra re..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 # ORAÇÃO
 <br>

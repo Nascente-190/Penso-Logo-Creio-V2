@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 5  Ó Deus dos Muros Caídos e dos Corações Endividados  Senhor, Deus de Neemias, Deus dos muros que choram em silêncio, nós Te buscamos nesta hora com o coração pes..."
-tags: ["amor"]
+tags: ["amor", "dividas"]
 ---
 # ORAÇÃO
 <br>

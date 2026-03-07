@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 42  Das Trevas do Desespero ao Alvorecer da Graça  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como os filhos de Israel que d..."
-tags: ["amor", "medo", "sonho"]
+tags: ["amor", "medo", "sonho", "depressao"]
 ---
 # ORAÇÃO
 <br>

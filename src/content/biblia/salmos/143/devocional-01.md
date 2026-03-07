@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 143  O Grito na Escuridão e a Luz que Não se Apaga   Introdução Era madrugada no quarto de hospital, e o único som era o ritmo monótono e mecânico dos aparelhos..."
-tags: ["amor", "futuro", "luto", "sonho"]
+tags: ["amor", "futuro", "luto", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Lucas 19  O Homem que Desceu da Árvore e o Rei que Chorou a Cidade   Introdução  Era uma tarde qualquer em Jericó, e Zaqueu já conhecia bem o peso do seu próprio nome...."
-tags: ["amor", "futuro"]
+tags: ["amor", "futuro", "depressao"]
 ---
 
 # DEVOCIONAL

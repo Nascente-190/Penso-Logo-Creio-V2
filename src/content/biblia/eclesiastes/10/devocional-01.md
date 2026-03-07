@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Eclesiastes 10  A Mosca Morta e o Peso da Insensatez   Introdução  Conheci um homem, há muitos anos, cuja história nunca me abandonou. Era um mestre de obras, um artíf..."
-tags: ["esperanca", "fe"]
+tags: ["esperanca", "fe", "depressao"]
 ---
 
 # DEVOCIONAL

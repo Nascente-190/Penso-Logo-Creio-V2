@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "Submissão ao chamado divino que exige partida e confiança na promessa que ainda não se vê."
-tags: ["mudanca", "esperanca", "futuro", "medo", "duvida"]
+tags: ["mudanca", "esperanca", "futuro", "medo", "duvida", "dividas"]
 ---
 # ORAÇÃO
 <br>

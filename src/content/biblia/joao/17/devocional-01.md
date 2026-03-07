@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  João 17  A Última Conversa no Jardim da Alma   Introdução O velho relógio de parede marcava três da madrugada, e o silêncio da casa era interrompido apenas pelo ranger..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Êxodo 1  O Peso do Silêncio e a Força do Choro   Introdução  Era um hospital de campanha, erguido às pressas em meio aos escombros de uma guerra civil. O ar pesado mis..."
-tags: ["amor", "ansiedade", "futuro", "luto", "medo"]
+tags: ["amor", "ansiedade", "futuro", "luto", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

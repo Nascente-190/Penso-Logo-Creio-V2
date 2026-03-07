@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Isaías 64  Oh, Se Rasgasses os Céus e Descesses!  Senhor, Deus de Israel, Santo e Tremendo, nós nos prostramos diante de Ti, não com a confiança dos justos, mas com a urgê..."
-tags: ["amor"]
+tags: ["amor", "dividas"]
 ---
 # ORAÇÃO
 <br>

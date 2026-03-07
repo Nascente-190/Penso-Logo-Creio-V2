@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 76  O Silêncio que Vence o Caos   Introdução Era uma noite de inverno em uma pequena cidade do interior, e o velho relógio da estação marcava três da madrugada...."
-tags: ["ansiedade", "batalha", "medo"]
+tags: ["ansiedade", "batalha", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

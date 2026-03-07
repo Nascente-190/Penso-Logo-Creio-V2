@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Isaías 43   Quando as Águas se Tornam Fogo   Introdução  Ela guardava a carta na gaveta da cômoda, sob as meias dobradas. Era de um credor, a terceira da semana, com a..."
-tags: ["amor", "ansiedade", "futuro", "medo"]
+tags: ["amor", "ansiedade", "futuro", "medo", "dividas"]
 ---
 
 # DEVOCIONAL

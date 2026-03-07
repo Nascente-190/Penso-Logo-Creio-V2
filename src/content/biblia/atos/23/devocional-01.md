@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Atos 23   O Homem na Fortaleza e o Senhor na Vigília   Introdução  Era uma noite de inverno em Londres, 1940. Os bombardeios da Blitz açoitavam a cidade, e um jovem vi..."
-tags: ["batalha", "luto", "sonho"]
+tags: ["batalha", "luto", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

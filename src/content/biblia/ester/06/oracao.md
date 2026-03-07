@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Ester 6  O Insone da Glória  Senhor, Deus dos céus, que não dorme nem tosqueneja, nós Te invocamos nesta hora de vigília. Diante do relato silencioso do rei Assuero, inson..."
-tags: ["ansiedade"]
+tags: ["ansiedade", "insonia"]
 ---
 # ORAÇÃO
 <br>

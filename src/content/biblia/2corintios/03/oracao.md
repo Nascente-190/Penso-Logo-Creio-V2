@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  2Corintios 3   Ó Glória que Transfigura!  Senhor, nós nos prostramos diante de Ti, não com a confiança de quem traz cartas de recomendação gravadas em pedra, mas com a vul..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "dividas"]
 ---
 # ORAÇÃO
 <br>

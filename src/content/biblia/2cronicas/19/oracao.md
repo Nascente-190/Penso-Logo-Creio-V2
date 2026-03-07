@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 19  Ó Fogo do Teu Tribunal, Consome-nos!  Senhor, Deus de Josafá, Deus do nosso desespero e da nossa única esperança, nós nos prostramos diante de Ti não como ju..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 # ORAÇÃO
 <br>

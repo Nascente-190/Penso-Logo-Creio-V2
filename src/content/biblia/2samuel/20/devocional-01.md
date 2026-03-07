@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  2Samuel 20  O Rebelde que Todos Carregamos   Introdução  Conheci um homem, nos anos de meu primeiro pastorado, cuja história jamais me abandonou. Chamava-se Elias, não..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Oseias 10  O Altar no Campo de Nogueiras   Introdução  Conheci um homem, anos atrás, cuja história nunca me abandonou. Ele era um viticultor, um mestre na arte da vide..."
-tags: ["amor", "futuro", "luto"]
+tags: ["amor", "futuro", "luto", "depressao"]
 ---
 
 # DEVOCIONAL

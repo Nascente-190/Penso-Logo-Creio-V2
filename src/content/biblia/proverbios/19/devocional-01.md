@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Provérbios 19   O Caminho da Pobreza e o Silêncio do Rei   Introdução  Era uma manhã de inverno, fina e cinzenta, quando o vi pela primeira vez. Sentado nos degraus da..."
-tags: ["amor"]
+tags: ["amor", "dividas"]
 ---
 
 # DEVOCIONAL

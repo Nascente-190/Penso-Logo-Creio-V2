@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Lucas 16  O Administrador da Crise Eterna   Introdução Era uma tarde de outono quando o senhor Alberto, por mais de quarenta anos contador de uma firma tradicional, re..."
-tags: ["futuro"]
+tags: ["futuro", "dividas"]
 ---
 
 # DEVOCIONAL

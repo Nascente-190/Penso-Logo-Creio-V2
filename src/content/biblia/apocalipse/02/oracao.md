@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Apocalipse 2  Ó Fogo Que Não Se Apaga, Ó Voz Que Não Se Cansa  Senhor, Deus dos espíritos, que andas no meio dos castiçais de ouro, nós, tua Igreja errante e sonolenta, vi..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Daniel 2  O Sonho que Ninguém Podia Esquecer   Introdução Era uma noite de insônia absoluta. O homem, um executivo de meia-idade, acordara em sobressalto, o coração ma..."
-tags: ["ansiedade", "luto", "sonho"]
+tags: ["ansiedade", "luto", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 4  Das Cinzas do Desânimo ao Fogo do Teu Zelo  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com as mãos vazias de construtores desalentados, ma..."
-tags: ["amor", "ansiedade", "batalha", "medo", "sonho"]
+tags: ["amor", "ansiedade", "batalha", "medo", "sonho", "depressao"]
 ---
 # ORAÇÃO
 <br>

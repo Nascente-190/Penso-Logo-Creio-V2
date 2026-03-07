@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 108  O Cântico que Antecede a Batalha   Introdução  Era madrugada em uma pequena cidade do interior, e a casa de Elias, um carpinteiro de mãos calejadas e fé ig..."
-tags: ["amor", "ansiedade", "batalha", "futuro", "medo"]
+tags: ["amor", "ansiedade", "batalha", "futuro", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

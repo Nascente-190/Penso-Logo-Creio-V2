@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 134   Das Vigílias da Noite ao Alvorecer da Graça  Senhor, nós, que somos Teus servos, levantamo-nos nesta vigília da alma, nesta noite escura do nosso século, para..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  João 20  O Túmulo Vazio e o Coração Cheio   Introdução  Era madrugada em uma pequena cidade do interior, e o silêncio era quebrado apenas pelo ruído da britadeira. O v..."
-tags: ["amor", "luto", "medo", "sonho"]
+tags: ["amor", "luto", "medo", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

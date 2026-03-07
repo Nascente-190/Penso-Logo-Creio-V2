@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Atos 21   O Caminho que Não se Desvia   Introdução  Conheci um homem, anos atrás, cuja história nunca me abandonou. Era um engenheiro brilhante, formado nas melhores e..."
-tags: ["amor", "futuro", "medo"]
+tags: ["amor", "futuro", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

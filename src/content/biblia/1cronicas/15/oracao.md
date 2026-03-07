@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 15  Ó Arca da Tua Presença, Vem!  Senhor, Deus de Israel, nós Te buscamos com o coração partido e os joelhos no pó. Como Davi, que chorou diante da arca esqueci..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 # ORAÇÃO
 <br>

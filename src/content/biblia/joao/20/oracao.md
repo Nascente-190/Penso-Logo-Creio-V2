@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  João 20  O Hálito do Sepulcro Vazio  Senhor, nós viemos, nesta hora, como Maria Madalena ao sepulcro, na penumbra da madrugada, carregando em nossas mãos o peso de nossas..."
-tags: ["amor", "futuro", "luto", "medo"]
+tags: ["amor", "futuro", "luto", "medo", "insonia"]
 ---
 # ORAÇÃO
 <br>

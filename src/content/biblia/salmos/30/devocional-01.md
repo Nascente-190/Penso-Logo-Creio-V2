@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 30  O Cântico da Madrugada Após a Noite   Introdução  Era uma noite de inverno em 1997, e o consultório do Dr. Evans, um cardiologista renomado em Boston, estav..."
-tags: ["amor", "futuro", "medo"]
+tags: ["amor", "futuro", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

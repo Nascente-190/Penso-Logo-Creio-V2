@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Ester 7  O Banquete da Vingança e da Justiça   Introdução Era uma noite de inverno em uma pequena cidade do interior, e o silêncio da madrugada era quebrado apenas pel..."
-tags: ["amor", "batalha", "sonho"]
+tags: ["amor", "batalha", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

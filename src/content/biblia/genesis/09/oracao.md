@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "Confissão de fragilidade e confiança na aliança eterna."
-tags: ["oracao", "confissao", "alianca", "misericordia"]
+tags: ["oracao", "confissao", "alianca", "misericordia", "dividas"]
 ---
 # ORAÇÃO
 <br>

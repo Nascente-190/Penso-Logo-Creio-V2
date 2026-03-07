@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 5  O Primeiro Sopro da Manhã   Introdução Era uma madrugada de inverno, e o silêncio do apartamento era pesado demais para os pensamentos de Eduardo. Ele estava..."
-tags: ["amor", "ansiedade", "batalha"]
+tags: ["amor", "ansiedade", "batalha", "insonia"]
 ---
 
 # DEVOCIONAL

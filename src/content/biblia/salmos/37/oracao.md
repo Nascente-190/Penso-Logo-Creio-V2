@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 37   Das Cinzas do Desespero ao Jardim da Fé  Senhor, nós nos prostramos diante de Ti, não com a postura altiva de quem possui respostas, mas com o coração rachado..."
-tags: ["ansiedade"]
+tags: ["ansiedade", "depressao"]
 ---
 # ORAÇÃO
 <br>

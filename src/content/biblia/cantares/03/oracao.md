@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Cantares 3  No Leito da Noite, a Busca do Coração  Senhor, nós Te buscamos na cama, na noite da alma. Nossos dedos estendem-se sobre os lençóis da nossa própria suficiênci..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 
 # ORAÇÃO

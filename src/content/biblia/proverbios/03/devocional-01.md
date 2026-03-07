@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Provérbios 3  O Mapa e a Confiança   Introdução Era uma tarde de outono quando o velho cartógrafo entregou ao neto, pela primeira vez, a tarefa de traçar a rota para u..."
-tags: ["amor", "ansiedade", "futuro", "luto"]
+tags: ["amor", "ansiedade", "futuro", "luto", "dividas"]
 ---
 
 # DEVOCIONAL

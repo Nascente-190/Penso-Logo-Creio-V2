@@ -317,7 +317,7 @@ export default function Oracoes() {
         >
           <div className="oracao-card-content">
             <p style={{
-              fontSize: "1.15rem",
+              fontSize: "1.3rem",
               fontStyle: "italic",
               color: "#f4e6b3",
               lineHeight: 1.7,
@@ -326,7 +326,7 @@ export default function Oracoes() {
               "{idioma === 'en' && versiculo.texto_en ? versiculo.texto_en : versiculo.texto}"
             </p>
             <p style={{
-              fontSize: "0.95rem",
+              fontSize: "1.1rem",
               color: "#D4AF37",
               fontWeight: "bold",
               letterSpacing: "0.05em"
@@ -397,13 +397,12 @@ export default function Oracoes() {
                 </h2>
 
                 <div style={{
-                  fontSize: "1.05rem",
+                  fontSize: "1.1rem",
                   lineHeight: 1.8,
-                  color: "#e7dec5",
+                  color: "#D4AF37",
                   textAlign: "center",
                   marginBottom: "2.5rem",
-                  fontStyle: "italic",
-                  opacity: 0.9
+                  fontWeight: "600"
                 }}>
                   {formatBook(oracao.livro)} {oracao.capitulo}
                 </div>

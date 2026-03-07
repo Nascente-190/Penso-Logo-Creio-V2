@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 22  O Grito que Ecoa na Escuridão   Introdução Era madrugada no hospital quando o bipe do monitor cardíaco se transformou num único som contínuo e agudo. O médi..."
-tags: ["amor", "duvida"]
+tags: ["amor", "duvida", "insonia"]
 ---
 
 # DEVOCIONAL

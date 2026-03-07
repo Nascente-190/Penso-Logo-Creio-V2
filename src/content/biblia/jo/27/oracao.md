@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  João 27  Das Cinzas do Desespero, o Fogo do Teu Espírito  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti não de um monte de promessas, mas de..."
-tags: ["amor", "luto"]
+tags: ["amor", "luto", "depressao"]
 ---
 # ORAÇÃO
 <br>

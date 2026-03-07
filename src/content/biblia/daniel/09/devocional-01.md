@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Daniel 9  A Hora do Choro e o Livro da Esperança   Introdução  Era uma tarde de outono cinzenta na pequena cidade universitária. O professor de história, um homem de c..."
-tags: ["amor", "futuro", "sonho"]
+tags: ["amor", "futuro", "sonho", "depressao"]
 ---
 
 # DEVOCIONAL

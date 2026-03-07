@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Êxodo 14  Entre o Exército e o Abismo   Introdução  Ela olhava para a tela do computador, a luz azulada refletindo o desespero em seus olhos. O e-mail da demissão, sec..."
-tags: ["ansiedade", "batalha", "medo"]
+tags: ["ansiedade", "batalha", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

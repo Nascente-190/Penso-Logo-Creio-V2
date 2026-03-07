@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Jeremias 4  O Alarme Que Ninguém Quer Ouvir   Introdução Era uma madrugada de inverno, fina e silenciosa, quando o som começou. Primeiro, um gemido distante, quase con..."
-tags: ["amor", "futuro", "medo"]
+tags: ["amor", "futuro", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

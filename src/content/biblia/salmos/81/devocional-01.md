@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 81   O Banquete Recusado   Introdução  Conheci um homem, nos confins de um ministério urbano, cuja história jamais me abandonou. Era um mestre da relojoaria, ca..."
-tags: ["amor", "ansiedade"]
+tags: ["amor", "ansiedade", "depressao"]
 ---
 
 # DEVOCIONAL

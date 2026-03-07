@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Ester 6  A Noite em que a Memória Acordou   Introdução Era uma noite comum, dessas em que o silêncio pesa mais que o barulho do dia. O homem, sentado à beira da cama,..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

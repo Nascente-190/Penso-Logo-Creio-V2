@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 28   Das Profundezas ao Rochedo Eterno  Senhor, nós, teus filhos, erguemos nossas vozes como Davi, do fundo do poço seco onde os sussurros do desespero ecoam. Clama..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 # ORAÇÃO
 <br>

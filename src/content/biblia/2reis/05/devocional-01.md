@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  2Reis 5  O Rio da Humildade   Introdução Era uma manhã de inverno em Damasco, e o general Naamã acordou com a mesma sensação que o acompanhava há anos: o peso silencio..."
-tags: ["batalha"]
+tags: ["batalha", "insonia"]
 ---
 
 # DEVOCIONAL

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 13   O Silêncio que Ensina a Orar   Introdução  Ela me procurou após o culto, os olhos vermelhos, não de choro recente, mas da fadiga de um pranto que já havia..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 
 # DEVOCIONAL

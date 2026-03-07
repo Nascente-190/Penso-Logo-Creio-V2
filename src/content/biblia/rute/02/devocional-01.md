@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Rute 2  Os Cacos da Providência   Introdução Ela acordava antes do amanhecer, um hábito forjado pelo desespero. Os ossos doíam da viagem, e o sotaque estrangeiro que c..."
-tags: ["desemprego"]
+tags: ["desemprego", "depressao"]
 ---
 
 # DEVOCIONAL

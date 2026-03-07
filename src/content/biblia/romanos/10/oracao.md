@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Romanos 10  O Fogo da Palavra e o Desespero do Coração  Senhor, nós nos prostramos diante de Ti, não com a certeza dos que já possuem, mas com o desespero santo dos que an..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

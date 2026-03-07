@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 70   O Grito no Escuro   Introdução Era madrugada no pronto-socorro quando o telefone tocou. Do outro lado, uma voz embargada, quase inaudível, de um pai cujo f..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 
 # DEVOCIONAL

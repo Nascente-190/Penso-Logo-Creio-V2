@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 5   O Alvorecer da Alma  Senhor, nós vimos a Ti, nesta madrugada silenciosa, com o coração ainda pesado das sombras da noite. Nossas palavras, antes de serem sons,..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Hebreus 2  O Homem que Esqueceu seu Próprio Nome   Introdução Conheci um homem, anos atrás, cuja história nunca me abandonou. Chamaremos ele de Samuel. Samuel fora um..."
-tags: ["luto", "medo"]
+tags: ["luto", "medo", "depressao"]
 ---
 
 # DEVOCIONAL

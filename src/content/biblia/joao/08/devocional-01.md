@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  João 8  A Luz na Praça Pública   Introdução Ela foi arrastada para o centro da praça, não pelo peso das pedras nas mãos da multidão, mas pelo peso do próprio desespero..."
-tags: ["medo"]
+tags: ["medo", "depressao"]
 ---
 
 # DEVOCIONAL

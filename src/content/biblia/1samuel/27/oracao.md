@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 27  Das Cinzas do Desespero, a Centelha da Fé  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não de um lugar de força, mas das cavernas de Adulão de..."
-tags: ["amor", "ansiedade", "batalha", "medo"]
+tags: ["amor", "ansiedade", "batalha", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

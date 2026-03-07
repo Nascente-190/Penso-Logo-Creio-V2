@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Gênesis 24  O Encontro que Deus Orquestra   Introdução  Ela acordou naquele dia como em qualquer outro. O sol da Mesopotâmia já aquecia os tijolos de barro da casa de..."
-tags: ["esperanca", "fe"]
+tags: ["esperanca", "fe", "insonia"]
 ---
 
 # DEVOCIONAL

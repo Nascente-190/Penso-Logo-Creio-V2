@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Marcos 16  O Silêncio que Anuncia o Alvorecer   Introdução Era ainda madrugada quando o telefone tocou, um som estridente que cortou o silêncio da casa como uma faca...."
-tags: ["amor", "luto", "medo"]
+tags: ["amor", "luto", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

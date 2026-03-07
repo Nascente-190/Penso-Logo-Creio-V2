@@ -604,7 +604,7 @@ export default function TextoBiblico() {
       overflowY: 'visible'
     }}>
       <Helmet>
-        <title>{selecao.livro} {selecao.cap} — Bíblia Sagrada | Penso Logo Creio</title>
+        <title>{`${selecao.livro} ${selecao.cap} — Bíblia Sagrada | Penso Logo Creio`}</title>
         <meta name="description" content={`Leia ${selecao.livro} capítulo ${selecao.cap} na Bíblia Sagrada. Penso Logo Creio — Teologia Reformada, Devocionais e Estudos Bíblicos.`} />
       </Helmet>
 

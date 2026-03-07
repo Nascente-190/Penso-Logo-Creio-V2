@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Ezequiel 1   O Trono no Exílio   Introdução  Era um dia como qualquer outro no acampamento à beira do rio Quebar, um lugar de poeira, desespero e memórias despedaçadas..."
-tags: ["medo"]
+tags: ["medo", "depressao"]
 ---
 
 # DEVOCIONAL

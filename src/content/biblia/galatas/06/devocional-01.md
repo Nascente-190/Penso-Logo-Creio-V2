@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Gálatas 6  O Peso Leve e a Colheita Eterna   Introdução Conheci um homem, nos anos de meu primeiro pastorado, cuja história jamais me abandonou. Chamava-se Samuel. Era..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 
 # DEVOCIONAL

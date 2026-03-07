@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Ester 8  Das Cinzas do Desespero ao Cântico da Libertação  Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como espe..."
-tags: ["ansiedade", "luto", "medo"]
+tags: ["ansiedade", "luto", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Daniel 8   Das Visões do Céu ao Choro da Terra  Senhor, Deus dos Exércitos, que habitas entre os querubins e cujo trono é de fogo, nós viemos a Ti com o coração pesado com..."
-tags: ["amor", "batalha", "futuro", "medo"]
+tags: ["amor", "batalha", "futuro", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Levítico 7   O Aroma que Sobe da Cozinha   Introdução  Ela acordou às quatro da manhã, como fazia todos os sábados há quarenta anos. O ritual era imutável: acender o f..."
-tags: ["amor", "luto"]
+tags: ["amor", "luto", "insonia"]
 ---
 
 # DEVOCIONAL

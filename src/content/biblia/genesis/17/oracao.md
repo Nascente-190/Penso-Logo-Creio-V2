@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "A rendição total diante de El Shaddai, aceitando a mudança de identidade e a marca dolorosa da aliança que corta a confiança na própria carne."
-tags: ["mudanca", "futuro", "duvida", "esperanca"]
+tags: ["mudanca", "futuro", "duvida", "esperanca", "dividas"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 142  O Grito no Poço  Introdução Era um corredor de hospital às três da madrugada, um daqueles corredores que parecem respirar um silêncio carregado de desinfet..."
-tags: ["ansiedade", "desemprego", "luto", "medo"]
+tags: ["ansiedade", "desemprego", "luto", "medo", "insonia"]
 ---
 
 # DEVOCIONAL

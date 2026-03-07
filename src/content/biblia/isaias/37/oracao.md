@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Isaías 37   Das Cinzas do Desespero, o Fogo do Teu Nome  Senhor, nós viemos a Ti como Ezequias, com a carta rasgada do nosso desespero estendida sobre o chão do nosso cora..."
-tags: ["duvida", "luto", "medo"]
+tags: ["duvida", "luto", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 8  O Fogo da Palavra e o Choro do Coração  Senhor, Deus dos céus, Deus forte, grande e temível, que guardas a aliança e a misericórdia para com os que te amam e gu..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
 # ORAÇÃO
 <br>

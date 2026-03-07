@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Zacarias 12  O Choro que Rasga o Céu   Introdução  Era uma tarde de inverno cinzenta na pequena cidade do interior quando vi o velho João pela última vez. Sentado na s..."
-tags: ["amor", "futuro", "luto"]
+tags: ["amor", "futuro", "luto", "depressao"]
 ---
 
 # DEVOCIONAL

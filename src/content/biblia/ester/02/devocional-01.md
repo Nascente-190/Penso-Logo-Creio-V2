@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Ester 2  Onde a Beleza Encontra o Destino   Introdução  Ela acordava antes do amanhecer, o rosto ainda marcado pelo sono, mas os olhos já carregados de um peso que nen..."
-tags: ["futuro", "luto", "sonho"]
+tags: ["futuro", "luto", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

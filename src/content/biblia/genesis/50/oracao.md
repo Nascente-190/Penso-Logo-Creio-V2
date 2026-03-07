@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 50  Das Cinzas do Desespero, o Fogo do Teu Propósito  Senhor, nós viemos a Ti com o coração esmagado como os moinhos do Egito, moendo não grãos, mas sonhos despeda..."
-tags: ["medo", "sonho"]
+tags: ["medo", "sonho", "depressao"]
 ---
 # ORAÇÃO
 <br>

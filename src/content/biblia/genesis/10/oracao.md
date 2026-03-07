@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "Confiança na soberania de Deus em meio à complexidade e dispersão do mundo."
-tags: ["solidao", "futuro", "esperanca", "medo"]
+tags: ["solidao", "futuro", "esperanca", "medo", "dividas"]
 ---
 # ORAÇÃO
 <br>

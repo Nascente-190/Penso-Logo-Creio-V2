@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Tito 1   Ó Fogo Que Consome a Frieza  Senhor, Deus de toda santidade, nós nos prostramos diante de Ti, não com a postura de quem cumpre um rito, mas com o desespero de que..."
-tags: ["amor", "luto", "medo"]
+tags: ["amor", "luto", "medo", "depressao"]
 ---
 # ORAÇÃO
 <br>

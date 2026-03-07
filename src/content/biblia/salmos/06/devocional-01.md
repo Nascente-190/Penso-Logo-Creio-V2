@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "DEVOCIONAL  Salmos 6   O Grito Noturno e a Aurora da Graça   Introdução  Era uma madrugada de inverno, e o silêncio do quarto era tão denso que parecia pesar sobre o peito. Ele nã..."
-tags: ["amor", "medo", "sonho"]
+tags: ["amor", "medo", "sonho", "insonia"]
 ---
 
 # DEVOCIONAL

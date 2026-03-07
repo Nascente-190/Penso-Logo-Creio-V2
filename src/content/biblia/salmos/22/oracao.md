@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Salmos 22   O Grito do Abandono e o Cântico da Congregação  Senhor, nós nos aproximamos de Ti com o coração partido, trazendo em nossas mãos este salmo que é um gemido e u..."
-tags: ["amor", "duvida", "luto"]
+tags: ["amor", "duvida", "luto", "depressao"]
 ---
 # ORAÇÃO
 <br>
