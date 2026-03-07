@@ -32,12 +32,7 @@ export default defineConfig({
           }
         };
 
-        // 1. Tag Index
-        mkdirSync('dist/data', { recursive: true });
-        copyFileSync('src/data/tag-index.json', 'dist/data/tag-index.json');
-        console.log('✅ tag-index.json copiado para dist/data/');
-
-        // 2. Imagens Otimizadas
+        // 1. Imagens Otimizadas
         mkdirSync('dist/assets/tags-optimized', { recursive: true });
         const tagsDir = 'src/assets/tags-optimized';
         if (fs.existsSync(tagsDir)) {
@@ -88,8 +83,7 @@ export default defineConfig({
         manualChunks: {
           "react-vendor": ["react", "react-dom", "react-router-dom"],
           "firebase-core": ["firebase/app", "firebase/firestore", "firebase/auth", "firebase/storage"],
-          "markdown-bundle": ["markdown-it"],
-          "tag-index": ["./src/data/tag-index.json"]
+          "markdown-bundle": ["markdown-it"]
         }
       }
     }

@@ -117,10 +117,6 @@
   ],
   "amor": [
     {
-      "path": "1 timoteo/05/devocional-01-en.md",
-      "slug": "1 timoteo-5-devocional"
-    },
-    {
       "path": "1corintios/01/devocional-01-en.md",
       "slug": "1corintios-1-devocional"
     },
@@ -2937,132 +2933,132 @@
       "slug": "atos-28-pregacao-tecnica"
     },
     {
-      "path": "canticos/01/devocional-01-en.md",
-      "slug": "canticos-1-devocional"
+      "path": "cantares/01/devocional-01.md",
+      "slug": "cantares-01-devocional"
     },
     {
-      "path": "canticos/01/exposicao-homiletica-en.md",
-      "slug": "canticos-1-pregacao-tecnica"
+      "path": "cantares/01/exposicao-homiletica.md",
+      "slug": "cantares-01-exposicao-homiletica"
     },
     {
-      "path": "canticos/01/mensagem-pastoral-en.md",
-      "slug": "canticos-1-mensagem-pastoral"
+      "path": "cantares/01/mensagem-pastoral.md",
+      "slug": "cantares-01-mensagem-pastoral"
     },
     {
-      "path": "canticos/01/oracao-en.md",
-      "slug": "canticos-1-oracao"
+      "path": "cantares/01/oracao.md",
+      "slug": "cantares-01-oracao"
     },
     {
-      "path": "canticos/02/devocional-01-en.md",
-      "slug": "canticos-2-devocional"
+      "path": "cantares/02/devocional-02.md",
+      "slug": "cantares-02-devocional"
     },
     {
-      "path": "canticos/02/exposicao-homiletica-en.md",
-      "slug": "canticos-2-pregacao-tecnica"
+      "path": "cantares/02/exposicao-homiletica.md",
+      "slug": "cantares-02-exposicao-homiletica"
     },
     {
-      "path": "canticos/02/mensagem-pastoral-en.md",
-      "slug": "canticos-2-mensagem-pastoral"
+      "path": "cantares/02/mensagem-pastoral.md",
+      "slug": "cantares-02-mensagem-pastoral"
     },
     {
-      "path": "canticos/02/oracao-en.md",
-      "slug": "canticos-2-oracao"
+      "path": "cantares/02/oracao.md",
+      "slug": "cantares-02-oracao"
     },
     {
-      "path": "canticos/03/devocional-01-en.md",
-      "slug": "canticos-3-devocional"
+      "path": "cantares/03/devocional-03.md",
+      "slug": "cantares-03-devocional"
     },
     {
-      "path": "canticos/03/exposicao-homiletica-en.md",
-      "slug": "canticos-3-pregacao-tecnica"
+      "path": "cantares/03/exposicao-homiletica.md",
+      "slug": "cantares-03-exposicao-homiletica"
     },
     {
-      "path": "canticos/03/mensagem-pastoral-en.md",
-      "slug": "canticos-3-mensagem-pastoral"
+      "path": "cantares/03/mensagem-pastoral.md",
+      "slug": "cantares-03-mensagem-pastoral"
     },
     {
-      "path": "canticos/03/oracao-en.md",
-      "slug": "canticos-3-oracao"
+      "path": "cantares/03/oracao.md",
+      "slug": "cantares-03-oracao"
     },
     {
-      "path": "canticos/04/devocional-01-en.md",
-      "slug": "canticos-4-devocional"
+      "path": "cantares/04/devocional-04.md",
+      "slug": "cantares-04-devocional"
     },
     {
-      "path": "canticos/04/exposicao-homiletica-en.md",
-      "slug": "canticos-4-pregacao-tecnica"
+      "path": "cantares/04/exposicao-homiletica.md",
+      "slug": "cantares-04-exposicao-homiletica"
     },
     {
-      "path": "canticos/04/mensagem-pastoral-en.md",
-      "slug": "canticos-4-mensagem-pastoral"
+      "path": "cantares/04/mensagem-pastoral.md",
+      "slug": "cantares-04-mensagem-pastoral"
     },
     {
-      "path": "canticos/04/oracao-en.md",
-      "slug": "canticos-4-oracao"
+      "path": "cantares/04/oracao.md",
+      "slug": "cantares-04-oracao"
     },
     {
-      "path": "canticos/05/devocional-01-en.md",
-      "slug": "canticos-5-devocional"
+      "path": "cantares/05/devocional-05.md",
+      "slug": "cantares-05-devocional"
     },
     {
-      "path": "canticos/05/exposicao-homiletica-en.md",
-      "slug": "canticos-5-pregacao-tecnica"
+      "path": "cantares/05/exposicao-homiletica.md",
+      "slug": "cantares-05-exposicao-homiletica"
     },
     {
-      "path": "canticos/05/mensagem-pastoral-en.md",
-      "slug": "canticos-5-mensagem-pastoral"
+      "path": "cantares/05/mensagem-pastoral.md",
+      "slug": "cantares-05-mensagem-pastoral"
     },
     {
-      "path": "canticos/05/oracao-en.md",
-      "slug": "canticos-5-oracao"
+      "path": "cantares/05/oracao.md",
+      "slug": "cantares-05-oracao"
     },
     {
-      "path": "canticos/06/devocional-01-en.md",
-      "slug": "canticos-6-devocional"
+      "path": "cantares/06/devocional-06.md",
+      "slug": "cantares-06-devocional"
     },
     {
-      "path": "canticos/06/exposicao-homiletica-en.md",
-      "slug": "canticos-6-pregacao-tecnica"
+      "path": "cantares/06/exposicao-homiletica.md",
+      "slug": "cantares-06-exposicao-homiletica"
     },
     {
-      "path": "canticos/06/mensagem-pastoral-en.md",
-      "slug": "canticos-6-mensagem-pastoral"
+      "path": "cantares/06/mensagem-pastoral.md",
+      "slug": "cantares-06-mensagem-pastoral"
     },
     {
-      "path": "canticos/06/oracao-en.md",
-      "slug": "canticos-6-oracao"
+      "path": "cantares/06/oracao.md",
+      "slug": "cantares-06-oracao"
     },
     {
-      "path": "canticos/07/devocional-01-en.md",
-      "slug": "canticos-7-devocional"
+      "path": "cantares/07/devocional-07.md",
+      "slug": "cantares-07-devocional"
     },
     {
-      "path": "canticos/07/exposicao-homiletica-en.md",
-      "slug": "canticos-7-pregacao-tecnica"
+      "path": "cantares/07/exposicao-homiletica.md",
+      "slug": "cantares-07-exposicao-homiletica"
     },
     {
-      "path": "canticos/07/mensagem-pastoral-en.md",
-      "slug": "canticos-7-mensagem-pastoral"
+      "path": "cantares/07/mensagem-pastoral.md",
+      "slug": "cantares-07-mensagem-pastoral"
     },
     {
-      "path": "canticos/07/oracao-en.md",
-      "slug": "canticos-7-oracao"
+      "path": "cantares/07/oracao.md",
+      "slug": "cantares-07-oracao"
     },
     {
-      "path": "canticos/08/devocional-01-en.md",
-      "slug": "canticos-8-devocional"
+      "path": "cantares/08/devocional-08.md",
+      "slug": "cantares-08-devocional"
     },
     {
-      "path": "canticos/08/exposicao-homiletica-en.md",
-      "slug": "canticos-8-pregacao-tecnica"
+      "path": "cantares/08/exposicao-homiletica.md",
+      "slug": "cantares-08-exposicao-homiletica"
     },
     {
-      "path": "canticos/08/mensagem-pastoral-en.md",
-      "slug": "canticos-8-mensagem-pastoral"
+      "path": "cantares/08/mensagem-pastoral.md",
+      "slug": "cantares-08-mensagem-pastoral"
     },
     {
-      "path": "canticos/08/oracao-en.md",
-      "slug": "canticos-8-oracao"
+      "path": "cantares/08/oracao.md",
+      "slug": "cantares-08-oracao"
     },
     {
       "path": "colossenses/01/devocional-01-en.md",
@@ -12995,20 +12991,20 @@
       "slug": "atos-27-oracao"
     },
     {
-      "path": "canticos/01/oracao-en.md",
-      "slug": "canticos-1-oracao"
+      "path": "cantares/01/oracao.md",
+      "slug": "cantares-01-oracao"
     },
     {
-      "path": "canticos/02/mensagem-pastoral-en.md",
-      "slug": "canticos-2-mensagem-pastoral"
+      "path": "cantares/02/mensagem-pastoral.md",
+      "slug": "cantares-02-mensagem-pastoral"
     },
     {
-      "path": "canticos/02/oracao-en.md",
-      "slug": "canticos-2-oracao"
+      "path": "cantares/02/oracao.md",
+      "slug": "cantares-02-oracao"
     },
     {
-      "path": "canticos/08/oracao-en.md",
-      "slug": "canticos-8-oracao"
+      "path": "cantares/08/oracao.md",
+      "slug": "cantares-08-oracao"
     },
     {
       "path": "colossenses/01/devocional-01-en.md",
@@ -15967,6 +15963,24 @@
       "slug": "zacarias-10-mensagem-pastoral"
     }
   ],
+  "anxiety": [
+    {
+      "path": "cantares/01/oracao-en.md",
+      "slug": "cantares-01-oracao"
+    },
+    {
+      "path": "cantares/02/mensagem-pastoral-en.md",
+      "slug": "cantares-02-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/02/oracao-en.md",
+      "slug": "cantares-02-oracao"
+    },
+    {
+      "path": "cantares/08/oracao-en.md",
+      "slug": "cantares-08-oracao"
+    }
+  ],
   "batalha": [
     {
       "path": "1corintios/04/devocional-01-en.md",
@@ -17333,12 +17347,12 @@
       "slug": "atos-25-mensagem-pastoral"
     },
     {
-      "path": "canticos/03/devocional-01-en.md",
-      "slug": "canticos-3-devocional"
+      "path": "cantares/03/devocional-03.md",
+      "slug": "cantares-03-devocional"
     },
     {
-      "path": "canticos/03/exposicao-homiletica-en.md",
-      "slug": "canticos-3-pregacao-tecnica"
+      "path": "cantares/03/exposicao-homiletica.md",
+      "slug": "cantares-03-exposicao-homiletica"
     },
     {
       "path": "daniel/01/devocional-01-en.md",
@@ -19777,6 +19791,16 @@
       "slug": "zacarias-14-mensagem-pastoral"
     }
   ],
+  "battle": [
+    {
+      "path": "cantares/03/devocional-03-en.md",
+      "slug": "cantares-03-devocional"
+    },
+    {
+      "path": "cantares/03/exposicao-homiletica-en.md",
+      "slug": "cantares-03-exposicao-homiletica"
+    }
+  ],
   "confissao": [
     {
       "path": "genesis/09/oracao-en.md",
@@ -19787,6 +19811,180 @@
     {
       "path": "genesis/03/estudo-tematico-en.md",
       "slug": "genesis-03-estudo-tematico"
+    }
+  ],
+  "depressao": [
+    {
+      "path": "1cronicas/15/oracao.md",
+      "slug": "1cronicas-15-oracao"
+    },
+    {
+      "path": "1reis/19/oracao.md",
+      "slug": "1reis-19-oracao"
+    },
+    {
+      "path": "1samuel/27/oracao.md",
+      "slug": "1samuel-27-oracao"
+    },
+    {
+      "path": "2cronicas/19/oracao.md",
+      "slug": "2cronicas-19-oracao"
+    },
+    {
+      "path": "2pedro/01/devocional-01.md",
+      "slug": "2pedro-1-devocional"
+    },
+    {
+      "path": "2samuel/20/devocional-01.md",
+      "slug": "2samuel-20-devocional"
+    },
+    {
+      "path": "atos/21/devocional-01.md",
+      "slug": "atos-21-devocional"
+    },
+    {
+      "path": "cantares/03/oracao.md",
+      "slug": "cantares-03-oracao"
+    },
+    {
+      "path": "daniel/07/oracao.md",
+      "slug": "daniel-7-oracao"
+    },
+    {
+      "path": "daniel/08/oracao.md",
+      "slug": "daniel-8-oracao"
+    },
+    {
+      "path": "daniel/09/devocional-01.md",
+      "slug": "daniel-9-devocional"
+    },
+    {
+      "path": "deuteronomio/33/devocional-01.md",
+      "slug": "deuteronomio-33-devocional"
+    },
+    {
+      "path": "eclesiastes/10/devocional-01.md",
+      "slug": "eclesiastes-10-devocional"
+    },
+    {
+      "path": "ester/08/oracao.md",
+      "slug": "ester-8-oracao"
+    },
+    {
+      "path": "exodo/01/devocional-01.md",
+      "slug": "exodo-1-devocional"
+    },
+    {
+      "path": "exodo/14/devocional-01.md",
+      "slug": "exodo-14-devocional"
+    },
+    {
+      "path": "ezequiel/01/devocional-01.md",
+      "slug": "ezequiel-1-devocional"
+    },
+    {
+      "path": "galatas/06/devocional-01.md",
+      "slug": "galatas-6-devocional"
+    },
+    {
+      "path": "genesis/42/oracao.md",
+      "slug": "genesis-42-oracao"
+    },
+    {
+      "path": "genesis/50/oracao.md",
+      "slug": "genesis-50-oracao"
+    },
+    {
+      "path": "hebreus/02/devocional-01.md",
+      "slug": "hebreus-2-devocional"
+    },
+    {
+      "path": "hebreus/06/devocional-01.md",
+      "slug": "hebreus-6-devocional"
+    },
+    {
+      "path": "isaias/36/oracao.md",
+      "slug": "isaias-36-oracao"
+    },
+    {
+      "path": "isaias/37/oracao.md",
+      "slug": "isaias-37-oracao"
+    },
+    {
+      "path": "jeremias/02/devocional-01.md",
+      "slug": "jeremias-2-devocional"
+    },
+    {
+      "path": "jeremias/32/devocional-01.md",
+      "slug": "jeremias-32-devocional"
+    },
+    {
+      "path": "jo/18/oracao.md",
+      "slug": "jo-18-oracao"
+    },
+    {
+      "path": "jo/27/oracao.md",
+      "slug": "jo-27-oracao"
+    },
+    {
+      "path": "joao/08/devocional-01.md",
+      "slug": "joao-8-devocional"
+    },
+    {
+      "path": "lucas/19/devocional-01.md",
+      "slug": "lucas-19-devocional"
+    },
+    {
+      "path": "neemias/02/oracao.md",
+      "slug": "neemias-2-oracao"
+    },
+    {
+      "path": "neemias/04/oracao.md",
+      "slug": "neemias-4-oracao"
+    },
+    {
+      "path": "neemias/08/oracao.md",
+      "slug": "neemias-8-oracao"
+    },
+    {
+      "path": "oseias/10/devocional-01.md",
+      "slug": "oseias-10-devocional"
+    },
+    {
+      "path": "romanos/10/oracao.md",
+      "slug": "romanos-10-oracao"
+    },
+    {
+      "path": "rute/02/devocional-01.md",
+      "slug": "rute-2-devocional"
+    },
+    {
+      "path": "salmos/13/devocional-01.md",
+      "slug": "salmos-13-devocional"
+    },
+    {
+      "path": "salmos/22/oracao.md",
+      "slug": "salmos-22-oracao"
+    },
+    {
+      "path": "salmos/28/oracao.md",
+      "slug": "salmos-28-oracao"
+    },
+    {
+      "path": "salmos/37/oracao.md",
+      "slug": "salmos-37-oracao"
+    },
+    {
+      "path": "salmos/81/devocional-01.md",
+      "slug": "salmos-81-devocional"
+    },
+    {
+      "path": "tito/01/oracao.md",
+      "slug": "tito-1-oracao"
+    },
+    {
+      "path": "zacarias/12/devocional-01.md",
+      "slug": "zacarias-12-devocional"
     }
   ],
   "desemprego": [
@@ -19973,6 +20171,68 @@
     {
       "path": "zacarias/01/mensagem-pastoral-en.md",
       "slug": "zacarias-1-mensagem-pastoral"
+    }
+  ],
+  "dividas": [
+    {
+      "path": "2corintios/03/oracao.md",
+      "slug": "2corintios-3-oracao"
+    },
+    {
+      "path": "deuteronomio/24/devocional-01.md",
+      "slug": "deuteronomio-24-devocional"
+    },
+    {
+      "path": "exodo/16/devocional-01.md",
+      "slug": "exodo-16-devocional"
+    },
+    {
+      "path": "genesis/09/oracao.md",
+      "slug": "genesis-09-oracao"
+    },
+    {
+      "path": "genesis/10/oracao.md",
+      "slug": "genesis-10-oracao"
+    },
+    {
+      "path": "genesis/12/oracao.md",
+      "slug": "genesis-12-oracao"
+    },
+    {
+      "path": "genesis/13/devocional-01.md",
+      "slug": "genesis-13-devocional"
+    },
+    {
+      "path": "genesis/15/devocional-01.md",
+      "slug": "genesis-15-devocional"
+    },
+    {
+      "path": "genesis/17/oracao.md",
+      "slug": "genesis-17-oracao"
+    },
+    {
+      "path": "isaias/43/devocional-01.md",
+      "slug": "isaias-43-devocional"
+    },
+    {
+      "path": "isaias/64/oracao.md",
+      "slug": "isaias-64-oracao"
+    },
+    {
+      "path": "lucas/16/devocional-01.md",
+      "slug": "lucas-16-devocional"
+    },
+    {
+      "path": "neemias/05/oracao.md",
+      "slug": "neemias-5-oracao"
+    },
+    {
+      "path": "proverbios/03/devocional-01.md",
+      "slug": "proverbios-3-devocional"
+    },
+    {
+      "path": "proverbios/19/devocional-01.md",
+      "slug": "proverbios-19-devocional"
     }
   ],
   "doenca-morte": [
@@ -24627,6 +24887,48 @@
       "slug": "zacarias-5-mensagem-pastoral"
     }
   ],
+  "fear": [
+    {
+      "path": "cantares/02/exposicao-homiletica-en.md",
+      "slug": "cantares-02-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/03/devocional-03-en.md",
+      "slug": "cantares-03-devocional"
+    },
+    {
+      "path": "cantares/03/exposicao-homiletica-en.md",
+      "slug": "cantares-03-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/04/mensagem-pastoral-en.md",
+      "slug": "cantares-04-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/04/oracao-en.md",
+      "slug": "cantares-04-oracao"
+    },
+    {
+      "path": "cantares/06/oracao-en.md",
+      "slug": "cantares-06-oracao"
+    },
+    {
+      "path": "cantares/07/exposicao-homiletica-en.md",
+      "slug": "cantares-07-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/07/oracao-en.md",
+      "slug": "cantares-07-oracao"
+    },
+    {
+      "path": "cantares/08/mensagem-pastoral-en.md",
+      "slug": "cantares-08-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/08/oracao-en.md",
+      "slug": "cantares-08-oracao"
+    }
+  ],
   "frustracao": [
     {
       "path": "genesis/02/devocional-01-en.md",
@@ -28525,6 +28827,300 @@
       "slug": "genesis-08-oracao"
     }
   ],
+  "grief": [
+    {
+      "path": "cantares/01/devocional-01-en.md",
+      "slug": "cantares-01-devocional"
+    },
+    {
+      "path": "cantares/08/exposicao-homiletica-en.md",
+      "slug": "cantares-08-exposicao-homiletica"
+    }
+  ],
+  "insonia": [
+    {
+      "path": "1tessalonicenses/03/oracao.md",
+      "slug": "1tessalonicenses-3-oracao"
+    },
+    {
+      "path": "1tessalonicenses/05/oracao.md",
+      "slug": "1tessalonicenses-5-oracao"
+    },
+    {
+      "path": "1timoteo/06/oracao.md",
+      "slug": "1timoteo-6-oracao"
+    },
+    {
+      "path": "2reis/05/devocional-01.md",
+      "slug": "2reis-5-devocional"
+    },
+    {
+      "path": "2reis/07/devocional-01.md",
+      "slug": "2reis-7-devocional"
+    },
+    {
+      "path": "apocalipse/02/oracao.md",
+      "slug": "apocalipse-2-oracao"
+    },
+    {
+      "path": "atos/23/devocional-01.md",
+      "slug": "atos-23-devocional"
+    },
+    {
+      "path": "cantares/05/devocional-05.md",
+      "slug": "cantares-05-devocional"
+    },
+    {
+      "path": "daniel/02/devocional-01.md",
+      "slug": "daniel-2-devocional"
+    },
+    {
+      "path": "ester/02/devocional-01.md",
+      "slug": "ester-2-devocional"
+    },
+    {
+      "path": "ester/06/devocional-01.md",
+      "slug": "ester-6-devocional"
+    },
+    {
+      "path": "ester/06/oracao.md",
+      "slug": "ester-6-oracao"
+    },
+    {
+      "path": "ester/07/devocional-01.md",
+      "slug": "ester-7-devocional"
+    },
+    {
+      "path": "genesis/24/devocional-01.md",
+      "slug": "genesis-24-devocional"
+    },
+    {
+      "path": "genesis/32/devocional-01.md",
+      "slug": "genesis-32-devocional"
+    },
+    {
+      "path": "isaias/62/devocional-01.md",
+      "slug": "isaias-62-devocional"
+    },
+    {
+      "path": "jeremias/04/devocional-01.md",
+      "slug": "jeremias-4-devocional"
+    },
+    {
+      "path": "jo/20/devocional-01.md",
+      "slug": "jo-20-devocional"
+    },
+    {
+      "path": "joao/17/devocional-01.md",
+      "slug": "joao-17-devocional"
+    },
+    {
+      "path": "joao/20/devocional-01.md",
+      "slug": "joao-20-devocional"
+    },
+    {
+      "path": "joao/20/oracao.md",
+      "slug": "joao-20-oracao"
+    },
+    {
+      "path": "levitico/07/devocional-01.md",
+      "slug": "levitico-7-devocional"
+    },
+    {
+      "path": "marcos/16/devocional-01.md",
+      "slug": "marcos-16-devocional"
+    },
+    {
+      "path": "salmos/03/devocional-01.md",
+      "slug": "salmos-3-devocional"
+    },
+    {
+      "path": "salmos/04/devocional-01.md",
+      "slug": "salmos-4-devocional"
+    },
+    {
+      "path": "salmos/05/devocional-01.md",
+      "slug": "salmos-5-devocional"
+    },
+    {
+      "path": "salmos/05/oracao.md",
+      "slug": "salmos-5-oracao"
+    },
+    {
+      "path": "salmos/06/devocional-01.md",
+      "slug": "salmos-6-devocional"
+    },
+    {
+      "path": "salmos/108/devocional-01.md",
+      "slug": "salmos-108-devocional"
+    },
+    {
+      "path": "salmos/127/oracao.md",
+      "slug": "salmos-127-oracao"
+    },
+    {
+      "path": "salmos/130/devocional-01.md",
+      "slug": "salmos-130-devocional"
+    },
+    {
+      "path": "salmos/134/oracao.md",
+      "slug": "salmos-134-oracao"
+    },
+    {
+      "path": "salmos/142/devocional-01.md",
+      "slug": "salmos-142-devocional"
+    },
+    {
+      "path": "salmos/143/devocional-01.md",
+      "slug": "salmos-143-devocional"
+    },
+    {
+      "path": "salmos/22/devocional-01.md",
+      "slug": "salmos-22-devocional"
+    },
+    {
+      "path": "salmos/30/devocional-01.md",
+      "slug": "salmos-30-devocional"
+    },
+    {
+      "path": "salmos/70/devocional-01.md",
+      "slug": "salmos-70-devocional"
+    },
+    {
+      "path": "salmos/76/devocional-01.md",
+      "slug": "salmos-76-devocional"
+    }
+  ],
+  "love": [
+    {
+      "path": "cantares/01/devocional-01-en.md",
+      "slug": "cantares-01-devocional"
+    },
+    {
+      "path": "cantares/01/exposicao-homiletica-en.md",
+      "slug": "cantares-01-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/01/mensagem-pastoral-en.md",
+      "slug": "cantares-01-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/01/oracao-en.md",
+      "slug": "cantares-01-oracao"
+    },
+    {
+      "path": "cantares/02/devocional-02-en.md",
+      "slug": "cantares-02-devocional"
+    },
+    {
+      "path": "cantares/02/exposicao-homiletica-en.md",
+      "slug": "cantares-02-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/02/mensagem-pastoral-en.md",
+      "slug": "cantares-02-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/02/oracao-en.md",
+      "slug": "cantares-02-oracao"
+    },
+    {
+      "path": "cantares/03/devocional-03-en.md",
+      "slug": "cantares-03-devocional"
+    },
+    {
+      "path": "cantares/03/exposicao-homiletica-en.md",
+      "slug": "cantares-03-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/03/mensagem-pastoral-en.md",
+      "slug": "cantares-03-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/03/oracao-en.md",
+      "slug": "cantares-03-oracao"
+    },
+    {
+      "path": "cantares/04/devocional-04-en.md",
+      "slug": "cantares-04-devocional"
+    },
+    {
+      "path": "cantares/04/exposicao-homiletica-en.md",
+      "slug": "cantares-04-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/04/mensagem-pastoral-en.md",
+      "slug": "cantares-04-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/04/oracao-en.md",
+      "slug": "cantares-04-oracao"
+    },
+    {
+      "path": "cantares/05/devocional-05-en.md",
+      "slug": "cantares-05-devocional"
+    },
+    {
+      "path": "cantares/05/exposicao-homiletica-en.md",
+      "slug": "cantares-05-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/05/mensagem-pastoral-en.md",
+      "slug": "cantares-05-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/05/oracao-en.md",
+      "slug": "cantares-05-oracao"
+    },
+    {
+      "path": "cantares/06/devocional-06-en.md",
+      "slug": "cantares-06-devocional"
+    },
+    {
+      "path": "cantares/06/exposicao-homiletica-en.md",
+      "slug": "cantares-06-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/06/mensagem-pastoral-en.md",
+      "slug": "cantares-06-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/06/oracao-en.md",
+      "slug": "cantares-06-oracao"
+    },
+    {
+      "path": "cantares/07/devocional-07-en.md",
+      "slug": "cantares-07-devocional"
+    },
+    {
+      "path": "cantares/07/exposicao-homiletica-en.md",
+      "slug": "cantares-07-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/07/mensagem-pastoral-en.md",
+      "slug": "cantares-07-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/07/oracao-en.md",
+      "slug": "cantares-07-oracao"
+    },
+    {
+      "path": "cantares/08/devocional-08-en.md",
+      "slug": "cantares-08-devocional"
+    },
+    {
+      "path": "cantares/08/exposicao-homiletica-en.md",
+      "slug": "cantares-08-exposicao-homiletica"
+    },
+    {
+      "path": "cantares/08/mensagem-pastoral-en.md",
+      "slug": "cantares-08-mensagem-pastoral"
+    },
+    {
+      "path": "cantares/08/oracao-en.md",
+      "slug": "cantares-08-oracao"
+    }
+  ],
   "luto": [
     {
       "path": "1corintios/05/devocional-01-en.md",
@@ -29255,12 +29851,12 @@
       "slug": "atos-27-mensagem-pastoral"
     },
     {
-      "path": "canticos/01/devocional-01-en.md",
-      "slug": "canticos-1-devocional"
+      "path": "cantares/01/devocional-01.md",
+      "slug": "cantares-01-devocional"
     },
     {
-      "path": "canticos/08/exposicao-homiletica-en.md",
-      "slug": "canticos-8-pregacao-tecnica"
+      "path": "cantares/08/exposicao-homiletica.md",
+      "slug": "cantares-08-exposicao-homiletica"
     },
     {
       "path": "colossenses/01/exposicao-homiletica-en.md",
@@ -33249,44 +33845,44 @@
       "slug": "atos-28-devocional"
     },
     {
-      "path": "canticos/02/exposicao-homiletica-en.md",
-      "slug": "canticos-2-pregacao-tecnica"
+      "path": "cantares/02/exposicao-homiletica.md",
+      "slug": "cantares-02-exposicao-homiletica"
     },
     {
-      "path": "canticos/03/devocional-01-en.md",
-      "slug": "canticos-3-devocional"
+      "path": "cantares/03/devocional-03.md",
+      "slug": "cantares-03-devocional"
     },
     {
-      "path": "canticos/03/exposicao-homiletica-en.md",
-      "slug": "canticos-3-pregacao-tecnica"
+      "path": "cantares/03/exposicao-homiletica.md",
+      "slug": "cantares-03-exposicao-homiletica"
     },
     {
-      "path": "canticos/04/mensagem-pastoral-en.md",
-      "slug": "canticos-4-mensagem-pastoral"
+      "path": "cantares/04/mensagem-pastoral.md",
+      "slug": "cantares-04-mensagem-pastoral"
     },
     {
-      "path": "canticos/04/oracao-en.md",
-      "slug": "canticos-4-oracao"
+      "path": "cantares/04/oracao.md",
+      "slug": "cantares-04-oracao"
     },
     {
-      "path": "canticos/06/oracao-en.md",
-      "slug": "canticos-6-oracao"
+      "path": "cantares/06/oracao.md",
+      "slug": "cantares-06-oracao"
     },
     {
-      "path": "canticos/07/exposicao-homiletica-en.md",
-      "slug": "canticos-7-pregacao-tecnica"
+      "path": "cantares/07/exposicao-homiletica.md",
+      "slug": "cantares-07-exposicao-homiletica"
     },
     {
-      "path": "canticos/07/oracao-en.md",
-      "slug": "canticos-7-oracao"
+      "path": "cantares/07/oracao.md",
+      "slug": "cantares-07-oracao"
     },
     {
-      "path": "canticos/08/mensagem-pastoral-en.md",
-      "slug": "canticos-8-mensagem-pastoral"
+      "path": "cantares/08/mensagem-pastoral.md",
+      "slug": "cantares-08-mensagem-pastoral"
     },
     {
-      "path": "canticos/08/oracao-en.md",
-      "slug": "canticos-8-oracao"
+      "path": "cantares/08/oracao.md",
+      "slug": "cantares-08-oracao"
     },
     {
       "path": "colossenses/01/devocional-01-en.md",

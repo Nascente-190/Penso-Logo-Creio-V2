@@ -137,7 +137,8 @@ Tipos de arquivo aceitos no índice de tags: **`devocional`** e **`oracao`** ape
 
 | Versão | Data | Descrição |
 |---|---|---|
-| **v54.0** | 2026-03-07 | Correção crítica tela preta `/texto-biblico` (Helmet title) · Tags depressao/dividas/insonia populadas (96 arquivos) · Tipografia Temas da Vida e Orações · README |
+| **v55.0** | 2026-03-07 | Tipografia Credo (Grenze Gotisch) · Correção arquitetural build system: `tag-index.json` fonte única em `public/data/` · Remoção de cópia manual e entrada `manualChunks` incorreta no vite.config.js · Cache-Control no-cache para tag-index (firebase.json) · Build script com `rm -rf dist` |
+| v54.0 | 2026-03-07 | Correção crítica tela preta `/texto-biblico` (Helmet title) · Tags depressao/dividas/insonia populadas (96 arquivos) · Tipografia Temas da Vida e Orações · README |
 | v53.1 | 2026-02-24 | Remoção de documentação legada da raiz |
 | v53.0 | 2026-02-24 | Refinamento Gn8 devocional + tipografia Credo + terminologias Gn9 + dossiê |
 | v52.0 | 2026-02-21 | SEO títulos dinâmicos (Helmet) + correção bilíngue EN + legibilidade Credo |
@@ -168,4 +169,4 @@ VITE_FIREBASE_APP_ID
 
 ---
 
-*Última atualização: 2026-03-07 — v54.0*
+*Última atualização: 2026-03-07 — v55.0*

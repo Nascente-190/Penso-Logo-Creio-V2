@@ -436,24 +436,24 @@ export default function Credo() {
         style={{ width: "100%", maxWidth: "760px", margin: "0 auto", border: "none" }}
       >
         <style>{`
-          @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+          @import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
 
           .credo-titulo {
-            font-family: 'UnifrakturMaguntia', normal;
+            font-family: 'Grenze Gotisch', serif;
             color: var(--color-gold);
-            font-size: 1.90rem;
+            font-size: 2.1rem;
             text-align: center;
             margin-bottom: 6px;
-            font-weight: 400;
-            letter-spacing: 1px;
+            font-weight: 600;
+            letter-spacing: 2px;
           }
           .credo-subtitulo {
-            font-family: 'UnifrakturMaguntia', cursive;
+            font-family: 'Grenze Gotisch', serif;
             color: var(--color-gold);
-            font-size: 1.95rem;
+            font-size: 2.0rem;
             text-align: center;
             font-weight: 400;
-            letter-spacing: 1px;
+            letter-spacing: 2px;
             margin-bottom: 48px;
           }
 
